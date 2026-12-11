@@ -329,6 +329,122 @@
    "correct": 0,
    "explanation": "In the tree view the initial state is the root, each generated state is a child node, and the edge that produced it is the action, with an optional cost attached. A solution is therefore a path from the root to a goal node.",
    "explanation_ar": "في تمثيل الشجرة تكون الحالة الابتدائية هي الجذر، وكل حالة مولّدة عقدة ابن، والحافة التي أنتجتها هي الفعل، وقد تُرفق بها كلفة. لذلك يكون الحل مساراً من الجذر إلى عقدة هدف."
+  },
+  {
+   "id": "q12",
+   "concept_id": "travel_states_operators",
+   "bloom_level": "Apply",
+   "question": "In the road-trip formulation, what are the states and what are the operators?",
+   "question_ar": "في صياغة رحلة الطريق، ما هي الحالات وما هي المؤثرات؟",
+   "options": [
+    "States are roads; operators connect the cities",
+    "States are distances; operators order the cities",
+    "States are cities; operators drive between them",
+    "States are cars; operators move along the roads"
+   ],
+   "options_ar": [
+    "الحالات طرق، والمؤثرات تربط المدن",
+    "الحالات مسافات، والمؤثرات ترتب المدن",
+    "الحالات مدن، والمؤثرات القيادة بينها",
+    "الحالات سيارات، والمؤثرات تسير على الطرق"
+   ],
+   "options_en": [
+    "States are roads; operators connect the cities",
+    "States are distances; operators order the cities",
+    "States are cities; operators drive between them",
+    "States are cars; operators move along the roads"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The world is described by which city the traveller stands in, and a single drive moves the description from one city to a neighbouring one. Roads, distances and cars are features of the map, not of the state the search manipulates.",
+   "explanation_ar": "يوصَف العالم بالمدينة التي يقف فيها المسافر، والقيادة الواحدة تنقل الوصف من مدينة إلى مدينة مجاورة. أما الطرق والمسافات والسيارات فسمات في الخريطة لا في الحالة التي يعالجها البحث."
+  },
+  {
+   "id": "q13",
+   "concept_id": "solution_is_city_sequence",
+   "bloom_level": "Understand",
+   "question": "In the road-trip formulation, what does a solution look like?",
+   "question_ar": "في صياغة رحلة الطريق، كيف يبدو الحل؟",
+   "options": [
+    "A single city that satisfies the goal test",
+    "A list of every city on the whole map",
+    "A sequence of cities ending at a goal",
+    "A cost attached to every road on the map"
+   ],
+   "options_ar": [
+    "مدينة واحدة تحقق اختبار الهدف",
+    "قائمة بكل مدينة في الخريطة",
+    "تسلسل مدن ينتهي عند حالة هدف",
+    "كلفة ملحقة بكل طريق في الخريطة"
+   ],
+   "options_en": [
+    "A single city that satisfies the goal test",
+    "A list of every city on the whole map",
+    "A sequence of cities ending at a goal",
+    "A cost attached to every road on the map"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A solution is the path itself: the ordered cities the traveller passes through from the current state to a state that meets the goal condition. One city alone is a state, and the full city list or the road costs describe the map rather than a path.",
+   "explanation_ar": "الحل هو المسار نفسه: المدن المرتبة التي يمر بها المسافر من الحالة الحالية إلى حالة تحقق شرط الهدف. أما المدينة الواحدة فهي حالة، وقائمة المدن الكاملة أو كلف الطرق تصف الخريطة لا مساراً."
+  },
+  {
+   "id": "q14",
+   "concept_id": "sequential_assumption",
+   "bloom_level": "Understand",
+   "question": "Which environment assumption means that each action affects the ones that follow?",
+   "question_ar": "أي افتراض عن البيئة يعني أن كل فعل يؤثر في الأفعال التي تليه؟",
+   "options": [
+    "The environment is sequential",
+    "The environment is episodic",
+    "The environment is static",
+    "The environment is deterministic"
+   ],
+   "options_ar": [
+    "البيئة تسلسلية للقرارات",
+    "البيئة مستقلة بين القرارات",
+    "البيئة ساكنة أثناء التفكير",
+    "البيئة محددة في نتائجها"
+   ],
+   "options_en": [
+    "The environment is sequential",
+    "The environment is episodic",
+    "The environment is static",
+    "The environment is deterministic"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "In a sequential environment the current decision changes the situation the next decision faces, which is exactly why the agent plans a whole sequence. Episodic means the opposite, while static and deterministic say nothing about how actions depend on each other.",
+   "explanation_ar": "في البيئة التسلسلية يغيّر القرار الحالي الموقف الذي يواجهه القرار التالي، ولهذا يخطط الوكيل لتسلسل كامل. أما الاستقلالية فتعني العكس، والسكون والحتمية لا تقولان شيئاً عن اعتماد الأفعال بعضها على بعض."
+  },
+  {
+   "id": "q15",
+   "concept_id": "tree_edge_costs",
+   "bloom_level": "Remember",
+   "question": "In the tree view of a search space, where are costs attached?",
+   "question_ar": "في تمثيل الشجرة لفضاء البحث، أين تُلحق الكلف؟",
+   "options": [
+    "To the nodes, which represent states",
+    "To the edges, which represent actions",
+    "To the root, which is the initial state",
+    "To the goal, which is a leaf node"
+   ],
+   "options_ar": [
+    "إلى العقد التي تمثل الحالات كلها",
+    "إلى الحواف التي تمثل الأفعال",
+    "إلى الجذر الذي هو البداية",
+    "إلى الهدف الذي هو ورقة شجرة"
+   ],
+   "options_en": [
+    "To the nodes, which represent states",
+    "To the edges, which represent actions",
+    "To the root, which is the initial state",
+    "To the goal, which is a leaf node"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "A cost belongs to the action that was taken, so it is carried by the edge between a parent state and its child, and some edges have none. States are the nodes and never carry the step cost themselves.",
+   "explanation_ar": "تنتمي الكلفة إلى الفعل المنفَّذ، فتحملها الحافة بين حالة الأب وابنها، وبعض الحواف بلا كلفة. أما الحالات فهي العقد ولا تحمل كلفة الخطوة بنفسها."
   }
  ]
 }

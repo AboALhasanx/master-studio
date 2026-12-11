@@ -300,6 +300,64 @@
    "correct": 0,
    "explanation": "Real-valued joint angles and part positions give an uncountable set of states, and the classical search algorithms assume a discrete state set with a finite branching factor. The problem is still a search problem, but it needs continuous or discretised methods.",
    "explanation_ar": "تعطي زوايا المفاصل ومواضع القطع قيماً حقيقية مجموعةً غير قابلة للعد من الحالات، بينما تفترض خوارزميات البحث الكلاسيكية مجموعة حالات منفصلة بعامل تفرّع محدود. تبقى المشكلة بحثية، لكنها تحتاج طرائق مستمرة أو منفصلة تقريبياً."
+  },
+  {
+   "id": "q11",
+   "concept_id": "sample_problem_breadth",
+   "bloom_level": "Understand",
+   "question": "Which group names search problems rather than ordinary computational tasks?",
+   "question_ar": "أي مجموعة تسمّي مشكلات بحث لا مهام حسابية عادية؟",
+   "options": [
+    "Sorting a list, parsing a file, hashing a key",
+    "Graph colouring, protein folding, game playing",
+    "Compiling code, formatting a disk, printing",
+    "Compressing data, encrypting a message, logging"
+   ],
+   "options_ar": [
+    "ترتيب قائمة وتحليل ملف وتجزئة مفتاح",
+    "تلوين المخططات وطيّ البروتين والألعاب",
+    "ترجمة شيفرة وتهيئة قرص وطبع مستند",
+    "ضغط بيانات وتشفير رسالة وتسجيل الأحداث"
+   ],
+   "options_en": [
+    "Sorting a list, parsing a file, hashing a key",
+    "Graph colouring, protein folding, game playing",
+    "Compiling code, formatting a disk, printing",
+    "Compressing data, encrypting a message, logging"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "These three are stated as search problems because each one asks for a configuration or a sequence that satisfies a condition, chosen from many combinations. Sorting, parsing, formatting and the rest have a fixed procedure that produces the answer directly.",
+   "explanation_ar": "هذه الثلاث تُطرح كمشكلات بحث لأن كل واحدة تطلب تهيئة أو تسلسلاً يحقق شرطاً، مختاراً من تركيبات كثيرة. أما الترتيب والتحليل والتهيئة وغيرها فلها إجراء ثابت ينتج الجواب مباشرة."
+  },
+  {
+   "id": "q12",
+   "concept_id": "robot_assembly_operators",
+   "bloom_level": "Remember",
+   "question": "What are the operators of the robot assembly problem?",
+   "question_ar": "ما هي مؤثرات مشكلة تجميع الروبوت؟",
+   "options": [
+    "Moving the assembled parts by hand",
+    "Measuring the time each assembly takes",
+    "Painting every part before assembly",
+    "Rotating the joint angles of the robot"
+   ],
+   "options_ar": [
+    "تحريك القطع المجمّعة باليد",
+    "قياس زمن كل عملية تجميع",
+    "طلاء كل قطعة قبل التجميع",
+    "تدوير زوايا مفاصل الروبوت"
+   ],
+   "options_en": [
+    "Moving the assembled parts by hand",
+    "Measuring the time each assembly takes",
+    "Painting every part before assembly",
+    "Rotating the joint angles of the robot"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "An operator is a rotation of a joint angle, which changes the real-valued state of the robot and the parts it holds. Moving parts by hand, timing the assembly and painting are outside the model, and timing is the path cost rather than an action.",
+   "explanation_ar": "المؤثر هو تدوير زاوية مفصل، وهو يغيّر الحالة الحقيقية للروبوت وللقطع التي يحملها. أما تحريك القطع باليد وقياس الزمن والطلاء فخارج النموذج، والزمن هو كلفة المسار لا فعل."
   }
  ]
 }
