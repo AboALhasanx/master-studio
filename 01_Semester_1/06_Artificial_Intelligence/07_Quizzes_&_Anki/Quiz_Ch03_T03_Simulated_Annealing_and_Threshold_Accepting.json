@@ -1,0 +1,363 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch03_T03_Simulated_Annealing_and_Threshold_Accepting",
+ "topic": "Simulated annealing and threshold accepting",
+ "topic_ar": "التلدين المحاكى وقبول العتبة",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "sa_input",
+   "bloom_level": "Remember",
+   "question": "What is the input of simulated annealing?",
+   "question_ar": "ما مدخل التلدين المحاكى؟",
+   "options": [
+    "A tabu list tenure",
+    "A cooling schedule",
+    "A whole population",
+    "A fixed threshold"
+   ],
+   "options_ar": [
+    "مدة القائمة",
+    "جدول التبريد",
+    "مجموعة الحلول",
+    "عتبة القبول"
+   ],
+   "options_en": [
+    "A tabu list tenure",
+    "A cooling schedule",
+    "A whole population",
+    "A fixed threshold"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The procedure is given a cooling schedule, which fixes the starting temperature, the way it is lowered and the point where the run stops. A tabu tenure belongs to tabu search, a population to population-based methods, and a fixed threshold to threshold accepting.",
+   "explanation_ar": "يُعطى الإجراء جدول تبريد يحدد الحرارة الابتدائية وطريقة خفضها ونقطة توقف التشغيل. أما مدة القائمة فتخص البحث الممنوع، والمجموعة تخص الطرائق القائمة على المجتمع، والعتبة الثابتة تخص قبول العتبة."
+  },
+  {
+   "id": "q2",
+   "concept_id": "sa_start_temp",
+   "bloom_level": "Remember",
+   "question": "What is the temperature set to when the run begins?",
+   "question_ar": "علامَ تُضبط الحرارة عند بدء التشغيل؟",
+   "options": [
+    "Its minimum value",
+    "The solution value",
+    "The neighbour value",
+    "Its maximum value"
+   ],
+   "options_ar": [
+    "أدنى قيمة ممكنة",
+    "قيمة الحل الحالي",
+    "قيمة الجار الجديد",
+    "أعلى قيمة ممكنة"
+   ],
+   "options_en": [
+    "Its minimum value",
+    "The solution value",
+    "The neighbour value",
+    "Its maximum value"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The temperature is initialised to its maximum and is only lowered afterwards, so the run opens with the widest acceptance. The minimum marks the end of the run rather than its start.",
+   "explanation_ar": "تُهيأ الحرارة على قيمتها العظمى ثم تُخفض بعد ذلك فقط، فيبدأ التشغيل بأوسع قبول. أما القيمة الصغرى فتشير إلى نهاية التشغيل لا إلى بدايته."
+  },
+  {
+   "id": "q3",
+   "concept_id": "sa_delta",
+   "bloom_level": "Understand",
+   "question": "How is the change in value computed for a neighbour?",
+   "question_ar": "كيف يُحسب تغير القيمة بالنسبة إلى الجار؟",
+   "options": [
+    "Neighbour minus current",
+    "Current minus neighbour",
+    "Neighbour plus current",
+    "Best minus neighbour"
+   ],
+   "options_ar": [
+    "قيمة الجار ناقص الحالي",
+    "قيمة الحالي ناقص الجار",
+    "قيمة الجار زائد الحالي",
+    "قيمة الأفضل ناقص الجار"
+   ],
+   "options_en": [
+    "Neighbour minus current",
+    "Current minus neighbour",
+    "Neighbour plus current",
+    "Best minus neighbour"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The change is the value of the generated neighbour minus the value of the current solution, so a negative change means the neighbour is better and a positive one means it is worse.",
+   "explanation_ar": "التغير هو قيمة الجار المولّد ناقص قيمة الحل الحالي، فالتغير السالب يعني أن الجار أفضل والموجب يعني أنه أسوأ."
+  },
+  {
+   "id": "q4",
+   "concept_id": "sa_accept_better",
+   "bloom_level": "Remember",
+   "question": "What happens to a neighbour that is not worse than the current solution?",
+   "question_ar": "ماذا يحدث للجار الذي ليس أسوأ من الحل الحالي؟",
+   "options": [
+    "Accepted by a probability",
+    "Added to a tabu list",
+    "Accepted without a test",
+    "Rejected and discarded"
+   ],
+   "options_ar": [
+    "يُقبل باحتمال محسوب",
+    "يُضاف إلى قائمة منع",
+    "يُقبل دون أي اختبار",
+    "يُرفض ثم يُهمل نهائياً"
+   ],
+   "options_en": [
+    "Accepted by a probability",
+    "Added to a tabu list",
+    "Accepted without a test",
+    "Rejected and discarded"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A neighbour whose change is zero or negative is accepted without any test, so the run always keeps a move that does not make the solution worse. Only the worse neighbours go through the probabilistic test.",
+   "explanation_ar": "يُقبل الجار الذي تغيره صفر أو سالب دون أي اختبار، فيحتفظ التشغيل دائماً بنقلة لا تسيء إلى الحل. أما الجيران الأسوأ وحدهم فيمرون على الاختبار الاحتمالي."
+  },
+  {
+   "id": "q5",
+   "concept_id": "sa_accept_worse",
+   "bloom_level": "Understand",
+   "question": "How does simulated annealing treat a worse neighbour?",
+   "question_ar": "كيف يعامل التلدين المحاكى الجار الأسوأ؟",
+   "options": [
+    "It always accepts it as it is",
+    "It never accepts it at all",
+    "It accepts it with a probability",
+    "It accepts it when the list is full"
+   ],
+   "options_ar": [
+    "يقبله دائماً كما هو",
+    "لا يقبله أبداً إطلاقاً",
+    "يقبله باحتمال محسوب",
+    "يقبله عند امتلائها"
+   ],
+   "options_en": [
+    "It always accepts it as it is",
+    "It never accepts it at all",
+    "It accepts it with a probability",
+    "It accepts it when the list is full"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A worse neighbour is accepted with a probability that shrinks as the temperature falls, which is what allows the search to climb out of a local optimum early in the run and behave almost greedily at the end.",
+   "explanation_ar": "يُقبل الجار الأسوأ باحتمال يتقلص مع انخفاض الحرارة، وهذا ما يتيح للبحث الخروج من الأمثل المحلي في بداية التشغيل وأن يسلك سلوكاً جشعاً تقريباً في نهايته."
+  },
+  {
+   "id": "q6",
+   "concept_id": "sa_equilibrium",
+   "bloom_level": "Understand",
+   "question": "What ends one temperature level in simulated annealing?",
+   "question_ar": "ما الذي ينهي مستوى حرارة واحداً في التلدين المحاكى؟",
+   "options": [
+    "The equilibrium condition met",
+    "The tabu list becoming full",
+    "The record being replaced",
+    "The water level reaching zero"
+   ],
+   "options_ar": [
+    "تحقق شرط الاتزان",
+    "امتلاء القائمة",
+    "استبدال الرقم",
+    "بلوغ الماء الصفر"
+   ],
+   "options_en": [
+    "The equilibrium condition met",
+    "The tabu list becoming full",
+    "The record being replaced",
+    "The water level reaching zero"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The inner loop repeats at a fixed temperature until the equilibrium condition holds, given as a number of iterations executed at that temperature. A tabu list, a record and a water level belong to other methods.",
+   "explanation_ar": "تتكرر الحلقة الداخلية عند حرارة ثابتة حتى يتحقق شرط الاتزان، وهو معطى بعدد من التكرارات تُنفذ عند تلك الحرارة. أما قائمة المنع والرقم القياسي ومستوى الماء فتخص طرائق أخرى."
+  },
+  {
+   "id": "q7",
+   "concept_id": "sa_cooling",
+   "bloom_level": "Remember",
+   "question": "What is done once the equilibrium condition is met?",
+   "question_ar": "ماذا يُفعل بعد تحقق شرط الاتزان؟",
+   "options": [
+    "The solution is restarted",
+    "The temperature is lowered",
+    "The neighbour is penalised",
+    "The tabu entry is deleted"
+   ],
+   "options_ar": [
+    "يُعاد بدء الحل",
+    "تُخفض الحرارة",
+    "يُعاقب الجار",
+    "يُحذف المدخل"
+   ],
+   "options_en": [
+    "The solution is restarted",
+    "The temperature is lowered",
+    "The neighbour is penalised",
+    "The tabu entry is deleted"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "When the inner loop finishes, the temperature is updated by the cooling schedule and the inner loop starts again at the new level. Restarting, penalising and deleting entries are not part of the procedure.",
+   "explanation_ar": "عند انتهاء الحلقة الداخلية تُحدّث الحرارة بجدول التبريد وتبدأ الحلقة الداخلية من جديد عند المستوى الجديد. أما إعادة البدء والمعاقبة وحذف المدخلات فليست من الإجراء."
+  },
+  {
+   "id": "q8",
+   "concept_id": "sa_stop",
+   "bloom_level": "Remember",
+   "question": "When does the outer loop of simulated annealing end?",
+   "question_ar": "متى تنتهي الحلقة الخارجية في التلدين المحاكى؟",
+   "options": [
+    "When the neighbour is rejected",
+    "When the cooling schedule is read",
+    "When the tabu list becomes full",
+    "When the stopping criteria hold"
+   ],
+   "options_ar": [
+    "عند رفض الجار الجديد",
+    "عند قراءة جدول التبريد",
+    "عند امتلاء قائمة المنع",
+    "عند تحقق معايير التوقف"
+   ],
+   "options_en": [
+    "When the neighbour is rejected",
+    "When the cooling schedule is read",
+    "When the tabu list becomes full",
+    "When the stopping criteria hold"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The outer loop runs until the stopping criteria are satisfied, the example given being a temperature that has fallen below its minimum. Rejecting a single neighbour never ends the run.",
+   "explanation_ar": "تستمر الحلقة الخارجية حتى تتحقق معايير التوقف، والمثال المعطى حرارة هبطت تحت قيمتها الصغرى. أما رفض جار واحد فلا ينهي التشغيل أبداً."
+  },
+  {
+   "id": "q9",
+   "concept_id": "ta_input",
+   "bloom_level": "Remember",
+   "question": "What schedule is threshold accepting given as its input?",
+   "question_ar": "أي جدول يُعطى لقبول العتبة كمدخل؟",
+   "options": [
+    "A cooling schedule",
+    "A threshold schedule",
+    "A tabu schedule",
+    "A population schedule"
+   ],
+   "options_ar": [
+    "جدول تبريد",
+    "جدول عتبات",
+    "جدول منع",
+    "جدول مجتمع"
+   ],
+   "options_en": [
+    "A cooling schedule",
+    "A threshold schedule",
+    "A tabu schedule",
+    "A population schedule"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The input is called threshold annealing, so the control parameter is a threshold that starts at its maximum and is lowered, mirroring the cooling schedule of simulated annealing.",
+   "explanation_ar": "يُسمى المدخل تلدين العتبة، فمعامل التحكم عتبة تبدأ من قيمتها العظمى وتُخفض، على غرار جدول التبريد في التلدين المحاكى."
+  },
+  {
+   "id": "q10",
+   "concept_id": "ta_accept_rule",
+   "bloom_level": "Understand",
+   "question": "When does threshold accepting move to a neighbour?",
+   "question_ar": "متى ينتقل قبول العتبة إلى الجار؟",
+   "options": [
+    "When the change is within the threshold",
+    "When the neighbour beats the record",
+    "When the neighbour is off the tabu list",
+    "When the water level is below the value"
+   ],
+   "options_ar": [
+    "عندما يبقى التغير في العتبة",
+    "عندما يتجاوز الجار الرقم",
+    "عندما يخرج الجار من القائمة",
+    "عندما ينزل الماء تحت القيمة"
+   ],
+   "options_en": [
+    "When the change is within the threshold",
+    "When the neighbour beats the record",
+    "When the neighbour is off the tabu list",
+    "When the water level is below the value"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The move is made whenever the change in value is less than or equal to the current threshold, which is a plain comparison with no probability involved. The other three comparisons belong to other methods.",
+   "explanation_ar": "تُنفذ النقلة كلما كان تغير القيمة أقل من العتبة الحالية أو مساوياً لها، وهو مقارنة صريحة بلا أي احتمال. أما المقارنات الثلاث الأخرى فتخص طرائق أخرى."
+  },
+  {
+   "id": "q11",
+   "concept_id": "ta_vs_sa",
+   "bloom_level": "Analyze",
+   "question": "What separates threshold accepting from simulated annealing?",
+   "question_ar": "ما الذي يفصل قبول العتبة عن التلدين المحاكى؟",
+   "options": [
+    "A tabu list replaces the temperature",
+    "A population replaces the solution",
+    "A record replaces the threshold",
+    "A threshold replaces the probability"
+   ],
+   "options_ar": [
+    "قائمة تحل محل الحرارة",
+    "مجتمع يحل محل الحل",
+    "رقم يحل محل العتبة",
+    "عتبة تحل محل الاحتمال"
+   ],
+   "options_en": [
+    "A tabu list replaces the temperature",
+    "A population replaces the solution",
+    "A record replaces the threshold",
+    "A threshold replaces the probability"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Both methods accept a worse neighbour, but simulated annealing does it with a probability tied to the temperature while threshold accepting does it with a deterministic comparison against a threshold. That single change removes the randomness from the acceptance step.",
+   "explanation_ar": "تقبل الطريقتان جاراً أسوأ، لكن التلدين المحاكى يفعل ذلك باحتمال مرتبط بالحرارة، أما قبول العتبة فيفعله بمقارنة محددة مع عتبة. وهذا التغيير الواحد يزيل العشوائية من خطوة القبول."
+  },
+  {
+   "id": "q12",
+   "concept_id": "ta_update",
+   "bloom_level": "Understand",
+   "question": "How does the threshold change during the run?",
+   "question_ar": "كيف تتغير العتبة أثناء التشغيل؟",
+   "options": [
+    "It is raised after each level",
+    "It stays fixed until the end",
+    "It is lowered after every level",
+    "It is redrawn at random each step"
+   ],
+   "options_ar": [
+    "تُرفع بعد كل مستوى",
+    "تبقى ثابتة حتى النهاية",
+    "تُخفض بعد كل مستوى",
+    "تُسحب عشوائياً كل مرة"
+   ],
+   "options_en": [
+    "It is raised after each level",
+    "It stays fixed until the end",
+    "It is lowered after every level",
+    "It is redrawn at random each step"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Once the equilibrium condition is met, the threshold is updated by its own rule and the run continues at the lower level until it reaches its minimum. Raising it, freezing it or redrawing it would defeat the gradual tightening.",
+   "explanation_ar": "بعد تحقق شرط الاتزان تُحدّث العتبة بقاعدتها الخاصة ويستمر التشغيل عند المستوى الأدنى حتى تبلغ قيمتها الصغرى. أما رفعها أو تجميدها أو سحبها عشوائياً فيبطل التضييق التدريجي."
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch03_T08_Guided_Local_Search_and_Smoothing",
+ "topic": "Guided local search and the smoothing algorithm",
+ "topic_ar": "البحث المحلي الموجه وتمهيد المشهد",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "gls_input",
+   "bloom_level": "Remember",
+   "question": "What is guided local search given as its input?",
+   "question_ar": "ما مدخل البحث المحلي الموجه؟",
+   "options": [
+    "A whole population and a threshold",
+    "A cooling schedule and a list",
+    "A local search, features, costs",
+    "A neighbourhood and a level"
+   ],
+   "options_ar": [
+    "مجتمع من الحلول وعتبة",
+    "جدول تبريد وقائمة منع",
+    "بحث محلي وسمات وكلفها",
+    "جوار محدد ومستوى ماء"
+   ],
+   "options_en": [
+    "A whole population and a threshold",
+    "A cooling schedule and a list",
+    "A local search, features, costs",
+    "A neighbourhood and a level"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The procedure receives an underlying local search, a scaling parameter, the set of features and their costs. Those four together define the augmented objective it will optimise.",
+   "explanation_ar": "يستلم الإجراء بحثاً محلياً أساسياً ومعاملاً للقياس ومجموعة السمات وكلفها. وهذه الأربعة معاً تعرّف دالة الهدف المعززة التي سيبحث فيها."
+  },
+  {
+   "id": "q2",
+   "concept_id": "gls_penalty_init",
+   "bloom_level": "Remember",
+   "question": "What are the penalties set to at the start?",
+   "question_ar": "علامَ تُضبط الجزاءات في البداية؟",
+   "options": [
+    "Zero for every feature",
+    "One for every feature",
+    "The cost of every feature",
+    "A random value per feature"
+   ],
+   "options_ar": [
+    "صفر لكل سمة موجودة",
+    "واحد لكل سمة موجودة",
+    "كلفة كل سمة على حدة",
+    "قيمة عشوائية للسمة"
+   ],
+   "options_en": [
+    "Zero for every feature",
+    "One for every feature",
+    "The cost of every feature",
+    "A random value per feature"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "All penalties begin at zero, so the first call of the underlying local search works on the original objective with nothing added. They are increased later, one feature at a time.",
+   "explanation_ar": "تبدأ الجزاءات كلها من الصفر، فالنداء الأول للبحث المحلي يعمل على دالة الهدف الأصلية دون أي إضافة. أما زيادتها فتأتي لاحقاً، سمة واحدة في كل مرة."
+  },
+  {
+   "id": "q3",
+   "concept_id": "gls_apply_ls",
+   "bloom_level": "Understand",
+   "question": "What is applied at each iteration?",
+   "question_ar": "ما الذي يُطبّق في كل تكرار؟",
+   "options": [
+    "A random restart of the run",
+    "A smoothing of the instance",
+    "A tabu list update at the end",
+    "The underlying local search"
+   ],
+   "options_ar": [
+    "إعادة بدء للتشغيل",
+    "تمهيد لبيانات الحالة",
+    "تحديث قائمة المنع",
+    "البحث المحلي الأساسي"
+   ],
+   "options_en": [
+    "A random restart of the run",
+    "A smoothing of the instance",
+    "A tabu list update at the end",
+    "The underlying local search"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Each round runs the underlying local search and keeps the final solution it reaches, and that solution is what the penalty step works on. Restarts, smoothing and list updates belong to other methods.",
+   "explanation_ar": "تُشغّل كل جولة البحث المحلي الأساسي وتحتفظ بالحل النهائي الذي يبلغه، وذلك الحل هو ما تعمل عليه خطوة الجزاء. أما إعادة البدء والتمهيد وتحديث القائمة فتخص طرائق أخرى."
+  },
+  {
+   "id": "q4",
+   "concept_id": "gls_utility",
+   "bloom_level": "Understand",
+   "question": "What is the utility of a feature built from?",
+   "question_ar": "ممَّ تُبنى منفعة السمة؟",
+   "options": [
+    "Its penalty over one plus its cost",
+    "Its cost over one plus its penalty",
+    "Its cost multiplied by its penalty",
+    "Its penalty minus its own cost"
+   ],
+   "options_ar": [
+    "جزاءها على واحد زائد كلفتها",
+    "كلفتها على واحد زائد جزاءها",
+    "كلفتها مضروبة في جزاءها",
+    "جزاءها ناقص كلفتها نفسها"
+   ],
+   "options_en": [
+    "Its penalty over one plus its cost",
+    "Its cost over one plus its penalty",
+    "Its cost multiplied by its penalty",
+    "Its penalty minus its own cost"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The utility divides the cost of the feature by one plus the number of times it has already been penalised, so a feature loses appeal as its penalty grows. That division is what spreads the penalties over several features.",
+   "explanation_ar": "تقسم المنفعة كلفة السمة على واحد زائد عدد مرات معاقبتها، فتفقد السمة جاذبيتها مع نمو جزاءها. وذلك القسم هو ما يوزع الجزاءات على عدة سمات."
+  },
+  {
+   "id": "q5",
+   "concept_id": "gls_max_utility",
+   "bloom_level": "Understand",
+   "question": "Which feature is penalised?",
+   "question_ar": "أي سمة تُعاقب؟",
+   "options": [
+    "The one with the lowest utility score",
+    "The one with the highest cost",
+    "The one that is chosen at random",
+    "The one with the highest utility"
+   ],
+   "options_ar": [
+    "السمة ذات المنفعة الأدنى",
+    "السمة ذات الكلفة الأعلى",
+    "السمة المسحوبة عشوائياً",
+    "السمة ذات المنفعة الأعلى"
+   ],
+   "options_en": [
+    "The one with the lowest utility score",
+    "The one with the highest cost",
+    "The one that is chosen at random",
+    "The one with the highest utility"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The maximum utility is taken over all features and that feature is the one penalised, which is what pushes the search away from the features of the current optimum. Cost alone is not the criterion.",
+   "explanation_ar": "تُؤخذ أعلى منفعة على كل السمات وتُعاقب تلك السمة، وهذا ما يدفع البحث بعيداً عن سمات الأمثل الحالي. أما الكلفة وحدها فليست المعيار."
+  },
+  {
+   "id": "q6",
+   "concept_id": "gls_penalty_update",
+   "bloom_level": "Remember",
+   "question": "What happens to the penalty of the chosen feature?",
+   "question_ar": "ماذا يحدث لجزاء السمة المختارة؟",
+   "options": [
+    "It is decreased by one step",
+    "It is increased by one",
+    "It is set back to zero",
+    "It is doubled at once"
+   ],
+   "options_ar": [
+    "ينقص بمقدار واحد",
+    "يزيد بمقدار واحد",
+    "يُعاد إلى الصفر",
+    "يُضاعف في الحال"
+   ],
+   "options_en": [
+    "It is decreased by one step",
+    "It is increased by one",
+    "It is set back to zero",
+    "It is doubled at once"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The penalty of the selected feature is raised by one, which changes the augmented objective and makes that feature less attractive on the next round. No other feature is touched.",
+   "explanation_ar": "يُرفع جزاء السمة المختارة بمقدار واحد، فتتغير دالة الهدف المعززة وتصبح تلك السمة أقل جذباً في الجولة التالية. ولا تُمس أي سمة أخرى."
+  },
+  {
+   "id": "q7",
+   "concept_id": "gls_purpose",
+   "bloom_level": "Analyze",
+   "question": "Why is a penalty added to the objective?",
+   "question_ar": "لماذا يُضاف الجزاء إلى دالة الهدف؟",
+   "options": [
+    "To change the landscape the search sees",
+    "To shrink the neighbourhood it searches",
+    "To lower the temperature of the run",
+    "To empty the tabu list it carries"
+   ],
+   "options_ar": [
+    "لتغيير المشهد الذي يراه البحث",
+    "لتضييق الجوار الذي يبحث فيه",
+    "لخفض حرارة التشغيل تدريجياً",
+    "لإفراغ قائمة المنع التي يحملها"
+   ],
+   "options_en": [
+    "To change the landscape the search sees",
+    "To shrink the neighbourhood it searches",
+    "To lower the temperature of the run",
+    "To empty the tabu list it carries"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Penalising a feature rewrites the objective, so the point the search has settled on stops looking optimal and the descent is forced elsewhere. The neighbourhood itself is left unchanged.",
+   "explanation_ar": "إعادة كتابة دالة الهدف بمعاقبة سمة تجعل النقطة التي استقر عليها البحث لا تبدو مثلية، فيُدفع الهبوط إلى موضع آخر. أما الجوار نفسه فيبقى دون تغيير."
+  },
+  {
+   "id": "q8",
+   "concept_id": "gls_stop",
+   "bloom_level": "Remember",
+   "question": "What ends the loop of guided local search?",
+   "question_ar": "ما الذي ينهي حلقة البحث المحلي الموجه؟",
+   "options": [
+    "A temperature falling below zero",
+    "A water level reaching its floor",
+    "A maximum number of iterations",
+    "A tabu list becoming empty"
+   ],
+   "options_ar": [
+    "حرارة تهبط تحت الصفر",
+    "مستوى ماء يبلغ قاعه",
+    "عدد التكرارات الأقصى",
+    "قائمة منع تصبح فارغة"
+   ],
+   "options_en": [
+    "A temperature falling below zero",
+    "A water level reaching its floor",
+    "A maximum number of iterations",
+    "A tabu list becoming empty"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The stopping criterion is given as a maximum number of iterations or a time limit, so the run is bounded by effort rather than by a physical parameter. Temperature and water level belong to other methods.",
+   "explanation_ar": "معيار التوقف معطى بعدد أقصى من التكرارات أو بحد زمني، فالتشغيل محدد بالجهد لا بمعامل فيزيائي. أما الحرارة ومستوى الماء فيخصان طرائق أخرى."
+  },
+  {
+   "id": "q9",
+   "concept_id": "sm_input",
+   "bloom_level": "Remember",
+   "question": "What is the smoothing algorithm given as its input?",
+   "question_ar": "ما مدخل خوارزمية التمهيد؟",
+   "options": [
+    "A local search, a factor, the instance",
+    "A whole population, a threshold and a list",
+    "A tabu list and a cooling schedule",
+    "A neighbourhood and a water level"
+   ],
+   "options_ar": [
+    "بحث محلي وعامل والحالة",
+    "مجتمع وعتبة وقائمة",
+    "قائمة منع وجدول تبريد",
+    "جوار محدد ومستوى الماء"
+   ],
+   "options_en": [
+    "A local search, a factor, the instance",
+    "A whole population, a threshold and a list",
+    "A tabu list and a cooling schedule",
+    "A neighbourhood and a water level"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The procedure takes an underlying local search, a starting smoothing factor and the instance, and the factor is the only thing that changes during the run. The other three combinations belong to other methods.",
+   "explanation_ar": "يستلم الإجراء بحثاً محلياً أساسياً وعاملاً ابتدائياً للتمهيد وبيانات الحالة، والعامل هو الشيء الوحيد الذي يتغير أثناء التشغيل. أما التوليفات الثلاث الأخرى فتخص طرائق أخرى."
+  },
+  {
+   "id": "q10",
+   "concept_id": "sm_operation",
+   "bloom_level": "Understand",
+   "question": "What is smoothed at each iteration?",
+   "question_ar": "ما الذي يُمهّد في كل تكرار؟",
+   "options": [
+    "The local search code",
+    "The instance itself",
+    "The tabu list entries",
+    "The stopping rules"
+   ],
+   "options_ar": [
+    "شيفرة البحث المحلي",
+    "بيانات الحالة نفسها",
+    "مدخلات القائمة كلها",
+    "معايير التوقف كلها"
+   ],
+   "options_en": [
+    "The local search code",
+    "The instance itself",
+    "The tabu list entries",
+    "The stopping rules"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The smoothing operation is applied to the instance, which produces a softened version of the landscape for the local search to work on. The algorithm itself and its parameters are untouched.",
+   "explanation_ar": "تُطبّق عملية التمهيد على بيانات الحالة، فتنتج نسخة ملطّفة من المشهد يعمل عليها البحث المحلي. أما الخوارزمية نفسها ومعاملاتها فتبقى كما هي."
+  },
+  {
+   "id": "q11",
+   "concept_id": "sm_factor_update",
+   "bloom_level": "Understand",
+   "question": "How does the smoothing factor change?",
+   "question_ar": "كيف يتغير عامل التمهيد؟",
+   "options": [
+    "It is raised step by step",
+    "It is redrawn every iteration",
+    "It stays fixed until the end",
+    "It is reduced step by step"
+   ],
+   "options_ar": [
+    "يُرفع خطوة بعد خطوة",
+    "يُسحب من جديد كل تكرار",
+    "يبقى ثابتاً حتى النهاية",
+    "يُخفض خطوة بعد خطوة"
+   ],
+   "options_en": [
+    "It is raised step by step",
+    "It is redrawn every iteration",
+    "It stays fixed until the end",
+    "It is reduced step by step"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The factor is lowered by its own rule at every iteration, and the example given is a reduction by a fixed amount. That gradual fall is what brings the softened landscape back to the original one.",
+   "explanation_ar": "يُخفض العامل بقاعدته الخاصة في كل تكرار، والمثال المعطى خفضه بمقدار ثابت. وذلك الانخفاض التدريجي هو ما يعيد المشهد الملطّف إلى أصله."
+  },
+  {
+   "id": "q12",
+   "concept_id": "sm_stop",
+   "bloom_level": "Understand",
+   "question": "When does the smoothing loop end?",
+   "question_ar": "متى تنتهي حلقة التمهيد؟",
+   "options": [
+    "When the factor rises above one",
+    "When the instance becomes empty",
+    "When the factor falls below one",
+    "When the local search fails"
+   ],
+   "options_ar": [
+    "عندما يرتفع العامل فوق الواحد",
+    "عندما تفرغ بيانات الحالة",
+    "عندما يهبط العامل تحت الواحد",
+    "عندما يفشل البحث المحلي"
+   ],
+   "options_en": [
+    "When the factor rises above one",
+    "When the instance becomes empty",
+    "When the factor falls below one",
+    "When the local search fails"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The loop runs while the factor is at least one and stops once it drops below it, at which point the softened landscape has become the original problem again. The run then reports its best solution.",
+   "explanation_ar": "تستمر الحلقة ما دام العامل واحداً أو أكثر وتتوقف بمجرد هبوطه عنه، وعندها يكون المشهد الملطّف قد عاد إلى المشكلة الأصلية. ثم يعلن التشغيل أفضل حل لديه."
+  }
+ ]
+}

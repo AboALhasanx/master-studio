@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch03_T06_Iterated_Local_Search",
+ "topic": "Iterated local search",
+ "topic_ar": "البحث المحلي المتكرر",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "ils_first_step",
+   "bloom_level": "Remember",
+   "question": "What is done before the iterated loop begins?",
+   "question_ar": "ما الذي يُنفذ قبل بدء الحلقة المتكررة؟",
+   "options": [
+    "Local search on the initial one",
+    "A random perturbation of the start",
+    "A full enumeration of the space",
+    "A penalty applied to every feature"
+   ],
+   "options_ar": [
+    "بحث محلي على البداية",
+    "تشويش عشوائي للبداية",
+    "تعداد كامل للفضاء كله",
+    "جزاء على كل سمة فيه"
+   ],
+   "options_en": [
+    "Local search on the initial one",
+    "A random perturbation of the start",
+    "A full enumeration of the space",
+    "A penalty applied to every feature"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The very first step runs the given local search on the initial solution, and the local optimum it produces becomes the working solution of the loop. Perturbation starts only in the second step.",
+   "explanation_ar": "تنفذ الخطوة الأولى البحث المحلي المعطى على الحل الابتدائي، ويصبح الأمثل المحلي الناتج هو حل العمل داخل الحلقة. أما التشويش فيبدأ في الخطوة الثانية فقط."
+  },
+  {
+   "id": "q2",
+   "concept_id": "ils_perturb",
+   "bloom_level": "Understand",
+   "question": "What is perturbed inside the loop?",
+   "question_ar": "ما الذي يُشوّش داخل الحلقة؟",
+   "options": [
+    "The initial solution of the run",
+    "The best solution of the population",
+    "The local optimum just obtained",
+    "The tabu list of the last step"
+   ],
+   "options_ar": [
+    "الحل الابتدائي للبحث كله",
+    "أفضل حل في المجتمع كله",
+    "الأمثل المحلي الذي بلغه",
+    "قائمة المنع للخطوة هذه"
+   ],
+   "options_en": [
+    "The initial solution of the run",
+    "The best solution of the population",
+    "The local optimum just obtained",
+    "The tabu list of the last step"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The perturbation is applied to the local optimum the search has just reached, so the run keeps the good structure it found and only moves it away from the basin. Perturbing the original start would discard that work.",
+   "explanation_ar": "يُطبّق التشويش على الأمثل المحلي الذي بلغه البحث للتو، فيحتفظ التشغيل بالبنية الجيدة التي وجدها ويحركها بعيداً عن الحوض فقط. أما تشويش البداية الأصلية فيهدر ذلك العمل."
+  },
+  {
+   "id": "q3",
+   "concept_id": "ils_perturb_input",
+   "bloom_level": "Understand",
+   "question": "What does the perturbation use besides the solution?",
+   "question_ar": "ماذا يستخدم التشويش إلى جانب الحل؟",
+   "options": [
+    "The objective value",
+    "The search history",
+    "The tabu tenure",
+    "The cooling schedule"
+   ],
+   "options_ar": [
+    "قيمة الهدف الحالية",
+    "تاريخ البحث السابق",
+    "مدة المنع المطلوبة",
+    "جدول التبريد المعطى"
+   ],
+   "options_en": [
+    "The objective value",
+    "The search history",
+    "The tabu tenure",
+    "The cooling schedule"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The perturbation is a function of the local optimum and of the search history, so the strength of the kick can depend on what has already been tried. The objective value and the other two parameters are not passed to it.",
+   "explanation_ar": "التشويش دالة في الأمثل المحلي وفي تاريخ البحث، فيمكن أن تعتمد قوة الدفعة على ما جُرّب سابقاً. أما قيمة الهدف والمعلمتان الأخريان فلا تُمرران إليه."
+  },
+  {
+   "id": "q4",
+   "concept_id": "ils_local_search",
+   "bloom_level": "Remember",
+   "question": "What is applied to the perturbed solution?",
+   "question_ar": "ما الذي يُطبّق على الحل المشوّش؟",
+   "options": [
+    "A random restart of it",
+    "A penalty on features",
+    "A tabu list update",
+    "The same search again"
+   ],
+   "options_ar": [
+    "إعادة بدء عشوائية",
+    "جزاء على السمات",
+    "تحديث قائمة المنع",
+    "البحث المحلي نفسه"
+   ],
+   "options_en": [
+    "A random restart of it",
+    "A penalty on features",
+    "A tabu list update",
+    "The same search again"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The perturbed solution is handed back to the same local search, and the local optimum it reaches is the candidate for the acceptance step. That descent is what turns a random kick into a usable solution.",
+   "explanation_ar": "يُعاد الحل المشوّش إلى البحث المحلي نفسه، والأمثل المحلي الذي يبلغه هو المرشح لخطوة القبول. وذلك الهبوط هو ما يحول الدفعة العشوائية إلى حل صالح."
+  },
+  {
+   "id": "q5",
+   "concept_id": "ils_accept",
+   "bloom_level": "Understand",
+   "question": "What decides which solution carries on?",
+   "question_ar": "ما الذي يقرر أي حل يستمر؟",
+   "options": [
+    "A probability tied to temperature",
+    "An acceptance rule with memory",
+    "A comparison with a water level",
+    "A random draw from a shortlist"
+   ],
+   "options_ar": [
+    "احتمال مرتبط بالحرارة",
+    "معيار قبول بالذاكرة",
+    "مقارنة مع مستوى الماء",
+    "سحب من قائمة قصيرة"
+   ],
+   "options_en": [
+    "A probability tied to temperature",
+    "An acceptance rule with memory",
+    "A comparison with a water level",
+    "A random draw from a shortlist"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The new local optimum and the current one are passed to an acceptance criterion that also reads the search memory, and its verdict becomes the new current solution. Temperature, water level and shortlists belong to other methods.",
+   "explanation_ar": "يُمرر الأمثل المحلي الجديد والحالي إلى معيار قبول يقرأ أيضاً ذاكرة البحث، ويصبح حكمه هو الحل الحالي الجديد. أما الحرارة ومستوى الماء والقوائم القصيرة فتخص طرائق أخرى."
+  },
+  {
+   "id": "q6",
+   "concept_id": "ils_loop_end",
+   "bloom_level": "Remember",
+   "question": "What ends the iterated loop?",
+   "question_ar": "ما الذي ينهي الحلقة المتكررة؟",
+   "options": [
+    "The empty tabu list",
+    "The falling water level",
+    "The stopping criteria",
+    "The cooling schedule"
+   ],
+   "options_ar": [
+    "قائمة المنع الفارغة",
+    "مستوى الماء الهابط",
+    "معايير التوقف المحددة",
+    "جدول التبريد المستخدم"
+   ],
+   "options_en": [
+    "The empty tabu list",
+    "The falling water level",
+    "The stopping criteria",
+    "The cooling schedule"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The loop repeats until the stopping criteria are met, and only then does the procedure report its output. The other three are control devices of different methods.",
+   "explanation_ar": "تتكرر الحلقة حتى تتحقق معايير التوقف، وعندها فقط يعلن الإجراء مخرجه. أما الثلاثة الأخرى فأدوات تحكم في طرائق مختلفة."
+  },
+  {
+   "id": "q7",
+   "concept_id": "ils_output",
+   "bloom_level": "Remember",
+   "question": "What does iterated local search return?",
+   "question_ar": "ماذا يعيد البحث المحلي المتكرر؟",
+   "options": [
+    "The initial solution only",
+    "The last perturbation",
+    "The whole search history",
+    "The best solution found"
+   ],
+   "options_ar": [
+    "الحل الابتدائي فقط",
+    "آخر تشويش نُفذ",
+    "تاريخ البحث بأكمله",
+    "أفضل حل تم إيجاده"
+   ],
+   "options_en": [
+    "The initial solution only",
+    "The last perturbation",
+    "The whole search history",
+    "The best solution found"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The output is the best solution found across the whole run, not merely the last local optimum the loop happened to hold. The history is internal and is never returned.",
+   "explanation_ar": "المخرج هو أفضل حل وُجد في التشغيل كله، لا مجرد آخر أمثل محلي وصلت إليه الحلقة. أما التاريخ فداخلي ولا يُعاد أبداً."
+  },
+  {
+   "id": "q8",
+   "concept_id": "ils_purpose",
+   "bloom_level": "Analyze",
+   "question": "Why perturb the local optimum instead of restarting from scratch?",
+   "question_ar": "لماذا يُشوّش الأمثل المحلي بدل البدء من الصفر؟",
+   "options": [
+    "To keep structure and leave the basin",
+    "To increase the size of the population",
+    "To make the run fully deterministic",
+    "To avoid evaluating any neighbour"
+   ],
+   "options_ar": [
+    "لحفظ البنية ومغادرة الحوض",
+    "لزيادة حجم المجتمع المستخدم",
+    "لجعل التشغيل محدداً تماماً",
+    "لتجنب تقييم أي جار قريب"
+   ],
+   "options_en": [
+    "To keep structure and leave the basin",
+    "To increase the size of the population",
+    "To make the run fully deterministic",
+    "To avoid evaluating any neighbour"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "A perturbation moves the solution far enough to leave the current basin but keeps the good partial structure, so the next descent starts from a promising point. A restart would throw that structure away and pay for it again.",
+   "explanation_ar": "تنقل الدفعة الحل بعيداً بما يكفي لمغادرة الحوض الحالي مع الاحتفاظ بالبنية الجزئية الجيدة، فيبدأ الهبوط التالي من نقطة واعدة. أما إعادة البدء فتهدر تلك البنية وتدفع ثمنها من جديد."
+  },
+  {
+   "id": "q9",
+   "concept_id": "ils_diagram_steps",
+   "bloom_level": "Understand",
+   "question": "Which sequence does the illustration of iterated local search show?",
+   "question_ar": "أي تسلسل يوضحه رسم البحث المحلي المتكرر؟",
+   "options": [
+    "Start, restart, optimum, then a perturbation",
+    "Start, optimum, perturbation, then the final",
+    "Perturbation, start, restart, then optimum",
+    "Optimum, restart, perturbation, then start"
+   ],
+   "options_ar": [
+    "بداية ثم إعادة ثم أمثل ثم تشويش",
+    "بداية ثم أمثل ثم تشويش ثم نهائي",
+    "تشويش ثم بداية ثم إعادة ثم أمثل",
+    "أمثل ثم إعادة ثم تشويش ثم بداية"
+   ],
+   "options_en": [
+    "Start, restart, optimum, then a perturbation",
+    "Start, optimum, perturbation, then the final",
+    "Perturbation, start, restart, then optimum",
+    "Optimum, restart, perturbation, then start"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The drawing runs from the initial solution down to a first local optimum, then a dashed jump to a perturbed solution and a second descent to the final solution. No restart appears anywhere in it.",
+   "explanation_ar": "يمر الرسم من الحل الابتدائي نزولاً إلى أمثل محلي أول، ثم قفزة متقطعة إلى حل مشوّش وهبوط ثانٍ إلى الحل النهائي. ولا تظهر أي إعادة بدء في الرسم."
+  },
+  {
+   "id": "q10",
+   "concept_id": "ils_vs_multistart",
+   "bloom_level": "Analyze",
+   "question": "How does iterated local search differ from multistart?",
+   "question_ar": "كيف يختلف البحث المحلي المتكرر عن التعدد الابتدائي؟",
+   "options": [
+    "It keeps a population instead of one solution",
+    "It forbids moves instead of allowing them",
+    "It lowers a level instead of raising it",
+    "It perturbs the optimum instead of the start"
+   ],
+   "options_ar": [
+    "يحتفظ بمجتمع بدل حل واحد",
+    "يمنع النقلات بدل السماح",
+    "يخفض مستوى بدل رفعه",
+    "يشوش الأمثل بدل البداية"
+   ],
+   "options_en": [
+    "It keeps a population instead of one solution",
+    "It forbids moves instead of allowing them",
+    "It lowers a level instead of raising it",
+    "It perturbs the optimum instead of the start"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Both repeat a local search many times, but multistart draws a fresh starting point each round while iterated local search perturbs the optimum it already holds. The second therefore spends its effort near good solutions.",
+   "explanation_ar": "كلاهما يكرر البحث المحلي مرات كثيرة، لكن التعدد الابتدائي يسحب نقطة بداية جديدة في كل جولة، أما البحث المحلي المتكرر فيشوّش الأمثل الذي بحوزته. لذلك ينفق الثاني جهده قرب الحلول الجيدة."
+  }
+ ]
+}
