@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch01_T04_PEAS_and_Rational_Agents",
+ "topic": "PEAS and rational agents",
+ "topic_ar": "وصف المهمة PEAS والوكلاء العقلانيون",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "peas_components",
+   "bloom_level": "Remember",
+   "question": "What does the abbreviation PEAS stand for in agent design?",
+   "question_ar": "إلى ماذا يشير اختصار PEAS في تصميم الوكلاء؟",
+   "options": [
+    "Perception, environment, action, and the internal state",
+    "Performance measure, environment, actuators, sensors",
+    "Performance, execution, agent, and sensor set",
+    "Percept, effect, action, and sequence of states"
+   ],
+   "options_ar": [
+    "الإدراك والبيئة والفعل والحالة الداخلية",
+    "مقياس الأداء والبيئة والمحركات والمستشعرات",
+    "الأداء والتنفيذ والوكيل ومجموعة المستشعرات",
+    "المدرَك والأثر والفعل وتسلسل الحالات"
+   ],
+   "options_en": [
+    "Perception, environment, action, and the internal state",
+    "Performance measure, environment, actuators, sensors",
+    "Performance, execution, agent, and sensor set",
+    "Percept, effect, action, and sequence of states"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "PEAS is the four-part task description: what is measured, where the agent works, how it acts, and what it senses. The other expansions are plausible-sounding but rename or drop components.",
+   "explanation_ar": "PEAS هو وصف المهمة بأربعة أجزاء: ما يُقاس، وأين يعمل الوكيل، وكيف يتصرف، وما يستشعر. أما التوسعات الأخرى فتبدو معقولة لكنها تعيد تسمية المكونات أو تحذف بعضها."
+  },
+  {
+   "id": "q2",
+   "concept_id": "sensors_actuators_roles",
+   "bloom_level": "Understand",
+   "question": "How does an agent interact with its environment?",
+   "question_ar": "كيف يتفاعل الوكيل مع بيئته؟",
+   "options": [
+    "Cameras for input and motors for output",
+    "Rules for matching and states for storage",
+    "Goals for planning and utility for choice",
+    "Sensors to perceive and actuators to act"
+   ],
+   "options_ar": [
+    "الكاميرات للإدخال والمحركات للإخراج",
+    "القواعد للمطابقة والحالات للتخزين",
+    "الأهداف للتخطيط والمنفعة للاختيار",
+    "المستشعرات للإدراك والمحركات للفعل"
+   ],
+   "options_en": [
+    "Cameras for input and motors for output",
+    "Rules for matching and states for storage",
+    "Goals for planning and utility for choice",
+    "Sensors to perceive and actuators to act"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The general model is perception through sensors and action through actuators, whatever the hardware happens to be. Cameras and motors are one robot instance, and rules, states and goals are internal machinery.",
+   "explanation_ar": "النموذج العام هو الإدراك عبر المستشعرات والفعل عبر المحركات، أيّاً كان العتاد. أما الكاميرات والمحركات فحالة روبوت واحدة، والقواعد والحالات والأهداف آليات داخلية."
+  },
+  {
+   "id": "q3",
+   "concept_id": "human_effectors",
+   "bloom_level": "Understand",
+   "question": "Which parts act as the effectors of a human agent?",
+   "question_ar": "بالنسبة للوكيل البشري، أي مجموعة تسمّي المحركات؟",
+   "options": [
+    "Hands, legs and the mouth",
+    "Eyes, ears and the skin",
+    "Cameras, sonar and lasers",
+    "Rules, states and goals"
+   ],
+   "options_ar": [
+    "اليدان والساقان والفم معاً",
+    "العينان والأذنان والجلد معاً",
+    "الكاميرات والسونار والليزر معاً",
+    "القواعد والحالات والأهداف"
+   ],
+   "options_en": [
+    "Hands, legs and the mouth",
+    "Eyes, ears and the skin",
+    "Cameras, sonar and lasers",
+    "Rules, states and goals"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Human effectors are the parts that produce action: hands, legs and the mouth. Eyes and ears are sensors, and cameras and sonar are their robotic counterparts.",
+   "explanation_ar": "المحركات البشرية هي الأعضاء التي تنتج الفعل: اليدان والساقان والفم. أما العينان والأذنان فمستشعرات، والكاميرات والسونار نظيراتها في الروبوت."
+  },
+  {
+   "id": "q4",
+   "concept_id": "robot_effectors",
+   "bloom_level": "Understand",
+   "question": "Which components act as the effectors of a robot?",
+   "question_ar": "بالنسبة للوكيل الروبوتي، أي مجموعة تسمّي المحركات؟",
+   "options": [
+    "Cameras, sonar, lasers and several bump sensors",
+    "Hands, legs and the human mouth and skin",
+    "Grippers, manipulators and motors together",
+    "Rules, internal states, goals and plans"
+   ],
+   "options_ar": [
+    "الكاميرات والسونار والليزر والحساسات",
+    "اليدان والساقان والفم البشري والجلد",
+    "الماسكات والمناورات والمحركات معاً",
+    "القواعد والحالات الداخلية والأهداف"
+   ],
+   "options_en": [
+    "Cameras, sonar, lasers and several bump sensors",
+    "Hands, legs and the human mouth and skin",
+    "Grippers, manipulators and motors together",
+    "Rules, internal states, goals and plans"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A robot acts through grippers, manipulators and motors. The camera and sonar set is the robot's sensing side, and the human limbs are the biological analogue.",
+   "explanation_ar": "يتصرف الروبوت عبر الماسكات والمناورات والمحركات. أما مجموعة الكاميرا والسونار فهي جهة الاستشعار في الروبوت، والأطراف البشرية هي النظير الحيوي."
+  },
+  {
+   "id": "q5",
+   "concept_id": "percept_to_action_function",
+   "bloom_level": "Understand",
+   "question": "How is an agent's behaviour described?",
+   "question_ar": "كيف يُوصف سلوك الوكيل؟",
+   "options": [
+    "By a function that maps percepts to actions",
+    "By a list of rules ordered by priority and weight",
+    "By the performance measure it maximises",
+    "By the environment it was designed for"
+   ],
+   "options_ar": [
+    "بدالة تربط المدركات بالأفعال",
+    "بقائمة قواعد مرتبة حسب الأولوية",
+    "بمقياس الأداء الذي تعظّمه",
+    "بالبيئة التي صُمم من أجلها"
+   ],
+   "options_en": [
+    "By a function that maps percepts to actions",
+    "By a list of rules ordered by priority and weight",
+    "By the performance measure it maximises",
+    "By the environment it was designed for"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The behaviour is the mapping from what the agent perceives to what it does. A rule list is one implementation of that mapping, and the measure and environment are its setting, not its behaviour.",
+   "explanation_ar": "السلوك هو الربط بين ما يدركه الوكيل وما يفعله. أما قائمة القواعد فتنفيذ واحد لذلك الربط، والمقياس والبيئة إطار له لا سلوك."
+  },
+  {
+   "id": "q6",
+   "concept_id": "taxi_performance_measure",
+   "bloom_level": "Apply",
+   "question": "In the taxi-driver example, what is the performance measure?",
+   "question_ar": "في مثال سائق التاكسي، ما هو مقياس الأداء؟",
+   "options": [
+    "Roads, traffic, pedestrians and waiting customers around",
+    "Steering, accelerator, brake, signal and the horn",
+    "Cameras, sonar, GPS, odometer and engine sensors",
+    "Safe, fast, comfortable driving that maximises profit"
+   ],
+   "options_ar": [
+    "الطرق والمرور والمشاة والعملاء المنتظرون",
+    "التوجيه والتسارع والفرملة والإشارة والمنبّه",
+    "الكاميرات والسونار والـGPS والعدّاد",
+    "قيادة آمنة وسريعة ومريحة تعظّم الربح"
+   ],
+   "options_en": [
+    "Roads, traffic, pedestrians and waiting customers around",
+    "Steering, accelerator, brake, signal and the horn",
+    "Cameras, sonar, GPS, odometer and engine sensors",
+    "Safe, fast, comfortable driving that maximises profit"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The measure is the quality the ride is judged by: safety, speed, comfort and profit. The roads and traffic are the environment, the pedals and wheel are actuators, and the instruments are sensors.",
+   "explanation_ar": "المقياس هو الجودة التي تُحكم بها الرحلة: السلامة والسرعة والراحة والربح. أما الطرق والمرور فالبيئة، والدواسات والمقود محركات، والأجهزة مستشعرات."
+  },
+  {
+   "id": "q7",
+   "concept_id": "taxi_environment_element",
+   "bloom_level": "Apply",
+   "question": "In the taxi-driver example, the roads, traffic and pedestrians belong to which PEAS element?",
+   "question_ar": "في مثال سائق التاكسي، تعود الطرق والمرور والمشاة إلى أي عنصر من عناصر PEAS؟",
+   "options": [
+    "The performance measure it maximises",
+    "The environment the agent drives in",
+    "The actuators that move the car",
+    "The sensors that feed the agent"
+   ],
+   "options_ar": [
+    "مقياس الأداء الذي يعظّمه الوكيل",
+    "البيئة التي يقود فيها الوكيل",
+    "المحركات التي تحرّك السيارة",
+    "المستشعرات التي تغذي الوكيل"
+   ],
+   "options_en": [
+    "The performance measure it maximises",
+    "The environment the agent drives in",
+    "The actuators that move the car",
+    "The sensors that feed the agent"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Everything outside the agent that it must cope with is the environment. The measure is a score, the actuators produce motion, and the sensors report on what is already in the environment.",
+   "explanation_ar": "كل ما هو خارج الوكيل وعليه التعامل معه هو البيئة. أما المقياس فدرجة، والمحركات تنتج الحركة، والمستشعرات تُبلّغ عما هو موجود في البيئة أصلاً."
+  },
+  {
+   "id": "q8",
+   "concept_id": "rational_not_omniscient",
+   "bloom_level": "Understand",
+   "question": "Why is a rational agent not always successful?",
+   "question_ar": "لماذا لا ينجح الوكيل العقلاني دائماً؟",
+   "options": [
+    "Because its sensors are always slightly inaccurate",
+    "Because its goals are never clearly defined at all",
+    "Because the environment may be only partly visible",
+    "Because its rules are written by other people"
+   ],
+   "options_ar": [
+    "لأن مستشعراته غير دقيقة على الدوام",
+    "لأن أهدافه غير محددة بوضوح كافٍ",
+    "لأن البيئة قد تكون مرئية جزئياً",
+    "لأن قواعده يكتبها البشر أنفسهم"
+   ],
+   "options_en": [
+    "Because its sensors are always slightly inaccurate",
+    "Because its goals are never clearly defined at all",
+    "Because the environment may be only partly visible",
+    "Because its rules are written by other people"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Rationality is bounded by what the agent can observe, so a hidden part of the state can defeat an otherwise correct choice. Sensor inaccuracy and vague goals are separate faults, not the reason rationality itself falls short.",
+   "explanation_ar": "العقلانية محدودة بما يستطيع الوكيل ملاحظته، فقد يهزم الجزء الخفي من الحالة اختياراً صحيحاً في ذاته. أما عدم دقة المستشعرات وغموض الأهداف فعيبان منفصلان، وليسا سبب قصور العقلانية نفسها."
+  },
+  {
+   "id": "q9",
+   "concept_id": "rational_not_clairvoyant",
+   "bloom_level": "Understand",
+   "question": "A rational agent cannot be clairvoyant because its environment may be which of the following?",
+   "question_ar": "لا يمكن للوكيل العقلاني أن يكون عارفاً بالغيب لأن بيئته قد تكون أي مما يلي؟",
+   "options": [
+    "Static, so nothing in it changes at all",
+    "Discrete, so its states can be counted",
+    "Episodic, so each act stands alone",
+    "Stochastic, so outcomes are uncertain"
+   ],
+   "options_ar": [
+    "ساكنة فلا يتغير فيها شيء",
+    "منفصلة فحالاتها قابلة للعد",
+    "متقطعة فكل فعل مستقل",
+    "عشوائية فنتائجها غير مؤكدة"
+   ],
+   "options_en": [
+    "Static, so nothing in it changes at all",
+    "Discrete, so its states can be counted",
+    "Episodic, so each act stands alone",
+    "Stochastic, so outcomes are uncertain"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "When the environment is stochastic, the same action can produce different outcomes, so the agent cannot know in advance what will happen. Static, discrete and episodic properties do not remove that uncertainty.",
+   "explanation_ar": "حين تكون البيئة عشوائية فقد يُنتج الفعل نفسه نتائج مختلفة، فلا يستطيع الوكيل معرفة ما سيحدث مسبقاً. أما كونها ساكنة أو منفصلة أو متقطعة فلا يزيل ذلك اللايقين."
+  },
+  {
+   "id": "q10",
+   "concept_id": "performance_measure_evaluates",
+   "bloom_level": "Understand",
+   "question": "What does an agent's performance measure evaluate?",
+   "question_ar": "ما الذي يقيّمه مقياس أداء الوكيل؟",
+   "options": [
+    "The observed effects of its actions on the environment",
+    "The internal rules that the agent uses to choose actions",
+    "The number of sensors and actuators that it carries",
+    "The goals that the designer wrote into the agent"
+   ],
+   "options_ar": [
+    "آثار أفعاله الملاحظة في البيئة",
+    "القواعد الداخلية التي يختار بها",
+    "عدد المستشعرات والمحركات التي يحملها",
+    "الأهداف التي كتبها المصمم فيه"
+   ],
+   "options_en": [
+    "The observed effects of its actions on the environment",
+    "The internal rules that the agent uses to choose actions",
+    "The number of sensors and actuators that it carries",
+    "The goals that the designer wrote into the agent"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The measure scores the sequence of observed effects, not the agent's internal machinery. Rules, component counts and written goals are design choices that the measure is meant to judge.",
+   "explanation_ar": "يقيّم المقياس تسلسل الآثار الملاحظة، لا آليات الوكيل الداخلية. أما القواعد وعدد المكونات والأهداف المكتوبة فخيارات تصميم يُفترض أن يحكم عليها المقياس."
+  }
+ ]
+}

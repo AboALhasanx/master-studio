@@ -10,21 +10,21 @@
 > `QUIZ_PUBLISH_RUNBOOK.md` must point here, never copy numbers out of it.
 > A table keyed only by `ChNN` is forbidden — every row carries its subject id.
 
-> Generated at: 2026-11-16T00:53:31+03:00
+> Generated at: 2026-12-12T00:18:44+03:00
 
 ## Current versions
 
 | Thing | Value |
 |---|---|
-| Live content version | **115** |
-| Portal shell `VERSION` | **1.13.1** |
+| Live content version | **121** |
+| Portal shell `VERSION` | **1.13.2** |
 | Live manifest source | Supabase content_manifest (live) |
 
 > No git hash is recorded here on purpose: a commit would change it and make
 > `--check` report a false drift. Hashes belong in commit messages and session
 > logs, and must never be cited before they are on `origin/master`.
 
-**Totals:** vault 246 banks / 2533 questions · live 246 banks / 2533 questions · MATCH
+**Totals:** vault 255 banks / 2651 questions · live 255 banks / 2651 questions · MATCH
 
 ## By subject (vault = live)
 
@@ -35,7 +35,7 @@
 | `03_Data_Mining` | 8 | 55 | 531 | 55 | 531 | — |
 | `04_Advanced_Software_Eng` | 9 | 93 | 913 | 93 | 913 | — |
 | `05_Soft_Computing` | 5 | 17 | 158 | 17 | 158 | — |
-| `06_Artificial_Intelligence` | 2 | 4 | 20 | 4 | 20 | — |
+| `06_Artificial_Intelligence` | 2 | 13 | 138 | 13 | 138 | — |
 
 ## By subject and chapter — measured quality gates
 
@@ -81,8 +81,8 @@ formula or backslash (must be 0). `spr` = option-length spread violations
 | `05_Soft_Computing` | 03 | 4 | 39 | 0 | 2/3 | 1/0 | 0 | 0 | clean |
 | `05_Soft_Computing` | 04 | 4 | 33 | 0 | 5/2 | 3/5 | 0 | 0 | clean |
 | `05_Soft_Computing` | 05 | 6 | 53 | 0 | 3/9 | 1/5 | 0 | 0 | clean |
-| `06_Artificial_Intelligence` | 01 | 2 | 10 | 0 | 3/0 | 1/2 | 0 | 2 | needs work |
-| `06_Artificial_Intelligence` | 02 | 2 | 10 | 0 | 2/5 | 0/0 | 0 | 5 | needs work |
+| `06_Artificial_Intelligence` | 01 | 6 | 61 | 0 | 0/1 | 0/0 | 0 | 0 | clean |
+| `06_Artificial_Intelligence` | 02 | 7 | 77 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
 
 ## Source track — local reviewed content
 
@@ -112,8 +112,6 @@ Local/live differences can be approved content awaiting publication; they are no
 - `04_Advanced_Software_Eng` Ch03 — 1 handout refs
 - `04_Advanced_Software_Eng` Ch05 — 3 handout refs
 - `05_Soft_Computing` Ch01 — 1 handout refs
-- `06_Artificial_Intelligence` Ch01 — 2 spread violations
-- `06_Artificial_Intelligence` Ch02 — 5 spread violations; answer-length tell
 
 **Not measured here (deliberate):** whether a chapter's source is annotated,
 whether crossed-out material was excluded, and whether answers are factually

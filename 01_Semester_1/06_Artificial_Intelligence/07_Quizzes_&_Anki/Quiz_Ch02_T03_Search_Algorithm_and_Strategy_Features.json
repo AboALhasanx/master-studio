@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch02_T03_Search_Algorithm_and_Strategy_Features",
+ "topic": "The search algorithm, the queuing function and strategy features",
+ "topic_ar": "خوارزمية البحث ودالة الترتيب وسمات الاستراتيجية",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "open_list_meaning",
+   "bloom_level": "Understand",
+   "question": "What does the open list hold during a search?",
+   "question_ar": "ماذا تحتفظ به القائمة المفتوحة أثناء البحث؟",
+   "options": [
+    "States already expanded and removed",
+    "Generated states not yet expanded",
+    "Actions still available to the agent",
+    "Costs accumulated along each path"
+   ],
+   "options_ar": [
+    "حالات وُسّعت وأُزيلت من القائمة",
+    "حالات وُلّدت ولم تُوسَّع بعد",
+    "أفعال ما زالت متاحة للوكيل",
+    "كلف متراكمة على طول كل مسار"
+   ],
+   "options_en": [
+    "States already expanded and removed",
+    "Generated states not yet expanded",
+    "Actions still available to the agent",
+    "Costs accumulated along each path"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The open list is the frontier: it holds every generated state that has not been expanded yet, and the algorithm repeatedly takes its first element. Expanded states leave the list, and actions or costs are stored inside nodes rather than listed separately.",
+   "explanation_ar": "القائمة المفتوحة هي الحدود: تحتفظ بكل حالة مولّدة لم تُوسَّع بعد، وتأخذ الخوارزمية عنصرها الأول مراراً. أما الحالات الموسّعة فتخرج من القائمة، والأفعال والكلف تُخزَّن داخل العقد لا في قائمة منفصلة."
+  },
+  {
+   "id": "q2",
+   "concept_id": "expansion_meaning",
+   "bloom_level": "Remember",
+   "question": "What does it mean to expand a state in the search loop?",
+   "question_ar": "ماذا يعني توسيع حالة في حلقة البحث؟",
+   "options": [
+    "Removing it from the open list entirely",
+    "Testing it against the goal again",
+    "Attaching a heuristic to its parent",
+    "Generating its children by operators"
+   ],
+   "options_ar": [
+    "حذفها من القائمة المفتوحة",
+    "اختبارها مقابل شرط الهدف ثانية",
+    "إلحاق قيمة استدلالية بأبيها",
+    "توليد أبنائها بتطبيق المؤثرات"
+   ],
+   "options_en": [
+    "Removing it from the open list entirely",
+    "Testing it against the goal again",
+    "Attaching a heuristic to its parent",
+    "Generating its children by operators"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Expanding means generating the children of the current state by applying the available operators to it, and then reordering the open list to match the strategy. Removal from the list happens as part of popping, and the goal test is a separate step.",
+   "explanation_ar": "التوسيع يعني توليد أبناء الحالة الحالية بتطبيق المؤثرات المتاحة عليها، ثم إعادة ترتيب القائمة المفتوحة وفق الاستراتيجية. أما إخراجها من القائمة فيحدث عند سحبها، واختبار الهدف خطوة منفصلة."
+  },
+  {
+   "id": "q3",
+   "concept_id": "queue_function_role",
+   "bloom_level": "Understand",
+   "question": "How do search strategies differ from one another?",
+   "question_ar": "كيف تختلف استراتيجيات البحث إحداها عن الأخرى؟",
+   "options": [
+    "Only in how the frontier is reordered",
+    "Only in the goal test that they apply",
+    "Only in the way a state is encoded",
+    "Only in the operators they are allowed"
+   ],
+   "options_ar": [
+    "في طريقة إعادة ترتيب الحدود فقط",
+    "في اختبار الهدف الذي تطبقه دائماً",
+    "في طريقة ترميز كل حالة فقط",
+    "في المؤثرات المسموح بها فقط"
+   ],
+   "options_en": [
+    "Only in how the frontier is reordered",
+    "Only in the goal test that they apply",
+    "Only in the way a state is encoded",
+    "Only in the operators they are allowed"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "All the algorithms share the same loop and the same problem; what separates them is the queuing function that decides which generated state is taken next. The goal condition, the state representation and the operator set come from the problem, not from the strategy.",
+   "explanation_ar": "تشترك كل الخوارزميات في الحلقة نفسها وفي المشكلة نفسها، وما يفصل بينها هو دالة الترتيب التي تقرر أي حالة مولّدة تُؤخذ تالياً. أما شرط الهدف وتمثيل الحالة ومجموعة المؤثرات فتأتي من المشكلة لا من الاستراتيجية."
+  },
+  {
+   "id": "q4",
+   "concept_id": "goal_test_timing",
+   "bloom_level": "Analyze",
+   "question": "When is the goal test applied inside the search loop?",
+   "question_ar": "متى يُطبَّق اختبار الهدف داخل حلقة البحث؟",
+   "options": [
+    "To every state as soon as it is generated",
+    "To the initial state before the loop",
+    "To the state taken from the frontier",
+    "To the deepest state after expanding"
+   ],
+   "options_ar": [
+    "على كل حالة عند توليدها مباشرة",
+    "على الحالة الابتدائية قبل الحلقة",
+    "على الحالة المسحوبة من الحدود",
+    "على أعمق حالة بعد التوسيع"
+   ],
+   "options_en": [
+    "To every state as soon as it is generated",
+    "To the initial state before the loop",
+    "To the state taken from the frontier",
+    "To the deepest state after expanding"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The loop pops the first state, then tests it, and only if the test fails does it expand that state. Testing at generation time would return a solution before the strategy has had any chance to order the frontier.",
+   "explanation_ar": "تسحب الحلقة الحالة الأولى ثم تختبرها، ولا توسّعها إلا إذا فشل الاختبار. أما الاختبار عند التوليد فيعيد حلاً قبل أن تتاح للاستراتيجية فرصة ترتيب الحدود."
+  },
+  {
+   "id": "q5",
+   "concept_id": "fail_condition",
+   "bloom_level": "Remember",
+   "question": "When does the search algorithm report failure?",
+   "question_ar": "متى تُعلن خوارزمية البحث الفشل؟",
+   "options": [
+    "When the first goal test fails",
+    "When the tree depth passes a limit",
+    "When the open list becomes empty",
+    "When two states turn out equal"
+   ],
+   "options_ar": [
+    "عندما يفشل اختبار الهدف مرة",
+    "عندما يتجاوز العمق حداً ثابتاً",
+    "حين تصبح القائمة المفتوحة فارغة",
+    "عندما تتساوى حالتان مولّدتان معاً"
+   ],
+   "options_en": [
+    "When the first goal test fails",
+    "When the tree depth passes a limit",
+    "When the open list becomes empty",
+    "When two states turn out equal"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Failure is declared only after every reachable state has been examined and the frontier is exhausted. A single failed goal test just means the current state is not a goal, and the search continues.",
+   "explanation_ar": "لا يُعلن الفشل إلا بعد فحص كل حالة يمكن بلوغها ونفاد الحدود. أما فشل اختبار الهدف مرة واحدة فيعني فقط أن الحالة الحالية ليست هدفاً، ويستمر البحث."
+  },
+  {
+   "id": "q6",
+   "concept_id": "completeness_meaning",
+   "bloom_level": "Remember",
+   "question": "What does completeness mean for a search strategy?",
+   "question_ar": "ماذا يعني الاكتمال بالنسبة لاستراتيجية البحث؟",
+   "options": [
+    "It finds a solution whenever one exists",
+    "It always finds the cheapest solution",
+    "It always finishes in a fixed time",
+    "It always expands the fewest number of states"
+   ],
+   "options_ar": [
+    "أنها تجد حلاً كلما وُجد حل",
+    "أنها تجد الحل الأقل كلفة",
+    "أنها تنتهي في زمن ثابت دائماً",
+    "أنها توسّع أقل عدد من الحالات"
+   ],
+   "options_en": [
+    "It finds a solution whenever one exists",
+    "It always finds the cheapest solution",
+    "It always finishes in a fixed time",
+    "It always expands the fewest number of states"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Completeness is about existence: a complete strategy is guaranteed to return a solution whenever the problem has one. Finding the cheapest solution is optimality, and the number of expanded states is a cost measure.",
+   "explanation_ar": "الاكتمال يتعلق بالوجود: الاستراتيجية المكتملة مضمونة لإرجاع حل كلما كانت للمشكلة حل. أما إيجاد الحل الأقل كلفة فهو الأمثلية، وعدد الحالات الموسّعة مقياس كلفة."
+  },
+  {
+   "id": "q7",
+   "concept_id": "cost_of_search",
+   "bloom_level": "Understand",
+   "question": "What does the cost of search measure?",
+   "question_ar": "ماذا تقيس كلفة البحث؟",
+   "options": [
+    "Total cost of the returned path",
+    "Time and memory spent searching",
+    "Number of operators in the problem",
+    "Distance from the root to the goal"
+   ],
+   "options_ar": [
+    "الكلفة الكلية لمسار الحل",
+    "الزمن والذاكرة المستهلكان",
+    "عدد المؤثرات في المشكلة",
+    "المسافة من الجذر إلى الهدف"
+   ],
+   "options_en": [
+    "Total cost of the returned path",
+    "Time and memory spent searching",
+    "Number of operators in the problem",
+    "Distance from the root to the goal"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Cost of search is the effort the algorithm spends, measured in time and space, and it is separate from the quality of the answer. The total cost of the path is the cost of the solution, and the root-to-goal distance is a property of the problem.",
+   "explanation_ar": "كلفة البحث هي الجهد الذي تبذله الخوارزمية، وتُقاس بالزمن والذاكرة، وهي منفصلة عن جودة الجواب. أما الكلفة الكلية للمسار فهي كلفة الحل، والمسافة من الجذر إلى الهدف خاصية في المشكلة."
+  },
+  {
+   "id": "q8",
+   "concept_id": "cost_of_solution",
+   "bloom_level": "Understand",
+   "question": "What does the cost of solution measure?",
+   "question_ar": "ماذا تقيس كلفة الحل؟",
+   "options": [
+    "Time spent on expansion",
+    "Memory used by the frontier",
+    "Branching factor of the tree",
+    "Quality of the path returned"
+   ],
+   "options_ar": [
+    "الزمن المصروف في التوسيع",
+    "الذاكرة التي تشغلها الحدود",
+    "عامل التفرّع في الشجرة",
+    "جودة المسار الذي يُعاد"
+   ],
+   "options_en": [
+    "Time spent on expansion",
+    "Memory used by the frontier",
+    "Branching factor of the tree",
+    "Quality of the path returned"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Cost of solution judges the answer itself, that is how expensive the returned path is. Time, memory and branching factor describe the search process or the problem structure, not the quality of the path.",
+   "explanation_ar": "تحكم كلفة الحل على الجواب نفسه، أي على مدى كلفة المسار المُعاد. أما الزمن والذاكرة وعامل التفرّع فتصف عملية البحث أو بنية المشكلة لا جودة المسار."
+  },
+  {
+   "id": "q9",
+   "concept_id": "optimal_meaning",
+   "bloom_level": "Remember",
+   "question": "What is an optimal solution in search?",
+   "question_ar": "ما هو الحل الأمثل في البحث؟",
+   "options": [
+    "The first solution reached",
+    "The least-cost solution of all",
+    "The path with fewest states",
+    "The path with fewest expansions"
+   ],
+   "options_ar": [
+    "أول حل تبلغه الخوارزمية",
+    "الحل الأقل كلفة بين الحلول",
+    "الحل الأقصر في عدد الحالات",
+    "الحل بعد أقل عدد من التوسيعات"
+   ],
+   "options_en": [
+    "The first solution reached",
+    "The least-cost solution of all",
+    "The path with fewest states",
+    "The path with fewest expansions"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Optimality is a property of the solution set: no other solution costs less than the returned one. The first solution found, the shortest path and the cheapest search are three different notions, and none of them is optimality by itself.",
+   "explanation_ar": "الأمثلية خاصية في مجموعة الحلول: لا يوجد حل آخر كلفته أقل من الحل المُعاد. أما أول حل يُعثر عليه، وأقصر مسار، وأرخص بحث، فهي ثلاثة مفاهيم مختلفة ولا أحدها أمثلية بذاته."
+  },
+  {
+   "id": "q10",
+   "concept_id": "uninformed_vs_informed",
+   "bloom_level": "Understand",
+   "question": "What distinguishes informed search from uninformed search?",
+   "question_ar": "ما الذي يميّز البحث الموجَّه عن البحث غير الموجَّه؟",
+   "options": [
+    "Informed search always uses less memory",
+    "Informed search never repeats a state",
+    "Informed search always finds the best path",
+    "Informed search uses domain knowledge"
+   ],
+   "options_ar": [
+    "البحث الموجَّه يستخدم ذاكرة وزمناً أقل",
+    "البحث الموجَّه لا يكرر أي حالة",
+    "البحث الموجَّه يعيد الحل الأمثل",
+    "البحث الموجَّه يستخدم معرفة المجال"
+   ],
+   "options_en": [
+    "Informed search always uses less memory",
+    "Informed search never repeats a state",
+    "Informed search always finds the best path",
+    "Informed search uses domain knowledge"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The dividing line is whether the strategy exploits extra knowledge of the domain, usually a heuristic estimate, beyond the problem definition. Memory, repeated states and optimality are separate properties that informed search does not guarantee.",
+   "explanation_ar": "الخط الفاصل هو هل تستفيد الاستراتيجية من معرفة إضافية عن المجال، وهي عادة تقدير استدلالي، تتجاوز تعريف المشكلة. أما الذاكرة والحالات المكررة والأمثلية فخصائص منفصلة لا يضمنها البحث الموجَّه."
+  }
+ ]
+}

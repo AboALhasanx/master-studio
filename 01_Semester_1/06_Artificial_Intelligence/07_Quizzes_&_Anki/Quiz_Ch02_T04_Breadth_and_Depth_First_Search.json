@@ -1,0 +1,363 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch02_T04_Breadth_and_Depth_First_Search",
+ "topic": "Breadth-first and depth-first search and repeated states",
+ "topic_ar": "البحث بالعرض والبحث بالعمق والحالات المكررة",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "bfs_queue_position",
+   "bloom_level": "Remember",
+   "question": "Where does breadth-first search place the newly generated states?",
+   "question_ar": "أين تضع استراتيجية البحث بالعرض الحالات المولّدة حديثاً؟",
+   "options": [
+    "At the front of the open list",
+    "By the cost accumulated so far",
+    "At the end of the open list",
+    "By the distance still left"
+   ],
+   "options_ar": [
+    "في مقدمة القائمة المفتوحة",
+    "بترتيب الكلفة المتراكمة كلها",
+    "في نهاية القائمة المفتوحة",
+    "بترتيب البعد المقدَّر عن الهدف"
+   ],
+   "options_en": [
+    "At the front of the open list",
+    "By the cost accumulated so far",
+    "At the end of the open list",
+    "By the distance still left"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Breadth-first appends new states to the end, so the frontier is served in the order the states were generated and the tree grows level by level. Placing them at the front would turn the strategy into depth-first search.",
+   "explanation_ar": "يضيف البحث بالعرض الحالات الجديدة إلى النهاية، فتُخدَم الحدود بترتيب توليد الحالات وتنمو الشجرة مستوى بعد مستوى. أما وضعها في المقدمة فيحوّل الاستراتيجية إلى بحث بالعمق."
+  },
+  {
+   "id": "q2",
+   "concept_id": "bfs_expands_shallowest",
+   "bloom_level": "Understand",
+   "question": "Which state does breadth-first search expand next?",
+   "question_ar": "أي حالة يوسّعها البحث بالعرض بعد ذلك؟",
+   "options": [
+    "The shallowest state in the frontier",
+    "The deepest state in the frontier",
+    "The state with the smallest path cost so far",
+    "The state with the largest estimate"
+   ],
+   "options_ar": [
+    "أقل الحالات عمقاً في الحدود",
+    "أكثر الحالات عمقاً في الحدود",
+    "الحالة الأصغر كلفة متراكمة",
+    "الحالة الأكبر بعداً مقدَّراً"
+   ],
+   "options_en": [
+    "The shallowest state in the frontier",
+    "The deepest state in the frontier",
+    "The state with the smallest path cost so far",
+    "The state with the largest estimate"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Breadth-first completes a whole level before it touches the next one, so every state at depth one is expanded before any state at depth two. That level-by-level order is exactly what the end-of-list queueing produces.",
+   "explanation_ar": "يكمل البحث بالعرض مستوى كاملاً قبل أن يلمس المستوى التالي، فتُوسَّع كل حالة في العمق الأول قبل أي حالة في العمق الثاني. وهذا الترتيب المستوى بمستوى هو ما تنتجه الإضافة إلى نهاية القائمة."
+  },
+  {
+   "id": "q3",
+   "concept_id": "bfs_time_growth",
+   "bloom_level": "Understand",
+   "question": "Breadth-first search is said to generate nodes in exponential time. How is that growth described?",
+   "question_ar": "يقال إن البحث بالعرض يولّد العقد بزمن أُسّي. كيف يوصف هذا النمو؟",
+   "options": [
+    "The square of the goal depth",
+    "In proportion to the operator count",
+    "Constant after the goal level",
+    "One whole level beyond the goal"
+   ],
+   "options_ar": [
+    "مربع عمق الهدف فقط لا غير",
+    "بتناسب مع عدد المؤثرات",
+    "يبقى ثابتاً بعد مستوى الهدف",
+    "مستوى كامل بعد مستوى الهدف"
+   ],
+   "options_en": [
+    "The square of the goal depth",
+    "In proportion to the operator count",
+    "Constant after the goal level",
+    "One whole level beyond the goal"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The node count is dominated by the deepest level plus the level after it, which is why the bound is one power beyond the goal depth. That extra level is what makes breadth-first unusable when the branching factor is large.",
+   "explanation_ar": "يهيمن المستوى الأعمق ومعه المستوى الذي يليه على عدد العقد، ولهذا تكون الحدود قوةً واحدة بعد عمق الهدف. وهذا المستوى الإضافي هو ما يجعل البحث بالعرض غير عملي حين يكون عامل التفرّع كبيراً."
+  },
+  {
+   "id": "q4",
+   "concept_id": "bfs_space_growth",
+   "bloom_level": "Understand",
+   "question": "What is the space requirement of breadth-first search?",
+   "question_ar": "ما متطلبات الذاكرة في البحث بالعرض؟",
+   "options": [
+    "Linear in the depth of the goal node only",
+    "Exponential, at the same rate as time",
+    "Constant, because states are dropped",
+    "Logarithmic in the branching factor"
+   ],
+   "options_ar": [
+    "خطية في عمق عقدة الهدف فقط",
+    "أُسّية، بالرتبة نفسها كالزمن",
+    "ثابتة لأن الحالات القديمة تُحذف",
+    "لوغاريتمية في عامل التفرّع"
+   ],
+   "options_en": [
+    "Linear in the depth of the goal node only",
+    "Exponential, at the same rate as time",
+    "Constant, because states are dropped",
+    "Logarithmic in the branching factor"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Breadth-first keeps most of the deepest level and much of the level after it in memory, so space grows at the same exponential rate as time. This, not the time, is what blocks the strategy on large problems.",
+   "explanation_ar": "يحتفظ البحث بالعرض بمعظم المستوى الأعمق وبجزء كبير من المستوى التالي في الذاكرة، فتنمو الذاكرة بالمعدل الأُسّي نفسه للزمن. وهذا ما يعيق الاستراتيجية في المشكلات الكبيرة، لا الزمن."
+  },
+  {
+   "id": "q5",
+   "concept_id": "bfs_complete",
+   "bloom_level": "Analyze",
+   "question": "Why is breadth-first search described as complete?",
+   "question_ar": "لماذا يُوصف البحث بالعرض بأنه مكتمل؟",
+   "options": [
+    "It stores all states, so none repeats",
+    "It uses a heuristic, so it heads for the goal",
+    "It sorts the frontier, so the cheapest comes first",
+    "It sweeps every level, so no goal is missed"
+   ],
+   "options_ar": [
+    "يخزن كل حالة، فلا يكرر واحدة",
+    "يستخدم استدلالاً، فيتجه للهدف",
+    "يرتب الحدود، فيأتي الأرخص أولاً",
+    "يمسح كل مستوى، فلا يفوته هدف"
+   ],
+   "options_en": [
+    "It stores all states, so none repeats",
+    "It uses a heuristic, so it heads for the goal",
+    "It sorts the frontier, so the cheapest comes first",
+    "It sweeps every level, so no goal is missed"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Because it sweeps the tree level by level, any goal that lies at a finite depth will eventually be taken from the frontier. Storing states, using a heuristic and sorting by cost belong to other strategies or to extra safeguards.",
+   "explanation_ar": "لأنه يمسح الشجرة مستوى بعد مستوى، فأي هدف يقع في عمق محدود سيُسحب من الحدود في النهاية. أما تخزين الحالات واستخدام دالة استدلالية والترتيب بالكلفة فتنتمي إلى استراتيجيات أخرى أو إلى احتياطات إضافية."
+  },
+  {
+   "id": "q6",
+   "concept_id": "bfs_optimality_caveat",
+   "bloom_level": "Analyze",
+   "question": "Breadth-first search returns the shortest solution in number of steps. When is that solution also the least costly?",
+   "question_ar": "يعيد البحث بالعرض أقصر حل من حيث عدد الخطوات. متى يكون هذا الحل أقل الحلول كلفة أيضاً؟",
+   "options": [
+    "Only when the branching factor is fixed",
+    "Only when every operator costs the same",
+    "Only when the goal sits on the first level",
+    "Only when no state is generated twice"
+   ],
+   "options_ar": [
+    "فقط عندما يثبت عامل التفرّع دائماً",
+    "فقط عندما تتساوى كلفة المؤثرات",
+    "فقط عندما يقع الهدف في المستوى الأول",
+    "فقط عندما لا تتكرر حالة واحدة"
+   ],
+   "options_en": [
+    "Only when the branching factor is fixed",
+    "Only when every operator costs the same",
+    "Only when the goal sits on the first level",
+    "Only when no state is generated twice"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "A short path is cheap only if each step is charged the same, because then fewer steps means less total cost. As soon as operator costs differ, a longer path can be cheaper and the guarantee disappears.",
+   "explanation_ar": "المسار القصير رخيص فقط إذا كانت كل خطوة تُكلَّف المقدار نفسه، لأن الخطوات الأقل تعني كلفة كلية أقل. وبمجرد أن تختلف كلف المؤثرات قد يكون مسار أطول أرخص، ويختفي الضمان."
+  },
+  {
+   "id": "q7",
+   "concept_id": "dfs_expansion_order",
+   "bloom_level": "Remember",
+   "question": "After the current node, which state does depth-first take?",
+   "question_ar": "بعد العقدة الحالية، أي حالة يأخذها البحث بالعمق؟",
+   "options": [
+    "The deepest state on the current path",
+    "The shallowest state in the frontier",
+    "The state with the smallest path cost",
+    "The state with the smallest estimate"
+   ],
+   "options_ar": [
+    "أعمق حالة في المسار الحالي",
+    "أقل حالة عمقاً في الحدود",
+    "الحالة الأصغر كلفة على مسارها",
+    "الحالة الأصغر في التقدير"
+   ],
+   "options_en": [
+    "The deepest state on the current path",
+    "The shallowest state in the frontier",
+    "The state with the smallest path cost",
+    "The state with the smallest estimate"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Depth-first always dives further down the branch it is on, and only when that branch ends does it back up. This is produced by placing the newly generated states at the front of the open list.",
+   "explanation_ar": "يغوص البحث بالعمق دائماً في الفرع الذي هو فيه، ولا يرتد إلا عندما ينتهي ذلك الفرع. وينتج هذا عن وضع الحالات المولّدة حديثاً في مقدمة القائمة المفتوحة."
+  },
+  {
+   "id": "q8",
+   "concept_id": "dfs_space_advantage",
+   "bloom_level": "Analyze",
+   "question": "Why is depth-first search often more usable than breadth-first on large problems?",
+   "question_ar": "لماذا يكون البحث بالعمق أنفع من البحث بالعرض في المشكلات الكبيرة غالباً؟",
+   "options": [
+    "Time grows with depth, not with the level",
+    "Its goal test costs less than in breadth-first",
+    "Memory grows with depth, not with the level",
+    "Its operators are fewer than breadth-first"
+   ],
+   "options_ar": [
+    "الزمن ينمو بالعمق لا بالمستوى",
+    "اختبار الهدف فيه أرخص من العرض",
+    "الذاكرة تنمو بالعمق لا بالمستوى",
+    "مؤثراته أقل عدداً من البحث بالعرض"
+   ],
+   "options_en": [
+    "Time grows with depth, not with the level",
+    "Its goal test costs less than in breadth-first",
+    "Memory grows with depth, not with the level",
+    "Its operators are fewer than breadth-first"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Depth-first keeps only one branch in memory at a time, so the frontier grows linearly with the depth instead of exponentially with the level. Time is not its advantage, and the goal test and operators come from the problem.",
+   "explanation_ar": "يحتفظ البحث بالعمق بفرع واحد في الذاكرة في كل لحظة، فتنمو الحدود خطياً مع العمق لا أُسّياً مع المستوى. أما الزمن فليس ميزته، واختبار الهدف والمؤثرات يأتيان من المشكلة."
+  },
+  {
+   "id": "q9",
+   "concept_id": "dfs_not_complete",
+   "bloom_level": "Analyze",
+   "question": "Why is plain depth-first search not complete?",
+   "question_ar": "لماذا لا يُعدّ البحث بالعمق البسيط مكتملاً؟",
+   "options": [
+    "It may follow an endless branch",
+    "It may return a costlier solution",
+    "It may exhaust the memory available",
+    "It may expand one state twice"
+   ],
+   "options_ar": [
+    "قد يتبع فرعاً لا نهائياً",
+    "قد يعيد حلاً مكلفاً للغاية",
+    "قد تنفد الذاكرة كلها",
+    "قد يوسّع الحالة مرتين"
+   ],
+   "options_en": [
+    "It may follow an endless branch",
+    "It may return a costlier solution",
+    "It may exhaust the memory available",
+    "It may expand one state twice"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Without a depth bound the strategy can descend forever and never reach a goal that lies on a different branch. Returning an expensive solution is a failure of optimality, and memory exhaustion is not its usual weakness.",
+   "explanation_ar": "بدون حد للعمق قد تهبط الاستراتيجية إلى ما لا نهاية ولا تبلغ هدفاً يقع في فرع آخر. أما إعادة حل مكلف فعجز في الأمثلية، ونفاد الذاكرة ليس ضعفها المعتاد."
+  },
+  {
+   "id": "q10",
+   "concept_id": "repeat_parent_state",
+   "bloom_level": "Apply",
+   "question": "In the eight puzzle, what is the simplest way to avoid returning to the state just left?",
+   "question_ar": "في لغز الأرقام الثمانية، ما أبسط طريقة لتجنب العودة إلى الحالة التي غادرناها للتو؟",
+   "options": [
+    "Do not repeat a move in the same way",
+    "Do not reverse the move just made",
+    "Do not expand states at even depth",
+    "Do not keep more than one state"
+   ],
+   "options_ar": [
+    "لا تكرر الحركة بالاتجاه نفسه",
+    "لا تعكس الحركة السابقة مباشرة",
+    "لا توسّع أي حالة في عمق زوجي",
+    "لا تحتفظ بأكثر من حالتين معاً"
+   ],
+   "options_en": [
+    "Do not repeat a move in the same way",
+    "Do not reverse the move just made",
+    "Do not expand states at even depth",
+    "Do not keep more than one state"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Undoing the previous move recreates the parent state, so forbidding the immediate opposite move removes that repetition at no cost. The same direction twice is a legitimate move, and the other two rules would block valid solutions.",
+   "explanation_ar": "إلغاء الحركة السابقة يعيد إنتاج حالة الأب، فمنع الحركة المعاكسة المباشرة يزيل هذا التكرار بلا كلفة. أما الاتجاه نفسه مرتين فحركة مشروعة، والقاعدتان الأخريان تمنعان حلولاً صحيحة."
+  },
+  {
+   "id": "q11",
+   "concept_id": "repeat_cycles",
+   "bloom_level": "Understand",
+   "question": "Beyond the parent state, what else must be prevented when repeated states are avoided?",
+   "question_ar": "إلى جانب حالة الأب، ما الذي يجب منعه أيضاً عند تجنب الحالات المكررة؟",
+   "options": [
+    "Paths longer than the goal depth",
+    "Operators that change two features at once",
+    "Goals that differ from the start state",
+    "Paths that loop back to an earlier state"
+   ],
+   "options_ar": [
+    "مسارات أطول من عمق الهدف",
+    "مؤثرات تغيّر سمتين معاً",
+    "أهداف تختلف عن البداية كلها",
+    "مسارات تعود إلى حالة سابقة"
+   ],
+   "options_en": [
+    "Paths longer than the goal depth",
+    "Operators that change two features at once",
+    "Goals that differ from the start state",
+    "Paths that loop back to an earlier state"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "A path that returns to a state it already contains is a cycle, and every step of the cycle adds cost without bringing the goal closer. Path length and operator width are not the issue here.",
+   "explanation_ar": "المسار الذي يعود إلى حالة يحتويها سابقاً دورة، وكل خطوة في الدورة تضيف كلفة دون تقريب الهدف. أما طول المسار وعرض المؤثر فليسا محل المسألة هنا."
+  },
+  {
+   "id": "q12",
+   "concept_id": "repeat_storage_cost",
+   "bloom_level": "Analyze",
+   "question": "What is the price of never generating a repeated state?",
+   "question_ar": "ما ثمن عدم توليد أي حالة مكررة على الإطلاق؟",
+   "options": [
+    "Every generated state must be expanded",
+    "The goal test runs once per level",
+    "Every generated state must be stored",
+    "The branching factor drops by one"
+   ],
+   "options_ar": [
+    "توسيع كل حالة مولّدة مرتين",
+    "تكرار اختبار الهدف كل مستوى",
+    "تخزين كل حالة مولّدة وفحصها",
+    "إنقاص عامل التفرّع بمقدار واحد"
+   ],
+   "options_en": [
+    "Every generated state must be expanded",
+    "The goal test runs once per level",
+    "Every generated state must be stored",
+    "The branching factor drops by one"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Detecting a repeat means comparing the new state with the ones already seen, so the algorithm pays in memory and in comparison time. Expansion, goal testing and branching are unaffected by the rule.",
+   "explanation_ar": "كشف التكرار يعني مقارنة الحالة الجديدة بالحالات التي رُئيت سابقاً، فتدفع الخوارزمية الثمن ذاكرةً وزمن مقارنة. أما التوسيع واختبار الهدف وعامل التفرّع فلا تتأثر بالقاعدة."
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch01_T05_Environment_Properties",
+ "topic": "Properties of task environments",
+ "topic_ar": "خصائص بيئات المهام",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "environment_six_dimensions",
+   "bloom_level": "Remember",
+   "question": "Which set names the six dimensions used to classify a task environment?",
+   "question_ar": "أي مجموعة تسمّي الأبعاد الستة المستخدمة لتصنيف بيئة المهمة؟",
+   "options": [
+    "Speed, memory, accuracy, cost, reliability, and overall safety",
+    "Perception, reasoning, learning, planning, action, and clear goals",
+    "Observability, determinism, episodes, dynamics, discreteness, agents",
+    "Sensors, actuators, rules, internal states, utility, and environment"
+   ],
+   "options_ar": [
+    "السرعة والذاكرة والدقة والكلفة والموثوقية والسلامة الكاملة معاً",
+    "الإدراك والاستدلال والتعلم والتخطيط والفعل ووضوح الأهداف",
+    "الرؤية والحتمية والانفصال والديناميكية والتقطيع وعدد الوكلاء",
+    "المستشعرات والمحركات والقواعد والحالات الداخلية والمنفعة"
+   ],
+   "options_en": [
+    "Speed, memory, accuracy, cost, reliability, and overall safety",
+    "Perception, reasoning, learning, planning, action, and clear goals",
+    "Observability, determinism, episodes, dynamics, discreteness, agents",
+    "Sensors, actuators, rules, internal states, utility, and environment"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The six dimensions describe what the agent can see, how outcomes are produced, whether decisions chain together, whether the world moves, whether values are countable, and how many agents act. The other lists mix performance concerns with components.",
+   "explanation_ar": "تصف الأبعاد الستة ما يراه الوكيل، وكيف تُنتج النتائج، وهل تتسلسل القرارات، وهل يتحرك العالم، وهل القيم قابلة للعد، وكم وكيلاً يعمل. أما القوائم الأخرى فتخلط شواغل الأداء بالمكونات."
+  },
+  {
+   "id": "q2",
+   "concept_id": "observability_meaning",
+   "bloom_level": "Understand",
+   "question": "What does the fully-observable versus partially-observable dimension describe?",
+   "question_ar": "ماذا يصف بُعد الرؤية الكاملة مقابل الرؤية الجزئية؟",
+   "options": [
+    "Whether the agent sees the complete state at each moment",
+    "Whether the outcome of an action is certain or truly random",
+    "Whether the task splits into independent episodes",
+    "Whether the state changes while the agent is thinking"
+   ],
+   "options_ar": [
+    "هل يرى الوكيل الحالة كاملة في كل لحظة",
+    "هل نتيجة الفعل مؤكدة أم عشوائية",
+    "هل تنقسم المهمة إلى حلقات مستقلة تماماً",
+    "هل تتغير الحالة أثناء تفكير الوكيل نفسه"
+   ],
+   "options_en": [
+    "Whether the agent sees the complete state at each moment",
+    "Whether the outcome of an action is certain or truly random",
+    "Whether the task splits into independent episodes",
+    "Whether the state changes while the agent is thinking"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Observability is about access to the state through the sensors. Certainty of outcomes is determinism, splitting into episodes is episodicity, and change during deliberation is dynamism.",
+   "explanation_ar": "تتعلق الرؤية بالوصول إلى الحالة عبر المستشعرات. أما يقين النتائج فالحتمية، والانقسام إلى حلقات فالانفصال، والتغير أثناء التفكير فالديناميكية."
+  },
+  {
+   "id": "q3",
+   "concept_id": "deterministic_meaning",
+   "bloom_level": "Understand",
+   "question": "A deterministic environment is one in which which of the following holds?",
+   "question_ar": "البيئة الحتمية هي التي يتحقق فيها أي مما يلي؟",
+   "options": [
+    "Each action has an outcome that depends on luck",
+    "The state changes only when the agent acts",
+    "The agent has no knowledge of the current state",
+    "Each action has a fully determined outcome"
+   ],
+   "options_ar": [
+    "لكل فعل نتيجة تعتمد على الحظ",
+    "الحالة لا تتغير إلا بفعل الوكيل وحده",
+    "الوكيل لا يعرف الحالة الحالية",
+    "لكل فعل نتيجة محددة تماماً سلفاً"
+   ],
+   "options_en": [
+    "Each action has an outcome that depends on luck",
+    "The state changes only when the agent acts",
+    "The agent has no knowledge of the current state",
+    "Each action has a fully determined outcome"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Determinism means the next state is fixed once the action is chosen. Dependence on chance is the stochastic case, and the other two options describe static and unobservable environments.",
+   "explanation_ar": "تعني الحتمية أن الحالة التالية محددة بمجرد اختيار الفعل. أما الاعتماد على الحظ فهو الحالة العشوائية، والخياران الآخران يصفان بيئة ساكنة وأخرى غير مرئية."
+  },
+  {
+   "id": "q4",
+   "concept_id": "episodic_meaning",
+   "bloom_level": "Understand",
+   "question": "In an episodic task environment, which of the following is true?",
+   "question_ar": "في بيئة المهمة المتقطعة، أي مما يلي صحيح؟",
+   "options": [
+    "The current choice affects all later choices",
+    "Experience divides into independent episodes",
+    "The environment never changes on its own",
+    "The state is fully visible throughout"
+   ],
+   "options_ar": [
+    "يؤثر اختياره الحالي في كل ما يأتي بعده",
+    "تنقسم تجربة الوكيل إلى حلقات مستقلة",
+    "البيئة لا تتغير من تلقاء نفسها",
+    "الحالة مرئية بالكامل طوال الوقت"
+   ],
+   "options_en": [
+    "The current choice affects all later choices",
+    "Experience divides into independent episodes",
+    "The environment never changes on its own",
+    "The state is fully visible throughout"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "In an episodic task the quality of one episode does not carry into the next, so each is judged on its own. Chaining of decisions is the sequential case, and the other options are the static and fully observable cases.",
+   "explanation_ar": "في المهمة المتقطعة لا تنتقل جودة حلقة إلى التي بعدها، فتُحكم كل حلقة على حدة. أما تسلسل القرارات فهو الحالة التسلسلية، والخياران الآخران حالتا السكون والرؤية الكاملة."
+  },
+  {
+   "id": "q5",
+   "concept_id": "dynamic_meaning",
+   "bloom_level": "Understand",
+   "question": "An environment is dynamic when which of the following happens?",
+   "question_ar": "متى تكون البيئة ديناميكية؟",
+   "options": [
+    "It changes only in response to the agent's own actions",
+    "It contains a countable number of distinct states",
+    "It is shared with one or more other active agents",
+    "It can change while the agent is still deliberating"
+   ],
+   "options_ar": [
+    "لا تتغير إلا استجابةً لأفعال الوكيل وحده",
+    "تحتوي على عدد قابل للعد من الحالات",
+    "يشترك فيها وكيل آخر أو أكثر معه",
+    "تتغير أثناء استمرار الوكيل في التفكير"
+   ],
+   "options_en": [
+    "It changes only in response to the agent's own actions",
+    "It contains a countable number of distinct states",
+    "It is shared with one or more other active agents",
+    "It can change while the agent is still deliberating"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Dynamism is change that does not wait for the agent, so the world moves during deliberation. Change caused only by the agent is the static case, and the other two options describe discreteness and multi-agency.",
+   "explanation_ar": "الديناميكية تغيّر لا ينتظر الوكيل، فيتحرك العالم أثناء التفكير. أما التغير الناتج عن الوكيل وحده فهو حالة السكون، والخياران الآخران يصفان الانفصال وتعدد الوكلاء."
+  },
+  {
+   "id": "q6",
+   "concept_id": "discrete_meaning",
+   "bloom_level": "Understand",
+   "question": "Which property makes a task environment discrete?",
+   "question_ar": "البيئة المنفصلة هي التي يتحقق فيها أي مما يلي؟",
+   "options": [
+    "States, actions and time vary without any break",
+    "The agent must act before it can perceive",
+    "States, actions and time come in separate steps",
+    "The outcome of an action cannot be predicted"
+   ],
+   "options_ar": [
+    "الحالات والأفعال والزمن تتغير بلا انقطاع",
+    "على الوكيل أن يفعل قبل أن يستطيع الإدراك",
+    "الحالات والأفعال والزمن خطوات منفصلة",
+    "نتيجة الفعل لا يمكن التنبؤ بها أبداً"
+   ],
+   "options_en": [
+    "States, actions and time vary without any break",
+    "The agent must act before it can perceive",
+    "States, actions and time come in separate steps",
+    "The outcome of an action cannot be predicted"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Discreteness is about countable values: positions, moves and instants are separate rather than smooth. Variation without a break is the continuous case, and unpredictability is stochasticity.",
+   "explanation_ar": "الانفصال يتعلق بالقيم القابلة للعد: المواقع والحركات واللحظات منفصلة لا متصلة. أما التغير بلا انقطاع فهو الحالة المتصلة، وعدم إمكان التنبؤ هو العشوائية."
+  },
+  {
+   "id": "q7",
+   "concept_id": "single_vs_multi_agent",
+   "bloom_level": "Understand",
+   "question": "What does the single-agent versus multi-agent dimension ask?",
+   "question_ar": "عمّا يسأل بُعد الوكيل الواحد مقابل تعدد الوكلاء؟",
+   "options": [
+    "Whether other agents affect how well this agent does",
+    "Whether the environment holds one state or many states",
+    "Whether the task is solved by one rule or many rules",
+    "Whether the agent uses one sensor or many sensors"
+   ],
+   "options_ar": [
+    "هل يؤثر وكلاء آخرون في أدائه أم لا",
+    "هل تحتوي البيئة حالة واحدة أم حالات",
+    "هل تُحل المهمة بقاعدة أم بقواعد",
+    "هل يستخدم الوكيل مستشعراً أم عدة"
+   ],
+   "options_en": [
+    "Whether other agents affect how well this agent does",
+    "Whether the environment holds one state or many states",
+    "Whether the task is solved by one rule or many rules",
+    "Whether the agent uses one sensor or many sensors"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The dimension asks whether the agent's success depends on the choices of another agent. The number of states, rules or sensors belongs to other dimensions or to the agent's design.",
+   "explanation_ar": "يسأل البُعد هل يعتمد نجاح الوكيل على اختيارات وكيل آخر. أما عدد الحالات أو القواعد أو المستشعرات فيعود إلى أبعاد أخرى أو إلى تصميم الوكيل."
+  },
+  {
+   "id": "q8",
+   "concept_id": "chess_with_clock_class",
+   "bloom_level": "Analyze",
+   "question": "Chess played with a clock is called semi-dynamic because which of the following is true?",
+   "question_ar": "تُسمّى الشطرنج مع الساعة شبه ديناميكية لأن أي مما يلي صحيح؟",
+   "options": [
+    "The board changes only when a piece is actually taken",
+    "The clock changes while the board stays fixed",
+    "The players must move within a fixed limit",
+    "The game ends as soon as the clock runs out"
+   ],
+   "options_ar": [
+    "اللوح يتغير فقط عند أخذ قطعة",
+    "الساعة تتغير بينما اللوح ثابت",
+    "على اللاعبين التحرك ضمن حد ثابت",
+    "تنتهي اللعبة عند انتهاء وقت الساعة"
+   ],
+   "options_en": [
+    "The board changes only when a piece is actually taken",
+    "The clock changes while the board stays fixed",
+    "The players must move within a fixed limit",
+    "The game ends as soon as the clock runs out"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Only the clock moves while the agent thinks, which is why the environment is semi-dynamic rather than dynamic. The board itself changes only through the players' own moves.",
+   "explanation_ar": "الساعة وحدها تتحرك أثناء تفكير الوكيل، ولهذا تكون البيئة شبه ديناميكية لا ديناميكية. أما اللوح نفسه فلا يتغير إلا بأفعال اللاعبين."
+  },
+  {
+   "id": "q9",
+   "concept_id": "poker_classification",
+   "bloom_level": "Apply",
+   "question": "How is poker classified along the environment dimensions?",
+   "question_ar": "كيف تُصنّف لعبة البوكر على أبعاد البيئة؟",
+   "options": [
+    "Partially observable, strategic, sequential and multi-agent",
+    "Fully observable, stochastic, sequential and multi-agent",
+    "Partially observable, episodic, static and single-agent",
+    "Fully observable, deterministic, episodic and single-agent only"
+   ],
+   "options_ar": [
+    "مرئية جزئياً واستراتيجية وتسلسلية ومتعددة الوكلاء",
+    "مرئية كلياً وعشوائية وتسلسلية ومتعددة الوكلاء معاً",
+    "مرئية جزئياً ومتقطعة وساكنة ووكيل واحد فقط",
+    "مرئية كلياً وحتمية ومتقطعة ووكيل واحد فقط"
+   ],
+   "options_en": [
+    "Partially observable, strategic, sequential and multi-agent",
+    "Fully observable, stochastic, sequential and multi-agent",
+    "Partially observable, episodic, static and single-agent",
+    "Fully observable, deterministic, episodic and single-agent only"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "A player cannot see the opponents' cards, the opponents respond to each other, and early bets constrain later ones. The cards make it partially observable, and the opponents make it strategic rather than merely stochastic.",
+   "explanation_ar": "لا يرى اللاعب أوراق الخصوم، والخصوم يتفاعلون مع بعضهم، والرهانات المبكرة تقيّد اللاحقة. فالأوراق تجعلها مرئية جزئياً، والخصوم يجعلونها استراتيجية لا عشوائية فقط."
+  },
+  {
+   "id": "q10",
+   "concept_id": "medical_diagnosis_class",
+   "bloom_level": "Analyze",
+   "question": "Medical diagnosis is classified as episodic and single-agent because which of the following holds?",
+   "question_ar": "تُصنّف التشخيص الطبي متقطعاً ووكيلاً واحداً لأن أي مما يلي صحيح؟",
+   "options": [
+    "Each case depends on all the cases that came before it",
+    "Several specialists must agree on every case",
+    "The patient's state changes while the clinician thinks",
+    "Each case is judged on its own by one decision maker"
+   ],
+   "options_ar": [
+    "كل حالة تعتمد على الحالات السابقة لها",
+    "على عدة أخصائيين الاتفاق على كل حالة",
+    "حالة المريض تتغير أثناء تفكير الطبيب المعالج",
+    "كل حالة تُحكم وحدها من قِبل مقرر واحد"
+   ],
+   "options_en": [
+    "Each case depends on all the cases that came before it",
+    "Several specialists must agree on every case",
+    "The patient's state changes while the clinician thinks",
+    "Each case is judged on its own by one decision maker"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "A diagnosis is a one-off judgement on a single patient, with no chain from case to case and no competing agent. Dependence between cases would make it sequential, and several specialists would make it multi-agent.",
+   "explanation_ar": "التشخيص حكم لمرة واحدة على مريض واحد، بلا سلسلة تربط الحالات وبلا وكيل منافس. أما اعتماد الحالات على بعضها فيجعله تسلسلياً، وتعدد الأخصائيين يجعله متعدد الوكلاء."
+  },
+  {
+   "id": "q11",
+   "concept_id": "taxi_environment_class",
+   "bloom_level": "Apply",
+   "question": "How is the taxi-driving environment classified?",
+   "question_ar": "كيف تُصنّف بيئة قيادة التاكسي؟",
+   "options": [
+    "Partially observable, deterministic, episodic, static and fully discrete",
+    "Fully observable, stochastic, sequential, dynamic and discrete",
+    "Partially observable, stochastic, sequential, dynamic and continuous",
+    "Fully observable, deterministic, sequential, static and continuous"
+   ],
+   "options_ar": [
+    "مرئية جزئياً وحتمية ومتقطعة وساكنة ومنفصلة",
+    "مرئية كلياً وعشوائية وتسلسلية وديناميكية ومنفصلة",
+    "مرئية جزئياً وعشوائية وتسلسلية وديناميكية ومتصلة",
+    "مرئية كلياً وحتمية وتسلسلية وساكنة ومتصلة"
+   ],
+   "options_en": [
+    "Partially observable, deterministic, episodic, static and fully discrete",
+    "Fully observable, stochastic, sequential, dynamic and discrete",
+    "Partially observable, stochastic, sequential, dynamic and continuous",
+    "Fully observable, deterministic, sequential, static and continuous"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The driver cannot see around corners, other traffic behaves unpredictably, every turn affects the next, the road changes without waiting, and positions are smooth values. All five properties therefore apply at once.",
+   "explanation_ar": "لا يرى السائق ما وراء المنعطفات، والمرور الآخر يتصرف بلا تنبؤ، وكل انعطافة تؤثر في التالية، والطريق يتغير دون انتظار، والمواقع قيم متصلة. لذلك تتحقق الخصائص الخمس معاً."
+  },
+  {
+   "id": "q12",
+   "concept_id": "image_analysis_class",
+   "bloom_level": "Apply",
+   "question": "How is image analysis classified along the environment dimensions?",
+   "question_ar": "كيف يُصنّف تحليل الصور على أبعاد البيئة؟",
+   "options": [
+    "Partially observable, stochastic, episodic and one agent",
+    "Fully observable, deterministic, episodic and single-agent",
+    "Fully observable, deterministic, sequential and multi-agent",
+    "Partially observable, deterministic, sequential and multi-agent"
+   ],
+   "options_ar": [
+    "مرئية جزئياً وعشوائية ومتقطعة ووكيل واحد",
+    "مرئية كلياً وحتمية ومتقطعة ووكيل واحد فقط",
+    "مرئية كلياً وحتمية وتسلسلية ومتعددة الوكلاء",
+    "مرئية جزئياً وحتمية وتسلسلية ومتعددة الوكلاء"
+   ],
+   "options_en": [
+    "Partially observable, stochastic, episodic and one agent",
+    "Fully observable, deterministic, episodic and single-agent",
+    "Fully observable, deterministic, sequential and multi-agent",
+    "Partially observable, deterministic, sequential and multi-agent"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The whole image is available, the same image always gives the same answer, each image is judged alone, and no other agent interferes. Partial observability, chance and chaining are all absent here.",
+   "explanation_ar": "الصورة كلها متاحة، والصورة نفسها تعطي الإجابة نفسها دائماً، وكل صورة تُحكم وحدها، ولا يتدخل وكيل آخر. فالرؤية الجزئية والعشوائية والتسلسل غائبة جميعاً هنا."
+  }
+ ]
+}
