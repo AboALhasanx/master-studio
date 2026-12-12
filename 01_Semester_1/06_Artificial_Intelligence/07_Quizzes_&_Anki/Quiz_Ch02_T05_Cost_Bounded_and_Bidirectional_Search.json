@@ -187,32 +187,32 @@
   },
   {
    "id": "q7",
-   "concept_id": "ids_first_threshold",
-   "bloom_level": "Remember",
-   "question": "What is the first depth bound used by iterative deepening search?",
-   "question_ar": "ما أول حد عمق يستخدمه البحث المتعمق المتزايد؟",
+   "concept_id": "ids_repeat_rule",
+   "bloom_level": "Understand",
+   "question": "After a failed pass of iterative deepening search, what happens next?",
+   "question_ar": "بعد محاولة فاشلة في البحث المتعمق المتزايد، ما الذي يحدث بعدها؟",
    "options": [
-    "The full depth of the tree, then lowered",
-    "The depth of the smallest estimate",
-    "The depth of the cheapest path found",
-    "One level below the root, then raised"
+    "The threshold falls and the frontier is sorted again",
+    "The root is dropped and the next level is searched again",
+    "The goal test changes and the same pass is repeated",
+    "The threshold rises and the search restarts at the root"
    ],
    "options_ar": [
-    "عمق الشجرة كاملاً ثم يُخفَّض",
-    "العمق الذي يكون تقديره أصغر",
-    "عمق أرخص مسار وُجد في المحاولة",
-    "مستوى واحد تحت الجذر ثم يُرفع"
+    "يُخفَّض الحد وتُرتَّب الحدود من جديد",
+    "يُحذف الجذر ويُبحث في المستوى التالي",
+    "يُبدَّل اختبار الهدف وتُعاد المحاولة",
+    "يُرفع الحد ويُعاد البحث من الجذر مرة"
    ],
    "options_en": [
-    "The full depth of the tree, then lowered",
-    "The depth of the smallest estimate",
-    "The depth of the cheapest path found",
-    "One level below the root, then raised"
+    "The threshold falls and the frontier is sorted again",
+    "The root is dropped and the next level is searched again",
+    "The goal test changes and the same pass is repeated",
+    "The threshold rises and the search restarts at the root"
    ],
    "answer": "D",
    "correct": 3,
-   "explanation": "The first pass explores only the root and its immediate children, and each later pass allows one more level. Starting from the full depth or from a heuristic value would remove the guarantee that no level is skipped.",
-   "explanation_ar": "تستكشف المحاولة الأولى الجذر وأبناءه المباشرين فقط، وكل محاولة لاحقة تسمح بمستوى إضافي واحد. أما البدء من العمق الكامل أو من قيمة استدلالية فيُلغي ضمان عدم تخطي أي مستوى."
+   "explanation": "If no solution is found within the current depth bound, iterative deepening raises the threshold and runs the depth-limited search again from the root. Lowering the bound, dropping the root or changing the goal test is not the repeat rule.",
+   "explanation_ar": "إذا لم يُعثر على حل ضمن حد العمق الحالي، يرفع البحث المتعمق المتزايد الحد ويعيد البحث المحدود بالعمق من الجذر. أما تخفيض الحد أو حذف الجذر أو تغيير اختبار الهدف فليست قاعدة الإعادة."
   },
   {
    "id": "q8",

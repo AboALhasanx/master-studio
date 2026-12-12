@@ -10,13 +10,13 @@
 > `QUIZ_PUBLISH_RUNBOOK.md` must point here, never copy numbers out of it.
 > A table keyed only by `ChNN` is forbidden — every row carries its subject id.
 
-> Generated at: 2026-12-12T14:05:33+03:00
+> Generated at: 2026-12-12T14:12:48+03:00
 
 ## Current versions
 
 | Thing | Value |
 |---|---|
-| Live content version | **129** |
+| Live content version | **130** |
 | Portal shell `VERSION` | **1.13.3** |
 | Live manifest source | Supabase content_manifest (live) |
 
