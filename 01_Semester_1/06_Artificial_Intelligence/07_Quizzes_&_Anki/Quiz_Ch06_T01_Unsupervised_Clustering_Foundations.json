@@ -1,0 +1,363 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch06_T01_Unsupervised_Clustering_Foundations",
+ "topic": "Unsupervised clustering foundations",
+ "topic_ar": "أساسيات التجميع غير المُشرف",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "unsupervised_data",
+   "bloom_level": "Remember",
+   "question": "In unsupervised learning, what kind of data is used?",
+   "question_ar": "في التعلم غير المُشرف، أي بيانات تُستخدم؟",
+   "options": [
+    "Data with fixed targets in practice",
+    "Data without labels in this setting",
+    "Data with answer keys for the class",
+    "Data with class names for the class"
+   ],
+   "options_ar": [
+    "بيانات بأهداف ثابتة لهذه المهمة",
+    "بيانات بلا تسميات للتنبؤ عملياً",
+    "بيانات بمفاتيح إجابة في النموذج",
+    "بيانات بأسماء فئات كقاعدة للفئة"
+   ],
+   "options_en": [
+    "Data with fixed targets in practice",
+    "Data without labels in this setting",
+    "Data with answer keys for the class",
+    "Data with class names for the class"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Unsupervised learning uses unlabeled records and discovers structure in them. Targets, answer keys and fixed class names make the task supervised.",
+   "explanation_ar": "يستخدم التعلم غير المُشرف سجلات بلا تسميات ويكتشف بنيتها. أما الأهداف ومفاتيح الإجابة وأسماء الفئات فتجعل المهمة مُشرفة."
+  },
+  {
+   "id": "q2",
+   "concept_id": "clustering_goal",
+   "bloom_level": "Understand",
+   "question": "In clustering, what is the main aim?",
+   "question_ar": "في التجميع، ما الهدف الرئيسي؟",
+   "options": [
+    "Predict a label for the model output",
+    "Sort by file name in this comparison",
+    "Count all records in this comparison",
+    "Group similar points in this setting"
+   ],
+   "options_ar": [
+    "التنبؤ بتسمية للتنبؤ عملياً",
+    "الترتيب حسب اسم الملف للفئة",
+    "عدّ كل السجلات كقاعدة للفئة",
+    "تجميع نقاط متشابهة للمقارنة"
+   ],
+   "options_en": [
+    "Predict a label for the model output",
+    "Sort by file name in this comparison",
+    "Count all records in this comparison",
+    "Group similar points in this setting"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Clustering groups similar records while keeping different groups apart. Prediction, name sorting and counting are not clustering goals.",
+   "explanation_ar": "يجمع التجميع السجلات المتشابهة ويبقي المجموعات المختلفة منفصلة. أما التنبؤ وترتيب الأسماء والعدّ فليست أهدافه."
+  },
+  {
+   "id": "q3",
+   "concept_id": "cluster_def",
+   "bloom_level": "Remember",
+   "question": "In clustering, what is a cluster?",
+   "question_ar": "في التجميع، ما العنقود؟",
+   "options": [
+    "A group of nearby points for the class",
+    "A single data point in this comparison",
+    "A class label in this learning setting",
+    "A distance table as a plausible answer"
+   ],
+   "options_ar": [
+    "مجموعة نقاط قريبة للفئة",
+    "نقطة بيانات واحدة للفئة",
+    "تسمية فئة للتنبؤ عملياً",
+    "جدول مسافات لهذه المهمة"
+   ],
+   "options_en": [
+    "A group of nearby points for the class",
+    "A single data point in this comparison",
+    "A class label in this learning setting",
+    "A distance table as a plausible answer"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "A cluster is a group of points close to one another and far from other groups. One point, a label and a table are not groups.",
+   "explanation_ar": "العنقود مجموعة نقاط قريبة من بعضها وبعيدة عن المجموعات الأخرى. أما النقطة الواحدة والتسمية والجدول فليست مجموعات."
+  },
+  {
+   "id": "q4",
+   "concept_id": "k_selected",
+   "bloom_level": "Remember",
+   "question": "In K-Means clustering, who chooses the value of k?",
+   "question_ar": "في تجميع K-Means، من يختار قيمة k؟",
+   "options": [
+    "The algorithm alone in this comparison",
+    "The outlier for the class in this case",
+    "The user before the run for prediction",
+    "The centroid for the task as an answer"
+   ],
+   "options_ar": [
+    "الخوارزمية وحدها في النموذج",
+    "النقطة الشاذة للتنبؤ عملياً",
+    "المستخدم قبل التشغيل عملياً",
+    "المركز للفئة في هذا الإعداد"
+   ],
+   "options_en": [
+    "The algorithm alone in this comparison",
+    "The outlier for the class in this case",
+    "The user before the run for prediction",
+    "The centroid for the task as an answer"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The user supplies k before running K-Means; the algorithm does not infer it. Outliers and centroids are parts of the data or result, not the chooser.",
+   "explanation_ar": "يقدّم المستخدم قيمة k قبل تشغيل K-Means، ولا تستنتجها الخوارزمية. أما النقطة الشاذة والمركز فجزء من البيانات أو النتيجة، لا من يختار."
+  },
+  {
+   "id": "q5",
+   "concept_id": "centroid_def",
+   "bloom_level": "Understand",
+   "question": "In K-Means clustering, what is a centroid?",
+   "question_ar": "في تجميع K-Means، ما المركز؟",
+   "options": [
+    "The nearest neighbour as a plausible answer",
+    "The average of cluster points for the class",
+    "The farthest point in this learning setting",
+    "A fixed class label for the prediction task"
+   ],
+   "options_ar": [
+    "أقرب جار للمقارنة كإجابة",
+    "متوسط نقاط العنقود للفئة",
+    "أبعد نقطة في هذا الإعداد",
+    "تسمية فئة ثابتة للمقارنة"
+   ],
+   "options_en": [
+    "The nearest neighbour as a plausible answer",
+    "The average of cluster points for the class",
+    "The farthest point in this learning setting",
+    "A fixed class label for the prediction task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "A centroid is the mean of the points assigned to a cluster. Neighbours, farthest points and labels do not define it.",
+   "explanation_ar": "المركز هو متوسط النقاط المسندة إلى العنقود. أما الجيران وأبعد نقطة والتسميات فلا تحدده."
+  },
+  {
+   "id": "q6",
+   "concept_id": "centroid_not_point",
+   "bloom_level": "Understand",
+   "question": "In K-Means clustering, must a centroid be one of the data points?",
+   "question_ar": "في تجميع K-Means، هل يجب أن يكون المركز إحدى نقاط البيانات؟",
+   "options": [
+    "Yes, always for the prediction task",
+    "Only for small data in this setting",
+    "Only with labels in this comparison",
+    "No, it can be imaginary in practice"
+   ],
+   "options_ar": [
+    "نعم، دائماً في هذا الإعداد",
+    "فقط للبيانات الصغيرة للفئة",
+    "فقط مع التسميات في النموذج",
+    "لا، قد يكون تخيلياً عملياً"
+   ],
+   "options_en": [
+    "Yes, always for the prediction task",
+    "Only for small data in this setting",
+    "Only with labels in this comparison",
+    "No, it can be imaginary in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "A centroid is an average and need not match any real record. It is not always a point, and data size or labels do not change that.",
+   "explanation_ar": "المركز متوسط وقد لا يطابق أي سجل حقيقي. ليس دائماً نقطة، وحجم البيانات أو التسميات لا يغير ذلك."
+  },
+  {
+   "id": "q7",
+   "concept_id": "euclidean_def",
+   "bloom_level": "Remember",
+   "question": "In K-Means clustering, what does Euclidean distance measure?",
+   "question_ar": "في تجميع K-Means، ماذا تقيس المسافة الإقليدية؟",
+   "options": [
+    "Straight-line distance in this case",
+    "A class count as a plausible answer",
+    "A file size for the prediction task",
+    "A label match as a plausible answer"
+   ],
+   "options_ar": [
+    "المسافة المستقيمة عملياً",
+    "عدد الفئات للتنبؤ عملياً",
+    "حجم الملف في هذا الإعداد",
+    "تطابق التسمية في النموذج"
+   ],
+   "options_en": [
+    "Straight-line distance in this case",
+    "A class count as a plausible answer",
+    "A file size for the prediction task",
+    "A label match as a plausible answer"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Euclidean distance is the ordinary straight-line gap between two points. Counts, file sizes and label matches are not distances.",
+   "explanation_ar": "المسافة الإقليدية هي الفجوة المستقيمة المعتادة بين نقطتين. أما العدّ وحجم الملف وتطابق التسمية فليست مسافات."
+  },
+  {
+   "id": "q8",
+   "concept_id": "assignment_def",
+   "bloom_level": "Understand",
+   "question": "In K-Means clustering, what is assignment?",
+   "question_ar": "في تجميع K-Means، ما الإسناد؟",
+   "options": [
+    "Moving a centre to the mean as a plausible answer",
+    "Choosing k in advance in this case for prediction",
+    "Giving a point to the nearest centre in this case",
+    "Deleting an outlier for prediction for the method"
+   ],
+   "options_ar": [
+    "نقل المركز إلى المتوسط للمقارنة",
+    "اختيار k مسبقاً للمقارنة كإجابة",
+    "إسناد نقطة إلى أقرب مركز عملياً",
+    "حذف نقطة شاذة في النموذج للتنبؤ"
+   ],
+   "options_en": [
+    "Moving a centre to the mean as a plausible answer",
+    "Choosing k in advance in this case for prediction",
+    "Giving a point to the nearest centre in this case",
+    "Deleting an outlier for prediction for the method"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Assignment gives each point to the centroid it is closest to. Moving a centre is the update step, and choosing k or deleting outliers are other actions.",
+   "explanation_ar": "الإسناد يعطي كل نقطة إلى المركز الأقرب لها. أما نقل المركز فخطوة التحديث، واختيار k أو حذف النقاط الشاذة أفعال أخرى."
+  },
+  {
+   "id": "q9",
+   "concept_id": "convergence_def",
+   "bloom_level": "Remember",
+   "question": "In K-Means clustering, what is convergence?",
+   "question_ar": "في تجميع K-Means، ما التقارب؟",
+   "options": [
+    "Centres are created in this comparison",
+    "Assignments stop changing in this case",
+    "Labels are added as a plausible answer",
+    "k is doubled for the task as an answer"
+   ],
+   "options_ar": [
+    "تُنشأ المراكز للفئة في هذا الإعداد",
+    "تتوقف الإسنادات عن التغير للمقارنة",
+    "تُضاف التسميات لهذه الطريقة كقاعدة",
+    "يتضاعف k للتنبؤ عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "Centres are created in this comparison",
+    "Assignments stop changing in this case",
+    "Labels are added as a plausible answer",
+    "k is doubled for the task as an answer"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Convergence is reached when no point changes cluster, so the run can stop. Creating centres, adding labels and changing k are not convergence.",
+   "explanation_ar": "يحدث التقارب حين لا تغيّر أي نقطة عنقودها، فيمكن إيقاف التشغيل. أما إنشاء المراكز وإضافة التسميات وتغيير k فليست التقارب."
+  },
+  {
+   "id": "q10",
+   "concept_id": "local_minimum",
+   "bloom_level": "Understand",
+   "question": "In K-Means clustering, what is a local minimum?",
+   "question_ar": "في تجميع K-Means، ما الحد الأدنى المحلي؟",
+   "options": [
+    "Best possible overall in this comparison",
+    "A missing centroid as a plausible answer",
+    "An empty dataset for the prediction task",
+    "Best among nearby solutions in this case"
+   ],
+   "options_ar": [
+    "الأفضل مطلقاً في النموذج للتنبؤ عملياً",
+    "مركز مفقود كقاعدة للفئة في هذا الإعداد",
+    "مجموعة بيانات فارغة عملياً لهذه الحالة",
+    "أفضل بين الحلول القريبة في هذا الإعداد"
+   ],
+   "options_en": [
+    "Best possible overall in this comparison",
+    "A missing centroid as a plausible answer",
+    "An empty dataset for the prediction task",
+    "Best among nearby solutions in this case"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "A local minimum beats nearby solutions but not the global best. K-Means can stop there; it is not the optimum and not a missing centre or empty set.",
+   "explanation_ar": "الحد الأدنى المحلي أفضل من الحلول القريبة لكنه ليس الأفضل مطلقاً. قد يتوقف عنده K-Means، وليس هو الأمثل ولا مركزاً مفقوداً أو مجموعة فارغة."
+  },
+  {
+   "id": "q11",
+   "concept_id": "k_not_discovered",
+   "bloom_level": "Remember",
+   "question": "In K-Means clustering, does the algorithm discover k by itself?",
+   "question_ar": "في تجميع K-Means، هل تكتشف الخوارزمية k بنفسها؟",
+   "options": [
+    "No, k is an input in this comparison",
+    "Yes, always in this learning setting",
+    "Only after convergence for the class",
+    "Only with labels for the stated task"
+   ],
+   "options_ar": [
+    "لا، k مدخل لهذه المهمة",
+    "نعم، دائماً في النموذج",
+    "بعد التقارب فقط عملياً",
+    "مع التسميات فقط عملياً"
+   ],
+   "options_en": [
+    "No, k is an input in this comparison",
+    "Yes, always in this learning setting",
+    "Only after convergence for the class",
+    "Only with labels for the stated task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "K-Means requires k as an input and never infers it. It does not appear after convergence and labels are absent in this setting.",
+   "explanation_ar": "يتطلب K-Means إدخال قيمة k ولا يستنتجها بنفسه. لا تظهر بعد التقارب، والتسميات غائبة في هذا الإعداد."
+  },
+  {
+   "id": "q12",
+   "concept_id": "kmeans_family",
+   "bloom_level": "Remember",
+   "question": "In K-Means clustering, which learning family does it belong to?",
+   "question_ar": "في تجميع K-Means، أي عائلة تعلّم تنتمي إليها؟",
+   "options": [
+    "Supervised learning for prediction",
+    "Reinforcement learning in practice",
+    "Unsupervised learning in this case",
+    "Rule learning for the model output"
+   ],
+   "options_ar": [
+    "التعلم المُشرف في النموذج",
+    "التعلم المعزز لهذه المهمة",
+    "التعلم غير المُشرف عملياً",
+    "تعلم القواعد كقاعدة للفئة"
+   ],
+   "options_en": [
+    "Supervised learning for prediction",
+    "Reinforcement learning in practice",
+    "Unsupervised learning in this case",
+    "Rule learning for the model output"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "K-Means receives no labels and discovers groups, so it is unsupervised. Supervised learning needs labels, reinforcement uses rewards and rule learning is different.",
+   "explanation_ar": "لا يتلقى K-Means تسميات بل يكتشف مجموعات، لذلك هو غير مُشرف. التعلم المُشرف يحتاج تسميات، والمعزز يستخدم مكافآت، وتعلم القواعد مختلف."
+  }
+ ]
+}

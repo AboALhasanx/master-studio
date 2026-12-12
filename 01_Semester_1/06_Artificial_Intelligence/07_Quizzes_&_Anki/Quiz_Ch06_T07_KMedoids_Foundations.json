@@ -1,0 +1,363 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch06_T07_KMedoids_Foundations",
+ "topic": "K-Medoids foundations",
+ "topic_ar": "أساسيات K-Medoids",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "kmedoids_centre",
+   "bloom_level": "Remember",
+   "question": "In K-Medoids clustering, what represents a cluster?",
+   "question_ar": "في تجميع K-Medoids، ما الذي يمثل العنقود؟",
+   "options": [
+    "An average point in this setting",
+    "A real data point for prediction",
+    "A class label in this comparison",
+    "A file path for the model output"
+   ],
+   "options_ar": [
+    "نقطة متوسطة كقاعدة للفئة",
+    "نقطة بيانات حقيقية للفئة",
+    "تسمية فئة في هذا الإعداد",
+    "مسار ملف للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "An average point in this setting",
+    "A real data point for prediction",
+    "A class label in this comparison",
+    "A file path for the model output"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "A medoid is an actual member of the cluster, unlike a mean that may fall in empty space. Labels and paths are not cluster representatives.",
+   "explanation_ar": "الميدويد عضو حقيقي في العنقود، بخلاف المتوسط الذي قد يقع في فراغ. أما التسميات والمسارات فليست ممثلات للعنقود."
+  },
+  {
+   "id": "q2",
+   "concept_id": "medoid_def",
+   "bloom_level": "Understand",
+   "question": "In K-Medoids clustering, which member of a cluster has the smallest total distance to the other members?",
+   "question_ar": "في تجميع K-Medoids، أي عضو في العنقود لديه أصغر مجموع مسافات إلى بقية الأعضاء؟",
+   "options": [
+    "Point with largest distance in this comparison",
+    "The mean of all points for the prediction task",
+    "The first record for prediction for the method",
+    "Point with smallest total distance in practice"
+   ],
+   "options_ar": [
+    "النقطة الأكبر مسافة لهذه المهمة",
+    "متوسط كل النقاط للمقارنة كإجابة",
+    "السجل الأول لهذه الطريقة كقاعدة",
+    "النقطة الأقل مجموع مسافات للفئة"
+   ],
+   "options_en": [
+    "Point with largest distance in this comparison",
+    "The mean of all points for the prediction task",
+    "The first record for prediction for the method",
+    "Point with smallest total distance in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The medoid is the member with the smallest total distance to the other members of its cluster. Maximum distance, mean and first record are not the rule.",
+   "explanation_ar": "الميدويد هو العضو ذو أصغر مجموع مسافات إلى بقية أعضاء عنقوده. أما أكبر مسافة أو المتوسط أو السجل الأول فليست القاعدة."
+  },
+  {
+   "id": "q3",
+   "concept_id": "no_empty_space",
+   "bloom_level": "Understand",
+   "question": "In K-Medoids clustering, why cannot a centre land in empty space?",
+   "question_ar": "في تجميع K-Medoids، لماذا لا يمكن أن يقع المركز في فراغ؟",
+   "options": [
+    "It is a real member in practice",
+    "It is an average for prediction",
+    "Labels are known for prediction",
+    "k is fixed for the model output"
+   ],
+   "options_ar": [
+    "لأنه عضو حقيقي في النموذج",
+    "لأنه متوسط في هذا الإعداد",
+    "لأن التسميات معروفة للفئة",
+    "لأن k ثابت في هذا الإعداد"
+   ],
+   "options_en": [
+    "It is a real member in practice",
+    "It is an average for prediction",
+    "Labels are known for prediction",
+    "k is fixed for the model output"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Choosing among real points keeps the centre on an observed record. A mean can land between records; labels and k do not explain this.",
+   "explanation_ar": "الاختيار من النقاط الحقيقية يبقي المركز على سجل ملاحظ. أما المتوسط فقد يقع بين السجلات، والتسميات و k لا تفسر ذلك."
+  },
+  {
+   "id": "q4",
+   "concept_id": "outlier_robust",
+   "bloom_level": "Understand",
+   "question": "In K-Medoids clustering, which design choice prevents an extreme point from shifting a cluster centre?",
+   "question_ar": "في تجميع K-Medoids، أي خيار تصميمي يمنع نقطة متطرفة من إزاحة مركز العنقود؟",
+   "options": [
+    "Labels are added in this comparison",
+    "k is larger for the prediction task",
+    "Averages are not used for the class",
+    "Distances are ignored for the class"
+   ],
+   "options_ar": [
+    "تُضاف التسميات للفئة",
+    "k أكبر للتنبؤ عملياً",
+    "لا تُستخدم المتوسطات",
+    "تُهمل المسافات للفئة"
+   ],
+   "options_en": [
+    "Labels are added in this comparison",
+    "k is larger for the prediction task",
+    "Averages are not used for the class",
+    "Distances are ignored for the class"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A far point cannot drag a mean because no mean is used; it also rarely has the smallest total distance. Labels, larger k and ignored distances are not the reason.",
+   "explanation_ar": "لا تستطيع النقطة البعيدة سحب متوسط لأنه لا يُستخدم، ونادراً ما تملك أصغر مجموع مسافات. أما التسميات و k والمسافات المهملة فليست السبب."
+  },
+  {
+   "id": "q5",
+   "concept_id": "meeting_analogy",
+   "bloom_level": "Remember",
+   "question": "In K-Medoids clustering, what is the meeting-point analogy?",
+   "question_ar": "في تجميع K-Medoids، ما تشبيه نقطة اللقاء؟",
+   "options": [
+    "Average all homes in this setting",
+    "Choose an actual home in practice",
+    "Pick the city centre in this case",
+    "Ask for labels in this comparison"
+   ],
+   "options_ar": [
+    "متوسط كل البيوت في النموذج",
+    "اختيار بيت فعلي في النموذج",
+    "اختيار مركز المدينة عملياً",
+    "طلب التسميات للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "Average all homes in this setting",
+    "Choose an actual home in practice",
+    "Pick the city centre in this case",
+    "Ask for labels in this comparison"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The meeting spot must be one of the real homes with the smallest total travel. Averaging homes, picking a city centre or asking labels are not the analogy.",
+   "explanation_ar": "يجب أن تكون نقطة اللقاء أحد البيوت الحقيقية بأقل إجمالي تنقل. أما متوسط البيوت أو مركز المدينة أو طلب التسميات فليس التشبيه."
+  },
+  {
+   "id": "q6",
+   "concept_id": "distance_flex",
+   "bloom_level": "Understand",
+   "question": "In K-Medoids clustering, which distances can be used?",
+   "question_ar": "في تجميع K-Medoids، أي مسافات يمكن استخدامها؟",
+   "options": [
+    "Only straight lines for prediction",
+    "Only label matches in this setting",
+    "Only file names in this comparison",
+    "Any defined distance for the class"
+   ],
+   "options_ar": [
+    "المسافات المستقيمة فقط عملياً",
+    "تطابق التسميات فقط في النموذج",
+    "أسماء الملفات فقط لهذه المهمة",
+    "أي مسافة معرَّفة كقاعدة للفئة"
+   ],
+   "options_en": [
+    "Only straight lines for prediction",
+    "Only label matches in this setting",
+    "Only file names in this comparison",
+    "Any defined distance for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "K-Medoids works with Manhattan, Euclidean or any custom distance between items. It is not limited to straight lines, labels or names.",
+   "explanation_ar": "يعمل K-Medoids مع مانهاتن أو إقليدية أو أي مسافة مخصصة بين العناصر. لا يقتصر على المستقيم أو التسميات أو الأسماء."
+  },
+  {
+   "id": "q7",
+   "concept_id": "assignment_medoid",
+   "bloom_level": "Understand",
+   "question": "In K-Medoids clustering, which selected medoid decides the cluster of a data point?",
+   "question_ar": "في تجميع K-Medoids، أي ميدويد مختار يحدد عنقود النقطة؟",
+   "options": [
+    "To the nearest medoid in practice",
+    "To the first medoid for the class",
+    "To the largest group in this case",
+    "To a random group in this setting"
+   ],
+   "options_ar": [
+    "إلى الميدويد الأقرب في النموذج",
+    "إلى الميدويد الأول لهذه المهمة",
+    "إلى أكبر مجموعة في هذا الإعداد",
+    "إلى مجموعة عشوائية لهذه المهمة"
+   ],
+   "options_en": [
+    "To the nearest medoid in practice",
+    "To the first medoid for the class",
+    "To the largest group in this case",
+    "To a random group in this setting"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Each point joins the cluster of its nearest medoid. First, largest or random choices are not the assignment rule.",
+   "explanation_ar": "تنضم كل نقطة إلى عنقود ميدويدها الأقرب. أما الأول أو الأكبر أو العشوائي فليس قاعدة الإسناد."
+  },
+  {
+   "id": "q8",
+   "concept_id": "cost_def",
+   "bloom_level": "Understand",
+   "question": "In K-Medoids clustering, what is the cost?",
+   "question_ar": "في تجميع K-Medoids، ما التكلفة؟",
+   "options": [
+    "Sum of squared labels for the model output",
+    "Number of clusters for the prediction task",
+    "Sum of distances to own medoid in practice",
+    "Count of features in this learning setting"
+   ],
+   "options_ar": [
+    "مجموع تسميات مربعة للمقارنة",
+    "عدد العناقيد في هذا الإعداد",
+    "مجموع المسافات إلى ميدويدها",
+    "عدد الخصائص للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "Sum of squared labels for the model output",
+    "Number of clusters for the prediction task",
+    "Sum of distances to own medoid in practice",
+    "Count of features in this learning setting"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Cost is the sum of each point’s distance to the medoid of its own cluster, and the algorithm tries to reduce it. Labels, k and feature counts are not the cost.",
+   "explanation_ar": "التكلفة مجموع مسافة كل نقطة إلى ميدويد عنقودها، ويسعى الخوارزم لتقليلها. أما التسميات و k وعدد الخصائص فليست التكلفة."
+  },
+  {
+   "id": "q9",
+   "concept_id": "swap_def",
+   "bloom_level": "Remember",
+   "question": "In K-Medoids clustering, what change is tested by replacing one centre with a non-centre member?",
+   "question_ar": "في تجميع K-Medoids، أي تغيير يُختبر باستبدال مركز بنقطة غير مركز؟",
+   "options": [
+    "Adding a new cluster for the prediction task",
+    "Replacing a medoid by a point for prediction",
+    "Removing all points in this learning setting",
+    "Renaming a feature for the task as an answer"
+   ],
+   "options_ar": [
+    "إضافة عنقود جديد في النموذج",
+    "استبدال ميدويد بنقطة عملياً",
+    "حذف كل النقاط للتنبؤ عملياً",
+    "تغيير اسم خاصية لهذه المهمة"
+   ],
+   "options_en": [
+    "Adding a new cluster for the prediction task",
+    "Replacing a medoid by a point for prediction",
+    "Removing all points in this learning setting",
+    "Renaming a feature for the task as an answer"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "A swap replaces one medoid with a non-medoid point to see whether cost drops. Adding clusters, deleting points and renaming features are not swaps.",
+   "explanation_ar": "التبديل يستبدل ميدويداً بنقطة غير ميدويد لفحص انخفاض التكلفة. أما إضافة العناقيد وحذف النقاط وتغيير الأسماء فليست تبديلاً."
+  },
+  {
+   "id": "q10",
+   "concept_id": "negative_delta",
+   "bloom_level": "Understand",
+   "question": "In K-Medoids clustering, what does a negative delta cost mean?",
+   "question_ar": "في تجميع K-Medoids، ماذا يعني فرق تكلفة سالب؟",
+   "options": [
+    "The swap hurt for prediction",
+    "k changed in this comparison",
+    "A label appeared in practice",
+    "The swap helped in this case"
+   ],
+   "options_ar": [
+    "التبديل أساء عملياً",
+    "تغيّر k لهذه المهمة",
+    "ظهرت تسمية للمقارنة",
+    "التبديل حسّن عملياً"
+   ],
+   "options_en": [
+    "The swap hurt for prediction",
+    "k changed in this comparison",
+    "A label appeared in practice",
+    "The swap helped in this case"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Delta cost is new cost minus old cost, so a negative value means the swap lowered the cost. Positive means worse, and k or labels are not involved.",
+   "explanation_ar": "فرق التكلفة هو الجديد مطروحاً منه القديم، فالسالب يعني أن التبديل خفض التكلفة. والموجب يعني أسوأ، و k والتسميات غير مشتركة."
+  },
+  {
+   "id": "q11",
+   "concept_id": "pam_def",
+   "bloom_level": "Remember",
+   "question": "In K-Medoids clustering, what does the abbreviation PAM expand to?",
+   "question_ar": "في تجميع K-Medoids، إلى ماذا يشير الاختصار PAM؟",
+   "options": [
+    "Partitioning Around Medoids in this comparison",
+    "Pairwise Average Means for the prediction task",
+    "Pruned Assignment Method as a plausible answer",
+    "Projected Attribute Model for the model output"
+   ],
+   "options_ar": [
+    "تقسيم حول الميدويدات للفئة",
+    "متوسطات زوجية كقاعدة للفئة",
+    "طريقة إسناد مُقلَّمة للفئة",
+    "نموذج خصائص مسقطة للمقارنة"
+   ],
+   "options_en": [
+    "Partitioning Around Medoids in this comparison",
+    "Pairwise Average Means for the prediction task",
+    "Pruned Assignment Method as a plausible answer",
+    "Projected Attribute Model for the model output"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "PAM is Partitioning Around Medoids, the classic algorithm that tests swaps one by one. The other expansions are not the method name.",
+   "explanation_ar": "PAM هيPartitioning Around Medoids، الخوارزمية الكلاسيكية التي تختبر التبديلات واحداً واحداً. أما التوسعات الأخرى فليست اسم الطريقة."
+  },
+  {
+   "id": "q12",
+   "concept_id": "k_input_medoids",
+   "bloom_level": "Remember",
+   "question": "In K-Medoids clustering, is k discovered automatically?",
+   "question_ar": "في تجميع K-Medoids، هل يُكتشف k تلقائياً؟",
+   "options": [
+    "Yes, always in this comparison",
+    "Only after swaps for the class",
+    "No, it is chosen for the class",
+    "Only with labels for the class"
+   ],
+   "options_ar": [
+    "نعم، دائماً كقاعدة للفئة",
+    "بعد التبديلات فقط عملياً",
+    "لا، يُختار للتنبؤ عملياً",
+    "مع التسميات فقط للمقارنة"
+   ],
+   "options_en": [
+    "Yes, always in this comparison",
+    "Only after swaps for the class",
+    "No, it is chosen for the class",
+    "Only with labels for the class"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Like K-Means, K-Medoids needs k in advance. Swaps refine the chosen set, they do not infer k, and labels are absent.",
+   "explanation_ar": "مثل K-Means، يحتاج K-Medoids إلى k مسبقاً. التبديلات تحسّن المجموعة المختارة ولا تستنتج k، والتسميات غائبة."
+  }
+ ]
+}

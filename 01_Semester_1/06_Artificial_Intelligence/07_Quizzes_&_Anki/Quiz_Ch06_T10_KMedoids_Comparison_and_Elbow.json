@@ -1,0 +1,421 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch06_T10_KMedoids_Comparison_and_Elbow",
+ "topic": "K-Medoids comparison, elbow, and limits",
+ "topic_ar": "مقارنة K-Medoids والكوع والحدود",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "centre_type_compare",
+   "bloom_level": "Understand",
+   "question": "In K-Medoids versus K-Means, how do centres differ?",
+   "question_ar": "في المقارنة بين K-Medoids و K-Means، كيف تختلف المراكز؟",
+   "options": [
+    "Mean versus real point in practice",
+    "Real point versus mean in practice",
+    "Both are means for the stated task",
+    "Both are labels in this comparison"
+   ],
+   "options_ar": [
+    "متوسط مقابل نقطة حقيقية",
+    "نقطة حقيقية مقابل متوسط",
+    "كلاهما متوسط في النموذج",
+    "كلاهما تسمية في النموذج"
+   ],
+   "options_en": [
+    "Mean versus real point in practice",
+    "Real point versus mean in practice",
+    "Both are means for the stated task",
+    "Both are labels in this comparison"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "K-Medoids uses an actual member while K-Means uses a mean that may be imaginary. They are not both means and neither uses labels as centres.",
+   "explanation_ar": "يستخدم K-Medoids عضواً حقيقياً بينما يستخدم K-Means متوسطاً قد يكون تخيلياً. ليسا متوسطين ولا يستخدم أي منهما تسمية كمركز."
+  },
+  {
+   "id": "q2",
+   "concept_id": "objective_compare",
+   "bloom_level": "Understand",
+   "question": "In K-Medoids versus K-Means, what is minimized?",
+   "question_ar": "في المقارنة بين K-Medoids و K-Means، ماذا يُقلَّل؟",
+   "options": [
+    "Squared versus plain distances in practice",
+    "Labels in both in this case for prediction",
+    "Cluster counts in both for the stated task",
+    "Plain versus squared distances in practice"
+   ],
+   "options_ar": [
+    "مسافات مربعة مقابل عادية للفئة",
+    "تسميات في الاثنين كقاعدة للفئة",
+    "عدد العناقيد في الاثنين عملياً",
+    "مسافات عادية مقابل مربعة للفئة"
+   ],
+   "options_en": [
+    "Squared versus plain distances in practice",
+    "Labels in both in this case for prediction",
+    "Cluster counts in both for the stated task",
+    "Plain versus squared distances in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "K-Medoids minimizes a sum of plain distances; K-Means uses squared distances. Neither minimizes labels or cluster counts.",
+   "explanation_ar": "يُقلل K-Medoids مجموع مسافات عادية، ويستخدم K-Means مسافات مربعة. لا يُقلل أي منهما التسميات أو عدد العناقيد."
+  },
+  {
+   "id": "q3",
+   "concept_id": "robust_compare",
+   "bloom_level": "Remember",
+   "question": "In K-Medoids versus K-Means, which is robust to outliers?",
+   "question_ar": "في المقارنة بين K-Medoids و K-Means، أيهما مقاوم للشذوذ؟",
+   "options": [
+    "K-Medoids in this comparison",
+    "K-Means for the model output",
+    "Both equally in this setting",
+    "Neither for the model output"
+   ],
+   "options_ar": [
+    "K-Medoids لهذه المهمة",
+    "K-Means للتنبؤ عملياً",
+    "كلاهما بالتساوي للفئة",
+    "لا واحد للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "K-Medoids in this comparison",
+    "K-Means for the model output",
+    "Both equally in this setting",
+    "Neither for the model output"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "K-Medoids resists outliers because its centre is a real point chosen by total distance. K-Means averages are pulled by extreme values.",
+   "explanation_ar": "يقاوم K-Medoids الشذوذ لأن مركزه نقطة حقيقية تختار بمجموع المسافات. أما متوسطات K-Means فتُشدّ بالقيم المتطرفة."
+  },
+  {
+   "id": "q4",
+   "concept_id": "distance_flex_compare",
+   "bloom_level": "Remember",
+   "question": "In K-Medoids versus K-Means, which accepts arbitrary distances?",
+   "question_ar": "في المقارنة بين K-Medoids و K-Means، أيهما يقبل مسافات عشوائية؟",
+   "options": [
+    "K-Means for the model output",
+    "Both equally in this setting",
+    "K-Medoids in this comparison",
+    "Neither for the model output"
+   ],
+   "options_ar": [
+    "K-Means للتنبؤ عملياً",
+    "كلاهما بالتساوي للفئة",
+    "K-Medoids لهذه المهمة",
+    "لا واحد للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "K-Means for the model output",
+    "Both equally in this setting",
+    "K-Medoids in this comparison",
+    "Neither for the model output"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "K-Medoids works whenever a distance between items can be defined, including text and mixed data. K-Means needs numeric averages.",
+   "explanation_ar": "يعمل K-Medoids متى أمكن تعريف مسافة بين العناصر، بما فيها النصوص والبيانات المختلطة. أما K-Means فيحتاج متوسطات عددية."
+  },
+  {
+   "id": "q5",
+   "concept_id": "speed_compare",
+   "bloom_level": "Remember",
+   "question": "In K-Medoids versus K-Means, which is faster?",
+   "question_ar": "في المقارنة بين K-Medoids و K-Means، أيهما أسرع؟",
+   "options": [
+    "K-Medoids in this comparison",
+    "K-Means for the model output",
+    "Both equally in this setting",
+    "Neither is fast in this case"
+   ],
+   "options_ar": [
+    "K-Medoids لهذه المهمة",
+    "K-Means للتنبؤ عملياً",
+    "كلاهما بالتساوي للفئة",
+    "لا واحد سريع للمقارنة"
+   ],
+   "options_en": [
+    "K-Medoids in this comparison",
+    "K-Means for the model output",
+    "Both equally in this setting",
+    "Neither is fast in this case"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "K-Means only measures distances to centroids; K-Medoids tests every swap and recomputes cost, so it is slower.",
+   "explanation_ar": "يقيس K-Means المسافات إلى المراكز فقط، أما K-Medoids فيختبر كل تبديل ويعيد حساب التكلفة، لذلك أبطأ."
+  },
+  {
+   "id": "q6",
+   "concept_id": "inspectable_centre",
+   "bloom_level": "Remember",
+   "question": "In K-Medoids versus K-Means, which centre is inspectable?",
+   "question_ar": "في المقارنة بين K-Medoids و K-Means، أي مركز يمكن فحصه؟",
+   "options": [
+    "K-Means centre for the class",
+    "Both equally in this setting",
+    "Neither for the model output",
+    "K-Medoids centre in practice"
+   ],
+   "options_ar": [
+    "مركز K-Means للمقارنة",
+    "كلاهما بالتساوي للفئة",
+    "لا واحد للتنبؤ عملياً",
+    "مركز K-Medoids عملياً"
+   ],
+   "options_en": [
+    "K-Means centre for the class",
+    "Both equally in this setting",
+    "Neither for the model output",
+    "K-Medoids centre in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "A K-Medoids centre is a real record you can inspect; a K-Means centre may be an imaginary average.",
+   "explanation_ar": "مركز K-Medoids سجل حقيقي يمكن فحصه، أما مركز K-Means فقد يكون متوسطاً تخيلياً."
+  },
+  {
+   "id": "q7",
+   "concept_id": "elbow_goal",
+   "bloom_level": "Understand",
+   "question": "In K-Medoids clustering, what does the elbow method examine?",
+   "question_ar": "في تجميع K-Medoids، ماذا يفحص طريقة الكوع؟",
+   "options": [
+    "Cost across several k values in practice",
+    "Labels across several runs for the class",
+    "Files across folders for the stated task",
+    "Features across rows for the stated task"
+   ],
+   "options_ar": [
+    "التكلفة عبر قيم k متعددة للمقارنة",
+    "التسميات عبر تشغيلات متعددة للفئة",
+    "الملفات عبر المجلدات كقاعدة للفئة",
+    "الخصائص عبر الصفوف في هذا الإعداد"
+   ],
+   "options_en": [
+    "Cost across several k values in practice",
+    "Labels across several runs for the class",
+    "Files across folders for the stated task",
+    "Features across rows for the stated task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The elbow method records the best cost for several k values and looks for where the drop becomes small. Labels and files are not involved.",
+   "explanation_ar": "تسجل طريقة الكوع أفضل تكلفة لقيم k متعددة وتبحث حيث يصبح الانخفاض صغيراً. أما التسميات والملفات فغير مشتركة."
+  },
+  {
+   "id": "q8",
+   "concept_id": "elbow_result",
+   "bloom_level": "Remember",
+   "question": "In the K-Medoids elbow example, where is the elbow?",
+   "question_ar": "في مثال الكوع لـ K-Medoids، أين الكوع؟",
+   "options": [
+    "At one in this learning setting",
+    "At four only in this comparison",
+    "At two or three in this setting",
+    "At every k for the model output"
+   ],
+   "options_ar": [
+    "عند واحد للمقارنة كإجابة",
+    "عند أربعة فقط في النموذج",
+    "عند اثنين أو ثلاثة للفئة",
+    "عند كل k للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "At one in this learning setting",
+    "At four only in this comparison",
+    "At two or three in this setting",
+    "At every k for the model output"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The drop is large up to three and tiny from three to four, so the elbow is at two or three. It is not only at one, four or every value.",
+   "explanation_ar": "الانخفاض كبير حتى ثلاثة ثم صغير من ثلاثة إلى أربعة، فالكوع عند اثنين أو ثلاثة. ليس عند واحد أو أربعة فقط ولا عند كل قيمة."
+  },
+  {
+   "id": "q9",
+   "concept_id": "clara",
+   "bloom_level": "Remember",
+   "question": "In K-Medoids clustering, which scaled-down strategy applies PAM to random subsets and keeps the best partition?",
+   "question_ar": "في تجميع K-Medoids، أي استراتيجية مصغّرة تُطبّق PAM على عينات عشوائية وتحتفظ بأفضل تقسيم؟",
+   "options": [
+    "Run PAM on all swaps in this comparison",
+    "Run PAM on small samples for prediction",
+    "Delete all outliers for the stated task",
+    "Set k automatically for the stated task"
+   ],
+   "options_ar": [
+    "تشغيل PAM على كل التبديلات للفئة",
+    "تشغيل PAM على عينات صغيرة عملياً",
+    "حذف كل الشذوذ عملياً لهذه الحالة",
+    "تحديد k تلقائياً للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "Run PAM on all swaps in this comparison",
+    "Run PAM on small samples for prediction",
+    "Delete all outliers for the stated task",
+    "Set k automatically for the stated task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "CLARA runs PAM on small random samples and keeps the best result, trading some accuracy for speed. It does not test everything or delete outliers.",
+   "explanation_ar": "يشغّل CLARA خوارزمية PAM على عينات عشوائية صغيرة ويحتفظ بأفضل نتيجة، مقابل دقة أقل وسرعة أكبر. لا يختبر كل شيء ولا يحذف الشذوذ."
+  },
+  {
+   "id": "q10",
+   "concept_id": "clarans",
+   "bloom_level": "Remember",
+   "question": "In K-Medoids clustering, which method samples candidate neighbour replacements instead of checking every swap?",
+   "question_ar": "في تجميع K-Medoids، أي طريقة تُجرب عينة من تبديلات الجوار بدل فحص كل التبديلات؟",
+   "options": [
+    "Check every swap for the class",
+    "Add labels for the stated task",
+    "Remove all centres in practice",
+    "Check a random subset of swaps"
+   ],
+   "options_ar": [
+    "يفحص كل التبديلات كقاعدة للفئة",
+    "يضيف تسميات عملياً لهذه الحالة",
+    "يزيل كل المراكز في هذا الإعداد",
+    "يفحص عينة عشوائية من التبديلات"
+   ],
+   "options_en": [
+    "Check every swap for the class",
+    "Add labels for the stated task",
+    "Remove all centres in practice",
+    "Check a random subset of swaps"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "CLARANS samples swaps instead of testing all of them. Checking every swap is plain PAM, and labels or centre removal are not involved.",
+   "explanation_ar": "يفحص CLARANS عينة من التبديلات بدل اختبارها كلها. أما اختبار الكل فهو PAM العادي، والتسميات وإزالة المراكز غير مشتركة."
+  },
+  {
+   "id": "q11",
+   "concept_id": "advantage_stable",
+   "bloom_level": "Remember",
+   "question": "In K-Medoids clustering, what is gained by choosing centres from the actual data points?",
+   "question_ar": "في تجميع K-Medoids، ما المكسب من اختيار المراكز من نقاط البيانات نفسها؟",
+   "options": [
+    "Stable real centres for the class",
+    "Fastest on large data in practice",
+    "No distance needed for prediction",
+    "No k required for the stated task"
+   ],
+   "options_ar": [
+    "مراكز حقيقية مستقرة عملياً",
+    "الأسرع مع البيانات الكبيرة",
+    "لا حاجة لمسافة لهذه المهمة",
+    "لا حاجة لـ k للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "Stable real centres for the class",
+    "Fastest on large data in practice",
+    "No distance needed for prediction",
+    "No k required for the stated task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Choosing among real points makes centres less jumpy than averages. It is slower on large data, needs a distance and still needs k.",
+   "explanation_ar": "الاختيار من نقاط حقيقية يجعل المراكز أقل اضطراباً من المتوسطات. أبطأ مع البيانات الكبيرة، ويحتاج مسافة، ويحتاج k."
+  },
+  {
+   "id": "q12",
+   "concept_id": "memory_cost",
+   "bloom_level": "Understand",
+   "question": "In K-Medoids clustering, what is a memory concern?",
+   "question_ar": "في تجميع K-Medoids، ما مصدر القلق concerns الذاكرة؟",
+   "options": [
+    "Storing class labels as a plausible answer",
+    "Storing file names for the prediction task",
+    "Storing all pairwise distances in practice",
+    "Storing k values for the task as an answer"
+   ],
+   "options_ar": [
+    "تخزين تسميات الفئات للفئة",
+    "تخزين أسماء الملفات للفئة",
+    "تخزين كل المسافات الزوجية",
+    "تخزين قيم k للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "Storing class labels as a plausible answer",
+    "Storing file names for the prediction task",
+    "Storing all pairwise distances in practice",
+    "Storing k values for the task as an answer"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "PAM needs a distance matrix, which can consume much memory as data grows. Labels, file names and k values are not the large store.",
+   "explanation_ar": "يحتاج PAM مصفوفة مسافات قد تستهلك ذاكرة كبيرة مع نمو البيانات. أما التسميات وأسماء الملفات وقيم k فليست المخزون الكبير."
+  },
+  {
+   "id": "q13",
+   "concept_id": "shape_limit_medoids",
+   "bloom_level": "Understand",
+   "question": "In K-Medoids clustering, which geometries remain difficult even though its centres are real data points?",
+   "question_ar": "في تجميع K-Medoids، أي أشكال تظل صعبة رغم أن مراكزها نقاط بيانات حقيقية؟",
+   "options": [
+    "Round similar groups in this comparison",
+    "Long or odd shapes for the model output",
+    "Compact groups in this learning setting",
+    "Groups with real centres for prediction"
+   ],
+   "options_ar": [
+    "المجموعات المدورة المتشابهة في هذا الإعداد",
+    "الأشكال الطويلة أو الغريبة للمقارنة كإجابة",
+    "المجموعات المدمجة في النموذج للتنبؤ عملياً",
+    "المجموعات ذات المراكز الحقيقية لهذه المهمة"
+   ],
+   "options_en": [
+    "Round similar groups in this comparison",
+    "Long or odd shapes for the model output",
+    "Compact groups in this learning setting",
+    "Groups with real centres for prediction"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "K-Medoids, like K-Means, prefers round similar-size clusters. Compact groups and real centres are not the limitation.",
+   "explanation_ar": "يفضل K-Medoids مثل K-Means عناقيد مدورة متشابهة الحجم. أما المجموعات المدمجة والمراكز الحقيقية فليست الحد."
+  },
+  {
+   "id": "q14",
+   "concept_id": "uses_medoids",
+   "bloom_level": "Remember",
+   "question": "In K-Medoids clustering, which task suits it?",
+   "question_ar": "في تجميع K-Medoids، أي مهمة تناسبه؟",
+   "options": [
+    "Labelling known classes in this setting",
+    "Sorting file names for the model output",
+    "Counting rows for the task as an answer",
+    "Choosing facility locations in practice"
+   ],
+   "options_ar": [
+    "تسمية فئات معروفة للمقارنة",
+    "ترتيب أسماء الملفات عملياً",
+    "عدّ الصفوف للمقارنة كإجابة",
+    "اختيار مواقع المرافق للفئة"
+   ],
+   "options_en": [
+    "Labelling known classes in this setting",
+    "Sorting file names for the model output",
+    "Counting rows for the task as an answer",
+    "Choosing facility locations in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Choosing facility locations is a natural use because the centre must be a real site. Labelling, sorting and counting are not clustering uses.",
+   "explanation_ar": "اختيار مواقع المرافق استخدام طبيعي لأن المركز يجب أن يكون موقعاً حقيقياً. أما التسمية والترتيب والعدّ فليست استخدامات تجميع."
+  }
+ ]
+}

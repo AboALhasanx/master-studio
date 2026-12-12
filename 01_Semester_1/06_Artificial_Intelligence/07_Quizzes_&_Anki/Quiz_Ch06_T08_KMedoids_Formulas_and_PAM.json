@@ -1,0 +1,363 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch06_T08_KMedoids_Formulas_and_PAM",
+ "topic": "K-Medoids formulas and PAM steps",
+ "topic_ar": "معادلات K-Medoids وخطوات PAM",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "manhattan_def",
+   "bloom_level": "Understand",
+   "question": "In K-Medoids clustering, what is Manhattan distance?",
+   "question_ar": "في تجميع K-Medoids، ما مسافة مانهاتن؟",
+   "options": [
+    "Straight-line gap in this comparison",
+    "Sum of coordinate gaps for the class",
+    "Product of coordinates for the class",
+    "Label count in this learning setting"
+   ],
+   "options_ar": [
+    "الفجوة المستقيمة في النموذج",
+    "مجموع فروق الإحداثيات للفئة",
+    "ضرب الإحداثيات كقاعدة للفئة",
+    "عدد التسميات في هذا الإعداد"
+   ],
+   "options_en": [
+    "Straight-line gap in this comparison",
+    "Sum of coordinate gaps for the class",
+    "Product of coordinates for the class",
+    "Label count in this learning setting"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Manhattan distance adds the absolute gaps along each coordinate. Straight-line gap is Euclidean, and products or label counts are not distances.",
+   "explanation_ar": "تجمع مسافة مانهاتن الفروق المطلقة على كل إحداثي. أما الفجوة المستقيمة فإقليدية، والضرب وعدد التسميات ليست مسافات."
+  },
+  {
+   "id": "q2",
+   "concept_id": "manhattan_grid",
+   "bloom_level": "Remember",
+   "question": "In K-Medoids clustering, how is Manhattan distance described?",
+   "question_ar": "في تجميع K-Medoids، كيف تُوصَف مسافة مانهاتن؟",
+   "options": [
+    "Drawing a straight line in practice",
+    "Counting labels for the stated task",
+    "Sorting records for the stated task",
+    "Walking along a grid for prediction"
+   ],
+   "options_ar": [
+    "رسم خط مستقيم لهذه المهمة",
+    "عدّ التسميات كقاعدة للفئة",
+    "ترتيب السجلات لهذه المهمة",
+    "المشي على شبكة في النموذج"
+   ],
+   "options_en": [
+    "Drawing a straight line in practice",
+    "Counting labels for the stated task",
+    "Sorting records for the stated task",
+    "Walking along a grid for prediction"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "It is the city-grid walk: horizontal blocks plus vertical blocks. A straight line is Euclidean, and labels or sorting are not involved.",
+   "explanation_ar": "هي المشي على شبكة المدينة: مربعات أفقية مضافاً إليها مربعات رأسية. أما الخط المستقيم فإقليدي، والتسميات والترتيب غير مشتركة."
+  },
+  {
+   "id": "q3",
+   "concept_id": "assignment_formula",
+   "bloom_level": "Understand",
+   "question": "In K-Medoids clustering, what does the assignment rule use?",
+   "question_ar": "في تجميع K-Medoids، ماذا تستخدم قاعدة الإسناد؟",
+   "options": [
+    "Distance to each medoid in practice",
+    "Class prior for the prediction task",
+    "Feature count as a plausible answer",
+    "File order in this learning setting"
+   ],
+   "options_ar": [
+    "المسافة إلى كل ميدويد للفئة",
+    "الاحتمال المسبق لهذه المهمة",
+    "عدد الخصائص للمقارنة كإجابة",
+    "ترتيب الملفات للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "Distance to each medoid in practice",
+    "Class prior for the prediction task",
+    "Feature count as a plausible answer",
+    "File order in this learning setting"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "A point joins the medoid with minimum distance. Priors, feature counts and file order are not part of the assignment rule.",
+   "explanation_ar": "تنضم النقطة إلى الميدويد ذي المسافة الأصغر. أما المسبقات وعدد الخصائص وترتيب الملفات فليست جزءاً من قاعدة الإسناد."
+  },
+  {
+   "id": "q4",
+   "concept_id": "cost_formula",
+   "bloom_level": "Understand",
+   "question": "In K-Medoids clustering, how is total cost built?",
+   "question_ar": "في تجميع K-Medoids، كيف يُبنى إجمالي التكلفة؟",
+   "options": [
+    "Average of all medoids in this comparison",
+    "Count of all clusters for the stated task",
+    "Sum over all assigned points in this case",
+    "First distance only as a plausible answer"
+   ],
+   "options_ar": [
+    "متوسط كل الميدويدات للمقارنة",
+    "عدّ كل العناقيد كقاعدة للفئة",
+    "جمع كل النقاط المسندة عملياً",
+    "أول مسافة فقط في هذا الإعداد"
+   ],
+   "options_en": [
+    "Average of all medoids in this comparison",
+    "Count of all clusters for the stated task",
+    "Sum over all assigned points in this case",
+    "First distance only as a plausible answer"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Cost sums distances from every point to its own medoid. A medoid average, cluster count or single distance does not give the total.",
+   "explanation_ar": "تجمع التكلفة مسافات كل نقطة إلى ميدويدها. أما متوسط الميدويدات أو عدد العناقيد أو مسافة واحدة فلا تعطي الإجمالي."
+  },
+  {
+   "id": "q5",
+   "concept_id": "plain_distance",
+   "bloom_level": "Remember",
+   "question": "In K-Medoids clustering, are distances squared in the cost?",
+   "question_ar": "في تجميع K-Medoids، هل تُربَّع المسافات في التكلفة؟",
+   "options": [
+    "Yes, always for the class in this case",
+    "No, plain distances in this comparison",
+    "Only for outliers for the model output",
+    "Only after convergence in this setting"
+   ],
+   "options_ar": [
+    "نعم، دائماً في النموذج للتنبؤ",
+    "لا، مسافات عادية كقاعدة للفئة",
+    "فقط للنقاط الشاذة لهذه المهمة",
+    "فقط بعد التقارب للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "Yes, always for the class in this case",
+    "No, plain distances in this comparison",
+    "Only for outliers for the model output",
+    "Only after convergence in this setting"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The cost adds plain distances, not squares. Outliers and convergence do not change that definition.",
+   "explanation_ar": "تجمع التكلفة مسافات عادية لا مربعة. أما النقاط الشاذة والتقارب فلا يغيران هذا التعريف."
+  },
+  {
+   "id": "q6",
+   "concept_id": "swap_gain",
+   "bloom_level": "Understand",
+   "question": "In K-Medoids clustering, how is swap gain measured?",
+   "question_ar": "في تجميع K-Medoids، كيف يُقاس ربح التبديل؟",
+   "options": [
+    "Old cost minus labels for the class",
+    "Medoid count times two in this case",
+    "First point distance for prediction",
+    "New cost minus old cost in practice"
+   ],
+   "options_ar": [
+    "القديمة مطروحاً منها التسميات كقاعدة للفئة",
+    "عدد الميدويدات مضروباً في اثنين في النموذج",
+    "مسافة النقطة الأولى لهذه المهمة في النموذج",
+    "التكلفة الجديدة مطروحاً منها القديمة للفئة"
+   ],
+   "options_en": [
+    "Old cost minus labels for the class",
+    "Medoid count times two in this case",
+    "First point distance for prediction",
+    "New cost minus old cost in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Delta cost is new cost minus old cost, so a negative gain helps. Counts, labels and a single distance do not express the change.",
+   "explanation_ar": "فرق التكلفة هو الجديدة مطروحاً منها القديمة، فالربح السالب مفيد. أما العدّ والتسميات ومسافة واحدة فلا تعبر عن التغير."
+  },
+  {
+   "id": "q7",
+   "concept_id": "best_swap",
+   "bloom_level": "Understand",
+   "question": "In K-Medoids clustering, which swap is best?",
+   "question_ar": "في تجميع K-Medoids، أي تبديل هو الأفضل؟",
+   "options": [
+    "The most negative gain in practice",
+    "The most positive gain in practice",
+    "The first tried in this comparison",
+    "The last tried for the stated task"
+   ],
+   "options_ar": [
+    "الأكثر ربحاً سلبياً للمقارنة",
+    "الأكثر ربحاً إيجابياً عملياً",
+    "الأول المُجرَّب كقاعدة للفئة",
+    "الأخير المُجرَّب لهذه المهمة"
+   ],
+   "options_en": [
+    "The most negative gain in practice",
+    "The most positive gain in practice",
+    "The first tried in this comparison",
+    "The last tried for the stated task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The swap with the most negative delta cost lowers the cost the most. Positive gains hurt and order alone is not a criterion.",
+   "explanation_ar": "التبديل ذو فرق التكلفة الأكثر سلبية يخفض التكلفة أكثر. أما الربح الإيجابي فيسيء، وترتيب التجربة ليس معياراً."
+  },
+  {
+   "id": "q8",
+   "concept_id": "pam_loop",
+   "bloom_level": "Remember",
+   "question": "In K-Medoids clustering, what does PAM repeat?",
+   "question_ar": "في تجميع K-Medoids، ماذا يكرر PAM؟",
+   "options": [
+    "Add labels until full for the stated task",
+    "Sort until stable for the prediction task",
+    "Test swaps until none helps for the class",
+    "Merge until one group for the stated task"
+   ],
+   "options_ar": [
+    "إضافة تسميات حتى الامتلاء للمقارنة",
+    "الترتيب حتى الثبات للمقارنة كإجابة",
+    "اختبار التبديلات حتى لا تفيد للفئة",
+    "الدمج حتى مجموعة واحدة لهذه المهمة"
+   ],
+   "options_en": [
+    "Add labels until full for the stated task",
+    "Sort until stable for the prediction task",
+    "Test swaps until none helps for the class",
+    "Merge until one group for the stated task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "PAM tests swaps and accepts helpful ones until no swap lowers the cost. Labels, sorting and merging are not its loop.",
+   "explanation_ar": "يختبر PAM التبديلات ويقبل المفيد منها حتى لا يخفض أي تبديل التكلفة. أما التسميات والترتيب والدمج فليست تكراره."
+  },
+  {
+   "id": "q9",
+   "concept_id": "starting_medoids",
+   "bloom_level": "Remember",
+   "question": "In K-Medoids clustering, how can starting medoids be chosen?",
+   "question_ar": "في تجميع K-Medoids، كيف تُختار الميدويدات البداية؟",
+   "options": [
+    "From final labels in this case",
+    "With random starts in practice",
+    "By sorting names for the class",
+    "By counting rows for the class"
+   ],
+   "options_ar": [
+    "من التسميات النهائية للفئة",
+    "ببدايات عشوائية في النموذج",
+    "بترتيب الأسماء لهذه المهمة",
+    "بعدّ الصفوف في هذا الإعداد"
+   ],
+   "options_en": [
+    "From final labels in this case",
+    "With random starts in practice",
+    "By sorting names for the class",
+    "By counting rows for the class"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Random starts are common, and several runs are tried because a bad start can trap the search. Labels, names and row counts do not choose them.",
+   "explanation_ar": "البدايات العشوائية شائعة وتُجرَّب عدة مرات لأن البدء السيئ يحجز البحث. أما التسميات والأسماء وعدد الصفوف فلا تختارها."
+  },
+  {
+   "id": "q10",
+   "concept_id": "recompute_cost",
+   "bloom_level": "Understand",
+   "question": "In K-Medoids clustering, what follows each trial swap?",
+   "question_ar": "في تجميع K-Medoids، ماذا يتبع كل تبديل تجريبي؟",
+   "options": [
+    "Delete the cluster for the stated task",
+    "Change k for prediction for the method",
+    "Add a label for the class in this case",
+    "Recompute the total cost for the class"
+   ],
+   "options_ar": [
+    "حذف العنقود للتنبؤ عملياً",
+    "تغيير k في النموذج للتنبؤ",
+    "إضافة تسمية للتنبؤ عملياً",
+    "إعادة حساب التكلفة الكلية"
+   ],
+   "options_en": [
+    "Delete the cluster for the stated task",
+    "Change k for prediction for the method",
+    "Add a label for the class in this case",
+    "Recompute the total cost for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "After a trial swap the points are reassigned and the cost is recomputed to get delta cost. Deleting clusters, changing k and adding labels do not follow.",
+   "explanation_ar": "بعد التبديل التجريبي تُعاد الإسنادات ويُحسب إجمالي التكلفة للحصول على الفرق. أما حذف العنقود وتغيير k وإضافة التسمية فلا يتبعان ذلك."
+  },
+  {
+   "id": "q11",
+   "concept_id": "strict_accept",
+   "bloom_level": "Remember",
+   "question": "In K-Medoids clustering, which swaps are accepted?",
+   "question_ar": "في تجميع K-Medoids، أي تبديلات تُقبل؟",
+   "options": [
+    "Only strictly negative gains in practice",
+    "Every tried swap for the prediction task",
+    "Only zero gains in this learning setting",
+    "Only positive gains for the model output"
+   ],
+   "options_ar": [
+    "ذات الربح السالب الصارم فقط عملياً",
+    "كل تبديل مُجرَّب في النموذج للتنبؤ",
+    "ذات الربح الصفري فقط للتنبؤ عملياً",
+    "ذات الربح الإيجابي فقط لهذه المهمة"
+   ],
+   "options_en": [
+    "Only strictly negative gains in practice",
+    "Every tried swap for the prediction task",
+    "Only zero gains in this learning setting",
+    "Only positive gains for the model output"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Only swaps that strictly reduce cost are accepted; zero gain is rejected. Trying a swap does not mean accepting it, and positive gains are worse.",
+   "explanation_ar": "تُقبل فقط التبديلات التي تخفض التكلفة صرامةً، ويُرفض الربح الصفري. تجربة التبديل ليست قبوله، والربح الإيجابي أسوأ."
+  },
+  {
+   "id": "q12",
+   "concept_id": "local_trap",
+   "bloom_level": "Understand",
+   "question": "In K-Medoids clustering, can the search stop at a poor solution?",
+   "question_ar": "في تجميع K-Medoids، هل يمكن أن يتوقف البحث عند حل سيئ؟",
+   "options": [
+    "No, never for the model output",
+    "Only with small k in this case",
+    "Yes, starts matter in practice",
+    "Only with labels for the class"
+   ],
+   "options_ar": [
+    "لا، أبداً في هذا الإعداد",
+    "فقط مع k صغير في النموذج",
+    "نعم، للبدايات أثر عملياً",
+    "فقط مع التسميات للمقارنة"
+   ],
+   "options_en": [
+    "No, never for the model output",
+    "Only with small k in this case",
+    "Yes, starts matter in practice",
+    "Only with labels for the class"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A poor start can settle in a local solution because no single swap improves it. It is not impossible and does not depend only on k or labels.",
+   "explanation_ar": "قد يستقر بدء سيئ عند حل محلي لأن لا تبديل واحد يحسّنه. ليس مستحيلاً ولا يعتمد فقط على k أو التسميات."
+  }
+ ]
+}

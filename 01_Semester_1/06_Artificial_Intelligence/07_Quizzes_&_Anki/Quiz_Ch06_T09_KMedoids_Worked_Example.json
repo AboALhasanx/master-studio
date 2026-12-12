@@ -1,0 +1,421 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch06_T09_KMedoids_Worked_Example",
+ "topic": "K-Medoids worked example",
+ "topic_ar": "مثال K-Medoids محسوب",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "example_points",
+   "bloom_level": "Remember",
+   "question": "In the worked K-Medoids example that includes one distant outlier, how many labelled points are listed?",
+   "question_ar": "في مثال K-Medoids المحسوب الذي يضم نقطة شاذة بعيدة، كم نقطة مُوسومة تُدرج؟",
+   "options": [
+    "Four points in this case",
+    "Eight points in practice",
+    "Six points for the class",
+    "Ten points for the class"
+   ],
+   "options_ar": [
+    "أربع نقاط لهذه المهمة",
+    "ثماني نقاط في النموذج",
+    "ست نقاط للتنبؤ عملياً",
+    "عشر نقاط كقاعدة للفئة"
+   ],
+   "options_en": [
+    "Four points in this case",
+    "Eight points in practice",
+    "Six points for the class",
+    "Ten points for the class"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The hand example has eight labelled points, one of them a distant outlier. The other counts do not match.",
+   "explanation_ar": "يحتوي المثال اليدوي على ثماني نقاط موسومة، إحداها شاذة بعيدة. أما الأعداد الأخرى فلا تطابق."
+  },
+  {
+   "id": "q2",
+   "concept_id": "example_distance",
+   "bloom_level": "Remember",
+   "question": "In the K-Medoids worked example, which distance is used?",
+   "question_ar": "في مثال K-Medoids المحسوب، أي مسافة تُستخدم؟",
+   "options": [
+    "Euclidean distance in practice",
+    "Cosine distance for prediction",
+    "Label match in this comparison",
+    "Manhattan distance in practice"
+   ],
+   "options_ar": [
+    "مسافة إقليدية للمقارنة",
+    "مسافة جيب التمام للفئة",
+    "تطابق التسمية للمقارنة",
+    "مسافة مانهاتن للمقارنة"
+   ],
+   "options_en": [
+    "Euclidean distance in practice",
+    "Cosine distance for prediction",
+    "Label match in this comparison",
+    "Manhattan distance in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Manhattan distance is chosen because it is easy by hand and less affected by big gaps than a squared distance.",
+   "explanation_ar": "اختيرت مسافة مانهاتن لأنها سهلة يدوياً وأقل تأثراً بالفجوات الكبيرة من المسافة المربعة."
+  },
+  {
+   "id": "q3",
+   "concept_id": "outlier_point",
+   "bloom_level": "Remember",
+   "question": "In the K-Medoids worked example, which point is the outlier?",
+   "question_ar": "في مثال K-Medoids المحسوب، أي نقطة شاذة؟",
+   "options": [
+    "Point O",
+    "Point A",
+    "Point B",
+    "Point G"
+   ],
+   "options_ar": [
+    "النقطة O",
+    "النقطة A",
+    "النقطة B",
+    "النقطة G"
+   ],
+   "options_en": [
+    "Point O",
+    "Point A",
+    "Point B",
+    "Point G"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Point O sits far from the two natural groups and is used to show outlier behaviour. The other points belong to the groups.",
+   "explanation_ar": "تقع النقطة O بعيداً عن المجموعتين الطبيعيتين وتُستخدم لإظهار سلوك الشذوذ. أما النقاط الأخرى فتنتمي إلى المجموعات."
+  },
+  {
+   "id": "q4",
+   "concept_id": "bad_start",
+   "bloom_level": "Understand",
+   "question": "In the K-Medoids worked example, which medoids start the run?",
+   "question_ar": "في مثال K-Medoids المحسوب، أي ميدويدات تبدأ التشغيل؟",
+   "options": [
+    "A and G",
+    "B and G",
+    "A and O",
+    "C and O"
+   ],
+   "options_ar": [
+    "A و G",
+    "B و G",
+    "A و O",
+    "C و O"
+   ],
+   "options_en": [
+    "A and G",
+    "B and G",
+    "A and O",
+    "C and O"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The example deliberately starts with A and the outlier O to show how swaps repair a poor start. The other pairs are later results.",
+   "explanation_ar": "يبدأ المثال قصداً بـ A والنقطة الشاذة O كي يُظهر كيف تصلح التبديلات بدءاً سيئاً. أما الأزواج الأخرى فنتائج لاحقة."
+  },
+  {
+   "id": "q5",
+   "concept_id": "why_poor",
+   "bloom_level": "Analyze",
+   "question": "In the K-Medoids worked example, why is that start poor?",
+   "question_ar": "في مثال K-Medoids المحسوب، لماذا كان البدء سيئاً؟",
+   "options": [
+    "It has too few points for the model output",
+    "It includes the outlier in this comparison",
+    "It uses labels in this case for prediction",
+    "It skips distances for the prediction task"
+   ],
+   "options_ar": [
+    "لأنه يضم نقاطاً قليلة لهذه المهمة",
+    "لأنه يضم النقطة الشاذة في النموذج",
+    "لأنه يستخدم تسميات في هذا الإعداد",
+    "لأنه يتخطى المسافات للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "It has too few points for the model output",
+    "It includes the outlier in this comparison",
+    "It uses labels in this case for prediction",
+    "It skips distances for the prediction task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Using O as a medoid wastes a representative on a far point. The start is not short of points, does not use labels and does not skip distances.",
+   "explanation_ar": "استخدام O كميدويد يهدر ممثلاً على نقطة بعيدة. البدء ليس ناقص النقاط ولا يستخدم تسميات ولا يتخطى المسافات."
+  },
+  {
+   "id": "q6",
+   "concept_id": "start_cost",
+   "bloom_level": "Remember",
+   "question": "In the K-Medoids worked example, what is the starting cost?",
+   "question_ar": "في مثال K-Medoids المحسوب، ما التكلفة البداية؟",
+   "options": [
+    "Twenty-five in this case",
+    "Twenty-three in practice",
+    "Sixty-nine for the class",
+    "Forty-nine for the class"
+   ],
+   "options_ar": [
+    "خمسة وعشرون لهذه المهمة",
+    "ثلاثة وعشرون في النموذج",
+    "تسعة وستون كقاعدة للفئة",
+    "تسعة وأربعون في النموذج"
+   ],
+   "options_en": [
+    "Twenty-five in this case",
+    "Twenty-three in practice",
+    "Sixty-nine for the class",
+    "Forty-nine for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The initial medoids A and O give a total cost of forty-nine. Twenty-five and twenty-three are later costs, and sixty-nine belongs to the elbow table.",
+   "explanation_ar": "الميدويدان A و O يعطيان تكلفة كلية تسعة وأربعين. وخمسة وعشرون وثلاثة وعشرون تكلفتان لاحقتان، وتسعة وستون من جدول الكوع."
+  },
+  {
+   "id": "q7",
+   "concept_id": "swap_count",
+   "bloom_level": "Remember",
+   "question": "In the K-Medoids worked example, how many swaps are tried with two medoids?",
+   "question_ar": "في مثال K-Medoids المحسوب، كم تبديلاً يُجرَّب مع ميدويدين؟",
+   "options": [
+    "Twelve swaps in practice",
+    "Two swaps for prediction",
+    "Six swaps for prediction",
+    "Eight swaps in this case"
+   ],
+   "options_ar": [
+    "اثنا عشر تبديلاً عملياً",
+    "تبديلان للمقارنة كإجابة",
+    "ستة تبديلات لهذه المهمة",
+    "ثمانية تبديلات للمقارنة"
+   ],
+   "options_en": [
+    "Twelve swaps in practice",
+    "Two swaps for prediction",
+    "Six swaps for prediction",
+    "Eight swaps in this case"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "With two medoids and six non-medoids the example tries twelve swaps. The other counts do not match that product.",
+   "explanation_ar": "مع ميدويدين وست نقاط غير ميدويد يجرب المثال اثني عشر تبديلاً. أما الأعداد الأخرى فلا تطابق هذا الضرب."
+  },
+  {
+   "id": "q8",
+   "concept_id": "first_swap",
+   "bloom_level": "Apply",
+   "question": "In the K-Medoids worked example, which swap gives the largest first improvement?",
+   "question_ar": "في مثال K-Medoids المحسوب، أي تبديل يعطي أكبر تحسين أول؟",
+   "options": [
+    "A out, B in",
+    "O out, E in",
+    "O out, G in",
+    "A out, C in"
+   ],
+   "options_ar": [
+    "خروج A ودخول B",
+    "خروج O ودخول E",
+    "خروج O ودخول G",
+    "خروج A ودخول C"
+   ],
+   "options_en": [
+    "A out, B in",
+    "O out, E in",
+    "O out, G in",
+    "A out, C in"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Swapping O out and G in gives the most negative first delta, so the outlier loses its medoid role.",
+   "explanation_ar": "تبديل O بخروجه ودخول G يعطي أكثر فرق سالب في الجولة الأولى، فيفقد الشاذ دوره كميدويد."
+  },
+  {
+   "id": "q9",
+   "concept_id": "first_gain",
+   "bloom_level": "Apply",
+   "question": "In the K-Medoids worked example, what is that swap gain?",
+   "question_ar": "في مثال K-Medoids المحسوب، ما ربح ذلك التبديل؟",
+   "options": [
+    "Minus twenty-two for the class",
+    "Minus twenty-four in this case",
+    "Minus seven in this comparison",
+    "Plus twelve in this comparison"
+   ],
+   "options_ar": [
+    "سالب اثنين وعشرين عملياً",
+    "سالب أربعة وعشرين عملياً",
+    "سالب سبعة في هذا الإعداد",
+    "موجب اثني عشر في النموذج"
+   ],
+   "options_en": [
+    "Minus twenty-two for the class",
+    "Minus twenty-four in this case",
+    "Minus seven in this comparison",
+    "Plus twelve in this comparison"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The cost drops from forty-nine to twenty-five, so the delta is minus twenty-four. The other values are other swaps.",
+   "explanation_ar": "تنخفض التكلفة من تسعة وأربعين إلى خمسة وعشرين، فيكون الفرق سالب أربعة وعشرين. أما القيم الأخرى فتخص تبديلات أخرى."
+  },
+  {
+   "id": "q10",
+   "concept_id": "second_change",
+   "bloom_level": "Apply",
+   "question": "In the K-Medoids worked example, which medoids follow the second improvement?",
+   "question_ar": "في مثال K-Medoids المحسوب، أي ميدويدات تتبع التحسين الثاني؟",
+   "options": [
+    "A and G",
+    "B and E",
+    "A and O",
+    "B and G"
+   ],
+   "options_ar": [
+    "A و G",
+    "B و E",
+    "A و O",
+    "B و G"
+   ],
+   "options_en": [
+    "A and G",
+    "B and E",
+    "A and O",
+    "B and G"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "After the outlier is replaced, the next accepted swap replaces A by B, leaving B and G. A and G is only the intermediate state.",
+   "explanation_ar": "بعد استبدال الشاذ يقبل التبديل التالي استبدال A بـ B، فيصبح الميدويدان B و G. أما A و G فحالة وسيطة فقط."
+  },
+  {
+   "id": "q11",
+   "concept_id": "final_cost",
+   "bloom_level": "Remember",
+   "question": "In the K-Medoids worked example, what is the final total cost?",
+   "question_ar": "في مثال K-Medoids المحسوب، ما التكلفة الكلية النهائية؟",
+   "options": [
+    "Twenty-three in practice",
+    "Twenty-five in this case",
+    "Twenty-seven in practice",
+    "Forty-nine for the class"
+   ],
+   "options_ar": [
+    "ثلاثة وعشرون للفئة",
+    "خمسة وعشرون عملياً",
+    "سبعة وعشرون عملياً",
+    "تسعة وأربعون للفئة"
+   ],
+   "options_en": [
+    "Twenty-three in practice",
+    "Twenty-five in this case",
+    "Twenty-seven in practice",
+    "Forty-nine for the class"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The accepted medoids B and G give cost five plus eighteen, totaling twenty-three. Other values are earlier costs.",
+   "explanation_ar": "الميدويدان B و G يعطيان تكلفة خمسة زائد ثمانية عشر، أي ثلاثة وعشرين. أما القيم الأخرى فتكلفات سابقة."
+  },
+  {
+   "id": "q12",
+   "concept_id": "stop_rule",
+   "bloom_level": "Understand",
+   "question": "In the K-Medoids worked example, why does the loop stop?",
+   "question_ar": "في مثال K-Medoids المحسوب، لماذا يتوقف التكرار؟",
+   "options": [
+    "Labels are complete in this case for prediction",
+    "k is changed for the learner in the given model",
+    "Every remaining gain is positive for prediction",
+    "Distances are cleared for the task as an answer"
+   ],
+   "options_ar": [
+    "التسميات كاملة للمقارنة",
+    "تغيّر k للمقارنة كإجابة",
+    "كل ربح متبقٍ موجب للفئة",
+    "تُمسح المسافات للمقارنة"
+   ],
+   "options_en": [
+    "Labels are complete in this case for prediction",
+    "k is changed for the learner in the given model",
+    "Every remaining gain is positive for prediction",
+    "Distances are cleared for the task as an answer"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "With medoids B and G all tested swaps have positive delta, so none helps. Labels, changing k and clearing distances do not stop the run.",
+   "explanation_ar": "مع الميدويدين B و G كل التبديلات المختبرة ذات فرق موجب، فلا تبديل مفيد. أما التسميات وتغيير k ومسح المسافات فلا توقف التشغيل."
+  },
+  {
+   "id": "q13",
+   "concept_id": "kmedoids_final_first_group",
+   "bloom_level": "Remember",
+   "question": "After the K-Medoids example converges, which four labelled points sit with medoid B?",
+   "question_ar": "بعد تقارب مثال K-Medoids المحسوب، أي أربع نقاط موسومة تقع مع الميدويد B؟",
+   "options": [
+    "E, F, G, O",
+    "A, B, C, D",
+    "A, C, E, G",
+    "B, D, F, O"
+   ],
+   "options_ar": [
+    "E و F و G و O",
+    "A و B و C و D",
+    "A و C و E و G",
+    "B و D و F و O"
+   ],
+   "options_en": [
+    "E, F, G, O",
+    "A, B, C, D",
+    "A, C, E, G",
+    "B, D, F, O"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The final first cluster holds A, B, C and D with medoid B. The other set is the second cluster or a different mix.",
+   "explanation_ar": "يضم العنقود الأول النهائي A و B و C و D وميدويده B. أما المجموعة الأخرى فعنقود ثان أو مزيج مختلف."
+  },
+  {
+   "id": "q14",
+   "concept_id": "outlier_not_medoid",
+   "bloom_level": "Analyze",
+   "question": "In the K-Medoids worked example, why cannot O become a medoid?",
+   "question_ar": "في مثال K-Medoids المحسوب، لماذا لا يمكن أن يصبح O ميدويداً؟",
+   "options": [
+    "It has a label for the model output",
+    "It is the first point for the class",
+    "It is too close to B for prediction",
+    "It is far from everyone in practice"
+   ],
+   "options_ar": [
+    "لأنه موسوم في هذا الإعداد",
+    "لأنه النقطة الأولى عملياً",
+    "لأنه قريب جداً من B للفئة",
+    "لأنه بعيد من الجميع للفئة"
+   ],
+   "options_en": [
+    "It has a label for the model output",
+    "It is the first point for the class",
+    "It is too close to B for prediction",
+    "It is far from everyone in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "A medoid is chosen by its total distance to members, and O’s total is too large even after swaps. Labels, position in the table and closeness to B do not decide it.",
+   "explanation_ar": "يُختار الميدويد بمجموع مسافاته إلى الأعضاء، ومجموع O كبير جداً حتى بعد التبديلات. أما التسمية وموقعها في الجدول والقرب من B فلا يحددان ذلك."
+  }
+ ]
+}
