@@ -1,0 +1,363 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch04_T03_ACO_Formulas_and_Parameters",
+ "topic": "ACO transition, pheromone update and parameters",
+ "topic_ar": "انتقال النمل وتحديث الفيرومون ومعاملاته",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "aco_transition_numerator",
+   "bloom_level": "Understand",
+   "question": "What does the transition numerator combine?",
+   "question_ar": "ماذا يجمع بسط قاعدة الانتقال؟",
+   "options": [
+    "Only the trail on one edge , in the tour , by the ant",
+    "Weighted trail times weighted closeness , by the ant",
+    "Only the distance to a city , for the colony",
+    "Distances of visited cities , for the colony"
+   ],
+   "options_ar": [
+    "الأثر وحده على حافة",
+    "أثر موزون مضروب بقرب",
+    "المسافة وحدها لمدينة",
+    "مسافات المدن المزارة"
+   ],
+   "options_en": [
+    "Only the trail on one edge , in the tour , by the ant",
+    "Weighted trail times weighted closeness , by the ant",
+    "Only the distance to a city , for the colony",
+    "Distances of visited cities , for the colony"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "For every feasible next city the numerator multiplies pheromone raised by alpha and the heuristic raised by beta. Pheromone alone, distance alone, or visited cities do not form this product.",
+   "explanation_ar": "لكل مدينة تالية ممكنة يضرب البسط الفيرومون مرفوعاً إلى ألفا والإرشاد مرفوعاً إلى بيتا. أما الفيرومون وحده أو المسافة وحدها أو المدن المزارة فلا تشكّل هذا الضرب."
+  },
+  {
+   "id": "q2",
+   "concept_id": "aco_transition_denominator",
+   "bloom_level": "Understand",
+   "question": "What does the transition denominator sum over?",
+   "question_ar": "على ماذا يجمع مقام قاعدة الانتقال؟",
+   "options": [
+    "All cities already visited",
+    "Every edge in the graph",
+    "All tours from earlier rounds",
+    "All cities still available"
+   ],
+   "options_ar": [
+    "كل المدن التي زُارت",
+    "كل حواف الرسم في الرسم",
+    "كل الجولات السابقة",
+    "كل المدن المتاحة الآن"
+   ],
+   "options_en": [
+    "All cities already visited",
+    "Every edge in the graph",
+    "All tours from earlier rounds",
+    "All cities still available"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The denominator sums the same weighted products over the feasible neighbour set, so the probabilities add up to one. Visited cities, unrelated edges and earlier tours are outside the sum.",
+   "explanation_ar": "يجمع المقام نفس الضربات الموزونة على مجموعة الجوار الممكنة، فتجمع الاحتمالات واحداً. أما المدن المزارة والحواف غير ذات الصلة والجولات السابقة فخارج المجموع."
+  },
+  {
+   "id": "q3",
+   "concept_id": "aco_visited_probability",
+   "bloom_level": "Remember",
+   "question": "What is the probability of choosing an already visited city?",
+   "question_ar": "ما احتمال اختيار مدينة زارتها النملة؟",
+   "options": [
+    "Zero, it is not feasible",
+    "Equal to the nearest city",
+    "Half the best city value",
+    "Fixed by the evaporation rate"
+   ],
+   "options_ar": [
+    "صفر، لأنها غير متاحة",
+    "مثل احتمال الأقرب",
+    "نصف احتمال الأفضل",
+    "يُحدد بالتبخر بالنملة"
+   ],
+   "options_en": [
+    "Zero, it is not feasible",
+    "Equal to the nearest city",
+    "Half the best city value",
+    "Fixed by the evaporation rate"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Cities already visited get probability zero because they are excluded from the feasible neighbour set. They are not tied with the nearest city, halved, or assigned by evaporation.",
+   "explanation_ar": "المدن المزراة احتمالها صفر لأنها مستبعدة من مجموعة الجوار الممكن. لا تساوي المدينة الأقرب، ولا تُنصف، ولا يُحدد احتمالها بمعدل التبخر."
+  },
+  {
+   "id": "q4",
+   "concept_id": "aco_heuristic_reciprocal",
+   "bloom_level": "Remember",
+   "question": "What is the usual heuristic value based on distance?",
+   "question_ar": "ما قيمة الإرشاد المعتادة المعتمدة على المسافة؟",
+   "options": [
+    "The distance squared",
+    "The distance itself",
+    "One over the distance",
+    "Distance minus the trail"
+   ],
+   "options_ar": [
+    "مربع المسافة على الأثر",
+    "المسافة نفسها في الرسم",
+    "مقلوب المسافة في الرسم",
+    "المسافة مطروحاً الأثر"
+   ],
+   "options_en": [
+    "The distance squared",
+    "The distance itself",
+    "One over the distance",
+    "Distance minus the trail"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The heuristic is usually the reciprocal of the distance, so a nearer city looks more attractive. Using the distance directly or its square would favour far cities, and subtracting pheromone mixes two separate terms.",
+   "explanation_ar": "الإرشاد عادةً مقلوب المسافة، فتبدو المدينة القريبة أكثر جاذبية. أما استخدام المسافة أو مربعها فيفضّل المدن البعيدة، وطرح الفيرومون يخلط حدّين منفصلين."
+  },
+  {
+   "id": "q5",
+   "concept_id": "aco_evaporation_role",
+   "bloom_level": "Understand",
+   "question": "What does the evaporation rate control?",
+   "question_ar": "ماذا يتحكم به معدل التبخر؟",
+   "options": [
+    "Number of cities in a tour , in the tour , by the ant",
+    "Fraction of trail lost each round , on the trail",
+    "Fitness of the best answer , in the tour , by the ant",
+    "Count of ants in the colony , for the colony"
+   ],
+   "options_ar": [
+    "عدد مدن الجولة عند التحديث",
+    "نسبة الأثر المفقود كل جولة",
+    "صلاحية أفضل حل عند التحديث",
+    "عدد نمل المستعمرة على الأثر"
+   ],
+   "options_en": [
+    "Number of cities in a tour , in the tour , by the ant",
+    "Fraction of trail lost each round , on the trail",
+    "Fitness of the best answer , in the tour , by the ant",
+    "Count of ants in the colony , for the colony"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Evaporation is the fraction of pheromone lost in each iteration, letting the colony forget poor choices. Tour length, solution quality and colony size are different quantities.",
+   "explanation_ar": "التبخر هو نسبة الفيرومون المفقودة في كل تكرار، فيسمح للمستعمرة بنسيان الخيارات السيئة. أما طول الجولة وجودة الحل وحجم المستعمرة فمقادير مختلفة."
+  },
+  {
+   "id": "q6",
+   "concept_id": "aco_deposit_amount",
+   "bloom_level": "Understand",
+   "question": "How much does an ant deposit on each of its edges?",
+   "question_ar": "كم تودع النملة على كل من حوافها؟",
+   "options": [
+    "Tour length over a constant",
+    "One value on every edge , by the ant",
+    "Evaporation times distance",
+    "A constant over the tour length"
+   ],
+   "options_ar": [
+    "الجولة مقسوماً على ثابت",
+    "قيمة واحدة لكل حافة بالنملة",
+    "التبخر مضروباً بالمسافة",
+    "ثابت مقسوماً على الجولة"
+   ],
+   "options_en": [
+    "Tour length over a constant",
+    "One value on every edge , by the ant",
+    "Evaporation times distance",
+    "A constant over the tour length"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Each ant adds a constant divided by the length of its own tour on every edge it used, so a shorter tour leaves more. The reverse ratio, a uniform deposit, or evaporation multiplied by distance are not the update rule.",
+   "explanation_ar": "تضيف كل نملة ثابتاً مقسوماً على طول جولتها إلى كل حافة استخدمتها، فالجولة الأقصر تترك أكثر. أما النسبة المعكوسة أو الإيداع المتساوي أو التبخر مضروباً بالمسافة فليست قاعدة التحديث."
+  },
+  {
+   "id": "q7",
+   "concept_id": "aco_update_order",
+   "bloom_level": "Remember",
+   "question": "In what order are the two parts of the update applied?",
+   "question_ar": "بأي ترتيب تُطبَّق جزآن التحديث؟",
+   "options": [
+    "Evaporate, then add deposits",
+    "Add deposits, then evaporate",
+    "Evaporate used edges only",
+    "Deposit on unused edges only"
+   ],
+   "options_ar": [
+    "يتبخر ثم تُضاف الإيداعات",
+    "تُضاف ثم يحدث تبخر بالنملة",
+    "يتبخر ما استُخدم في الرسم",
+    "إيداع على غير المستخدم"
+   ],
+   "options_en": [
+    "Evaporate, then add deposits",
+    "Add deposits, then evaporate",
+    "Evaporate used edges only",
+    "Deposit on unused edges only"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Every edge first loses a fraction of its pheromone, then each ant adds deposits on its own edges. Deposits are never added before evaporation, and evaporation applies to all edges, not only used ones.",
+   "explanation_ar": "كل حافة تفقد نسبة من فيرومونها أولاً، ثم تضيف كل نملة إيداعاتها على حوافها. لا تُضاف الإيداعات قبل التبخر، والتبخر يشمل كل الحواف لا المستخدمة منها فقط."
+  },
+  {
+   "id": "q8",
+   "concept_id": "aco_alpha_zero",
+   "bloom_level": "Understand",
+   "question": "What happens when the pheromone weight is zero?",
+   "question_ar": "ماذا يحدث عندما يكون وزن الفيرومون صفراً؟",
+   "options": [
+    "Trail only, distance ignored",
+    "No deposits anywhere , by the ant",
+    "A randomized nearest neighbour",
+    "Every city equally likely"
+   ],
+   "options_ar": [
+    "الأثر فقط بلا مسافة",
+    "لا إيداع إطلاقاً بالنملة",
+    "أقرب جار عشوائي بالنملة",
+    "كل مدينة متساوية بالنملة"
+   ],
+   "options_en": [
+    "Trail only, distance ignored",
+    "No deposits anywhere , by the ant",
+    "A randomized nearest neighbour",
+    "Every city equally likely"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "With the pheromone weight set to zero, pheromone is ignored and the ant behaves as a randomized nearest-neighbour search driven by distance. Following only pheromone is the opposite case, and deposits still happen.",
+   "explanation_ar": "عندما يُضبط وزن الفيرومون إلى الصفر يُتجاهل الفيرومون، وتصبح النملة بحث أقرب جار عشوائياً يقوده البعد. أما اتباع الفيرومون وحده فالحالة المعاكسة، والإيداع ما زال يحدث."
+  },
+  {
+   "id": "q9",
+   "concept_id": "aco_beta_zero",
+   "bloom_level": "Understand",
+   "question": "What happens when the distance weight is zero?",
+   "question_ar": "ماذا يحدث عندما يكون وزن المسافة صفراً؟",
+   "options": [
+    "Trail ignored, ants wander , for the colony",
+    "Distance ignored, possible stagnation , by the ant",
+    "Distances grow on short tours , for the colony",
+    "Evaporation becomes zero , in the tour , by the ant"
+   ],
+   "options_ar": [
+    "الأثر مُهمَل ويتّه النمل",
+    "المسافة مُهمَلة وقد يركد",
+    "المسافات تكبر في القصير",
+    "يصبح التبخر صفراً بالنملة"
+   ],
+   "options_en": [
+    "Trail ignored, ants wander , for the colony",
+    "Distance ignored, possible stagnation , by the ant",
+    "Distances grow on short tours , for the colony",
+    "Evaporation becomes zero , in the tour , by the ant"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "With the distance weight set to zero, only pheromone counts and the colony quickly settles on one tour, which may be poor; this is stagnation. Ignoring pheromone is the opposite case, and evaporation is unchanged.",
+   "explanation_ar": "عندما يُضبط وزن المسافة إلى الصفر لا يُحسب إلا الفيرومون، فتستقر المستعمرة سريعاً على جولة قد تكون سيئة، وهذا الركود. أما إهمال الفيرومون فالحالة المعاكسة، والتبخر لا يتغيّر."
+  },
+  {
+   "id": "q10",
+   "concept_id": "aco_rho_zero",
+   "bloom_level": "Understand",
+   "question": "How does the colony behave when no trail ever decays?",
+   "question_ar": "كيف تتصرف المستعمرة إذا لم يتبخر أي أثر؟",
+   "options": [
+    "Only the last round counts",
+    "All trail vanishes at once",
+    "Visited cities return , by the ant",
+    "Early luck keeps dominating"
+   ],
+   "options_ar": [
+    "الجولة الأخيرة فقط عند التحديث",
+    "يختفي الأثر دفعة في الرسم بالنملة",
+    "تعود المدن المزارة عند التحديث",
+    "حظ البداية يبقى مسيطراً بالنملة"
+   ],
+   "options_en": [
+    "Only the last round counts",
+    "All trail vanishes at once",
+    "Visited cities return , by the ant",
+    "Early luck keeps dominating"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "When nothing is forgotten, early deposits dominate and the search is biased by initial luck. Only the last round counting is the opposite extreme, and zero evaporation does not erase pheromone or restore visited cities.",
+   "explanation_ar": "عندما لا يُنسى شيء تسيطر الإيداعات المبكرة ويصبح البحث منحازاً بحظ البداية. أما اعتبار الجولة الأخيرة فقط فالطرف المعاكس، وعدم التبخر لا يمحو الفيرومون ولا يُعيد المدن المزارة."
+  },
+  {
+   "id": "q11",
+   "concept_id": "aco_rho_one",
+   "bloom_level": "Understand",
+   "question": "Which deposits survive after a full decay of old trails?",
+   "question_ar": "أي إيداعات تبقى بعد تبخر كامل للآثار القديمة؟",
+   "options": [
+    "Only the last round leaves memory , by the ant",
+    "Nothing is ever forgotten , for the colony",
+    "Trail grows without limit , for the colony",
+    "All deposits are skipped , in the tour , by the ant"
+   ],
+   "options_ar": [
+    "الجولة الأخيرة فقط ذاكرة بالنملة",
+    "لا يُنسى شيء أبداً عند التحديث",
+    "ينمو الأثر بلا حد في الرسم بالنملة",
+    "تُلغى الإيداعات كلها عند التحديث"
+   ],
+   "options_en": [
+    "Only the last round leaves memory , by the ant",
+    "Nothing is ever forgotten , for the colony",
+    "Trail grows without limit , for the colony",
+    "All deposits are skipped , in the tour , by the ant"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "With full evaporation, all older pheromone is removed and only the most recent deposits remain, so the colony has no long memory. Nothing forgotten is the opposite case, and deposits are still added.",
+   "explanation_ar": "مع التبخر الكامل يُزال كل فيرومون قديم ولا تبقى إلا الإيداعات الأخيرة، فلا ذاكرة طويلة للمستعمرة. أما عدم النسيان فالحالة المعاكسة، والإيداعات ما زالت تضاف."
+  },
+  {
+   "id": "q12",
+   "concept_id": "aco_roulette",
+   "bloom_level": "Understand",
+   "question": "How does a roulette wheel choose the next city?",
+   "question_ar": "كيف تختار عجلة الروليت المدينة التالية؟",
+   "options": [
+    "Always take the largest value",
+    "Take the first listed city , by the ant",
+    "Draw, then take the cumulative hit",
+    "Take a city with no trail , by the ant"
+   ],
+   "options_ar": [
+    "نأخذ الأكبر دائماً",
+    "نأخذ أول مدينة بالنملة",
+    "نسحب ثم نأخذ التراكم",
+    "نأخذ مدينة بلا أثر"
+   ],
+   "options_en": [
+    "Always take the largest value",
+    "Take the first listed city , by the ant",
+    "Draw, then take the cumulative hit",
+    "Take a city with no trail , by the ant"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The ant orders the candidates, accumulates their probabilities, draws a random number in the open unit interval and takes the first city whose cumulative probability reaches it. The best city is most likely but others remain possible.",
+   "explanation_ar": "ترتّب النملة المرشحين وتجمع احتمالاتهم، ثم تسحب قيمة عشوائية وتأخذ أول مدينة يصل تراكمها إليها. المدينة الأفضل هي الأرجح، لكن بقية المدن تبقى ممكنة."
+  }
+ ]
+}

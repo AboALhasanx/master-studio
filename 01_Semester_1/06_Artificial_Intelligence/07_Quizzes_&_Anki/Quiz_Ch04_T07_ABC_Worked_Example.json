@@ -1,0 +1,363 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch04_T07_ABC_Worked_Example",
+ "topic": "One artificial bee colony cycle by hand",
+ "topic_ar": "دورة واحدة لخوارزمية النحل باليد",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "abc_ex_function",
+   "bloom_level": "Remember",
+   "question": "What kind of function is minimized in the worked example?",
+   "question_ar": "أي نوع من الدوال يُصغَّر في المثال العملي؟",
+   "options": [
+    "A product of two pheromone trails , by greedy choice",
+    "A sum of two squared coordinates , by greedy choice",
+    "The length of a route through cities , in the cycle",
+    "The number of neighbours of a source , in the cycle"
+   ],
+   "options_ar": [
+    "ضرب أثرَي فيرومون عند المصدر",
+    "مجموع مربّعي إحداثيين بالنحلة",
+    "طول مسار عبر مدن عند المصدر",
+    "عدد جيران مصدر بالنحلة بالرقصة"
+   ],
+   "options_en": [
+    "A product of two pheromone trails , by greedy choice",
+    "A sum of two squared coordinates , by greedy choice",
+    "The length of a route through cities , in the cycle",
+    "The number of neighbours of a source , in the cycle"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The example minimizes a simple quadratic function in two coordinates, with fitness set to one over one plus the cost. Pheromone routes and neighbour counts belong to other models.",
+   "explanation_ar": "يُصغَّر في المثال دالة تربيعية بسيطة بإحداثيين، والصلاحية واحد على واحد مضافاً إليه الكلفة. أما مسارات الفيرومون وعدد الجيران فنماذج أخرى."
+  },
+  {
+   "id": "q2",
+   "concept_id": "abc_ex_bounds",
+   "bloom_level": "Remember",
+   "question": "What bounds are placed on each coordinate?",
+   "question_ar": "أي حدود تُفرض على كل إحداثي؟",
+   "options": [
+    "Only positive values are allowed , by greedy choice",
+    "Only integer values are allowed , by greedy choice",
+    "No bounds are imposed at all , in the hive , by the bee",
+    "The same interval on both sides of zero , by the bee"
+   ],
+   "options_ar": [
+    "القيم الموجبة فقط مسموحة عند المصدر",
+    "القيم الصحيحة فقط مسموحة عند المصدر",
+    "لا حدود مفروضة إطلاقاً بالنحلة بالرقصة",
+    "الفترة نفسها على جانبي الصفر بالنحلة"
+   ],
+   "options_en": [
+    "Only positive values are allowed , by greedy choice",
+    "Only integer values are allowed , by greedy choice",
+    "No bounds are imposed at all , in the hive , by the bee",
+    "The same interval on both sides of zero , by the bee"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Each coordinate is drawn from a symmetric interval around zero, and the scout replacement is also drawn inside those bounds. Positive-only, integer-only and unbounded spaces are not the setup.",
+   "explanation_ar": "كل إحداثي يُسحب من فترة متناظرة حول الصفر، وكذلك بديل المستكشف يُسحب داخل تلك الحدود. أما الفضاء الموجب أو الصحيح أو غير المحدود فليس الإعداد."
+  },
+  {
+   "id": "q3",
+   "concept_id": "abc_ex_employed_success",
+   "bloom_level": "Understand",
+   "question": "How many employed moves succeed in the first phase?",
+   "question_ar": "كم نقلة من نقلات النحل العامل تنجح في الطور الأول؟",
+   "options": [
+    "Only one of the three sources",
+    "All three of the sources",
+    "None of the sources , by the bee",
+    "Two of the three sources"
+   ],
+   "options_ar": [
+    "مصدر واحد من المصادر الثلاثة",
+    "المصادر الثلاثة كلها للمستكشف",
+    "لا شيء من المصادر عند المصدر",
+    "مصدران من الثلاثة عند المصدر"
+   ],
+   "options_en": [
+    "Only one of the three sources",
+    "All three of the sources",
+    "None of the sources , by the bee",
+    "Two of the three sources"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Only one neighbour improves its source; the other two are rejected by greedy selection. Success for all, failure for all, or two successes would change the reported trial counters.",
+   "explanation_ar": "جار واحد فقط يحسّن مصدره، والاثنان الآخران مرفوضان بالانتقاء الجشع. أما نجاح الكل أو فشل الكل أو نجاح اثنين فيغيّر عدّادات المحاولات المذكورة."
+  },
+  {
+   "id": "q4",
+   "concept_id": "abc_ex_failure_cost",
+   "bloom_level": "Understand",
+   "question": "What does a rejected move cost the algorithm?",
+   "question_ar": "ماذا تكلّف النقلة المرفوضة الخوارزم؟",
+   "options": [
+    "Two evaluations and a reset counter , by the bee",
+    "No evaluation at all , in the hive , in the cycle",
+    "One evaluation and one added trial , in the hive",
+    "The loss of the whole source , by greedy choice"
+   ],
+   "options_ar": [
+    "تقييمان وتصفير العدّاد",
+    "لا تقييم إطلاقاً للمستكشف",
+    "تقييم واحد وزيادة محاولة",
+    "فقدان المصدر كاملاً بالنحلة"
+   ],
+   "options_en": [
+    "Two evaluations and a reset counter , by the bee",
+    "No evaluation at all , in the hive , in the cycle",
+    "One evaluation and one added trial , in the hive",
+    "The loss of the whole source , by greedy choice"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A failed move needs one fitness evaluation of the neighbour, then the old solution stays and its trial counter rises by one. That counter is not reset, and that source is not lost until the limit is exceeded.",
+   "explanation_ar": "النقلة الفاشلة تحتاج تقييماً واحداً لصلاحية الجار، ثم يبقى الحل القديم ويزداد عدّاد المحاولات. لا يُصفّر العدّاد، ولا يضيع المصدر إلا بعد تجاوز الحد."
+  },
+  {
+   "id": "q5",
+   "concept_id": "abc_ex_greedy_choice",
+   "bloom_level": "Understand",
+   "question": "Why does one source keep its neighbour?",
+   "question_ar": "لماذا يحتفظ أحد المصادر بجاره؟",
+   "options": [
+    "Its trial counter became negative",
+    "Its cost is lower after the move",
+    "It was chosen by an onlooker first",
+    "Its coordinates stayed unchanged"
+   ],
+   "options_ar": [
+    "عدّاد محاولاته سالب عند المصدر",
+    "كلفته أصبحت أقل بعد النقلة بالنحلة",
+    "اختاره متفرج أولاً بالنحلة بالرقصة",
+    "إحداثياته بقيت كما هي عند المصدر"
+   ],
+   "options_en": [
+    "Its trial counter became negative",
+    "Its cost is lower after the move",
+    "It was chosen by an onlooker first",
+    "Its coordinates stayed unchanged"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Greedy selection accepts that neighbour because its cost is lower than the old source cost. The counter cannot go negative, onlookers act later, and a changed coordinate is required.",
+   "explanation_ar": "الانتقاء الجشع يقبل الجار لأن كلفته أقل من كلفة المصدر القديم. العدّاد لا يصير سالباً، والمتفرجون يعملون لاحقاً، وتغيّر الإحداثي شرط."
+  },
+  {
+   "id": "q6",
+   "concept_id": "abc_ex_probability",
+   "bloom_level": "Understand",
+   "question": "Which source attracts the most onlookers?",
+   "question_ar": "أي مصدر يجتذب أكثر المتفرجين؟",
+   "options": [
+    "That source with the largest distance",
+    "That source with the most trials",
+    "That source with the smallest vector",
+    "That source with the highest fitness"
+   ],
+   "options_ar": [
+    "المصدر الأكبر مسافة",
+    "المصدر الأكثر محاولات",
+    "المصدر الأصغر متجهتاً",
+    "المصدر الأعلى صلاحية"
+   ],
+   "options_en": [
+    "That source with the largest distance",
+    "That source with the most trials",
+    "That source with the smallest vector",
+    "That source with the highest fitness"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Onlooker probabilities are proportional to fitness, so the best-adapted source wins the largest roulette interval. Distance, trial counts and vector size do not set that interval.",
+   "explanation_ar": "احتمالات المتفرجين متناسبة مع الصلاحية، فالمصدر الأفضل تكيفاً ينال أكبر فترة روليت. أما المسافة وعدّاد المحاولات وحجم المتجه فلا تحدد الفترة."
+  },
+  {
+   "id": "q7",
+   "concept_id": "abc_ex_two_onlookers",
+   "bloom_level": "Understand",
+   "question": "What happens when two onlookers draw into the same interval?",
+   "question_ar": "ماذا يحدث عندما يسحب متفرجان داخل الفترة نفسها؟",
+   "options": [
+    "Both search around the same best source , in the hive",
+    "The second draw is discarded entirely , near a source",
+    "That source is immediately abandoned , in the colony",
+    "They must move to different sources , in the colony"
+   ],
+   "options_ar": [
+    "كلاهما يبحث حول أفضل مصدر بالنحلة",
+    "يُلغى السحب الثاني تماماً بالنحلة",
+    "يُهجر المصدر فوراً عند المصدر",
+    "يجب أن ينتقلا إلى مصادر مختلفة"
+   ],
+   "options_en": [
+    "Both search around the same best source , in the hive",
+    "The second draw is discarded entirely , near a source",
+    "That source is immediately abandoned , in the colony",
+    "They must move to different sources , in the colony"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Roulette draws are independent, so several onlookers can choose the same rich source and all search around it. Draws are not discarded, no source is abandoned, and no distinctness rule exists.",
+   "explanation_ar": "سحوبات الروليت مستقلة، فقد يختار متفرجون مصدراً غنياً واحداً ويبحث كل منهم حوله. لا يُلغى سحب، ولا يُهجر مصدر، ولا قاعدة تفرض الاختلاف."
+  },
+  {
+   "id": "q8",
+   "concept_id": "abc_ex_updated_position",
+   "bloom_level": "Understand",
+   "question": "Why does a later onlooker use a source position improved by an earlier one?",
+   "question_ar": "لماذا يستخدم متفرج لاحق موضعاً حسّنه متفرج سابق؟",
+   "options": [
+    "The onlooker phase runs before all updates",
+    "Trial counters are shared by all sources",
+    "The earlier bee already replaced that source",
+    "The scout phase rewrites every position , by the bee"
+   ],
+   "options_ar": [
+    "طور المتفرجين يعمل قبل كل التحديثات",
+    "عدّادات المحاولات مشتركة بين المصادر",
+    "النحلة السابقة استبدلت ذلك المصدر",
+    "طور المستكشفين يعيد كتابة كل موضع"
+   ],
+   "options_en": [
+    "The onlooker phase runs before all updates",
+    "Trial counters are shared by all sources",
+    "The earlier bee already replaced that source",
+    "The scout phase rewrites every position , by the bee"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Greedy selection updates that source immediately, so a later bee works with the current value. Those onlookers do not all run before updates, counters are per source, and scouts act only on exhausted sources.",
+   "explanation_ar": "الانتقاء الجشع يحدّث المصدر فوراً، فيعمل المتفرج اللاحق بالقيمة الحالية. المتفرجون لا يعملون جميعاً قبل التحديثات، والعدّادات لكل مصدر على حدة، والمستكشفون يعملون على المصادر النافدة فقط."
+  },
+  {
+   "id": "q9",
+   "concept_id": "abc_ex_scout_trigger",
+   "bloom_level": "Understand",
+   "question": "Which source enters the scout step when the counters read different values?",
+   "question_ar": "أي مصدر يدخل خطوة المستكشف عندما تختلف العدّادات؟",
+   "options": [
+    "The one with the smallest fitness",
+    "The one whose counter exceeds the limit",
+    "The one chosen by the first onlooker",
+    "The one with the largest vector , by the bee"
+   ],
+   "options_ar": [
+    "الذي صلاحيته الأصغر عند المصدر",
+    "الذي يتجاوز عدّاده الحد بالنحلة",
+    "الذي اختاره المتفرج الأول بالنحلة",
+    "الذي متجهه الأكبر عند المصدر"
+   ],
+   "options_en": [
+    "The one with the smallest fitness",
+    "The one whose counter exceeds the limit",
+    "The one chosen by the first onlooker",
+    "The one with the largest vector , by the bee"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The scout acts on a source whose trial count is greater than the abandonment limit, not merely the worst fitness. Onlooker choice and vector size are unrelated to abandonment.",
+   "explanation_ar": "المستكشف يعمل على المصدر الذي عدّاده أكبر من حد النفاد، لا على الأضعف صلاحية فقط. واختيار المتفرج وحجم المتجه لا علاقة لهما بالنفاد."
+  },
+  {
+   "id": "q10",
+   "concept_id": "abc_ex_scout_position",
+   "bloom_level": "Understand",
+   "question": "How is the replacement position computed by the scout?",
+   "question_ar": "كيف تحسب النحلة المستكشفة الموضع البديل؟",
+   "options": [
+    "From the average of the other sources , by the bee",
+    "From the best source after the last cycle",
+    "From the trial counters of the colony , by the bee",
+    "From random draws inside the allowed interval"
+   ],
+   "options_ar": [
+    "من متوسط المصادر الأخرى في الخلية عند المصدر",
+    "من أفضل مصدر بعد آخر دورة في الخلية عند المصدر",
+    "من عدّادات المستعمرة في الخلية عند المصدر",
+    "من سحوبات عشوائية داخل الفترة المسموحة بالنحلة"
+   ],
+   "options_en": [
+    "From the average of the other sources , by the bee",
+    "From the best source after the last cycle",
+    "From the trial counters of the colony , by the bee",
+    "From random draws inside the allowed interval"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "A new source is drawn uniformly between the lower and upper bounds, and its trial counter is set to zero. Averages, copying the best and counters are not used to place the scout.",
+   "explanation_ar": "المصدر الجديد يُسحب عشوائياً بين الحدين الأدنى والأعلى، ويُصفّر عدّاد محاولاته. أما المتوسط أو نسخ الأفضل أو العدّادات فلا تُستخدم لتحديد موضع المستكشف."
+  },
+  {
+   "id": "q11",
+   "concept_id": "abc_ex_best_cycle",
+   "bloom_level": "Understand",
+   "question": "What is true about the best value after one cycle?",
+   "question_ar": "أي قول صحيح عن أفضل قيمة بعد دورة واحدة؟",
+   "options": [
+    "It improves on the best starting value",
+    "It becomes exactly zero , in the colony",
+    "It equals the average starting value",
+    "It is reset to the worst source , by the bee"
+   ],
+   "options_ar": [
+    "يتحسن مقارنةً بأفضل قيمة ابتدائية بالنحلة",
+    "يصبح صفراً بالضبط في الخلية عند المصدر",
+    "يساوي متوسط القيم الابتدائية عند المصدر",
+    "يُعاد ضبطه إلى أسوأ مصدر بالنحلة للمستكشف"
+   ],
+   "options_en": [
+    "It improves on the best starting value",
+    "It becomes exactly zero , in the colony",
+    "It equals the average starting value",
+    "It is reset to the worst source , by the bee"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The cycle lowers the best cost below the best initial cost. It does not reach zero automatically, is not an average, and the memorized best is never replaced by the worst.",
+   "explanation_ar": "الدورة تُخفض أفضل كلفة إلى ما دون أفضل قيمة ابتدائية. لا تصل إلى الصفر تلقائياً، وليست متوسطاً، وأفضل قيمة المحفوظة لا تُستبدل بالأسوأ."
+  },
+  {
+   "id": "q12",
+   "concept_id": "abc_ex_scout_analogy",
+   "bloom_level": "Remember",
+   "question": "What is the scout step compared with in a genetic algorithm?",
+   "question_ar": "بماذا تُشبَّه خطوة المستكشف في الخوارزمية الجينية؟",
+   "options": [
+    "Selection keeping the best only , in the colony , by the bee",
+    "Crossover combining two parents , in the colony , by the bee",
+    "Mutation introducing new material , by greedy choice",
+    "Fitness scaling of probabilities , in the colony"
+   ],
+   "options_ar": [
+    "الانتقاء الذي يحتفظ بالأفضل",
+    "التهجين الذي يدمج أبوين بالنحلة",
+    "الطفرة التي تُدخل مادة جديدة",
+    "تحجيم الصلاحية للاحتمالات"
+   ],
+   "options_en": [
+    "Selection keeping the best only , in the colony , by the bee",
+    "Crossover combining two parents , in the colony , by the bee",
+    "Mutation introducing new material , by greedy choice",
+    "Fitness scaling of probabilities , in the colony"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Scouts bring new material into the search, much like mutation in a genetic algorithm. Selection, crossover and fitness scaling are different genetic operations.",
+   "explanation_ar": "المستكشفون يُدخلون مادة جديدة إلى البحث، كما تفعل الطفرة في الخوارزمية الجينية. أما الانتقاء والتهجين وتحجيم الصلاحية فعمليات وراثية مختلفة."
+  }
+ ]
+}

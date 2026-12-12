@@ -1,0 +1,508 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch04_T09_PSO_Procedure_Example_and_Comparison",
+ "topic": "PSO procedure, worked iteration and algorithm comparison",
+ "topic_ar": "إجراء سرب الجزيئات وتكرار عملي ومقارنة الخوارزميات",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "pso_init",
+   "bloom_level": "Remember",
+   "question": "What is initialized for every particle?",
+   "question_ar": "ماذا يُهيَّأ لكل جزيء؟",
+   "options": [
+    "A fixed position and a large velocity",
+    "A random position and a small velocity",
+    "The global best only , for the particle",
+    "An empty personal history , on the move"
+   ],
+   "options_ar": [
+    "موضع ثابت وسرعة كبيرة",
+    "موضع عشوائي وسرعة صغيرة",
+    "الأفضل العالمي فقط للجزيء",
+    "سجل شخصي فارغ عند التحديث"
+   ],
+   "options_en": [
+    "A fixed position and a large velocity",
+    "A random position and a small velocity",
+    "The global best only , for the particle",
+    "An empty personal history , on the move"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Initialization gives each particle a random position and a small random or zero velocity, with its personal best set to its starting position. Fixed positions, large velocities and an empty history are not the setup.",
+   "explanation_ar": "التهيئة تعطي كل جزيء موضعاً عشوائياً وسرعة صغيرة عشوائية أو صفرية، ويُسند أفضله الشخصي إلى موضع البداية. أما الموضع الثابت والسرعة الكبيرة والسجل الفارغ فليست الإعداد."
+  },
+  {
+   "id": "q2",
+   "concept_id": "pso_first_gbest",
+   "bloom_level": "Understand",
+   "question": "How is the first global best chosen?",
+   "question_ar": "كيف يُختار الأفضل العالمي الأول؟",
+   "options": [
+    "From the centre of the search space , for the particle",
+    "From the last particle in the list , for the particle",
+    "From the largest initial velocity , in flight , on the move",
+    "From the best of the initial personal bests , in flight"
+   ],
+   "options_ar": [
+    "من مركز مساحة البحث أثناء الطيران أثناء الحركة",
+    "من آخر جزيء في القائمة أثناء الطيران عند التحديث",
+    "من أكبر سرعة ابتدائية أثناء الطيران أثناء الحركة",
+    "من أفضل الأفضال الشخصية الابتدائية أثناء الحركة"
+   ],
+   "options_en": [
+    "From the centre of the search space , for the particle",
+    "From the last particle in the list , for the particle",
+    "From the largest initial velocity , in flight , on the move",
+    "From the best of the initial personal bests , in flight"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "After the initial evaluation, each particle sets its personal best to its position and the best of those becomes the global best. The centre, list order and velocity size do not choose it.",
+   "explanation_ar": "بعد التقييم الأولي يجعل كل جزيء أفضله الشخصي موضعه، ويصبح أفضل هذه القيم هو الأفضل العالمي. أما المركز وترتيب القائمة وحجم السرعة فلا يختارونه."
+  },
+  {
+   "id": "q3",
+   "concept_id": "pso_clip",
+   "bloom_level": "Understand",
+   "question": "When is the velocity limit applied?",
+   "question_ar": "متى يُطبَّق حدّ السرعة؟",
+   "options": [
+    "After the new velocity is computed",
+    "Before any velocity is computed",
+    "After the personal best is replaced",
+    "Only on the very last iteration"
+   ],
+   "options_ar": [
+    "بعد حساب السرعة الجديدة للجزيء",
+    "قبل حساب أي سرعة أثناء الحركة",
+    "بعد استبدال الأفضل الشخصي",
+    "في التكرار الأخير فقط في السرب"
+   ],
+   "options_en": [
+    "After the new velocity is computed",
+    "Before any velocity is computed",
+    "After the personal best is replaced",
+    "Only on the very last iteration"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The new velocity is clipped to the allowed range before the particle moves. Clipping before computation, after memory updates or only at the end would not bound the step.",
+   "explanation_ar": "تُقيَّد السرعة الجديدة بالنطاق المسموح قبل أن يتحرك الجزيء. أما التقيد قبل الحساب أو بعد تحديث الذاكرة أو في النهاية فقط فلا يحدّ من الخطوة."
+  },
+  {
+   "id": "q4",
+   "concept_id": "pso_bounds_check",
+   "bloom_level": "Understand",
+   "question": "What is checked after a position update?",
+   "question_ar": "ماذا يُفحص بعد تحديث الموضع؟",
+   "options": [
+    "That the velocity becomes exactly zero",
+    "That every particle has the same position",
+    "That the position stays within the bounds",
+    "That the personal best is deleted , in flight"
+   ],
+   "options_ar": [
+    "أن تصبح السرعة صفراً بالضبط في السرب",
+    "أن تتساوى مواضع كل الجزيئات في السرب",
+    "أن يبقى الموضع داخل الحدود في السرب",
+    "أن يُحذف الأفضل الشخصي أثناء الحركة"
+   ],
+   "options_en": [
+    "That the velocity becomes exactly zero",
+    "That every particle has the same position",
+    "That the position stays within the bounds",
+    "That the personal best is deleted , in flight"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The new position is kept inside the search bounds, and the velocity may be clipped if a limit is used. Zero velocity, identical positions and deleting memory are not required.",
+   "explanation_ar": "يُبقى الموضع الجديد داخل حدود البحث، وقد تُقيَّد السرعة إن وُجد حد. أما السرعة الصفرية وتساوي المواضع وحذف الذاكرة فليست مطلوبة."
+  },
+  {
+   "id": "q5",
+   "concept_id": "pso_pbest_replace",
+   "bloom_level": "Understand",
+   "question": "When does a particle replace its personal best?",
+   "question_ar": "متى يستبدل الجزيء أفضله الشخصي؟",
+   "options": [
+    "When its new position differs at all",
+    "When its new position has a better value",
+    "When the swarm best changes , on the move",
+    "When the velocity limit is reached , in flight"
+   ],
+   "options_ar": [
+    "عندما يختلف موضعه الجديد فقط أثناء الطيران",
+    "عندما يكون موضعه الجديد أفضل قيمة في السرب",
+    "عندما يتغيّر أفضل السرب للجزيء أثناء الحركة",
+    "عند بلوغ حدّ السرعة في السرب أثناء الطيران"
+   ],
+   "options_en": [
+    "When its new position differs at all",
+    "When its new position has a better value",
+    "When the swarm best changes , on the move",
+    "When the velocity limit is reached , in flight"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "After moving, the particle compares its new position with its personal best and replaces it only if the value is better. Mere difference, a change in the global best and the velocity limit are not the test.",
+   "explanation_ar": "بعد الحركة يقارن الجزيء موضعه الجديد بأفضله الشخصي ويستبدله إذا كانت قيمته أفضل فقط. أما مجرد الاختلاف أو تغيّر الأفضل العالمي أو بلوغ حدّ السرعة فليس المعيار."
+  },
+  {
+   "id": "q6",
+   "concept_id": "pso_gbest_replace",
+   "bloom_level": "Understand",
+   "question": "How is a new global best obtained?",
+   "question_ar": "كيف يُحصل على أفضل عالمي جديد؟",
+   "options": [
+    "From the worst of the personal bests",
+    "From the average of all positions",
+    "From the inertia weight alone , in flight",
+    "From the best of the personal bests"
+   ],
+   "options_ar": [
+    "من أسوأ الأفضال الشخصية",
+    "من متوسط كل المواضع للجزيء",
+    "من وزن القصور وحده للجزيء",
+    "من أفضل الأفضال الشخصية"
+   ],
+   "options_en": [
+    "From the worst of the personal bests",
+    "From the average of all positions",
+    "From the inertia weight alone , in flight",
+    "From the best of the personal bests"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The best of all personal bests becomes the global best, so the swarm shares the best memory found. The worst value, an average and the inertia weight are not used.",
+   "explanation_ar": "أفضل الأفضال الشخصية يصبح الأفضل العالمي، فيتشارك السرب أفضل ذاكرة وُجدت. أما الأسوأ والمتوسط ووزن القصور فلا تُستخدم."
+  },
+  {
+   "id": "q7",
+   "concept_id": "pso_return",
+   "bloom_level": "Remember",
+   "question": "What does PSO return when it stops?",
+   "question_ar": "ماذا تُرجع خوارزمية سرب الجزيئات عند التوقف؟",
+   "options": [
+    "The global best position , at the update",
+    "The last position of the first particle",
+    "The average velocity of the swarm , in flight",
+    "The number of iterations performed"
+   ],
+   "options_ar": [
+    "موضع الأفضل العالمي في السرب",
+    "آخر موضع للجزيء الأول للجزيء",
+    "متوسط سرعة السرب عند التحديث",
+    "عدد التكرارات المنفذة للجزيء"
+   ],
+   "options_en": [
+    "The global best position , at the update",
+    "The last position of the first particle",
+    "The average velocity of the swarm , in flight",
+    "The number of iterations performed"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The run returns the global best, which is the best solution found by the swarm. A single particle position, average velocity and iteration count are not the answer.",
+   "explanation_ar": "تُرجع الخوارزم الأفضل العالمي، وهو أفضل حل وجده السرب. أما موضع جزيء واحد أو متوسط السرعة أو عدد التكرارات فليس الجواب."
+  },
+  {
+   "id": "q8",
+   "concept_id": "pso_ex_gbest",
+   "bloom_level": "Understand",
+   "question": "Which particle starts as the global best in the example?",
+   "question_ar": "أي جزيء يبدأ كأفضل عالمي في المثال؟",
+   "options": [
+    "The one with the largest velocity , in flight",
+    "The one listed last in the table , in flight",
+    "The one with the smallest personal-best cost",
+    "The one closest to the origin at the start"
+   ],
+   "options_ar": [
+    "الذي سرعته أكبر في السرب أثناء الحركة",
+    "الذي ورد أخيراً في الجدول عند التحديث",
+    "الذي أفضله الشخصي أقل كلفة في السرب",
+    "الذي كان أقرب إلى المركز في البداية"
+   ],
+   "options_en": [
+    "The one with the largest velocity , in flight",
+    "The one listed last in the table , in flight",
+    "The one with the smallest personal-best cost",
+    "The one closest to the origin at the start"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The personal bests have costs, and the smallest of them determines the global best; ties in the table do not change that rule. Velocity, list position and initial distance do not set it.",
+   "explanation_ar": "الأفضال الشخصية لها كلف، وأصغرها يحدد الأفضل العالمي، والتعادل في الجدول لا يغيّر القاعدة. أما السرعة وموضع القائمة والبعد الابتدائي فلا يحددونه."
+  },
+  {
+   "id": "q9",
+   "concept_id": "pso_ex_zero_term",
+   "bloom_level": "Understand",
+   "question": "Why can a cognitive or social term be zero in the example?",
+   "question_ar": "لماذا يمكن أن يكون الحد المعرفي أو الاجتماعي صفراً في المثال؟",
+   "options": [
+    "The random factor was set to one , for the particle",
+    "The particle already matches that best coordinate",
+    "The inertia weight has become zero , at the update",
+    "The velocity limit was removed , for the particle"
+   ],
+   "options_ar": [
+    "العامل العشوائي ضُبط إلى واحد",
+    "الجزيء يطابق إحداثي الأفضل أصلاً",
+    "وزن القصور صار صفراً أثناء الحركة",
+    "حدّ السرعة أُزيل في السرب بالذاكرة"
+   ],
+   "options_en": [
+    "The random factor was set to one , for the particle",
+    "The particle already matches that best coordinate",
+    "The inertia weight has become zero , at the update",
+    "The velocity limit was removed , for the particle"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Each pull is proportional to the difference between the current coordinate and the corresponding best coordinate, so it vanishes when they match. Random factors, inertia and limits do not create that zero.",
+   "explanation_ar": "كل شدّ يتناسب مع الفرق بين الإحداثي الحالي وإحداثي الأفضل، فيختفي حين يتطابقان. أما العوامل العشوائية والقصور والحدود فلا تُنتجذلك الصفر."
+  },
+  {
+   "id": "q10",
+   "concept_id": "pso_ex_new_position",
+   "bloom_level": "Understand",
+   "question": "How does a particle get its new position in the example?",
+   "question_ar": "كيف يحصل الجزيء على موضعه الجديد في المثال؟",
+   "options": [
+    "By copying the global best directly , at the update",
+    "By replacing velocity with fitness , for the particle",
+    "By averaging its two personal bests , at the update",
+    "By adding the computed velocity to the old position"
+   ],
+   "options_ar": [
+    "بنسخ الأفضل العالمي مباشرة في السرب أثناء الطيران",
+    "باستبدال السرعة بالصلاحية في السرب أثناء الطيران",
+    "بمتوسط أفضله الشخصي أثناء الطيران أثناء الحركة",
+    "بضافة السرعة المحسوبة إلى الموضع القديم في السرب"
+   ],
+   "options_en": [
+    "By copying the global best directly , at the update",
+    "By replacing velocity with fitness , for the particle",
+    "By averaging its two personal bests , at the update",
+    "By adding the computed velocity to the old position"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "After the three velocity parts are summed, the new velocity is added to the old position, dimension by dimension. Copying the best, swapping in fitness and averaging personal bests are not the update.",
+   "explanation_ar": "بعد جمع أجزاء السرعة الثلاثة تُضاف السرعة الجديدة إلى الموضع القديم لكل بُعد. أما نسخ الأفضل أو إحلال الصلاحية أو متوسط الأفضال فليس التحديث."
+  },
+  {
+   "id": "q11",
+   "concept_id": "pso_ex_replace_pbest",
+   "bloom_level": "Understand",
+   "question": "Why does the first particle replace its personal best in the example?",
+   "question_ar": "لماذا يستبدل الجزيء الأول أفضله الشخصي في المثال؟",
+   "options": [
+    "Its new cost is lower than the old best cost",
+    "Its velocity became smaller than before",
+    "It was the first particle in the list , in flight",
+    "Its new position equals the global best"
+   ],
+   "options_ar": [
+    "كلفته الجديدة أقل من كلفة الأفضل القديم للجزيء",
+    "سرعته صارت أصغر من السابق في السرب أثناء الحركة",
+    "هو الجزيء الأول في القائمة في السرب عند التحديث",
+    "موضعه الجديد مساوٍ للأفضل العالمي أثناء الحركة"
+   ],
+   "options_en": [
+    "Its new cost is lower than the old best cost",
+    "Its velocity became smaller than before",
+    "It was the first particle in the list , in flight",
+    "Its new position equals the global best"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The first particle moves to a point with a lower cost than its old personal best, so the memory is replaced. Velocity size, list order and equality with the global best are not the condition.",
+   "explanation_ar": "الجزيء الأول ينتقل إلى نقطة كلفتها أقل من أفضله الشخصي القديم، فتُستبدل الذاكرة. أما حجم السرعة وترتيب القائمة ومساواة الأفضل العالمي فليست الشرط."
+  },
+  {
+   "id": "q12",
+   "concept_id": "pso_ex_keep_pbest",
+   "bloom_level": "Understand",
+   "question": "Why does another particle keep its old personal best?",
+   "question_ar": "لماذا يحتفظ جزيء آخر بأفضله الشخصي القديم؟",
+   "options": [
+    "Its new position is outside the bounds",
+    "Its velocity was clipped to the limit , in flight",
+    "Its new position has a higher cost , in flight",
+    "Its personal best was never initialized"
+   ],
+   "options_ar": [
+    "موضعه الجديد خارج الحدود للجزيء",
+    "سرعته قُيّدت إلى الحد في السرب",
+    "موضعه الجديد كلفته أعلى للجزيء",
+    "أفضله الشخصي لم يُهيَّأ أبداً"
+   ],
+   "options_en": [
+    "Its new position is outside the bounds",
+    "Its velocity was clipped to the limit , in flight",
+    "Its new position has a higher cost , in flight",
+    "Its personal best was never initialized"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A particle whose new position is worse keeps its old personal best, even though it moves there. Clipping and bounds may affect the move, but the keep decision is a cost comparison.",
+   "explanation_ar": "الجزيء الذي موضعه الجديد أسوأ يحتفظ بأفضله القديم مع أنه يتحرك إليه. قد يؤثر التقيد والحدود على الحركة، لكن قرار الإبقاء مقارنة كلف."
+  },
+  {
+   "id": "q13",
+   "concept_id": "pso_ex_final_gbest",
+   "bloom_level": "Understand",
+   "question": "What happens to the global best after the example iteration?",
+   "question_ar": "ماذا يحدث للأفضل العالمي بعد تكرار المثال؟",
+   "options": [
+    "It remains at the starting particle position",
+    "It moves to a newly found lower-cost position",
+    "It becomes the average of all new positions , in flight",
+    "It is deleted and recomputed from velocities"
+   ],
+   "options_ar": [
+    "يبقى عند موضع الجزيء الابتدائي",
+    "ينتقل إلى موضع جديد كلفته أقل",
+    "يصبح متوسط كل المواضع الجديدة",
+    "يُحذف ويُعاد حسابه من السرعات"
+   ],
+   "options_en": [
+    "It remains at the starting particle position",
+    "It moves to a newly found lower-cost position",
+    "It becomes the average of all new positions , in flight",
+    "It is deleted and recomputed from velocities"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Because a particle finds a position with a lower cost than the old global best, the global best is updated and all particles are pulled toward it next round. It is not an average or velocity-derived value.",
+   "explanation_ar": "لأن جزيئاً يجد موضعاً كلفته أقل من الأفضل العالمي القديم، يُحدَّث الأفضل العالمي وتُشدّ نحوه كل الجزيئات في الجولة التالية. ليس متوسطاً ولا قيمة مشتقة من السرعات."
+  },
+  {
+   "id": "q14",
+   "concept_id": "pso_vs_aco_solution",
+   "bloom_level": "Understand",
+   "question": "How is a candidate represented by an artificial ant?",
+   "question_ar": "كيف تُمثّل النملة الصناعية حلاً مرشحاً؟",
+   "options": [
+    "A vector representing a particle position",
+    "A food source with a fitness value , in flight",
+    "A pheromone-free tabu list , at the update",
+    "A path built one step at a time , in flight"
+   ],
+   "options_ar": [
+    "متجه يمثّل موضع جزيء للجزيء",
+    "مصدر غذاء له قيمة صلاحية",
+    "قائمة منع بلا فيرومون للجزيء",
+    "مسار يُبنى خطوة بخطوة للجزيء"
+   ],
+   "options_en": [
+    "A vector representing a particle position",
+    "A food source with a fitness value , in flight",
+    "A pheromone-free tabu list , at the update",
+    "A path built one step at a time , in flight"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "ACO builds a solution as a path in a graph, step by step. A particle vector belongs to PSO and a food source to ABC.",
+   "explanation_ar": "تبني خوارزمية النمل الحل كمسار في رسم بياني خطوة بخطوة. أما متجه الجزيء فيخص سرب الجزيئات، ومصدر الغذاء خوارزمية النحل."
+  },
+  {
+   "id": "q15",
+   "concept_id": "pso_vs_abc_solution",
+   "bloom_level": "Understand",
+   "question": "What plays the part of a candidate in the bee algorithm?",
+   "question_ar": "ما الذي يقوم مقام الحل المرشح في خوارزمية النحل؟",
+   "options": [
+    "The position of a food source , in flight",
+    "A tour around a set of cities , in flight",
+    "The velocity of a bird , for the particle",
+    "A list of visited cities , for the particle"
+   ],
+   "options_ar": [
+    "موضع مصدر غذاء للجزيء",
+    "جولة حول مجموعة مدن",
+    "سرعة طائر عند التحديث",
+    "قائمة بالمدن المزارة"
+   ],
+   "options_en": [
+    "The position of a food source , in flight",
+    "A tour around a set of cities , in flight",
+    "The velocity of a bird , for the particle",
+    "A list of visited cities , for the particle"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "ABC represents a candidate as the position of a food source, a vector of numbers. Tours and visited-city lists belong to ACO, and velocity to PSO.",
+   "explanation_ar": "تُمثّل خوارزمية النحل الحل المرشح بموضع مصدر غذاء، أي متجه من الأعداد. أما الجولات وقوائم المدن فخص خوارزمية النمل، والسرعة خص سرب الجزيئات."
+  },
+  {
+   "id": "q16",
+   "concept_id": "three_algorithm_inspiration",
+   "bloom_level": "Remember",
+   "question": "Which matches each algorithm to its natural source?",
+   "question_ar": "أي ربط يطابق كل خوارزمية بمصدرها الطبيعي؟",
+   "options": [
+    "Bee foraging, bird flocks, ant trails",
+    "Bird flocks, ant trails, bee foraging",
+    "Ant trails, bee foraging, bird flocks",
+    "Ant trails, bird flocks, bee foraging"
+   ],
+   "options_ar": [
+    "غذاء النحل وأسراب الطيور وأثر النمل",
+    "أسراب الطيور وأثر النمل وغذاء النحل",
+    "أثر النمل وغذاء النحل وأسراب الطيور",
+    "أثر النمل وأسراب الطيور وغذاء النحل"
+   ],
+   "options_en": [
+    "Bee foraging, bird flocks, ant trails",
+    "Bird flocks, ant trails, bee foraging",
+    "Ant trails, bee foraging, bird flocks",
+    "Ant trails, bird flocks, bee foraging"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "In chapter order the sources are ants for ACO, honeybees for ABC and birds or fish for PSO. The other options permute that mapping.",
+   "explanation_ar": "بحسب ترتيب الفصل المصادر هي النمل لخوارزمية النمل، والنحل لخوارزمية النحل، والطيور أو الأسماك لسرب الجزيئات. أما الخيارات الأخرى فتبدّل هذا الربط."
+  },
+  {
+   "id": "q17",
+   "concept_id": "three_algorithm_fit",
+   "bloom_level": "Understand",
+   "question": "Which algorithm fits continuous optimization by vector positions?",
+   "question_ar": "أي خوارزمية تناسب التحسين المستمر بمواضع متجهة؟",
+   "options": [
+    "ACO alone , by greedy choice",
+    "Both ABC and PSO , by the ant",
+    "ABC and ACO together , in flight",
+    "None of the three algorithms"
+   ],
+   "options_ar": [
+    "خوارزمية النمل وحدها على الأثر على الحافة",
+    "كل من خوارزمية النحل وسرب الجزيئات للجزيء",
+    "خوارزمية النحل والنمل معاً أثناء الطيران",
+    "لا واحدة من الثلاث على الأثر أثناء الحركة"
+   ],
+   "options_en": [
+    "ACO alone , by greedy choice",
+    "Both ABC and PSO , by the ant",
+    "ABC and ACO together , in flight",
+    "None of the three algorithms"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "ABC and PSO both work with vector positions and are used for continuous optimization. ACO builds a path step by step and fits discrete problems such as routing.",
+   "explanation_ar": "كل من خوارزمية النحل وسرب الجزيئات تعمل بمواضع متجهة وتُستخدم للتحسين المستمر. أما خوارزمية النمل فتبني مساراً خطوة بخطوة وتناسب المسائل المتقطعة مثل التوجيه."
+  }
+ ]
+}

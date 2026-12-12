@@ -1,0 +1,421 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch04_T05_ABC_Foundations_and_Bee_Roles",
+ "topic": "Artificial bee colony foundations and bee roles",
+ "topic_ar": "أساسيات مستعمرة النحل وأدوار النحل",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "abc_author",
+   "bloom_level": "Remember",
+   "question": "Who proposed the artificial bee colony algorithm?",
+   "question_ar": "من اقترح خوارزمية مستعمرة النحل الصناعية؟",
+   "options": [
+    "Marco Dorigo",
+    "Derviş Karaboga",
+    "James Kennedy",
+    "Russell Eberhart"
+   ],
+   "options_ar": [
+    "ماركو دوريغو عند المصدر",
+    "ديرفيش كارابوغا بالنحلة",
+    "جيمس كينيدي عند المصدر",
+    "راسل إيبرهارت في الخلية"
+   ],
+   "options_en": [
+    "Marco Dorigo",
+    "Derviş Karaboga",
+    "James Kennedy",
+    "Russell Eberhart"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Derviş Karaboga proposed ABC in 2005 for numerical continuous optimization. Dorigo proposed the ant system, and Kennedy and Eberhart proposed particle swarm optimization.",
+   "explanation_ar": "اقترح ديرفيش كارابوغا خوارزمية النحل عام 2005 للتحسين العددي المستمر. أما دوريغو فاقترح نظام النمل، واقترح كينيدي وإيبرهارت سرب الجزيئات."
+  },
+  {
+   "id": "q2",
+   "concept_id": "abc_problem_type",
+   "bloom_level": "Remember",
+   "question": "For which class of problems was ABC proposed?",
+   "question_ar": "لأي نوع من المسائل اقترحت خوارزمية النحل؟",
+   "options": [
+    "Discrete graph path construction",
+    "Symbolic theorem proving , by the bee",
+    "Text document classification",
+    "Continuous numerical optimization"
+   ],
+   "options_ar": [
+    "بناء المسارات في الرسوم المتقطعة",
+    "إثبات النظريات الرمزية عند المصدر",
+    "تصنيف مستندات النصوص عند المصدر",
+    "التحسين العددي المستمر عند المصدر"
+   ],
+   "options_en": [
+    "Discrete graph path construction",
+    "Symbolic theorem proving , by the bee",
+    "Text document classification",
+    "Continuous numerical optimization"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "ABC was proposed for numerical continuous optimization, where a solution is a vector of numbers. Building graph paths is the natural fit of ACO, and the other two tasks are outside this set of topics.",
+   "explanation_ar": "اقترحت خوارزمية النحل للتحسين العددي المستمر، حيث يكون الحل متجهاً من الأعداد. أما بناء مسارات الرسوم فمجال خوارزمية النمل، والمهمتان الأخريان خارج هذه المجموعة."
+  },
+  {
+   "id": "q3",
+   "concept_id": "abc_employed",
+   "bloom_level": "Understand",
+   "question": "What does an employed bee do?",
+   "question_ar": "ماذا تفعل النحلة العاملة؟",
+   "options": [
+    "Works one known source and reports it in the hive",
+    "Waits in the hive and watches the dances , by the bee",
+    "Searches at random for an entirely new source",
+    "Deletes the weakest source from the colony , by the bee"
+   ],
+   "options_ar": [
+    "تعمل على مصدر معروف وتخبر عنه بالنحلة",
+    "تنتظر في الخلية وتتابع الرقصات بالنحلة",
+    "تبحث عشوائياً عن مصدر جديد تماماً",
+    "تحذف أضعف مصدر من المستعمرة في الخلية"
+   ],
+   "options_en": [
+    "Works one known source and reports it in the hive",
+    "Waits in the hive and watches the dances , by the bee",
+    "Searches at random for an entirely new source",
+    "Deletes the weakest source from the colony , by the bee"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Each employed bee works a known food source, carries nectar back, and shares information about it through the waggle dance. Watching dances is the onlookers' job, and random replacement is the scouts' job.",
+   "explanation_ar": "تعمل كل نحلة عاملة على مصدر غذاء معروف، وتحمل الرحيق وتشارك معلوماته برقصة الاهتزاز. أما متابعة الرقصات فمهمة النحل المتفرج، والاستبدال العشوائي مهمة النحل المستكشف."
+  },
+  {
+   "id": "q4",
+   "concept_id": "abc_onlooker",
+   "bloom_level": "Understand",
+   "question": "How does an onlooker bee choose a food source?",
+   "question_ar": "كيف تختار النحلة المتفرجة مصدر الغذاء؟",
+   "options": [
+    "By taking a source closest to the hive , by the bee",
+    "By following a fixed order of sources , by the bee",
+    "With a probability that grows with its quality",
+    "By waiting for the employed bee to leave"
+   ],
+   "options_ar": [
+    "بأخذ المصدر الأقرب إلى الخلية",
+    "باتباع ترتيب ثابت للمصادر بالنحلة",
+    "باحتمال يزداد بزيادة جودة المصدر",
+    "بانتظار مغادرة النحلة العاملة"
+   ],
+   "options_en": [
+    "By taking a source closest to the hive , by the bee",
+    "By following a fixed order of sources , by the bee",
+    "With a probability that grows with its quality",
+    "By waiting for the employed bee to leave"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Onlookers wait in the hive, watch the dances, and pick a source with a probability that grows with its quality. Distance from the hive, a fixed order, or waiting for departure are not the rule.",
+   "explanation_ar": "النحل المتفرج ينتظر في الخلية ويتابع الرقصات ويختار مصدراً باحتمال يزداد بجودته. أما القرب من الخلية أو الترتيب الثابت أو انتظار المغادرة فليست القاعدة."
+  },
+  {
+   "id": "q5",
+   "concept_id": "abc_scout",
+   "bloom_level": "Understand",
+   "question": "When does a bee become a scout?",
+   "question_ar": "متى تصبح النحلة مستكشفاً؟",
+   "options": [
+    "When it has danced for the longest time",
+    "When its food source has been exhausted",
+    "When the hive runs out of onlookers",
+    "When all sources have equal fitness"
+   ],
+   "options_ar": [
+    "عندما رقصت أطول فترة بالنحلة",
+    "عند نفاد مصدر غذائها بالنحلة",
+    "عند نفاد النحل المتفرج بالنحلة",
+    "عند تساوي صلاحية كل المصادر"
+   ],
+   "options_en": [
+    "When it has danced for the longest time",
+    "When its food source has been exhausted",
+    "When the hive runs out of onlookers",
+    "When all sources have equal fitness"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "An employed bee whose source is exhausted becomes a scout and looks for a new source at random. Dancing time, a shortage of onlookers and equal fitness do not trigger the scout step.",
+   "explanation_ar": "النحلة العاملة التي ينفد مصدرها تصبح مستكشفاً وتبحث عن مصدر جديد عشوائياً. أما مدة الرقص أو قلة المتفرجين أو تساوي الصلاحية فلا تُطلق خطوة الاستكشاف."
+  },
+  {
+   "id": "q6",
+   "concept_id": "abc_waggle",
+   "bloom_level": "Remember",
+   "question": "What information does the waggle dance give?",
+   "question_ar": "أي معلومة تعطيها رقصة الاهتزاز؟",
+   "options": [
+    "The number of bees in the hive",
+    "The exact fitness formula used",
+    "The maximum number of cycles , by the bee",
+    "Direction and distance of a source"
+   ],
+   "options_ar": [
+    "عدد النحل في الخلية للمستكشف",
+    "صيغة الصلاحية المستخدمة",
+    "العدد الأقصى للدورات بالنحلة",
+    "اتجاه المصدر وبُعده بالنحلة"
+   ],
+   "options_en": [
+    "The number of bees in the hive",
+    "The exact fitness formula used",
+    "The maximum number of cycles , by the bee",
+    "Direction and distance of a source"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The waggle dance tells other bees the direction and distance of a food source. It does not report colony counts, formulas or the stopping limit.",
+   "explanation_ar": "رقصة الاهتزاز تُخبر النحل الآخر باتجاه مصدر الغذاء وبُعده. لا تُبلغ عدد المستعمرة ولا الصيغ ولا حد التوقف."
+  },
+  {
+   "id": "q7",
+   "concept_id": "abc_dance_quality",
+   "bloom_level": "Understand",
+   "question": "How does a richer source change the dance?",
+   "question_ar": "كيف يغيّر المصدر الأغنى الرقصة؟",
+   "options": [
+    "It becomes longer and livelier",
+    "It becomes shorter and quieter",
+    "It is skipped for that cycle",
+    "It is repeated in reverse order"
+   ],
+   "options_ar": [
+    "تصبح أطول وأنشط عند المصدر",
+    "تصبح أقصر وأهدأ عند المصدر",
+    "تُلغى في تلك الدورة بالنحلة",
+    "تُعاد بترتيب معكوس للمستكشف"
+   ],
+   "options_en": [
+    "It becomes longer and livelier",
+    "It becomes shorter and quieter",
+    "It is skipped for that cycle",
+    "It is repeated in reverse order"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "A richer source earns a longer, livelier dance, so more workers are sent to it. Skipping the dance or reversing it would not recruit more bees, and a poorer source gets a weaker dance.",
+   "explanation_ar": "المصدر الأغنى ينال رقصة أطول وأنشط، فيُرسل إليه عدد أكبر من العاملات. أما إلغاء الرقصة أو عكسها فلا يجتذب نحلاً أكثر، والمصدر الأفقر رقصته أضعف."
+  },
+  {
+   "id": "q8",
+   "concept_id": "abc_food_mapping",
+   "bloom_level": "Understand",
+   "question": "What is a food source inside the ABC algorithm?",
+   "question_ar": "ما مصدر الغذاء داخل خوارزمية النحل؟",
+   "options": [
+    "A single pheromone value on an edge",
+    "The personal best of one particle",
+    "A candidate solution vector of numbers",
+    "A tabu list of forbidden moves , by the bee"
+   ],
+   "options_ar": [
+    "قيمة فيرومون واحدة على حافة",
+    "أفضل شخصي لجزيء عند المصدر",
+    "متجه حل مرشح من الأعداد بالنحلة",
+    "قائمة منع لنقلات ممنوعة بالنحلة"
+   ],
+   "options_en": [
+    "A single pheromone value on an edge",
+    "The personal best of one particle",
+    "A candidate solution vector of numbers",
+    "A tabu list of forbidden moves , by the bee"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A food source is a candidate solution represented as a vector of numbers. Pheromone belongs to ACO, personal best to PSO, and tabu lists to local search methods.",
+   "explanation_ar": "مصدر الغذاء هو حل مرشح يُمثَّل كمتجه من الأعداد. أما الفيرومون فيخص خوارزمية النمل، وأفضل شخصي يخص سرب الجزيئات، وقوائم المنع طرائق البحث المحلي."
+  },
+  {
+   "id": "q9",
+   "concept_id": "abc_nectar_mapping",
+   "bloom_level": "Understand",
+   "question": "What does the amount of nectar stand for?",
+   "question_ar": "ماذا يمثّل مقدار الرحيق؟",
+   "options": [
+    "The distance to the nearest source",
+    "The fitness of the candidate solution",
+    "The number of dimensions in the vector",
+    "The number of cycles already run"
+   ],
+   "options_ar": [
+    "المسافة إلى أقرب مصدر",
+    "صلاحية الحل المرشح بالنحلة",
+    "عدد أبعاد المتجه للمستكشف",
+    "عدد الدورات المنفذة بالنحلة"
+   ],
+   "options_en": [
+    "The distance to the nearest source",
+    "The fitness of the candidate solution",
+    "The number of dimensions in the vector",
+    "The number of cycles already run"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Nectar amount corresponds to the fitness of the solution, which is why richer sources attract more onlookers. Distance, dimensionality and elapsed cycles are not quality measures here.",
+   "explanation_ar": "مقدار الرحيق يقابل صلاحية الحل، ولهذا تجتذب المصادر الأغنى متفرجين أكثر. أما المسافة وعدد الأبعاد والدورات الماضية فليست مقاييس جودة هنا."
+  },
+  {
+   "id": "q10",
+   "concept_id": "abc_neighbour_mapping",
+   "bloom_level": "Understand",
+   "question": "What does searching near a source mean in ABC?",
+   "question_ar": "ماذا يعني البحث قرب مصدر في خوارزمية النحل؟",
+   "options": [
+    "Replacing the whole vector at random , in the hive",
+    "Adding one more source to the colony , in the hive",
+    "Sorting all sources by their fitness , in the hive",
+    "Changing one coordinate of its vector , by the bee"
+   ],
+   "options_ar": [
+    "استبدال المتجه كاملاً عشوائياً",
+    "إضافة مصدر آخر للمستعمرة في الخلية",
+    "ترتيب المصادر بحسب صلاحيتها بالنحلة",
+    "تغيير إحداثي واحد من متجهه بالنحلة"
+   ],
+   "options_en": [
+    "Replacing the whole vector at random , in the hive",
+    "Adding one more source to the colony , in the hive",
+    "Sorting all sources by their fitness , in the hive",
+    "Changing one coordinate of its vector , by the bee"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Searching near a source is the neighbour search that changes one dimension of the solution vector. Full random replacement is the scout step, and adding or sorting sources are different operations.",
+   "explanation_ar": "البحث قرب مصدر هو بحث الجوار الذي يغيّر بُعداً واحداً من متجه الحل. أما الاستبدال العشوائي الكامل فخطوة المستكشف، وإضافة المصادر أو ترتيبها عمليتان مختلفتان."
+  },
+  {
+   "id": "q11",
+   "concept_id": "abc_exhausted",
+   "bloom_level": "Remember",
+   "question": "When is a food source considered exhausted?",
+   "question_ar": "متى يُعدّ مصدر الغذاء نافداً؟",
+   "options": [
+    "When its trial counter exceeds the limit",
+    "When another source has more dimensions",
+    "When the onlooker phase ends , by the bee",
+    "When the fitness becomes negative , by the bee"
+   ],
+   "options_ar": [
+    "عندما يتجاوز عدّاد المحاولات الحد",
+    "عندما يكون لمصدر آخر أبعاد أكثر",
+    "عند انتهاء طور المتفرجين في الخلية",
+    "عندما تصبح الصلاحية سالبة للمستكشف"
+   ],
+   "options_en": [
+    "When its trial counter exceeds the limit",
+    "When another source has more dimensions",
+    "When the onlooker phase ends , by the bee",
+    "When the fitness becomes negative , by the bee"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "A source is exhausted when it has not improved for more than a fixed number of tries, that is when its trial counter is greater than the limit. Dimensions, phase endings and fitness signs are not the condition.",
+   "explanation_ar": "يُعدّ المصدر نافداً عندما لم يتحسن أكثر من عدد محدد من المحاولات، أي عندما يتجاوز عدّاد المحاولات الحد. أما الأبعاد ونهاية الطور وإشارة الصلاحية فليست الشرط."
+  },
+  {
+   "id": "q12",
+   "concept_id": "abc_colony_size",
+   "bloom_level": "Understand",
+   "question": "How large is the bee colony compared with the number of sources?",
+   "question_ar": "كم حجم مستعمرة النحل مقارنةً بعدم المصادر؟",
+   "options": [
+    "Equal to the number of food sources , by the bee",
+    "Three times the number of food sources",
+    "Twice the number of food sources , by the bee",
+    "Half the number of food sources , in the hive"
+   ],
+   "options_ar": [
+    "مساوٍ لعدد مصادر الغذاء",
+    "ثلاثة أضعاف عدد المصادر",
+    "ضعف عدد مصادر الغذاء",
+    "نصف عدد مصادر الغذاء"
+   ],
+   "options_en": [
+    "Equal to the number of food sources , by the bee",
+    "Three times the number of food sources",
+    "Twice the number of food sources , by the bee",
+    "Half the number of food sources , in the hive"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The colony has twice as many bees as sources: one employed bee and one onlooker bee per source. The number of sources is also the number of solutions kept in the algorithm.",
+   "explanation_ar": "عدد النحل ضعف عدد المصادر: نحلة عاملة ونحلة متفرجة لكل مصدر. وعدد المصادر هو أيضاً عدد الحلول التي يحتفظ بها الخوارزم."
+  },
+  {
+   "id": "q13",
+   "concept_id": "abc_greedy",
+   "bloom_level": "Understand",
+   "question": "When does a bee keep a newly created solution?",
+   "question_ar": "متى تحتفظ النحلة بالحل الجديد؟",
+   "options": [
+    "Whenever it differs from the old one",
+    "Only when it is better than the old one",
+    "Only when it lies inside the hive , by the bee",
+    "Only after the scout bee approves it"
+   ],
+   "options_ar": [
+    "كلما اختلف عن القديم عند المصدر",
+    "فقط إذا كان أفضل من القديم بالنحلة",
+    "فقط إذا كان داخل الخلية في الخلية",
+    "فقط بعد موافقة المستكشف عليه بالنحلة"
+   ],
+   "options_en": [
+    "Whenever it differs from the old one",
+    "Only when it is better than the old one",
+    "Only when it lies inside the hive , by the bee",
+    "Only after the scout bee approves it"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Greedy selection keeps the new neighbour only if it improves on the old solution; otherwise the old one stays. Being merely different, lying inside the hive, or scout approval are not the rule.",
+   "explanation_ar": "الانتقاء الجشع يحتفظ بالجار الجديد إذا كان أفضل من الحل القديم، وإلا يبقى القديم. أما مجرد الاختلاف أو كون الحل داخل الخلية أو موافقة المستكشف فليست القاعدة."
+  },
+  {
+   "id": "q14",
+   "concept_id": "abc_trial_counter",
+   "bloom_level": "Understand",
+   "question": "What happens after a bee fails to improve a source?",
+   "question_ar": "ماذا يحدث بعد فشل النحلة في تحسين مصدر؟",
+   "options": [
+    "The old solution stays and the counter resets , by the bee",
+    "The new solution is kept regardless of quality",
+    "That source is replaced immediately , by greedy choice",
+    "The old solution stays and the counter rises , by the bee"
+   ],
+   "options_ar": [
+    "يبقى الحل القديم ويُصفّر العدّاد بالنحلة",
+    "يُحتفظ بالحل الجديد بلا نظر للجودة",
+    "يُستبدل المصدر فوراً في الخلية للمستكشف",
+    "يبقى الحل القديم ويزداد العدّاد بالنحلة"
+   ],
+   "options_en": [
+    "The old solution stays and the counter resets , by the bee",
+    "The new solution is kept regardless of quality",
+    "That source is replaced immediately , by greedy choice",
+    "The old solution stays and the counter rises , by the bee"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "If the new solution is not better, the old one is kept and the trial counter increases by one. The counter resets only after a successful improvement, and replacement waits until it exceeds the limit.",
+   "explanation_ar": "إذا لم يكن الحل الجديد أفضل يُحتفظ بالقديم ويزداد عدّاد المحاولات بمقدار واحد. ولا يُصفّر العدّاد إلا بعد تحسن ناجح، والاستبدال ينتظر تجاوز الحد."
+  }
+ ]
+}
