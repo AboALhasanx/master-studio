@@ -1,0 +1,421 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch07_T09_DIANA_Formulas_And_Worked_Example",
+ "topic": "DIANA formulas and worked example",
+ "topic_ar": "معادلات ديانا والمثال المحسوب",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "average_dissimilarity_meaning",
+   "bloom_level": "Understand",
+   "question": "In DIANA, what does the average dissimilarity of a point describe?",
+   "question_ar": "في ديانا، ما الذي تصفه عدم التشابهة المتوسطة للنقطة؟",
+   "options": [
+    "Its distance to the dendrogram cut in practice",
+    "Its mean distance to the others in its cluster",
+    "Its label frequency as an answer for the class",
+    "Its position in the matrix for the stated task"
+   ],
+   "options_ar": [
+    "بعدها عن خط قطع الشجرة للمقارنة كإجابة",
+    "متوسط بعدها عن بقية نقاط عنقودها للفئة",
+    "تكرار تسميتها في النموذج للتنبؤ عملياً",
+    "موقعها في المصفوفة لهذه الطريقة كقاعدة"
+   ],
+   "options_en": [
+    "Its distance to the dendrogram cut in practice",
+    "Its mean distance to the others in its cluster",
+    "Its label frequency as an answer for the class",
+    "Its position in the matrix for the stated task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "It averages the distance from that point to every other member of its current cluster. Cut height, label frequency and matrix position are not used.",
+   "explanation_ar": "تُمتوسط المسافة من تلك النقطة إلى كل عضو آخر في عنقودها الحالي. أما ارتفاع القطع وتكرار التسمية وموقع المصفوفة فلا تُستخدم."
+  },
+  {
+   "id": "q2",
+   "concept_id": "largest_average_seed",
+   "bloom_level": "Understand",
+   "question": "In DIANA, which point is chosen to start the splinter group?",
+   "question_ar": "في ديانا، أي نقطة تُختار لبدء المجموعة الانشقاقية؟",
+   "options": [
+    "The one with the smallest average dissimilarity in practice",
+    "The one with the most labels for the method in this setting",
+    "The one in the middle of the list for the task as an answer",
+    "The one with the largest average dissimilarity for the task"
+   ],
+   "options_ar": [
+    "ذات متوسط عدم التشابه الأصغر",
+    "ذات التسميات الأكثر للمقارنة",
+    "الواقعة في وسط القائمة للفئة",
+    "ذات متوسط عدم التشابه الأكبر"
+   ],
+   "options_en": [
+    "The one with the smallest average dissimilarity in practice",
+    "The one with the most labels for the method in this setting",
+    "The one in the middle of the list for the task as an answer",
+    "The one with the largest average dissimilarity for the task"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The most different point has the highest average distance and becomes the seed. The smallest average, label count and list middle do not choose it.",
+   "explanation_ar": "النقطة الأكثر اختلافاً هي ذات متوسط المسافة الأكبر وتصبح البذرة. أما الأصغر أو كثرة التسميات أو وسط القائمة فلا تختارها."
+  },
+  {
+   "id": "q3",
+   "concept_id": "move_formula_meaning",
+   "bloom_level": "Understand",
+   "question": "In DIANA, what two quantities are compared by the move test value?",
+   "question_ar": "في ديانا، أي كميتين تقارنهما قيمة اختبار الانتقال؟",
+   "options": [
+    "Average gap to the rest and average gap to the splinter",
+    "Point count and label count in this case for prediction",
+    "Cut height and merge height in this case for prediction",
+    "Matrix rows and columns in this setting for the learner"
+   ],
+   "options_ar": [
+    "متوسط البعد عن الباقين ومتوسط البعد عن المجموعة الانشقاقية للفئة",
+    "عدد النقاط وعدد التسميات في هذه الحالة لهذه الطريقة كقاعدة للفئة",
+    "ارتفاع القطع وارتفاع الدمج في هذا الإعداد لهذه المهمة في النموذج",
+    "صفوف المصفوفة وأعمدتها للتنبؤ عملياً لهذه الحالة للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "Average gap to the rest and average gap to the splinter",
+    "Point count and label count in this case for prediction",
+    "Cut height and merge height in this case for prediction",
+    "Matrix rows and columns in this setting for the learner"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The test subtracts the average distance to the splinter group from the average distance to the remaining points. Counts, heights and matrix dimensions are not compared.",
+   "explanation_ar": "يطرح الاختبار متوسط البعد عن المجموعة الانشقاقية من متوسط البعد عن النقاط المتبقية. أما الأعداد والارتفاعات وأبعاد المصفوفة فليست طرفي المقارنة."
+  },
+  {
+   "id": "q4",
+   "concept_id": "positive_move_meaning",
+   "bloom_level": "Understand",
+   "question": "In the DIANA worked example, what does C having a positive move value indicate?",
+   "question_ar": "في مثال ديانا المحسوب، ماذا يعني أن قيمة الانتقال عند سي موجبة؟",
+   "options": [
+    "C must be deleted for prediction for the method",
+    "C already forms the remaining group in practice",
+    "C is closer to the splinter group for the class",
+    "C has zero distance to every point for the task"
+   ],
+   "options_ar": [
+    "يجب حذف سي لهذه المهمة في النموذج للتنبؤ",
+    "سي يشكّل المجموعة المتبقية بالفعل كقاعدة",
+    "سي أقرب إلى المجموعة الانشقاقية للمقارنة",
+    "سي على بُعد صفر من كل نقطة للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "C must be deleted for prediction for the method",
+    "C already forms the remaining group in practice",
+    "C is closer to the splinter group for the class",
+    "C has zero distance to every point for the task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A positive value means the average gap to the remaining points is larger than the gap to the splinter, so C moves to the splinter. Deletion, forming the rest alone and zero gaps are not implied.",
+   "explanation_ar": "القيمة الموجبة تعني أن متوسط البعد عن المتبقين أكبر من البعد عن الانشقاقية، لذا ينتقل سي إليها. أما الحذف أو تشكيل الباقين وحده أو المسافة الصفرية فغير لازم."
+  },
+  {
+   "id": "q5",
+   "concept_id": "example_largest_average",
+   "bloom_level": "Apply",
+   "question": "In the DIANA worked example, which point has the largest average dissimilarity?",
+   "question_ar": "في مثال ديانا المحسوب، أي نقطة ذات متوسط عدم التشابه الأكبر؟",
+   "options": [
+    "A",
+    "D",
+    "B",
+    "E"
+   ],
+   "options_ar": [
+    "أ كقاعدة",
+    "دي للفئة",
+    "بي للفئة",
+    "إي للفئة"
+   ],
+   "options_en": [
+    "A",
+    "D",
+    "B",
+    "E"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Point D has the largest average distance to the other four points, so it is selected first. The other averages are smaller.",
+   "explanation_ar": "النقطة دي ذات متوسط المسافة الأكبر إلى النقاط الأربع الأخرى، لذا تُختار أولاً. أما متوسطات النقاط الأخرى فأصغر."
+  },
+  {
+   "id": "q6",
+   "concept_id": "first_splinter_contents",
+   "bloom_level": "Apply",
+   "question": "In the DIANA worked example, what is the splinter group after the seed is chosen?",
+   "question_ar": "في مثال ديانا المحسوب، ما المجموعة الانشقاقية بعد اختيار البذرة؟",
+   "options": [
+    "C and D in the training stage",
+    "A, B and E in the given model",
+    "All five points for the class",
+    "D alone in the training stage"
+   ],
+   "options_ar": [
+    "سي ودي في النموذج للتنبؤ",
+    "أ وبي وإي في هذا الإعداد",
+    "النقاط الخمس كلها كقاعدة",
+    "دي وحدها للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "C and D in the training stage",
+    "A, B and E in the given model",
+    "All five points for the class",
+    "D alone in the training stage"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The seed D starts alone, so the splinter group initially contains only D. The remaining points stay in the original group until a move test is passed.",
+   "explanation_ar": "تبدأ البذرة دي وحدها، لذا تحتوي المجموعة الانشقاقية في البداية على دي فقط. أما الباقون فيبقون في المجموعة الأصلية حتى يجتازوا اختبار الانتقال."
+  },
+  {
+   "id": "q7",
+   "concept_id": "first_follower",
+   "bloom_level": "Apply",
+   "question": "In the DIANA worked example, which point is the first to follow the seed?",
+   "question_ar": "في مثال ديانا المحسوب، أي نقطة تتبع البذرة أولاً؟",
+   "options": [
+    "C",
+    "A",
+    "B",
+    "E"
+   ],
+   "options_ar": [
+    "سي للفئة",
+    "أ كقاعدة",
+    "بي للفئة",
+    "إي للفئة"
+   ],
+   "options_en": [
+    "C",
+    "A",
+    "B",
+    "E"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "C is the only point with a positive first move value, so C joins D. The other tested points have negative values and stay behind.",
+   "explanation_ar": "سي هي النقطة الوحيدة ذات قيمة انتقال أول موجبة، لذا تنضم إلى دي. أما النقاط الأخرى المختبرة فقيمها سالبة وتبقى في المجموعة الأصلية."
+  },
+  {
+   "id": "q8",
+   "concept_id": "negative_stay_reason",
+   "bloom_level": "Understand",
+   "question": "In the DIANA worked example, why do A, B and E remain in the original group?",
+   "question_ar": "في مثال ديانا المحسوب، لماذا تبقى أ وبي وإي في المجموعة الأصلية؟",
+   "options": [
+    "They have no distances for the prediction task",
+    "They are the splinter group in the given model",
+    "Their move values are negative for the learner",
+    "They were deleted from the matrix for the task"
+   ],
+   "options_ar": [
+    "ليس لها مسافات في هذا الإعداد",
+    "هي المجموعة الانشقاقية كقاعدة",
+    "قيم انتقالها سالبة في النموذج",
+    "حُذفت من المصفوفة لهذه الحالة"
+   ],
+   "options_en": [
+    "They have no distances for the prediction task",
+    "They are the splinter group in the given model",
+    "Their move values are negative for the learner",
+    "They were deleted from the matrix for the task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Negative values mean each point is still closer on average to the remaining group. Missing distances, being the splinter and deletion do not describe their situation.",
+   "explanation_ar": "القيم السالبة تعني أن كل نقطة ما زالت أقرب بالمتوسط إلى المجموعة المتبقية. أما غياب المسافات أو كونها الانشقاقية أو الحذف فلا يصف حالتها."
+  },
+  {
+   "id": "q9",
+   "concept_id": "second_check_result",
+   "bloom_level": "Apply",
+   "question": "In the DIANA worked example, what happens on the second round of move tests?",
+   "question_ar": "في مثال ديانا المحسوب، ما الذي يحدث في جولة اختبارات الانتقال الثانية؟",
+   "options": [
+    "Another point moves for the prediction task",
+    "All values are negative and the split stops",
+    "The splinter group disappears for the class",
+    "The matrix is rebuilt in the training stage"
+   ],
+   "options_ar": [
+    "تنتقل نقطة أخرى عملياً لهذه الحالة",
+    "كل القيم سالبة ويتوقف الفصل كقاعدة",
+    "تختفي المجموعة الانشقاقية للمقارنة",
+    "تُعاد مصفوفة البناء في هذا الإعداد"
+   ],
+   "options_en": [
+    "Another point moves for the prediction task",
+    "All values are negative and the split stops",
+    "The splinter group disappears for the class",
+    "The matrix is rebuilt in the training stage"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "After C joins D, the remaining A, B and E all have negative values, so no further point moves. No second move, disappearing splinter or matrix rebuild occurs.",
+   "explanation_ar": "بعد انضمام سي إلى دي تصبح قيم أ وبي وإي كلها سالبة، فلا تنتقل نقطة أخرى. لا يوجد انتقال ثانٍ ولا اختفاء للانشقاقية ولا إعادة بناء مصفوفة."
+  },
+  {
+   "id": "q10",
+   "concept_id": "diana_first_split_result",
+   "bloom_level": "Apply",
+   "question": "In the DIANA worked example, what are the two groups after the first split?",
+   "question_ar": "في مثال ديانا المحسوب، ما المجموعتان بعد أول فصل؟",
+   "options": [
+    "ABCD together and E alone for prediction",
+    "ABC together and DE together in practice",
+    "ACD together and BE together in practice",
+    "ABE together and CD together in practice"
+   ],
+   "options_ar": [
+    "أ ب سي دي معاً وإي وحدها لهذه الحالة",
+    "أ ب سي معاً ودي إي معاً لهذه الطريقة",
+    "أ سي دي معاً وبي إي معاً لهذه الحالة",
+    "أ وبي وإي معاً وسي ودي معاً للمقارنة"
+   ],
+   "options_en": [
+    "ABCD together and E alone for prediction",
+    "ABC together and DE together in practice",
+    "ACD together and BE together in practice",
+    "ABE together and CD together in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The first split gives A, B, E and C, D. The ABCD-and-E split is the single-linkage result, and the other groupings are not produced.",
+   "explanation_ar": "يعطي الفصل الأول أ وبي وإي، وسي ودي. أما تقسيم أب سي دي وإي فهو نتيجة الوصل المفرد، والتقسيمات الأخرى غير مُنتَجة."
+  },
+  {
+   "id": "q11",
+   "concept_id": "diana_matches_complete",
+   "bloom_level": "Understand",
+   "question": "In the clustering comparison, which linkage result matches the first DIANA split?",
+   "question_ar": "في مقارنة التجميع، أي نتيجة وصل تطابق الفصل الأول في ديانا؟",
+   "options": [
+    "Complete linkage in practice",
+    "Single linkage for the class",
+    "Average linkage for the task",
+    "No linkage rule for the task"
+   ],
+   "options_ar": [
+    "الوصل الكامل كقاعدة",
+    "الوصل المفرد كقاعدة",
+    "الوصل المتوسط للفئة",
+    "لا قاعدة وصل كقاعدة"
+   ],
+   "options_en": [
+    "Complete linkage in practice",
+    "Single linkage for the class",
+    "Average linkage for the task",
+    "No linkage rule for the task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "DIANA first produces ABE and CD, the same two groups as complete linkage. Single linkage instead gives ABCD and E, and average linkage is not reported here.",
+   "explanation_ar": "ينتج ديانا أولاً أب إي وسي دي، وهي المجموعتان نفسهما في الوصل الكامل. أما الوصل المفرد فيعطي أب سي دي وإي، والوصل المتوسط غير معروض هنا."
+  },
+  {
+   "id": "q12",
+   "concept_id": "diana_differs_single",
+   "bloom_level": "Understand",
+   "question": "In the clustering comparison, how does the first DIANA split differ from single linkage?",
+   "question_ar": "في مقارنة التجميع، كيف يختلف الفصل الأول في ديانا عن الوصل المفرد؟",
+   "options": [
+    "It places E alone for the task as an answer",
+    "It merges all points at once for prediction",
+    "It places E with A and B in the given model",
+    "It ignores point D for this particular task"
+   ],
+   "options_ar": [
+    "يترك إي وحدها في النموذج للتنبؤ",
+    "يضم كل النقاط دفعة واحدة كقاعدة",
+    "يضع إي مع أ وبي للمقارنة كإجابة",
+    "يتجاهل النقطة دي في هذا الإعداد"
+   ],
+   "options_en": [
+    "It places E alone for the task as an answer",
+    "It merges all points at once for prediction",
+    "It places E with A and B in the given model",
+    "It ignores point D for this particular task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "DIANA, like complete linkage, puts E with A and B; single linkage leaves E alone until the final join. Nothing is merged all at once and D is not ignored.",
+   "explanation_ar": "يضع ديانا، كالوصل الكامل، إي مع أ وبي، بينما يتركها الوصل المفرد وحدها حتى الضم الأخير. لا ضم دفعة واحدة ولا تجاهل للنقطة دي."
+  },
+  {
+   "id": "q13",
+   "concept_id": "two_group_names",
+   "bloom_level": "Remember",
+   "question": "In DIANA, what are the two parts called after the most different point leaves?",
+   "question_ar": "في ديانا، ما اسم الجزأين بعد خروج النقطة الأكثر اختلافاً؟",
+   "options": [
+    "A training set and a test set for the prediction task",
+    "A splinter group and the remaining group for the task",
+    "A labelled group and an unlabelled group for the task",
+    "A cut group and a merge group for the prediction task"
+   ],
+   "options_ar": [
+    "مجموعة تدريب ومجموعة اختبار للتنبؤ عملياً",
+    "مجموعة انشقاقية ومجموعة متبقية في النموذج",
+    "مجموعة موسومة ومجموعة غير موسومة للمقارنة",
+    "مجموعة قطع ومجموعة دمج عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "A training set and a test set for the prediction task",
+    "A splinter group and the remaining group for the task",
+    "A labelled group and an unlabelled group for the task",
+    "A cut group and a merge group for the prediction task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The point that leaves starts the splinter group and the others form the remaining group. Training, labels and cut or merge names are not used for the split.",
+   "explanation_ar": "النقطة الخارجية تبدأ المجموعة الانشقاقية ويشكل الباقون المجموعة المتبقية. أما التدريب والتسميات وأسماء القطع أو الدمج فلا تستخدم في الفصل."
+  },
+  {
+   "id": "q14",
+   "concept_id": "move_stop_condition",
+   "bloom_level": "Remember",
+   "question": "In DIANA, what ending condition applies to the move test values?",
+   "question_ar": "في ديانا، ما شرط النهاية الذي ينطبق على قيم اختبار الانتقال؟",
+   "options": [
+    "All values are positive for the learner",
+    "Values alternate forever for prediction",
+    "Values equal the cut height in practice",
+    "All values are non-positive in practice"
+   ],
+   "options_ar": [
+    "كل القيم موجبة عملياً لهذه الحالة",
+    "تتناوب القيم إلى الأبد في النموذج",
+    "تساوي القيم ارتفاع القطع للمقارنة",
+    "كل القيم غير موجبة في هذا الإعداد"
+   ],
+   "options_en": [
+    "All values are positive for the learner",
+    "Values alternate forever for prediction",
+    "Values equal the cut height in practice",
+    "All values are non-positive in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "When every remaining value is zero or negative, no point wants to move and the split ends. All-positive, endless alternation and equality with cut height are not the stop rule.",
+   "explanation_ar": "عندما تكون كل القيم المتبقية صفراً أو سالبة، لا تريد نقطة الانتقال وينتهي الفصل. أما كونها موجبة كلها أو التناوب اللانهائي أو مساواة ارتفاع القطع فليست قاعدة التوقف."
+  }
+ ]
+}

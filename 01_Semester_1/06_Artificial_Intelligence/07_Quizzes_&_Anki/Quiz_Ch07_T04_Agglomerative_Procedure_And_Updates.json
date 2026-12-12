@@ -1,0 +1,363 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch07_T04_Agglomerative_Procedure_And_Updates",
+ "topic": "Agglomerative procedure and updates",
+ "topic_ar": "إجراء التجميع التصاعدي وتحديث المسافات",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "bottom_up_start",
+   "bloom_level": "Remember",
+   "question": "In agglomerative clustering, what is the starting arrangement of the points?",
+   "question_ar": "في التجميع التجميعي، كيف تُرتب النقاط في البداية؟",
+   "options": [
+    "All points share one cluster for the task",
+    "Each point is its own cluster in practice",
+    "Points are paired at random for the class",
+    "Half the points are removed for the class"
+   ],
+   "options_ar": [
+    "كل النقاط في عنقود واحد كقاعدة",
+    "كل نقطة عنقود مستقل في النموذج",
+    "تُزوَّج النقاط عشوائياً كقاعدة",
+    "يُحذف نصف النقاط للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "All points share one cluster for the task",
+    "Each point is its own cluster in practice",
+    "Points are paired at random for the class",
+    "Half the points are removed for the class"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The process starts with n singleton clusters for n points. One all-points cluster appears at the end, and no points are paired or removed at the start.",
+   "explanation_ar": "يبدأ الأسلوب بعناقيد مفردة بعدد النقاط. أما العنقود الجامع فيظهر في النهاية، ولا تزويج ولا حذف في البداية."
+  },
+  {
+   "id": "q2",
+   "concept_id": "agglomerative_direction",
+   "bloom_level": "Remember",
+   "question": "Starting from isolated points, which path does an agglomerative hierarchy follow?",
+   "question_ar": "بدءاً من نقاط منفردة، أي مسار يسلكه التسلسل التجميعي؟",
+   "options": [
+    "From one group down to single points in practice",
+    "From left to right only for this particular task",
+    "From labels to distances only in the given model",
+    "From single points up to one group for the class"
+   ],
+   "options_ar": [
+    "من مجموعة واحدة نزولاً إلى نقاط مفردة في النموذج للتنبؤ عملياً",
+    "من اليسار إلى اليمين فقط في هذا الإعداد لهذه المهمة في النموذج",
+    "من التسميات إلى المسافات فقط في هذه الحالة لهذه الطريقة كقاعدة",
+    "من النقاط المفردة صعوداً إلى مجموعة واحدة كإجابة في هذه الحالة"
+   ],
+   "options_en": [
+    "From one group down to single points in practice",
+    "From left to right only for this particular task",
+    "From labels to distances only in the given model",
+    "From single points up to one group for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Agglomerative clustering is bottom-up: singletons merge upward until all points are together. The top-down direction belongs to divisive clustering.",
+   "explanation_ar": "التجميع التجميعي تصاعدي: تدمج العناقيد المفردة صعوداً حتى تجتمع كل النقاط. أما الاتجاه التنازلي فيخص التجميع التقسيمي."
+  },
+  {
+   "id": "q3",
+   "concept_id": "first_merge_selection",
+   "bloom_level": "Understand",
+   "question": "In bottom-up clustering, which pair is joined in the first step?",
+   "question_ar": "في التجميع التصاعدي، أي زوج يُضم في الخطوة الأولى؟",
+   "options": [
+    "The closest pair of clusters for prediction",
+    "The farthest pair of clusters for the class",
+    "The pair with longest names for the learner",
+    "The pair in the last row in the given model"
+   ],
+   "options_ar": [
+    "أقرب زوج من العناقيد للمقارنة",
+    "أبعد زوج من العناقيد للمقارنة",
+    "الزوج ذو الأسماء الأطول للفئة",
+    "الزوج في الصف الأخير للمقارنة"
+   ],
+   "options_en": [
+    "The closest pair of clusters for prediction",
+    "The farthest pair of clusters for the class",
+    "The pair with longest names for the learner",
+    "The pair in the last row in the given model"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The first join is the smallest distance in the matrix. Farthest pairs, name length and table position are not selection rules.",
+   "explanation_ar": "الضم الأول هو أصغر مسافة في المصفوفة. أما أبعد زوج وطول الاسم وموضع الصف فليست قواعد اختيار."
+  },
+  {
+   "id": "q4",
+   "concept_id": "cluster_count_after_merge",
+   "bloom_level": "Understand",
+   "question": "In agglomerative clustering, what happens to the number of clusters after each merge?",
+   "question_ar": "في التجميع التجميعي، ما الذي يحدث لعدد العناقيد بعد كل دمج؟",
+   "options": [
+    "It increases by one in practice",
+    "It doubles for the model output",
+    "It decreases by one in practice",
+    "It stays the same for the class"
+   ],
+   "options_ar": [
+    "يزداد واحداً للفئة",
+    "يتضاعف لهذه الحالة",
+    "ينقص واحداً كقاعدة",
+    "يبقى كما هو كقاعدة"
+   ],
+   "options_en": [
+    "It increases by one in practice",
+    "It doubles for the model output",
+    "It decreases by one in practice",
+    "It stays the same for the class"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Two clusters become one, so the count drops by one. It never grows, doubles or stays fixed during a merge.",
+   "explanation_ar": "يتحول عنقودان إلى عنقود واحد، فينقص العدد واحداً. أثناء الدمج لا يزداد العدد ولا يتضاعف ولا يبقى ثابتاً."
+  },
+  {
+   "id": "q5",
+   "concept_id": "distance_recomputation",
+   "bloom_level": "Understand",
+   "question": "In bottom-up clustering, why are distances recalculated after a merge?",
+   "question_ar": "في التجميع التصاعدي، لماذا تُعاد حساب المسافات بعد الدمج؟",
+   "options": [
+    "Because the points were relabelled for the model output",
+    "Because a new cluster replaced two old ones in practice",
+    "Because the dendrogram was cut for this particular task",
+    "Because the matrix was deleted for this particular task"
+   ],
+   "options_ar": [
+    "لأن النقاط أُعيدت تسميتها للتنبؤ عملياً",
+    "لأن عنقوداً جديداً حل محل عنقودين للفئة",
+    "لأن الشجرة قُطعت لهذه المهمة في النموذج",
+    "لأن المصفوفة حُذفت كإجابة في هذه الحالة"
+   ],
+   "options_en": [
+    "Because the points were relabelled for the model output",
+    "Because a new cluster replaced two old ones in practice",
+    "Because the dendrogram was cut for this particular task",
+    "Because the matrix was deleted for this particular task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The merged cluster must get distances to every remaining cluster. Relabelling, cutting and deleting do not create that need.",
+   "explanation_ar": "يجب أن يحصل العنقود المدمج على مسافات إلى كل عنقود متبقٍ. أما إعادة التسمية والقطع والحذف فلا تخلق هذه الحاجة."
+  },
+  {
+   "id": "q6",
+   "concept_id": "new_cluster_distance_source",
+   "bloom_level": "Understand",
+   "question": "In agglomerative clustering, where do the distances of the new cluster come from?",
+   "question_ar": "في التجميع التجميعي، من أين تأتي مسافات العنقود الجديد؟",
+   "options": [
+    "From random new values for the learner in the given model",
+    "From the cut height alone in this setting for the learner",
+    "From the cluster names for the learner in the given model",
+    "From the old distances using a linkage rule for the class"
+   ],
+   "options_ar": [
+    "من قيم جديدة عشوائية للمقارنة كإجابة",
+    "من ارتفاع القطع وحده للمقارنة كإجابة",
+    "من أسماء العناقيد عملياً لهذه الحالة",
+    "من المسافات القديمة بقاعدة وصل للفئة"
+   ],
+   "options_en": [
+    "From random new values for the learner in the given model",
+    "From the cut height alone in this setting for the learner",
+    "From the cluster names for the learner in the given model",
+    "From the old distances using a linkage rule for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The linkage rule turns the earlier distances into distances for the merged cluster. Random values, cut height and names are not used for that update.",
+   "explanation_ar": "تحوّل قاعدة الوصل المسافات السابقة إلى مسافات للعنقود المدمج. أما القيم العشوائية وارتفاع القطع والأسماء فلا تستخدم في التحديث."
+  },
+  {
+   "id": "q7",
+   "concept_id": "merge_heights_grow",
+   "bloom_level": "Understand",
+   "question": "In bottom-up clustering, how do recorded merge distances behave as clusters grow?",
+   "question_ar": "في التجميع التصاعدي، كيف تتصرف مسافات الدمج المسجلة مع كبر العناقيد؟",
+   "options": [
+    "They grow larger for the model output",
+    "They always shrink in the given model",
+    "They become zero for the model output",
+    "They alternate randomly for the class"
+   ],
+   "options_ar": [
+    "تزداد عملياً لهذه الحالة",
+    "تتناقص دائماً في النموذج",
+    "تصبح صفراً للتنبؤ عملياً",
+    "تتناوب عشوائياً للمقارنة"
+   ],
+   "options_en": [
+    "They grow larger for the model output",
+    "They always shrink in the given model",
+    "They become zero for the model output",
+    "They alternate randomly for the class"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Later joins happen at larger distances, so dendrogram heights rise upward. Shrinking, zeros and random alternation are not the observed pattern.",
+   "explanation_ar": "تحدث عمليات الضم اللاحقة عند مسافات أكبر، لذا ترتفع ارتفاعات الشجرة إلى الأعلى. أما التناقص والصفر والتناوب العشوائي فليست النمط الملاحظ."
+  },
+  {
+   "id": "q8",
+   "concept_id": "stop_condition",
+   "bloom_level": "Remember",
+   "question": "In agglomerative clustering, when does the merging process stop?",
+   "question_ar": "في التجميع التجميعي، متى يتوقف الدمج؟",
+   "options": [
+    "When two clusters remain as an answer for the class",
+    "When the matrix is full in this case for prediction",
+    "When one cluster contains every point for the class",
+    "When the first merge is recorded in the given model"
+   ],
+   "options_ar": [
+    "عندما يبقى عنقودان في النموذج للتنبؤ",
+    "عندما تمتلئ المصفوفة للمقارنة كإجابة",
+    "عندما يضم عنقود واحد كل النقاط للفئة",
+    "عند تسجيل أول دمج عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "When two clusters remain as an answer for the class",
+    "When the matrix is full in this case for prediction",
+    "When one cluster contains every point for the class",
+    "When the first merge is recorded in the given model"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The loop continues until all points are in a single cluster. Stopping at two clusters, at matrix fullness or after the first join would not finish the hierarchy.",
+   "explanation_ar": "تستمر الحلقة حتى تصبح كل النقاط في عنقود واحد. أما التوقف عند عنقودين أو امتلاء المصفوفة أو بعد أول ضم فلا يكمل التسلسل."
+  },
+  {
+   "id": "q9",
+   "concept_id": "merge_record",
+   "bloom_level": "Understand",
+   "question": "In agglomerative clustering, where is each merge and its distance preserved?",
+   "question_ar": "في التجميع التجميعي، أين يُحفظ كل دمج ومسافته؟",
+   "options": [
+    "In the point labels for the task",
+    "In the dendrogram for prediction",
+    "In the cut line only in practice",
+    "In the leaf colour for the class"
+   ],
+   "options_ar": [
+    "في تسميات النقاط لهذه الحالة",
+    "في الشجرة التجميعية للمقارنة",
+    "في خط القطع فقط لهذه الطريقة",
+    "في لون الورقة في هذا الإعداد"
+   ],
+   "options_en": [
+    "In the point labels for the task",
+    "In the dendrogram for prediction",
+    "In the cut line only in practice",
+    "In the leaf colour for the class"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Every join and its height are recorded in the dendrogram. Labels, the cut line alone and leaf colour do not keep the full merge history.",
+   "explanation_ar": "يسجَّل كل ضم وارتفاعه في الشجرة التجميعية. أما التسميات وخط القطع ولون الورقة فلا تحفظ تاريخ الدمج كاملاً."
+  },
+  {
+   "id": "q10",
+   "concept_id": "cut_after_build",
+   "bloom_level": "Understand",
+   "question": "In hierarchical clustering, when is the dendrogram cut into final groups?",
+   "question_ar": "في التجميع الهرمي، متى تُقطع الشجرة التجميعية إلى مجموعات نهائية؟",
+   "options": [
+    "Before any distance is computed for the class",
+    "At the first merge only in the training stage",
+    "Instead of building the matrix for prediction",
+    "After the full hierarchy is built in practice"
+   ],
+   "options_ar": [
+    "قبل حساب أي مسافة عملياً لهذه الحالة",
+    "عند أول دمج فقط كإجابة في هذه الحالة",
+    "بدلاً من بناء المصفوفة للتنبؤ عملياً",
+    "بعد بناء التسلسل الهرمي كاملاً للفئة"
+   ],
+   "options_en": [
+    "Before any distance is computed for the class",
+    "At the first merge only in the training stage",
+    "Instead of building the matrix for prediction",
+    "After the full hierarchy is built in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The whole tree is built first, then a horizontal cut selects the desired grouping. Cutting earlier or skipping the matrix would not produce a valid hierarchy.",
+   "explanation_ar": "تُبنى الشجرة كاملاً أولاً، ثم يختار القطع الأفقي التجميع المطلوب. أما القطع المبكر أو تخطي المصفوفة فلا ينتج تسلسلاً صحيحاً."
+  },
+  {
+   "id": "q11",
+   "concept_id": "common_hierarchical_type",
+   "bloom_level": "Remember",
+   "question": "Between bottom-up and top-down hierarchies, which bottom-up family is used most often?",
+   "question_ar": "بين التسلسلات التصاعدية والتنازلية، أي عائلة تصاعدية تُستخدم أكثر من غيرها؟",
+   "options": [
+    "Agglomerative clustering for the class",
+    "Divisive clustering in the given model",
+    "Random splitting in the training stage",
+    "Label sorting for this particular task"
+   ],
+   "options_ar": [
+    "التجميع التجميعي كقاعدة",
+    "التجميع التقسيمي كقاعدة",
+    "الفصل العشوائي للمقارنة",
+    "ترتيب التسميات للمقارنة"
+   ],
+   "options_en": [
+    "Agglomerative clustering for the class",
+    "Divisive clustering in the given model",
+    "Random splitting in the training stage",
+    "Label sorting for this particular task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Agglomerative bottom-up clustering is the most common hierarchical type. Divisive top-down clustering is the less common opposite, and random splitting or sorting are not types here.",
+   "explanation_ar": "التجميع التجميعي التصاعدي هو النوع الهرمي الأكثر شيوعاً. أما التقسيمي التنازلي فهو العكس الأقل شيوعاً، والفصل العشوائي والترتيب ليسا نوعين هنا."
+  },
+  {
+   "id": "q12",
+   "concept_id": "singletons_to_one_summary",
+   "bloom_level": "Understand",
+   "question": "In bottom-up clustering, which sequence summarizes the whole run?",
+   "question_ar": "في التجميع التصاعدي، أي تسلسل يلخص العملية كاملة؟",
+   "options": [
+    "One group splits until every point is alone for the prediction task",
+    "Labels are sorted then erased in practice in the model for the task",
+    "Singletons merge upward until one group remains for the stated task",
+    "Distances are deleted then recreated for the method in this setting"
+   ],
+   "options_ar": [
+    "ينقسم عنقود واحد حتى تصبح كل نقطة وحدها كقاعدة",
+    "تُرتب التسميات ثم تُمحى لهذه المهمة في النموذج",
+    "تدمج المفردات صعوداً حتى يبقى عنقود واحد للفئة",
+    "تُحذف المسافات ثم تُعاد لهذه المهمة في النموذج"
+   ],
+   "options_en": [
+    "One group splits until every point is alone for the prediction task",
+    "Labels are sorted then erased in practice in the model for the task",
+    "Singletons merge upward until one group remains for the stated task",
+    "Distances are deleted then recreated for the method in this setting"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The run begins with singletons and ends with one all-points cluster. Splitting from one group is the divisive direction, and sorting or deleting is not the sequence.",
+   "explanation_ar": "تبدأ العملية بالمفردات وتنتهي بعنقود جامع. أما الفصل من مجموعة واحدة فاتجاه تقسيمي، والترتيب أو الحذف ليس التسلسل."
+  }
+ ]
+}

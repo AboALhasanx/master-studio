@@ -10,13 +10,13 @@
 > `QUIZ_PUBLISH_RUNBOOK.md` must point here, never copy numbers out of it.
 > A table keyed only by `ChNN` is forbidden — every row carries its subject id.
 
-> Generated at: 2026-12-12T13:42:57+03:00
+> Generated at: 2026-12-12T14:05:33+03:00
 
 ## Current versions
 
 | Thing | Value |
 |---|---|
-| Live content version | **128** |
+| Live content version | **129** |
 | Portal shell `VERSION` | **1.13.3** |
 | Live manifest source | Supabase content_manifest (live) |
 
@@ -24,7 +24,7 @@
 > `--check` report a false drift. Hashes belong in commit messages and session
 > logs, and must never be cited before they are on `origin/master`.
 
-**Totals:** vault 293 banks / 3140 questions · live 293 banks / 3140 questions · MATCH
+**Totals:** vault 303 banks / 3268 questions · live 303 banks / 3268 questions · MATCH
 
 ## By subject (vault = live)
 
@@ -35,7 +35,7 @@
 | `03_Data_Mining` | 8 | 55 | 531 | 55 | 531 | — |
 | `04_Advanced_Software_Eng` | 9 | 93 | 913 | 93 | 913 | — |
 | `05_Soft_Computing` | 5 | 17 | 158 | 17 | 158 | — |
-| `06_Artificial_Intelligence` | 6 | 51 | 627 | 51 | 627 | — |
+| `06_Artificial_Intelligence` | 7 | 61 | 755 | 61 | 755 | — |
 
 ## By subject and chapter — measured quality gates
 
@@ -87,6 +87,7 @@ formula or backslash (must be 0). `spr` = option-length spread violations
 | `06_Artificial_Intelligence` | 04 | 9 | 128 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
 | `06_Artificial_Intelligence` | 05 | 10 | 123 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
 | `06_Artificial_Intelligence` | 06 | 10 | 124 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
+| `06_Artificial_Intelligence` | 07 | 10 | 128 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
 
 ## Source track — local reviewed content
 

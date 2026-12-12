@@ -1,0 +1,363 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch07_T07_Linkage_Comparison_And_Cutting",
+ "topic": "Linkage comparison and cutting",
+ "topic_ar": "مقارنة الوصل والقطع",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "same_first_two_joins",
+   "bloom_level": "Understand",
+   "question": "In the two bottom-up examples, how far do single and complete linkage agree before differing?",
+   "question_ar": "في المثالين التجميعيين، إلى أي مدى يتفق الوصل المفرد والكامل قبل الاختلاف؟",
+   "options": [
+    "Only on the first join in the given model",
+    "Through the first two joins for the class",
+    "On every join in this case for prediction",
+    "On no join for the method in this setting"
+   ],
+   "options_ar": [
+    "في الضم الأول فقط للفئة",
+    "في الضمين الأولين للفئة",
+    "في كل الضموم في النموذج",
+    "في لا ضم في هذا الإعداد"
+   ],
+   "options_en": [
+    "Only on the first join in the given model",
+    "Through the first two joins for the class",
+    "On every join in this case for prediction",
+    "On no join for the method in this setting"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Both examples join A and B, then C and D, before the update rule changes the third join. They are not identical throughout, nor do they disagree from the start.",
+   "explanation_ar": "يضم المثالان أ وبي ثم سي ودي قبل أن يغير قانون التحديث الضم الثالث. ليسا متطابقين في كل الخطوات، ولا يختلفان من البداية."
+  },
+  {
+   "id": "q2",
+   "concept_id": "single_two_group_result",
+   "bloom_level": "Remember",
+   "question": "Which worked bottom-up result keeps E separate from the four-letter group until the last join?",
+   "question_ar": "أي نتيجة تجميعية محسوبة تبقي إي منفصلة عن المجموعة الرباعية حتى الضم الأخير؟",
+   "options": [
+    "ABE together and CD together in practice",
+    "ACE together and BD together in practice",
+    "ABC together and DE together in practice",
+    "ABCD together and E alone for prediction"
+   ],
+   "options_ar": [
+    "أ ب إي معاً وسي دي معاً كقاعدة",
+    "أ سي إي معاً وبي دي معاً للفئة",
+    "أ ب سي معاً ودي إي معاً كقاعدة",
+    "أ ب سي دي معاً وإي وحدها للفئة"
+   ],
+   "options_en": [
+    "ABE together and CD together in practice",
+    "ACE together and BD together in practice",
+    "ABC together and DE together in practice",
+    "ABCD together and E alone for prediction"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The minimum update gives the four-point group A, B, C, D and leaves E separate. The ABE-and-CD split belongs to complete linkage.",
+   "explanation_ar": "يعطي التحديث بالأصغر المجموعة رباعية النقاط أ وبي وسي ودي ويترك إي منفردة. أما تقسيم أب إي وسي دي فيخص الوصل الكامل."
+  },
+  {
+   "id": "q3",
+   "concept_id": "complete_two_group_result",
+   "bloom_level": "Remember",
+   "question": "Which worked bottom-up result puts E in the three-point group with A and B?",
+   "question_ar": "أي نتيجة تجميعية محسوبة تضع إي في المجموعة الثلاثية مع أ وبي؟",
+   "options": [
+    "ABE together and CD together in practice",
+    "ABCD together and E alone for prediction",
+    "AB together and CDE together in practice",
+    "ADE together and BC together in practice"
+   ],
+   "options_ar": [
+    "أ ب إي معاً وسي دي معاً لهذه الطريقة",
+    "أ ب سي دي معاً وإي وحدها لهذه الحالة",
+    "أ وبي معاً وسي دي إي معاً في النموذج",
+    "أ دي إي معاً وبي سي معاً لهذه الحالة"
+   ],
+   "options_en": [
+    "ABE together and CD together in practice",
+    "ABCD together and E alone for prediction",
+    "AB together and CDE together in practice",
+    "ADE together and BC together in practice"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The maximum update gives A, B, E together and C, D together. The four-point-and-singleton split belongs to single linkage.",
+   "explanation_ar": "يعطي التحديث بالأكبر أ وبي وإي معاً، وسي ودي معاً. أما تقسيم أربع نقاط ونقطة مفردة فيخص الوصل المفرد."
+  },
+  {
+   "id": "q4",
+   "concept_id": "average_neither_extreme",
+   "bloom_level": "Understand",
+   "question": "In hierarchical clustering, how does average linkage differ from the two extreme rules?",
+   "question_ar": "في التجميع الهرمي، كيف يختلف الوصل المتوسط عن القاعدتين المتطرفتين؟",
+   "options": [
+    "It uses only the closest pair for prediction",
+    "It uses only the farthest pair for the class",
+    "It uses all cross-pair distances in practice",
+    "It ignores all pair distances for prediction"
+   ],
+   "options_ar": [
+    "يستخدم أقرب زوج فقط كإجابة في هذه الحالة",
+    "يستخدم أبعد زوج فقط كإجابة في هذه الحالة",
+    "يستخدم كل مسافات الأزواج المتقاطعة للفئة",
+    "يتجاهل كل مسافات الأزواج للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "It uses only the closest pair for prediction",
+    "It uses only the farthest pair for the class",
+    "It uses all cross-pair distances in practice",
+    "It ignores all pair distances for prediction"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Average linkage includes every cross pair, not just the closest or farthest one. Ignoring all pairs would give no cluster distance at all.",
+   "explanation_ar": "يشمل الوصل المتوسط كل الأزواج المتقاطعة، لا أقرب زوج أو أبعده فقط. أما تجاهل كل الأزواج فلا يعطي مسافة بين العناقيد."
+  },
+  {
+   "id": "q5",
+   "concept_id": "rule_changed_third_join",
+   "bloom_level": "Understand",
+   "question": "In the worked comparisons, which join is changed by switching from minimum to maximum?",
+   "question_ar": "في الأمثلة المقارنة، أي ضم يتغير بالانتقال من الأصغر إلى الأكبر؟",
+   "options": [
+    "The first join for the stated task",
+    "The third join for the stated task",
+    "The second join in the given model",
+    "The final join only for prediction"
+   ],
+   "options_ar": [
+    "الضم الأول لهذه الحالة",
+    "الضم الثالث في النموذج",
+    "الضم الثاني في النموذج",
+    "الضم الأخير فقط كقاعدة"
+   ],
+   "options_en": [
+    "The first join for the stated task",
+    "The third join for the stated task",
+    "The second join in the given model",
+    "The final join only for prediction"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The first two joins are identical; the third differs because E joins AB under complete linkage while AB joins CD under single linkage. The final join also changes as a consequence, but the first changed decision is the third.",
+   "explanation_ar": "الضم الأول والثاني متطابقان، والثالث مختلف لأن إي تنضم إلى أب في الوصل الكامل بينما ينضم أب إلى سي دي في الوصل المفرد. يتغير الضم الأخير تبعاً، لكن أول قرار مختلف هو الثالث."
+  },
+  {
+   "id": "q6",
+   "concept_id": "cut_surviving_merges",
+   "bloom_level": "Understand",
+   "question": "In a dendrogram, which joins survive when a horizontal cut is drawn?",
+   "question_ar": "في الشجرة التجميعية، أي عمليات ضم تبقى بعد رسم قطع أفقي؟",
+   "options": [
+    "Joins above the cut line for the class",
+    "Every join equally for the stated task",
+    "No join at all for the prediction task",
+    "Joins below the cut line for the class"
+   ],
+   "options_ar": [
+    "الضموم فوق خط القطع للفئة",
+    "كل الضموم بالتساوي كقاعدة",
+    "لا ضم إطلاقاً لهذه الحالة",
+    "الضموم تحت خط القطع للفئة"
+   ],
+   "options_en": [
+    "Joins above the cut line for the class",
+    "Every join equally for the stated task",
+    "No join at all for the prediction task",
+    "Joins below the cut line for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Only merges below the cut have happened at that height; merges above it would create groups the cut keeps separate. Keeping all joins or none would not select a partition.",
+   "explanation_ar": "فقط الضموم الواقعة تحت الخط تحدث عند ذلك الارتفاع، أما الضموم فوقه فستنشئ مجموعات يبقيها القطع منفصلة. أما إبقاء كل الضموم أو لا شيء فلا يختار تقسيماً."
+  },
+  {
+   "id": "q7",
+   "concept_id": "cut_branches_count",
+   "bloom_level": "Understand",
+   "question": "In a cut dendrogram, what determines the number of final groups?",
+   "question_ar": "في شجرة مقطوعة، ما الذي يحدد عدد المجموعات النهائية؟",
+   "options": [
+    "The number of crossed branches for the stated task",
+    "The number of leaves above the line for prediction",
+    "The number of matrix rows for this particular task",
+    "The number of point labels for the prediction task"
+   ],
+   "options_ar": [
+    "عدد الفروع التي يعبرها الخط للفئة",
+    "عدد الأوراق فوق الخط لهذه الطريقة",
+    "عدد صفوف المصفوفة للمقارنة كإجابة",
+    "عدد تسميات النقاط للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "The number of crossed branches for the stated task",
+    "The number of leaves above the line for prediction",
+    "The number of matrix rows for this particular task",
+    "The number of point labels for the prediction task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Each crossed branch becomes one final cluster. Leaves above the line, matrix rows and label counts do not set the cut result.",
+   "explanation_ar": "كل فرع يعبره الخط يصبح عنقوداً نهائياً. أما الأوراق فوق الخط وصفوف المصفوفة وعدد التسميات فلا تحدد نتيجة القطع."
+  },
+  {
+   "id": "q8",
+   "concept_id": "same_matrix_different_groups",
+   "bloom_level": "Understand",
+   "question": "In the worked clustering examples, why can the same distance matrix give different final groups?",
+   "question_ar": "في أمثلة التجميع المحسوبة، لماذا يمكن للمصفوفة نفسها أن تعطي مجموعات نهائية مختلفة؟",
+   "options": [
+    "Because the points are changed in the given model",
+    "Because the matrix is deleted for the stated task",
+    "Because the linkage update differs for prediction",
+    "Because the labels are sorted for the stated task"
+   ],
+   "options_ar": [
+    "لأن النقاط تغيرت في النموذج",
+    "لأن المصفوفة حُذفت للمقارنة",
+    "لأن تحديث الوصل مختلف للفئة",
+    "لأن التسميات رُتبت للمقارنة"
+   ],
+   "options_en": [
+    "Because the points are changed in the given model",
+    "Because the matrix is deleted for the stated task",
+    "Because the linkage update differs for prediction",
+    "Because the labels are sorted for the stated task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The initial distances are identical, but minimum versus maximum updating changes later merges. Changing points, deleting the matrix or sorting labels is not the reason.",
+   "explanation_ar": "المسافات الابتدائية متطابقة، لكن التحديث بالأصغر أو الأكبر يغير الضموم اللاحقة. أما تغيير النقاط أو حذف المصفوفة أو ترتيب التسميات فليس السبب."
+  },
+  {
+   "id": "q9",
+   "concept_id": "height_two_three_branches",
+   "bloom_level": "Remember",
+   "question": "In the single-linkage dendrogram, how many branches does the line at height two cross?",
+   "question_ar": "في شجرة الوصل المفرد، كم فرعاً يعبره الخط عند ارتفاع اثنين؟",
+   "options": [
+    "Two branches for the class",
+    "Three branches in practice",
+    "Four branches for the task",
+    "Five branches for the task"
+   ],
+   "options_ar": [
+    "فرعان في النموذج",
+    "ثلاثة فروع للفئة",
+    "أربعة فروع للفئة",
+    "خمسة فروع كقاعدة"
+   ],
+   "options_en": [
+    "Two branches for the class",
+    "Three branches in practice",
+    "Four branches for the task",
+    "Five branches for the task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "That line crosses three branches and therefore gives three groups. Two, four and five branches would correspond to different cut heights.",
+   "explanation_ar": "يعبر ذلك الخط ثلاثة فروع فيعطي ثلاث مجموعات. أما فرعان أو أربعة أو خمسة فتقابل ارتفاعات قطع مختلفة."
+  },
+  {
+   "id": "q10",
+   "concept_id": "higher_cut_fewer_groups",
+   "bloom_level": "Understand",
+   "question": "In hierarchical clustering, what generally happens to the group count when the cut is raised?",
+   "question_ar": "في التجميع الهرمي، ما الذي يحدث عموماً لعدد المجموعات عند رفع القطع؟",
+   "options": [
+    "It becomes larger for the task",
+    "It never changes for the class",
+    "It becomes zero for prediction",
+    "It becomes smaller in practice"
+   ],
+   "options_ar": [
+    "يزداد للمقارنة كإجابة",
+    "لا يتغير أبداً كقاعدة",
+    "يصبح صفراً في النموذج",
+    "يقل في النموذج للتنبؤ"
+   ],
+   "options_en": [
+    "It becomes larger for the task",
+    "It never changes for the class",
+    "It becomes zero for prediction",
+    "It becomes smaller in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Raising the cut merges more branches into the same group, so fewer final clusters remain. More clusters require a lower cut, and zero groups is impossible.",
+   "explanation_ar": "رفع القطع يضم فروعاً أكثر داخل المجموعة نفسها، فيبقى عدد أقل من العناقيد. أما عدد أكبر فيحتاج قطعاً أدنى، ولا يمكن أن يصبح العدد صفراً."
+  },
+  {
+   "id": "q11",
+   "concept_id": "dendrogram_before_cut",
+   "bloom_level": "Remember",
+   "question": "In hierarchical clustering, what is available before any cut is chosen?",
+   "question_ar": "في التجميع الهرمي، ما المتاح قبل اختيار أي قطع؟",
+   "options": [
+    "A complete tree of all levels for the class",
+    "Only one flat partition for the stated task",
+    "Only the last merge for the prediction task",
+    "Only unlabeled points in the training stage"
+   ],
+   "options_ar": [
+    "شجرة كاملة بكل المستويات كقاعدة",
+    "تقسيم مسطّح واحد فقط في النموذج",
+    "آخر دمج فقط لهذه الطريقة كقاعدة",
+    "نقاط بلا تسميات فقط لهذه الحالة"
+   ],
+   "options_en": [
+    "A complete tree of all levels for the class",
+    "Only one flat partition for the stated task",
+    "Only the last merge for the prediction task",
+    "Only unlabeled points in the training stage"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The full tree records every level, letting the user choose a cut afterwards. One flat split, the last join alone or raw points alone are not the hierarchy.",
+   "explanation_ar": "تسجل الشجرة كاملة كل المستويات، فيمكن للمستخدم اختيار القطع لاحقاً. أما تقسيم مسطّح واحد أو آخر ضم أو نقاط خام وحدها فليس التسلسل الهرمي."
+  },
+  {
+   "id": "q12",
+   "concept_id": "three_rules_summary",
+   "bloom_level": "Understand",
+   "question": "In hierarchical clustering, which set names all three linkage rules described?",
+   "question_ar": "في التجميع الهرمي، أي مجموعة تسمي قواعد الوصل الثلاث الموصوفة؟",
+   "options": [
+    "Random, fixed and sorted for the prediction task",
+    "Euclidean, matrix and tree in the training stage",
+    "Single, complete and average for the stated task",
+    "Bottom, top and middle for the task as an answer"
+   ],
+   "options_ar": [
+    "عشوائي وثابت ومرتب لهذه الحالة",
+    "إقليدية ومصفوفة وشجرة للمقارنة",
+    "المفرد والكامل والمتوسط كقاعدة",
+    "سفلي وعلوي وأوسط للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "Random, fixed and sorted for the prediction task",
+    "Euclidean, matrix and tree in the training stage",
+    "Single, complete and average for the stated task",
+    "Bottom, top and middle for the task as an answer"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The three described rules are single, complete and average linkage. Random, fixed, sorted, Euclidean, matrix, tree and positional words are not the linkage set.",
+   "explanation_ar": "القواعد الثلاث الموصوفة هي الوصل المفرد والكامل والمتوسط. أما العشوائي والثابت والمرتب والإقليدية والمصفوفة والشجرة والوصف الموضعي فليست مجموعة الوصل."
+  }
+ ]
+}

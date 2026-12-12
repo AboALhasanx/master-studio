@@ -1,0 +1,363 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch07_T06_Complete_Linkage_Worked_Example",
+ "topic": "Complete linkage worked example",
+ "topic_ar": "مثال محلول بالوصل الكامل",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "complete_same_input",
+   "bloom_level": "Remember",
+   "question": "In the complete-linkage clustering example, what is reused from the single-linkage example?",
+   "question_ar": "في مثال التجميع بالوصل الكامل، ما الذي يُعيد استخدامه من مثال الوصل المفرد؟",
+   "options": [
+    "A different set of points for the stated task",
+    "The same five points and matrix for the class",
+    "Only the dendrogram for the task as an answer",
+    "Only the final labels for the prediction task"
+   ],
+   "options_ar": [
+    "مجموعة نقاط مختلفة عملياً لهذه الحالة",
+    "النقاط الخمس والمصفوفة نفسها للمقارنة",
+    "الشجرة وحدها في النموذج للتنبؤ عملياً",
+    "التسميات النهائية وحدها للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "A different set of points for the stated task",
+    "The same five points and matrix for the class",
+    "Only the dendrogram for the task as an answer",
+    "Only the final labels for the prediction task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The second example uses the same five points and distance matrix but changes the update rule. New points, the tree alone and final labels alone are not the starting input.",
+   "explanation_ar": "يستخدم المثال الثاني النقاط الخمس والمصفوفة نفسها لكنه يغير قاعدة التحديث. أما نقاط جديدة أو الشجرة وحدها أو التسميات النهائية وحدها فليست المدخل."
+  },
+  {
+   "id": "q2",
+   "concept_id": "complete_update_choice",
+   "bloom_level": "Understand",
+   "question": "In the complete-linkage clustering example, which old distance is kept after a merge?",
+   "question_ar": "في مثال التجميع بالوصل الكامل، أي مسافة قديمة تُحتفظ بها بعد الدمج؟",
+   "options": [
+    "The smallest old distance in practice",
+    "The mean old distance for the learner",
+    "The first old distance for prediction",
+    "The largest old distance for the task"
+   ],
+   "options_ar": [
+    "أصغر مسافة قديمة للفئة",
+    "متوسط المسافات القديمة",
+    "أول مسافة قديمة كقاعدة",
+    "أكبر مسافة قديمة للفئة"
+   ],
+   "options_en": [
+    "The smallest old distance in practice",
+    "The mean old distance for the learner",
+    "The first old distance for prediction",
+    "The largest old distance for the task"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Complete linkage replaces old distances with the maximum pair distance. Minimum and mean choices define single and average linkage instead.",
+   "explanation_ar": "يستبدل الوصل الكامل المسافات القديمة بأكبر مسافة بين الأزواج. أما الأصغر والمتوسط فيعرّفان الوصل المفرد والمتوسط."
+  },
+  {
+   "id": "q3",
+   "concept_id": "complete_ab_c",
+   "bloom_level": "Apply",
+   "question": "In the complete-linkage clustering example, which value is taken as the new AB-to-C gap?",
+   "question_ar": "في مثال التجميع بالوصل الكامل، أي قيمة تُؤخذ كفجوة جديدة من أب إلى سي؟",
+   "options": [
+    "Three point six one for the class",
+    "Two point eight three in practice",
+    "Three point zero zero in practice",
+    "One point four one for prediction"
+   ],
+   "options_ar": [
+    "ثلاثة نقطة ستة واحدة كقاعدة",
+    "اثنان ثمانية ثلاثة للمقارنة",
+    "ثلاثة صفر صفر للتنبؤ عملياً",
+    "واحد أربعة واحد لهذه الحالة"
+   ],
+   "options_en": [
+    "Three point six one for the class",
+    "Two point eight three in practice",
+    "Three point zero zero in practice",
+    "One point four one for prediction"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The maximum of the old distances from A and B to C is three point six one. The smaller value belongs to the single-linkage update.",
+   "explanation_ar": "أكبر المسافتين القديمتين من أ وبي إلى سي هو ثلاثة وستة وواحد. أما القيمة الأصغر فتخص تحديث الوصل المفرد."
+  },
+  {
+   "id": "q4",
+   "concept_id": "complete_ab_d",
+   "bloom_level": "Apply",
+   "question": "In the complete-linkage clustering example, which AB-to-D distance survives the update?",
+   "question_ar": "في مثال التجميع بالوصل الكامل، أي مسافة من أب إلى دي تبقى بعد التحديث؟",
+   "options": [
+    "Four point two four for the class",
+    "Three point one six for the class",
+    "Five point zero zero for the task",
+    "Two point eight three in practice"
+   ],
+   "options_ar": [
+    "أربعة اثنان أربعة كقاعدة",
+    "ثلاثة واحدة ستة للمقارنة",
+    "خمسة صفر صفر لهذه الحالة",
+    "اثنان ثمانية ثلاثة للفئة"
+   ],
+   "options_en": [
+    "Four point two four for the class",
+    "Three point one six for the class",
+    "Five point zero zero for the task",
+    "Two point eight three in practice"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The larger old distance from A or B to D is five point zero zero. The smaller value would be chosen only under single linkage.",
+   "explanation_ar": "أكبر المسافتين القديمتين من أ أو بي إلى دي هو خمسة وصفر وصفر. أما القيمة الأصغر فتُختار فقط في الوصل المفرد."
+  },
+  {
+   "id": "q5",
+   "concept_id": "complete_ab_e",
+   "bloom_level": "Apply",
+   "question": "In the complete-linkage clustering example, what is the AB-to-E distance after the first update?",
+   "question_ar": "في مثال التجميع بالوصل الكامل، ما مسافة أب إلى إي بعد التحديث الأول؟",
+   "options": [
+    "Three point zero zero in practice",
+    "Three point one six for the class",
+    "Two point eight three in practice",
+    "Four point zero zero for the task"
+   ],
+   "options_ar": [
+    "ثلاثة صفر صفر في النموذج",
+    "ثلاثة واحدة ستة للمقارنة",
+    "اثنان ثمانية ثلاثة للفئة",
+    "أربعة صفر صفر في النموذج"
+   ],
+   "options_en": [
+    "Three point zero zero in practice",
+    "Three point one six for the class",
+    "Two point eight three in practice",
+    "Four point zero zero for the task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The maximum old distance from A and B to E is three point one six, which becomes the smallest next merge distance in this example.",
+   "explanation_ar": "أكبر المسافتين القديمتين من أ وبي إلى إي هو ثلاثة وواحد وستة، فيصبح أصغر مسافة دمج تالية في هذا المثال."
+  },
+  {
+   "id": "q6",
+   "concept_id": "complete_cd_e",
+   "bloom_level": "Apply",
+   "question": "In the complete-linkage clustering example, how far is E from the merged C-D pair?",
+   "question_ar": "في مثال التجميع بالوصل الكامل، ما بُعد إي عن الزوج المدمج سي ودي؟",
+   "options": [
+    "Three point one six for the class",
+    "Three point zero zero in practice",
+    "One point four one for prediction",
+    "Four point zero zero for the task"
+   ],
+   "options_ar": [
+    "ثلاثة واحدة ستة كقاعدة",
+    "ثلاثة صفر صفر للمقارنة",
+    "واحد أربعة واحد كقاعدة",
+    "أربعة صفر صفر للمقارنة"
+   ],
+   "options_en": [
+    "Three point one six for the class",
+    "Three point zero zero in practice",
+    "One point four one for prediction",
+    "Four point zero zero for the task"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The farthest pair between the CD group and E gives four point zero zero. The smaller values belong to other group comparisons or to single linkage.",
+   "explanation_ar": "أبعد زوج بين عنقود سي دي وإي يعطي أربعة وصفر وصفر. أما القيم الأصغر فتخص مقارنات أخرى أو الوصل المفرد."
+  },
+  {
+   "id": "q7",
+   "concept_id": "complete_ab_cd",
+   "bloom_level": "Apply",
+   "question": "In the complete-linkage clustering example, what distance lies between the AB and CD groups?",
+   "question_ar": "في مثال التجميع بالوصل الكامل، ما المسافة بين عنقودي أب وسي دي؟",
+   "options": [
+    "Five point zero zero for the task",
+    "Two point eight three in practice",
+    "Three point one six for the class",
+    "One point four one for prediction"
+   ],
+   "options_ar": [
+    "خمسة صفر صفر لهذه الحالة",
+    "اثنان ثمانية ثلاثة للفئة",
+    "ثلاثة واحدة ستة للمقارنة",
+    "واحد أربعة واحد للمقارنة"
+   ],
+   "options_en": [
+    "Five point zero zero for the task",
+    "Two point eight three in practice",
+    "Three point one six for the class",
+    "One point four one for prediction"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Taking the farthest pair across AB and CD gives five point zero zero. The smaller value is the single-linkage distance between those same groups.",
+   "explanation_ar": "أخذ أبعد زوج بين أب وسي دي يعطي خمسة وصفر وصفر. أما القيمة الأصغر فهي مسافة الوصل المفرد بين العنقودين نفسيهما."
+  },
+  {
+   "id": "q8",
+   "concept_id": "complete_third_pair",
+   "bloom_level": "Understand",
+   "question": "In the complete-linkage clustering example, which point joins A and B in the third merge?",
+   "question_ar": "في مثال التجميع بالوصل الكامل، أي نقطة تنضم إلى أ وبي في الدمج الثالث؟",
+   "options": [
+    "C in the given model",
+    "D in the given model",
+    "E in the given model",
+    "No point in practice"
+   ],
+   "options_ar": [
+    "سي في النموذج",
+    "دي في النموذج",
+    "إي في النموذج",
+    "لا نقطة للفئة"
+   ],
+   "options_en": [
+    "C in the given model",
+    "D in the given model",
+    "E in the given model",
+    "No point in practice"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The smallest next distance is from AB to E, so E joins A and B. C and D are already together, and no merge would leave the count unchanged.",
+   "explanation_ar": "أصغر مسافة تالية من أب إلى إي، لذا تنضم إي إلى أ وبي. أما سي ودي فمعاً بالفعل، ولا دمج يترك العدد كما هو."
+  },
+  {
+   "id": "q9",
+   "concept_id": "complete_third_height",
+   "bloom_level": "Remember",
+   "question": "In the complete-linkage clustering example, at what distance does the third merge happen?",
+   "question_ar": "في مثال التجميع بالوصل الكامل، عند أي مسافة يحدث الدمج الثالث؟",
+   "options": [
+    "One point zero zero for the task",
+    "Three point one six for the task",
+    "One point four one for the class",
+    "Five point zero zero in practice"
+   ],
+   "options_ar": [
+    "واحد صفر صفر للمقارنة",
+    "ثلاثة واحدة ستة للفئة",
+    "واحد أربعة واحد للفئة",
+    "خمسة صفر صفر للمقارنة"
+   ],
+   "options_en": [
+    "One point zero zero for the task",
+    "Three point one six for the task",
+    "One point four one for the class",
+    "Five point zero zero in practice"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "A, B and E join at three point one six. The first two joins are lower, and the final join is higher.",
+   "explanation_ar": "ينضم أ وبي وإي عند ثلاثة وواحد وستة. أما الدمجان الأولان فأقل، والدمج الأخير أعلى."
+  },
+  {
+   "id": "q10",
+   "concept_id": "complete_final_height",
+   "bloom_level": "Remember",
+   "question": "In the complete-linkage clustering example, at what distance does the final join occur?",
+   "question_ar": "في مثال التجميع بالوصل الكامل، عند أي مسافة يحدث الضم النهائي؟",
+   "options": [
+    "Three point one six for the class",
+    "Three point zero zero in practice",
+    "Two point eight three in practice",
+    "Five point zero zero for the task"
+   ],
+   "options_ar": [
+    "ثلاثة واحدة ستة للمقارنة",
+    "ثلاثة صفر صفر في النموذج",
+    "اثنان ثمانية ثلاثة للفئة",
+    "خمسة صفر صفر لهذه الحالة"
+   ],
+   "options_en": [
+    "Three point one six for the class",
+    "Three point zero zero in practice",
+    "Two point eight three in practice",
+    "Five point zero zero for the task"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The last two groups, ABE and CD, join at five point zero zero under the farthest-pair rule. Lower values belong to earlier steps or to single linkage.",
+   "explanation_ar": "ينضم آخر عنقودين، أب إي وسي دي، عند خمسة وصفر وصفر بقاعدة أبعد زوج. أما القيم الأدنى فتخص خطوات سابقة أو الوصل المفرد."
+  },
+  {
+   "id": "q11",
+   "concept_id": "complete_two_groups",
+   "bloom_level": "Apply",
+   "question": "In the complete-linkage clustering example, which two groups appear when the tree is cut into two clusters?",
+   "question_ar": "في مثال التجميع بالوصل الكامل، أي مجموعتين تظهران عند قطع الشجرة إلى عنقودين؟",
+   "options": [
+    "ABE together and CD together in practice",
+    "ABCD together and E alone for prediction",
+    "AB alone and CDE together for prediction",
+    "ACE together and BD together in practice"
+   ],
+   "options_ar": [
+    "أ ب إي معاً وسي دي معاً لهذه الطريقة",
+    "أ ب سي دي معاً وإي وحدها لهذه الحالة",
+    "أ وبي وحدهما وسي دي إي معاً للمقارنة",
+    "أ سي إي معاً وبي دي معاً لهذه الحالة"
+   ],
+   "options_en": [
+    "ABE together and CD together in practice",
+    "ABCD together and E alone for prediction",
+    "AB alone and CDE together for prediction",
+    "ACE together and BD together in practice"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The two final groups are A, B, E and C, D. The ABCD-and-E split is the single-linkage result, and the other groupings are not shown.",
+   "explanation_ar": "المجموعتان النهائيتان هما أ وبي وإي، وسي ودي. أما تقسيم أب سي دي وإي فهو نتيجة الوصل المفرد، والتقسيمات الأخرى غير معروضة."
+  },
+  {
+   "id": "q12",
+   "concept_id": "complete_only_change",
+   "bloom_level": "Understand",
+   "question": "In the complete-linkage clustering example, what single calculation choice changes the final groups?",
+   "question_ar": "في مثال التجميع بالوصل الكامل، أي اختيار حسابي واحد يغيّر المجموعات النهائية؟",
+   "options": [
+    "Changing the number of points in this case for prediction",
+    "Renaming the matrix in practice in the model for the task",
+    "Using maximum instead of minimum in updates for the class",
+    "Cutting below every branch for the method in this setting"
+   ],
+   "options_ar": [
+    "تغيير عدد النقاط في هذه الحالة لهذه الطريقة كقاعدة",
+    "إعادة تسمية المصفوفة لهذه المهمة في النموذج للتنبؤ",
+    "استخدام الأكبر بدل الأصغر في التحديثات لهذه الحالة",
+    "القطع تحت كل فرع في هذه الحالة لهذه الطريقة كقاعدة"
+   ],
+   "options_en": [
+    "Changing the number of points in this case for prediction",
+    "Renaming the matrix in practice in the model for the task",
+    "Using maximum instead of minimum in updates for the class",
+    "Cutting below every branch for the method in this setting"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Switching the update from minimum to maximum changes the third merge and therefore the final split. Point count, matrix names and cutting below branches do not explain it.",
+   "explanation_ar": "تحويل التحديث من الأصغر إلى الأكبر يغيّر الدمج الثالث وبالتالي التقسيم النهائي. أما عدد النقاط وأسماء المصفوفة والقطع تحت الفروع فلا يفسر ذلك."
+  }
+ ]
+}
