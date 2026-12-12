@@ -1,0 +1,363 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch05_T08_Naive_Bayes_Example",
+ "topic": "Naive Bayes worked example and smoothing",
+ "topic_ar": "مثال بايز الساذج والتنعيم",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "nb_example_size",
+   "bloom_level": "Remember",
+   "question": "In the naive Bayes golf example, how many records are used?",
+   "question_ar": "في مثال الغولف لـ بايز الساذج، كم سجلاً يُستخدم؟",
+   "options": [
+    "Five in this setting",
+    "Fourteen in practice",
+    "Nine in this setting",
+    "Twelve for the class"
+   ],
+   "options_ar": [
+    "خمسة في النموذج",
+    "أربعة عشر للفئة",
+    "تسعة في النموذج",
+    "اثنا عشر كإجابة"
+   ],
+   "options_en": [
+    "Five in this setting",
+    "Fourteen in practice",
+    "Nine in this setting",
+    "Twelve for the class"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The example uses fourteen records; nine are yes and five are no. The other numbers are class counts or unrelated totals.",
+   "explanation_ar": "يستخدم المثال أربعة عشر سجلاً، تسعة نعم وخمسة لا. أما الأعداد الأخرى فهي عدد فئات أو إجماليات غير ذات صلة."
+  },
+  {
+   "id": "q2",
+   "concept_id": "nb_yes_prior",
+   "bloom_level": "Remember",
+   "question": "In the naive Bayes golf example, what is the prior for play equals yes?",
+   "question_ar": "في مثال الغولف لـ بايز الساذج، ما المسبق للعب نعم؟",
+   "options": [
+    "Five over fourteen in practice",
+    "Nine over five in this setting",
+    "Fourteen over nine in practice",
+    "Nine over fourteen in practice"
+   ],
+   "options_ar": [
+    "خمسة على أربعة عشر للفئة",
+    "تسعة على خمسة في النموذج",
+    "أربعة عشر على تسعة للفئة",
+    "تسعة على أربعة عشر للفئة"
+   ],
+   "options_en": [
+    "Five over fourteen in practice",
+    "Nine over five in this setting",
+    "Fourteen over nine in practice",
+    "Nine over fourteen in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "There are nine yes records out of fourteen, so the prior is nine over fourteen. Five over fourteen is the no prior and the other ratios are inverted.",
+   "explanation_ar": "توجد تسعة سجلات نعم من أربعة عشر، فالمسبق تسعة على أربعة عشر. وخمسة على أربعة عشر مسبق لا، والنسب الأخرى مقلوبة."
+  },
+  {
+   "id": "q3",
+   "concept_id": "nb_target_instance",
+   "bloom_level": "Remember",
+   "question": "In the naive Bayes golf example, what is the target instance?",
+   "question_ar": "في مثال الغولف لـ بايز الساذج، ما المثيل الهدف؟",
+   "options": [
+    "Sunny, hot, normal, not windy for the class",
+    "Rainy, cool, high, windy in this comparison",
+    "Overcast, mild, normal, windy for the class",
+    "Sunny, cool, high, not windy for prediction"
+   ],
+   "options_ar": [
+    "شمس وحار ورطب عادي بلا ريح لهذه المهمة",
+    "ممطر وبارد ورطب عالي بريح لهذه الطريقة",
+    "غائم ومعتدل ورطب عادي بريح لهذه المهمة",
+    "شمس وبارد ورطب عالي بلا ريح في النموذج"
+   ],
+   "options_en": [
+    "Sunny, hot, normal, not windy for the class",
+    "Rainy, cool, high, windy in this comparison",
+    "Overcast, mild, normal, windy for the class",
+    "Sunny, cool, high, not windy for prediction"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The instance to classify has sunny outlook, hot temperature, normal humidity and no wind. The other triples change one or more of those values.",
+   "explanation_ar": "المثيل المطلوب تصنيفه له طقس شمس وحرارة حارة ورطوبة عادية ولا ريح. أما المثيلات الأخرى فتغير قيمة أو أكثر."
+  },
+  {
+   "id": "q4",
+   "concept_id": "nb_winning_class",
+   "bloom_level": "Understand",
+   "question": "In the naive Bayes golf example, which class has the larger score?",
+   "question_ar": "في مثال الغولف لـ بايز الساذج، أي فئة ناتجها أكبر؟",
+   "options": [
+    "Play no for the task as an answer",
+    "Both are equal in this comparison",
+    "Play yes in practice in the model",
+    "Neither can be scored in practice"
+   ],
+   "options_ar": [
+    "اللعب لا في هذه الحالة",
+    "متساويتان لهذه الطريقة",
+    "اللعب نعم لهذه الطريقة",
+    "لا يمكن تسجيل أي للفئة"
+   ],
+   "options_en": [
+    "Play no for the task as an answer",
+    "Both are equal in this comparison",
+    "Play yes in practice in the model",
+    "Neither can be scored in practice"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The yes score is larger than the no score, so play is predicted as yes. The scores are not equal and both are computable.",
+   "explanation_ar": "ناتج نعم أكبر من ناتج لا، لذلك يتنبأ النموذج باللعب نعم. الناتجان ليسا متساويين وكلاهما قابل للحساب."
+  },
+  {
+   "id": "q5",
+   "concept_id": "nb_normalized_value",
+   "bloom_level": "Remember",
+   "question": "In the naive Bayes golf example, what is the normalized probability for play yes?",
+   "question_ar": "في مثال الغولف لـ بايز الساذج، ما الاحتمال المُعايير للعب نعم؟",
+   "options": [
+    "Thirteen percent in this setting",
+    "Eighty-six percent for the class",
+    "Fifty percent in this comparison",
+    "Ninety-nine percent in the model"
+   ],
+   "options_ar": [
+    "ثلاثة عشر بالمئة للمقارنة",
+    "ستة وثمانون بالمئة كإجابة",
+    "خمسون بالمئة لهذه الطريقة",
+    "تسعة وتسعون بالمئة كإجابة"
+   ],
+   "options_en": [
+    "Thirteen percent in this setting",
+    "Eighty-six percent for the class",
+    "Fifty percent in this comparison",
+    "Ninety-nine percent in the model"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Dividing the yes score by the total gives about eighty-six percent. Thirteen percent belongs to the no class, and the other values are not the computed share.",
+   "explanation_ar": "قسمة ناتج نعم على المجموع تعطي نحو ستة وثمانين بالمئة. وثلاثة عشر بالمئة للفئة لا، والقيمتان الأخريان ليست الحصة المحسوبة."
+  },
+  {
+   "id": "q6",
+   "concept_id": "nb_zero_cause",
+   "bloom_level": "Understand",
+   "question": "In naive Bayes classification, what causes the zero probability problem?",
+   "question_ar": "في تصنيف بايز الساذج، ما الذي يسبب مشكلة الاحتمال الصفري؟",
+   "options": [
+    "A large training set in this comparison",
+    "A high-class prior for the model output",
+    "A normalized score for the model output",
+    "An unseen value in a class in the model"
+   ],
+   "options_ar": [
+    "مجموعة تدريب كبيرة كإجابة",
+    "مسبق فئة مرتفع في النموذج",
+    "ناتج مُعايير لهذه الطريقة",
+    "قيمة لم تظهر في فئة للفئة"
+   ],
+   "options_en": [
+    "A large training set in this comparison",
+    "A high-class prior for the model output",
+    "A normalized score for the model output",
+    "An unseen value in a class in the model"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "If a feature value never appears in a class, its likelihood is zero. Large sets, high priors and normalization do not create a zero likelihood.",
+   "explanation_ar": "إذا لم تظهر قيمة خاصية في فئة، يكون احتمالها الشرطي صفراً. أما المجموعات الكبيرة والمسبقات المرتفعة والتنعيم فلا تخلق احتمالاً صفرياً."
+  },
+  {
+   "id": "q7",
+   "concept_id": "nb_zero_effect",
+   "bloom_level": "Understand",
+   "question": "In naive Bayes classification, what does one zero likelihood do?",
+   "question_ar": "في تصنيف بايز الساذج، ماذا يفعل احتمال شرطي صفري واحد؟",
+   "options": [
+    "Makes the whole score zero in practice",
+    "Doubles the score for the model output",
+    "Removes the prior for the model output",
+    "Sorts the features for the stated task"
+   ],
+   "options_ar": [
+    "يجعل الناتج كله صفراً للفئة",
+    "يُضاعف الناتج في هذه الحالة",
+    "يحذف المسبق للمقارنة كإجابة",
+    "يرتب الخصائص في هذا الإعداد"
+   ],
+   "options_en": [
+    "Makes the whole score zero in practice",
+    "Doubles the score for the model output",
+    "Removes the prior for the model output",
+    "Sorts the features for the stated task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Because class scores are products, a single zero likelihood makes the entire product zero. It does not double, remove or reorder anything.",
+   "explanation_ar": "لأن نتائج الفئات حاصل ضرب، يجعل احتمال صفري واحد الناتج كله صفراً. لا يضاعف ولا يحذف ولا يعيد ترتيب شيء."
+  },
+  {
+   "id": "q8",
+   "concept_id": "laplace_addition",
+   "bloom_level": "Remember",
+   "question": "In naive Bayes classification, what does Laplace smoothing add to each categorical count?",
+   "question_ar": "في تصنيف بايز الساذج، ماذا يضيف تنعيم لابلاس إلى كل عد فئوي؟",
+   "options": [
+    "The class count for the class",
+    "The feature count in practice",
+    "One for the task as an answer",
+    "The total records in practice"
+   ],
+   "options_ar": [
+    "عدد الفئة في النموذج",
+    "عدد الخصائص للمقارنة",
+    "واحداً في هذه الحالة",
+    "إجمالي السجلات للفئة"
+   ],
+   "options_en": [
+    "The class count for the class",
+    "The feature count in practice",
+    "One for the task as an answer",
+    "The total records in practice"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Laplace smoothing adds one to each categorical count so unseen values receive a nonzero probability. Class counts, feature counts and totals are not the added term.",
+   "explanation_ar": "يضيف تنعيم لابلاس واحداً إلى كل عد فئوي كي تحصل القيم غير المرئية على احتمال غير صفري. أما عدد الفئة والخصائص والإجمالي فليست المضاف."
+  },
+  {
+   "id": "q9",
+   "concept_id": "laplace_denominator",
+   "bloom_level": "Understand",
+   "question": "In Laplace smoothing, what does the denominator addition count?",
+   "question_ar": "في تنعيم لابلاس، ماذا يعدّ المضاف إلى المقام؟",
+   "options": [
+    "Total records for the prediction task",
+    "Possible feature values for the class",
+    "Class labels in practice in the model",
+    "Training cycles as a plausible answer"
+   ],
+   "options_ar": [
+    "إجمالي السجلات للفئة",
+    "قيم الخاصية المحتملة",
+    "تسميات الفئات كإجابة",
+    "دورات التدريب كإجابة"
+   ],
+   "options_en": [
+    "Total records for the prediction task",
+    "Possible feature values for the class",
+    "Class labels in practice in the model",
+    "Training cycles as a plausible answer"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The denominator adds the number of possible values of that feature. Records, labels and training cycles are not the smoothing denominator term.",
+   "explanation_ar": "يُضاف إلى المقام عدد القيم المحتملة للخاصية. أما السجلات والتسميات ودورات التدريب فليست حد التنعيم في المقام."
+  },
+  {
+   "id": "q10",
+   "concept_id": "nb_overcast_zero",
+   "bloom_level": "Analyze",
+   "question": "In the naive Bayes golf example, why does the no score become zero before smoothing?",
+   "question_ar": "في مثال الغولف لـ بايز الساذج، لماذا يصبح ناتج لا صفراً قبل التنعيم؟",
+   "options": [
+    "No has no prior in this setting for the learner",
+    "The features are sorted for the prediction task",
+    "The total is zero for prediction for the method",
+    "Overcast is absent from no records in the model"
+   ],
+   "options_ar": [
+    "لفئة لا مسبق عملياً لهذه الحالة",
+    "الخصائص مرتبة في النموذج للتنبؤ",
+    "المجموع صفر لهذه الطريقة كقاعدة",
+    "الغيم غائب عن سجلات لا للمقارنة"
+   ],
+   "options_en": [
+    "No has no prior in this setting for the learner",
+    "The features are sorted for the prediction task",
+    "The total is zero for prediction for the method",
+    "Overcast is absent from no records in the model"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Overcast never appears in a no record, so its likelihood is zero and the product collapses. The no class still has a prior and a nonzero total.",
+   "explanation_ar": "لا يظهر الغيم في أي سجل لا، فاحتماله الشرطي صفر وينهار حاصل الضرب. أما فئة لا فلديها مسبق ومجموع غير صفري."
+  },
+  {
+   "id": "q11",
+   "concept_id": "nb_smoothing_result",
+   "bloom_level": "Understand",
+   "question": "In the naive Bayes golf example, what does smoothing give an unseen value?",
+   "question_ar": "في مثال الغولف لـ بايز الساذج، ماذا يعطي التنعيم للقيمة غير المرئية؟",
+   "options": [
+    "A nonzero probability in practice",
+    "A zero probability for prediction",
+    "A class label for the stated task",
+    "A split rule for the model output"
+   ],
+   "options_ar": [
+    "احتمالاً غير صفري كإجابة",
+    "احتمالاً صفرياً للمقارنة",
+    "تسمية فئة في هذا الإعداد",
+    "قاعدة تقسيم لهذه الطريقة"
+   ],
+   "options_en": [
+    "A nonzero probability in practice",
+    "A zero probability for prediction",
+    "A class label for the stated task",
+    "A split rule for the model output"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Smoothing replaces the zero likelihood with a small positive value. It does not preserve zero, assign labels or define a split.",
+   "explanation_ar": "يستبدل التنعيم الاحتمال الصفري بقيمة موجبة صغيرة. لا يُبقي صفراً ولا يسنِد تسميات ولا يضع قاعدة تقسيم."
+  },
+  {
+   "id": "q12",
+   "concept_id": "nb_strength",
+   "bloom_level": "Remember",
+   "question": "In naive Bayes classification, which property is an advantage?",
+   "question_ar": "في تصنيف بايز الساذج، أي خاصية تُعد ميزة؟",
+   "options": [
+    "Exact feature interactions for the class",
+    "Zero training cost as a plausible answer",
+    "Fast training and prediction in practice",
+    "No probability estimates in this setting"
+   ],
+   "options_ar": [
+    "تفاعلات خصائص دقيقة في النموذج",
+    "تكلفة تدريب صفرية لهذه الطريقة",
+    "تدريب وتنبؤ سريعان لهذه المهمة",
+    "لا تقديرات احتمالية في النموذج"
+   ],
+   "options_en": [
+    "Exact feature interactions for the class",
+    "Zero training cost as a plausible answer",
+    "Fast training and prediction in practice",
+    "No probability estimates in this setting"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Naive Bayes trains and predicts quickly and works well with many features. It does not capture exact interactions and still estimates probabilities.",
+   "explanation_ar": "بايز الساذج سريع في التدريب والتنبؤ ويعمل جيداً مع خصائص كثيرة. لا يلتقط تفاعلات دقيقة لكنه يقدّر الاحتمالات."
+  }
+ ]
+}

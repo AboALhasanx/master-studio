@@ -1,0 +1,363 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch05_T04_ID3_Procedure_and_Example",
+ "topic": "ID3 procedure and worked example",
+ "topic_ar": "إجراء ID3 ومثال محسوب",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "id3_start",
+   "bloom_level": "Remember",
+   "question": "In the ID3 procedure, what is the starting point?",
+   "question_ar": "في إجراء ID3، ما نقطة البداية؟",
+   "options": [
+    "A single leaf for the stated task",
+    "The full training set in practice",
+    "The test file for the stated task",
+    "An empty tree for the stated task"
+   ],
+   "options_ar": [
+    "ورقة واحدة للمقارنة كإجابة",
+    "مجموعة التدريب كاملة للفئة",
+    "ملف الاختبار في هذه الحالة",
+    "شجرة فارغة للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "A single leaf for the stated task",
+    "The full training set in practice",
+    "The test file for the stated task",
+    "An empty tree for the stated task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "ID3 starts from the complete training dataset, then measures entropy and gains. Leaves, test files and empty trees are results or other stages.",
+   "explanation_ar": "يبدأ ID3 من مجموعة التدريب كاملة، ثم يقيس الإنتروبيا والكسب. أما الأوراق وملفات الاختبار والشجرة الفارغة فنتائج أو مراحل أخرى."
+  },
+  {
+   "id": "q2",
+   "concept_id": "id3_first_calc",
+   "bloom_level": "Remember",
+   "question": "In the ID3 procedure, what is calculated first?",
+   "question_ar": "في إجراء ID3، ماذا يُحسب أولاً؟",
+   "options": [
+    "Distance matrix in this setting",
+    "Prior class count for the class",
+    "Margin width in this comparison",
+    "Dataset entropy in this setting"
+   ],
+   "options_ar": [
+    "مصفوفة المسافات للمقارنة",
+    "عدد الفئات المسبق كإجابة",
+    "عرض الهامش في هذه الحالة",
+    "إنتروبيا البيانات كإجابة"
+   ],
+   "options_en": [
+    "Distance matrix in this setting",
+    "Prior class count for the class",
+    "Margin width in this comparison",
+    "Dataset entropy in this setting"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The procedure starts by calculating the entropy of the dataset before comparing attributes. Distances, priors and margins are not part of this step.",
+   "explanation_ar": "يبدأ الإجراء بحساب إنتروبيا البيانات قبل مقارنة الخصائص. أما المسافات والاحتمالات المسبقة والهوامش فليست جزءاً من هذه الخطوة."
+  },
+  {
+   "id": "q3",
+   "concept_id": "id3_gain_calc",
+   "bloom_level": "Remember",
+   "question": "In the ID3 procedure, what is calculated for each available attribute?",
+   "question_ar": "في إجراء ID3، ماذا يُحسب لكل خاصية متاحة؟",
+   "options": [
+    "Information gain for the class",
+    "Class prior in this comparison",
+    "Vector norm in this comparison",
+    "Smoothing count for prediction"
+   ],
+   "options_ar": [
+    "كسب المعلومات في هذه الحالة",
+    "الاحتمال المسبق للفئة للفئة",
+    "معيار المتجه في هذا الإعداد",
+    "عدد التنعيم للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "Information gain for the class",
+    "Class prior in this comparison",
+    "Vector norm in this comparison",
+    "Smoothing count for prediction"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "ID3 computes information gain for each available attribute and chooses the largest. Priors, norms and smoothing counts belong to other methods.",
+   "explanation_ar": "يحسب ID3 كسب المعلومات لكل خاصية متاحة ويختار الأكبر. أما الاحتمالات المسبقة والمعايير وعدد التنعيم فتخص طرقاً أخرى."
+  },
+  {
+   "id": "q4",
+   "concept_id": "id3_split_rule",
+   "bloom_level": "Understand",
+   "question": "In the ID3 procedure, how is the dataset split?",
+   "question_ar": "في إجراء ID3، كيف تُقسم مجموعة البيانات؟",
+   "options": [
+    "By file size for the learner in the given model",
+    "By record order in this setting for the learner",
+    "By values of the chosen attribute for the class",
+    "By class name length for the class in this case"
+   ],
+   "options_ar": [
+    "حسب حجم الملف في النموذج",
+    "حسب ترتيب السجلات كإجابة",
+    "حسب قيم الخاصية المختارة",
+    "حسب طول اسم الفئة كإجابة"
+   ],
+   "options_en": [
+    "By file size for the learner in the given model",
+    "By record order in this setting for the learner",
+    "By values of the chosen attribute for the class",
+    "By class name length for the class in this case"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The chosen attribute defines the split and each of its values forms a branch. Size, order and name length are not split criteria.",
+   "explanation_ar": "تحدد الخاصية المختارة التقسيم وكل قيمة من قيمها.frعاً. أما الحجم والترتيب وطول الاسم فليست معايير تقسيم."
+  },
+  {
+   "id": "q5",
+   "concept_id": "id3_repeat",
+   "bloom_level": "Understand",
+   "question": "In the ID3 procedure, what happens inside each resulting subset?",
+   "question_ar": "في إجراء ID3، ماذا يحدث داخل كل مجموعة ناتجة؟",
+   "options": [
+    "Stop unconditionally in practice",
+    "Repeat with remaining attributes",
+    "Delete the labels for prediction",
+    "Merge all classes for prediction"
+   ],
+   "options_ar": [
+    "يتوقف بلا شرط في هذا الإعداد لهذه المهمة",
+    "تُكرر العملية بالخصائص المتبقية للمقارنة",
+    "تُحذف التسميات للتنبؤ عملياً لهذه الحالة",
+    "تُدمج كل الفئات في النموذج للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "Stop unconditionally in practice",
+    "Repeat with remaining attributes",
+    "Delete the labels for prediction",
+    "Merge all classes for prediction"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Each subset is processed again using the attributes that remain. Stopping is conditional, labels are needed and classes are not merged.",
+   "explanation_ar": "تُعالج كل مجموعة ناتجة مرة أخرى بالخصائص المتبقية. أما التوقف فمشروط، والتسميات مطلوبة، والفئات لا تُدمج."
+  },
+  {
+   "id": "q6",
+   "concept_id": "id3_stop_pure",
+   "bloom_level": "Remember",
+   "question": "In the ID3 procedure, when does a node stop splitting?",
+   "question_ar": "في إجراء ID3، متى يتوقف العقدة عن التقسيم؟",
+   "options": [
+    "The tree has a root for the model output",
+    "A file is opened for the prediction task",
+    "A feature is renamed for the stated task",
+    "All records share one class in the model"
+   ],
+   "options_ar": [
+    "للشجرة جذر عملياً لهذه الحالة",
+    "يُفتح ملف لهذه الطريقة كقاعدة",
+    "تُغيَّر خاصية للمقارنة كإجابة",
+    "تشترك كل السجلات في فئة واحدة"
+   ],
+   "options_en": [
+    "The tree has a root for the model output",
+    "A file is opened for the prediction task",
+    "A feature is renamed for the stated task",
+    "All records share one class in the model"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "A node stops when its records are pure, meaning they all belong to one class. Having a root, opening a file or renaming a feature is not a stopping condition.",
+   "explanation_ar": "يتوقف العقدة عندما تكون سجلاته نقية، أي تنتمي كلها إلى فئة واحدة. أما وجود جذر أو فتح ملف أو تغيير خاصية فليس شرط توقف."
+  },
+  {
+   "id": "q7",
+   "concept_id": "id3_target",
+   "bloom_level": "Remember",
+   "question": "In the ID3 worked example, what is the target variable?",
+   "question_ar": "في المثال المحسوب لـ ID3، ما المتغير الهدف؟",
+   "options": [
+    "Whether the person plays for prediction",
+    "The weather station for the stated task",
+    "A stored format for the prediction task",
+    "The tree depth in practice in the model"
+   ],
+   "options_ar": [
+    "ما إذا كان الشخص يلعب",
+    "محطة الطقس في النموذج",
+    "صيغة الملف في النموذج",
+    "عمق الشجرة في النموذج"
+   ],
+   "options_en": [
+    "Whether the person plays for prediction",
+    "The weather station for the stated task",
+    "A stored format for the prediction task",
+    "The tree depth in practice in the model"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The example predicts the yes-or-no variable about playing outside. The station, file format and tree depth are not target variables.",
+   "explanation_ar": "يتنبأ المثال بالمتغير نعم أو لا حول اللعب في الخارج. أما المحطة وصيغة الملف وعمق الشجرة فليست متغيرات هدف."
+  },
+  {
+   "id": "q8",
+   "concept_id": "id3_dataset_size",
+   "bloom_level": "Remember",
+   "question": "In the ID3 worked example, how many records are in the dataset?",
+   "question_ar": "في المثال المحسوب لـ ID3، كم سجلاً في البيانات؟",
+   "options": [
+    "Three in practice",
+    "Seven in practice",
+    "Five in the model",
+    "Ten for the class"
+   ],
+   "options_ar": [
+    "ثلاثة للفئة",
+    "سبعة كإجابة",
+    "خمسة كإجابة",
+    "عشرة كإجابة"
+   ],
+   "options_en": [
+    "Three in practice",
+    "Seven in practice",
+    "Five in the model",
+    "Ten for the class"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The weather dataset in this example has five records. The other counts do not match that table.",
+   "explanation_ar": "تحتوي بيانات الطقس في هذا المثال على خمسة سجلات. أما الأعداد الأخرى فلا تطابق الجدول."
+  },
+  {
+   "id": "q9",
+   "concept_id": "id3_gain_compare",
+   "bloom_level": "Analyze",
+   "question": "In the ID3 worked example, how does temperature gain compare with weather gain?",
+   "question_ar": "في المثال المحسوب لـ ID3، كيف يقارن كسب الحرارة بكسب الطقس؟",
+   "options": [
+    "Higher than weather in practice",
+    "Lower than weather in the model",
+    "Equal to weather for prediction",
+    "Undefined as a plausible answer"
+   ],
+   "options_ar": [
+    "أعلى من الطقس في النموذج",
+    "أقل من الطقس لهذه المهمة",
+    "مساوٍ للطقس لهذه الطريقة",
+    "غير معرَّف في هذه الحالة"
+   ],
+   "options_en": [
+    "Higher than weather in practice",
+    "Lower than weather in the model",
+    "Equal to weather for prediction",
+    "Undefined as a plausible answer"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Weather produces pure subsets and the larger gain, while temperature leaves an impure group and a smaller gain. It is neither higher nor equal.",
+   "explanation_ar": "ينتج الطقس مجموعات نقية وكسباً أكبر، أما الحرارة فتترك مجموعة غير نقية وكسباً أصغر. ليس أعلى ولا مساوياً."
+  },
+  {
+   "id": "q10",
+   "concept_id": "id3_root_choice",
+   "bloom_level": "Understand",
+   "question": "In the ID3 worked example, which attribute becomes the root?",
+   "question_ar": "في المثال المحسوب لـ ID3، أي خاصية تصبح الجذر؟",
+   "options": [
+    "Temperature for prediction",
+    "Play decision in the model",
+    "Record number in the model",
+    "Weather in this comparison"
+   ],
+   "options_ar": [
+    "الحرارة للمقارنة",
+    "قرار اللعب للفئة",
+    "رقم السجل كإجابة",
+    "الطقس في النموذج"
+   ],
+   "options_en": [
+    "Temperature for prediction",
+    "Play decision in the model",
+    "Record number in the model",
+    "Weather in this comparison"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Weather has the highest information gain and is chosen as the root. Temperature has lower gain, and the decision or record number is not an input attribute.",
+   "explanation_ar": "للطقس أعلى كسب معلومات، لذلك اختير جذراً. أما الحرارة فكسبها أقل، والقرار أو رقم السجل ليس خاصية إدخال."
+  },
+  {
+   "id": "q11",
+   "concept_id": "id3_pure_branches",
+   "bloom_level": "Understand",
+   "question": "In the ID3 worked example, why are all root branches leaves?",
+   "question_ar": "في المثال المحسوب لـ ID3، لماذا كل فروع الجذر أوراق؟",
+   "options": [
+    "Each subset is pure for prediction",
+    "Attributes are missing in practice",
+    "The tree is pruned in this setting",
+    "Labels are ignored in this setting"
+   ],
+   "options_ar": [
+    "كل مجموعة نقية لهذه الطريقة",
+    "الخصائص مفقودة لهذه الطريقة",
+    "الشجرة مُقلَّمة لهذه المهمة",
+    "التسميات مُهمَلة في النموذج"
+   ],
+   "options_en": [
+    "Each subset is pure for prediction",
+    "Attributes are missing in practice",
+    "The tree is pruned in this setting",
+    "Labels are ignored in this setting"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Every weather value yields records of one class, so no further split is needed. Missing attributes, pruning and ignored labels do not apply here.",
+   "explanation_ar": "كل قيمة للطقس تعطي سجلات من فئة واحدة، لذلك لا حاجة لتقسيم آخر. والخصائص المفقودة والتقليم وإهمال التسميات لا تنطبق هنا."
+  },
+  {
+   "id": "q12",
+   "concept_id": "id3_new_record",
+   "bloom_level": "Apply",
+   "question": "In the ID3 worked example, what is predicted for a rainy record?",
+   "question_ar": "في المثال المحسوب لـ ID3، ماذا يتنبأ النموذج لسجل ممطر؟",
+   "options": [
+    "Play is no in practice in the model",
+    "No prediction as a plausible answer",
+    "Play is yes for the prediction task",
+    "Temperature is tested for the class"
+   ],
+   "options_ar": [
+    "اللعب لا لهذه المهمة",
+    "لا تنبؤ لهذه الطريقة",
+    "اللعب نعم في النموذج",
+    "تُختبر الحرارة للفئة"
+   ],
+   "options_en": [
+    "Play is no in practice in the model",
+    "No prediction as a plausible answer",
+    "Play is yes for the prediction task",
+    "Temperature is tested for the class"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The rain leaf contains yes records, so the record is classified as yes and temperature is not tested on that path.",
+   "explanation_ar": "ورقة المطر تحتوي سجلات نعم، لذلك يُصنَّف السجل بنعم ولا تُختبر الحرارة في هذا المسار."
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch05_T09_KNN_Foundations_and_Example",
+ "topic": "KNN foundations and worked example",
+ "topic_ar": "أساسيات KNN ومثال محسوب",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "knn_prediction",
+   "bloom_level": "Remember",
+   "question": "In KNN classification, how is a new case predicted?",
+   "question_ar": "في تصنيف KNN، كيف يتنبأ النموذج بحالة جديدة؟",
+   "options": [
+    "From a written rule set in practice in the model",
+    "From the nearest labeled examples for prediction",
+    "From a fitted tree for prediction for the method",
+    "From class priors only for the task as an answer"
+   ],
+   "options_ar": [
+    "من قواعد مكتوبة لهذه المهمة",
+    "من أمثلة موسومة قريبة للفئة",
+    "من شجرة مُلائمة لهذه المهمة",
+    "من مسبقات الفئات فقط كإجابة"
+   ],
+   "options_en": [
+    "From a written rule set in practice in the model",
+    "From the nearest labeled examples for prediction",
+    "From a fitted tree for prediction for the method",
+    "From class priors only for the task as an answer"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "KNN stores labeled examples and predicts from the closest ones. Rules, trees and priors alone do not define this method.",
+   "explanation_ar": "يخزن KNN أمثلة موسومة ويتنبأ من أقربها. أما القواعد والشجر والمسبقات وحدها فلا تحدد هذه الطريقة."
+  },
+  {
+   "id": "q2",
+   "concept_id": "knn_lazy",
+   "bloom_level": "Remember",
+   "question": "In KNN classification, why is the method called lazy?",
+   "question_ar": "في تصنيف KNN، لماذا تُسمى الطريقة كسولة؟",
+   "options": [
+    "It never stores data in the model",
+    "It has no query step in the model",
+    "It requires a tree for prediction",
+    "No model is built during training"
+   ],
+   "options_ar": [
+    "لا تخزن بيانات في هذه الحالة",
+    "لا خطوة استعلام لهذه الطريقة",
+    "تتطلب شجرة في النموذج للتنبؤ",
+    "لا يُبنى نموذج أثناء التدريب"
+   ],
+   "options_en": [
+    "It never stores data in the model",
+    "It has no query step in the model",
+    "It requires a tree for prediction",
+    "No model is built during training"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "KNN delays computation until a query arrives and keeps the training examples. It does store data, has a query step and does not need a tree.",
+   "explanation_ar": "يؤجل KNN الحساب حتى وصول استعلام ويحتفظ بأمثلة التدريب. يخزن بيانات، وله خطوة استعلام، ولا يحتاج شجرة."
+  },
+  {
+   "id": "q3",
+   "concept_id": "knn_assumption",
+   "bloom_level": "Understand",
+   "question": "In KNN classification, what assumption is used?",
+   "question_ar": "في تصنيف KNN، أي افتراض يُستخدم؟",
+   "options": [
+    "Similar cases have similar outcomes in practice",
+    "All cases are identical for the prediction task",
+    "Classes are pre-sorted in practice in the model",
+    "Labels are hidden for prediction for the method"
+   ],
+   "options_ar": [
+    "الحالات المتشابهة نتائجها متشابهة",
+    "كل الحالات متطابقة في هذا الإعداد",
+    "الفئات مرتبة سلفاً في هذا الإعداد",
+    "التسميات مخفية عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "Similar cases have similar outcomes in practice",
+    "All cases are identical for the prediction task",
+    "Classes are pre-sorted in practice in the model",
+    "Labels are hidden for prediction for the method"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "KNN assumes nearby examples share outcomes. Identical cases, pre-sorted classes and hidden labels are not the basis of neighbor-based prediction.",
+   "explanation_ar": "يفترض KNN أن الأمثلة القريبة نتائجها متشابهة. أما تطابق الحالات وترتيب الفئات وإخفاء التسميات فليس أساس التنبؤ بالجيران."
+  },
+  {
+   "id": "q4",
+   "concept_id": "knn_distance",
+   "bloom_level": "Understand",
+   "question": "In KNN classification, what is used to find neighbors for numeric features?",
+   "question_ar": "في تصنيف KNN، ماذا يُستخدم لإيجاد الجيران للخصائص العددية؟",
+   "options": [
+    "A gain ratio for the model output",
+    "A class prior for the stated task",
+    "A distance measure for prediction",
+    "A pruning rule in this comparison"
+   ],
+   "options_ar": [
+    "نسبة كسب للمقارنة",
+    "احتمال مسبق للفئة",
+    "مقياس مسافة للفئة",
+    "قاعدة تقليم للفئة"
+   ],
+   "options_en": [
+    "A gain ratio for the model output",
+    "A class prior for the stated task",
+    "A distance measure for prediction",
+    "A pruning rule in this comparison"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Distances are computed and sorted to find the closest examples. Gain ratios, priors and pruning belong to other algorithms.",
+   "explanation_ar": "تُحسب المسافات وتُرتب لإيجاد أقرب الأمثلة. أما نسب الكسب والمسبقات والتقليم فتخص خوارزميات أخرى."
+  },
+  {
+   "id": "q5",
+   "concept_id": "knn_vote",
+   "bloom_level": "Understand",
+   "question": "In KNN classification, how is the class chosen?",
+   "question_ar": "في تصنيف KNN، كيف تُختار الفئة؟",
+   "options": [
+    "The first neighbor for the stated task",
+    "Majority among neighbors for the class",
+    "The largest feature in this comparison",
+    "The smallest distance only in practice"
+   ],
+   "options_ar": [
+    "الجار الأول لهذه المهمة",
+    "أغلبية الجيران للمقارنة",
+    "أكبر خاصية لهذه الطريقة",
+    "أصغر مسافة فقط للمقارنة"
+   ],
+   "options_en": [
+    "The first neighbor for the stated task",
+    "Majority among neighbors for the class",
+    "The largest feature in this comparison",
+    "The smallest distance only in practice"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Classification counts labels among the chosen neighbors and takes the most frequent class. One neighbor, one feature or one distance is not the voting rule.",
+   "explanation_ar": "يعدّ التصنيف تسميات الجيران المختارين ويأخذ الفئة الأكثر تكراراً. أما جار واحد أو خاصية واحدة أو مسافة واحدة فليست قاعدة التصويت."
+  },
+  {
+   "id": "q6",
+   "concept_id": "knn_regression",
+   "bloom_level": "Remember",
+   "question": "In KNN regression, what is predicted?",
+   "question_ar": "في انحدار KNN، ماذا يتنبأ النموذج؟",
+   "options": [
+    "A class vote for the prediction task",
+    "A tree leaf in practice in the model",
+    "A gain ratio for the prediction task",
+    "An average of neighbors in the model"
+   ],
+   "options_ar": [
+    "تصويت فئة في النموذج",
+    "ورقة شجرة في النموذج",
+    "نسبة كسب لهذه المهمة",
+    "متوسط الجيران كإجابة"
+   ],
+   "options_en": [
+    "A class vote for the prediction task",
+    "A tree leaf in practice in the model",
+    "A gain ratio for the prediction task",
+    "An average of neighbors in the model"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "For regression, KNN averages the target values of the nearest examples. Class voting, leaves and gain ratios are not regression outputs.",
+   "explanation_ar": "في الانحدار، متوسط KNN قيم الهدف لأقرب الأمثلة. أما تصويت الفئات والأوراق ونسب الكسب فليست نواتج انحدار."
+  },
+  {
+   "id": "q7",
+   "concept_id": "knn_compute_time",
+   "bloom_level": "Remember",
+   "question": "In KNN classification, when does most computation happen?",
+   "question_ar": "في تصنيف KNN، متى يحدث معظم الحساب؟",
+   "options": [
+    "When a query is classified for the class",
+    "During model fitting for the stated task",
+    "While naming features in this comparison",
+    "During file storage for the model output"
+   ],
+   "options_ar": [
+    "عند تصنيف استعلام للمقارنة",
+    "أثناء ملاءمة النموذج للفئة",
+    "أثناء تسمية الخصائص كإجابة",
+    "أثناء تخزين الملف للمقارنة"
+   ],
+   "options_en": [
+    "When a query is classified for the class",
+    "During model fitting for the stated task",
+    "While naming features in this comparison",
+    "During file storage for the model output"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Because training only stores examples, the main cost occurs at query time. Fitting, naming and storage are not the heavy computation.",
+   "explanation_ar": "لأن التدريب يخزن الأمثلة فقط، يكون العبء الأكبر وقت الاستعلام. أما الملاءمة والتسمية والتخزين فليست الحساب الثقيل."
+  },
+  {
+   "id": "q8",
+   "concept_id": "knn_small_k",
+   "bloom_level": "Understand",
+   "question": "In KNN classification, what can a very small neighborhood cause?",
+   "question_ar": "في تصنيف KNN، ماذا قد يسبب جوار صغير جداً؟",
+   "options": [
+    "Over-smoothing in this comparison",
+    "Loss of all labels for prediction",
+    "Sensitivity to noise in the model",
+    "Zero distance for the stated task"
+   ],
+   "options_ar": [
+    "تنعيماً زائداً لهذه المهمة",
+    "فقدان كل التسميات للمقارنة",
+    "حساسية للضجيج لهذه الطريقة",
+    "مسافة صفرية في هذا الإعداد"
+   ],
+   "options_en": [
+    "Over-smoothing in this comparison",
+    "Loss of all labels for prediction",
+    "Sensitivity to noise in the model",
+    "Zero distance for the stated task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A small neighborhood can follow an outlier or noisy point. Over-smoothing comes from a large neighborhood, and labels or distance are not lost.",
+   "explanation_ar": "قد يتبع الجوار الصغير نقطة شاذة أو مشوشة. أما التنعيم الزائد فيأتي من جوار كبير، والتسميات والمسافة لا تُفقد."
+  },
+  {
+   "id": "q9",
+   "concept_id": "knn_large_k",
+   "bloom_level": "Understand",
+   "question": "In KNN classification, what happens when too many neighbors vote?",
+   "question_ar": "في تصنيف KNN، ماذا يحدث حين يصوّت عدد كبير جداً من الجيران؟",
+   "options": [
+    "Noise sensitivity for the stated task",
+    "Over-smoothing of classes in practice",
+    "Missing neighbors for the stated task",
+    "Empty training set in this comparison"
+   ],
+   "options_ar": [
+    "حساسية للضجيج في هذه الحالة",
+    "تنعيماً زائداً للفئات للفئة",
+    "غياب الجيران في هذا الإعداد",
+    "مجموعة تدريب فارغة للمقارنة"
+   ],
+   "options_en": [
+    "Noise sensitivity for the stated task",
+    "Over-smoothing of classes in practice",
+    "Missing neighbors for the stated task",
+    "Empty training set in this comparison"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "A large neighborhood smooths away local class patterns. Noise sensitivity belongs to small neighborhoods, and missing neighbors or empty sets are not the issue.",
+   "explanation_ar": "الجوار الكبير يُملس الأنماط المحلية للفئات. أما الحساسية للضجيج فتخص الجوار الصغير، وغياب الجيران أو فراغ المجموعة ليس المشكلة."
+  },
+  {
+   "id": "q10",
+   "concept_id": "knn_scaling",
+   "bloom_level": "Understand",
+   "question": "In KNN classification, why are feature scales important?",
+   "question_ar": "في تصنيف KNN، لماذا تهم مقاييس الخصائص؟",
+   "options": [
+    "Labels become numeric in the model",
+    "The tree gets deeper for the class",
+    "Pruning becomes easier in practice",
+    "Large ranges can dominate distance"
+   ],
+   "options_ar": [
+    "تتحول التسميات إلى أرقام لهذه المهمة",
+    "تزداد عمق الشجرة لهذه الطريقة كقاعدة",
+    "يصبح التقليم أسهل عملياً لهذه الحالة",
+    "المديات الكبيرة قد تهيمن على المسافة"
+   ],
+   "options_en": [
+    "Labels become numeric in the model",
+    "The tree gets deeper for the class",
+    "Pruning becomes easier in practice",
+    "Large ranges can dominate distance"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Distance-based methods can be dominated by a feature with a much larger numeric range. Labels stay categorical, and KNN has no tree or pruning step.",
+   "explanation_ar": "قد تهيمن خاصية بمدى عددي أكبر على المسافة. أما التسميات فتبقى فئوية، ولا يوجد في KNN شجرة أو خطوة تقليم."
+  },
+  {
+   "id": "q11",
+   "concept_id": "knn_example_query",
+   "bloom_level": "Apply",
+   "question": "In the KNN worked example, what class is assigned to the query point?",
+   "question_ar": "في المثال المحسوب لـ KNN، أي فئة تُسنَد إلى نقطة الاستعلام؟",
+   "options": [
+    "Class A in the model",
+    "Class B in the model",
+    "Class C in the model",
+    "No class in practice"
+   ],
+   "options_ar": [
+    "الفئة A للفئة",
+    "الفئة B للفئة",
+    "الفئة C للفئة",
+    "لا فئة كإجابة"
+   ],
+   "options_en": [
+    "Class A in the model",
+    "Class B in the model",
+    "Class C in the model",
+    "No class in practice"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "With three neighbors, two votes go to class A and one to class B, so the query is assigned to class A.",
+   "explanation_ar": "مع ثلاثة جيران يذهب صوتان إلى الفئة A وصوت إلى الفئة B، لذلك تُسنَد نقطة الاستعلام إلى الفئة A."
+  },
+  {
+   "id": "q12",
+   "concept_id": "knn_storage",
+   "bloom_level": "Remember",
+   "question": "In KNN classification, what does training keep?",
+   "question_ar": "في تصنيف KNN، ماذا يحتفظ التدريب؟",
+   "options": [
+    "Only the class names in practice",
+    "Only the distances for the class",
+    "The labeled examples in practice",
+    "A compact rule tree in the model"
+   ],
+   "options_ar": [
+    "أسماء الفئات فقط كإجابة",
+    "المسافات فقط في النموذج",
+    "الأمثلة الموسومة كإجابة",
+    "شجرة قواعد مضغوطة للفئة"
+   ],
+   "options_en": [
+    "Only the class names in practice",
+    "Only the distances for the class",
+    "The labeled examples in practice",
+    "A compact rule tree in the model"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "KNN retains the stored labeled examples for later distance calculations. Class names alone, distances alone and rule trees are not the stored training content.",
+   "explanation_ar": "يحتفظ KNN بالأمثلة الموسومة لحساب المسافات لاحقاً. أما أسماء الفئات وحدها والمسافات وحدها وشجر القواعد فليست محتوى التدريب المخزن."
+  }
+ ]
+}

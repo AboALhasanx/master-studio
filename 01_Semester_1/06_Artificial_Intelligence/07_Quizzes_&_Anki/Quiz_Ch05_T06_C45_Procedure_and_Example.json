@@ -1,0 +1,363 @@
+{
+ "schema_version": 2,
+ "subject_id": "06_Artificial_Intelligence",
+ "subject_title": "الذكاء الاصطناعي",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch05_T06_C45_Procedure_and_Example",
+ "topic": "C4.5 procedure and worked example",
+ "topic_ar": "إجراء C4.5 ومثال محسوب",
+ "instructor_ar": "أ.د. سيف علي السعيدي",
+ "instructor": "Prof. Dr. Saif Ali Al-Saidi",
+ "subject": "06_Artificial_Intelligence",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "c45_example_size",
+   "bloom_level": "Remember",
+   "question": "In the C4.5 golf example, how many records are used?",
+   "question_ar": "في مثال الغولف لـ C4.5، كم سجلاً يُستخدم؟",
+   "options": [
+    "Five in this setting",
+    "Fourteen in practice",
+    "Eight for prediction",
+    "Twenty for the class"
+   ],
+   "options_ar": [
+    "خمسة في هذه الحالة",
+    "أربعة عشر للمقارنة",
+    "ثمانية لهذه المهمة",
+    "عشرون لهذه الطريقة"
+   ],
+   "options_en": [
+    "Five in this setting",
+    "Fourteen in practice",
+    "Eight for prediction",
+    "Twenty for the class"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The worked example uses fourteen labelled records, including the day identifiers as row names only. The other counts are not the dataset size.",
+   "explanation_ar": "يستخدم المثال المحسوب أربعة عشر سجلاً موسوماً، وأسماء الأيام مجرد معرفات صفوف. أما الأعداد الأخرى فليست حجم البيانات."
+  },
+  {
+   "id": "q2",
+   "concept_id": "c45_day_labels",
+   "bloom_level": "Understand",
+   "question": "In the C4.5 golf example, what are the day labels used for?",
+   "question_ar": "في مثال الغولف لـ C4.5، ماذا تُستخدم أسماء الأيام؟",
+   "options": [
+    "Splitting the tree in practice",
+    "Computing gain in this setting",
+    "Replacing features in practice",
+    "Identifying rows for the class"
+   ],
+   "options_ar": [
+    "تقسيم الشجرة للمقارنة",
+    "حساب الكسب في النموذج",
+    "استبدال الخصائص للفئة",
+    "تحديد الصفوف للمقارنة"
+   ],
+   "options_en": [
+    "Splitting the tree in practice",
+    "Computing gain in this setting",
+    "Replacing features in practice",
+    "Identifying rows for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Day labels identify records and are not candidate attributes. Splits, gains and model features use Outlook, Temperature, Humidity and Wind.",
+   "explanation_ar": "أسماء الأيام تحدد السجلات وليست خصائص مرشحة. أما التقسيم والكسب والخصائص فتستخدم الطقس والحرارة والرطوبة والريح."
+  },
+  {
+   "id": "q3",
+   "concept_id": "c45_root_candidates",
+   "bloom_level": "Remember",
+   "question": "In the C4.5 golf example, which attributes are evaluated first?",
+   "question_ar": "في مثال الغولف لـ C4.5، أي خصائص تُقيَّم أولاً؟",
+   "options": [
+    "Outlook, temperature, humidity, wind in the model",
+    "Day, class, score, count in practice in the model",
+    "Leaf, branch, root, depth for the prediction task",
+    "Train, test, label, file in practice in the model"
+   ],
+   "options_ar": [
+    "الطقس والحرارة والرطوبة والريح كإجابة",
+    "اليوم والفئة والنتيجة والعدد للمقارنة",
+    "ورقة وفرع وجذر وعمق في النموذج للتنبؤ",
+    "تدريب واختبار وتسمية وملف لهذه المهمة"
+   ],
+   "options_en": [
+    "Outlook, temperature, humidity, wind in the model",
+    "Day, class, score, count in practice in the model",
+    "Leaf, branch, root, depth for the prediction task",
+    "Train, test, label, file in practice in the model"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The first comparison uses the four input attributes. Day names, tree parts and workflow terms are not candidate input attributes.",
+   "explanation_ar": "تستخدم المقارنة الأولى الخصائص الأربع. أما أسماء الأيام وأجزاء الشجرة ومصطلحات سير العمل فليست خصائص إدخال مرشحة."
+  },
+  {
+   "id": "q4",
+   "concept_id": "c45_eligible",
+   "bloom_level": "Analyze",
+   "question": "In the C4.5 golf example, which attributes meet the average-gain condition?",
+   "question_ar": "في مثال الغولف لـ C4.5، أي خصائص تحقق شرط متوسط الكسب؟",
+   "options": [
+    "Temperature and wind for prediction",
+    "All four attributes in this setting",
+    "Outlook and humidity for prediction",
+    "Only the root attribute in practice"
+   ],
+   "options_ar": [
+    "الحرارة والريح في النموذج",
+    "الخصائص الأربع كلها للفئة",
+    "الطقس والرطوبة في النموذج",
+    "الخاصية الجذرية فقط للفئة"
+   ],
+   "options_en": [
+    "Temperature and wind for prediction",
+    "All four attributes in this setting",
+    "Outlook and humidity for prediction",
+    "Only the root attribute in practice"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Outlook and humidity exceed the average information gain; temperature and wind fall below it. Not all four qualify and the root is chosen afterwards.",
+   "explanation_ar": "الطقس والرطوبة يتجاوزان متوسط كسب المعلومات، أما الحرارة والريح فأقل منه. ليست الأربع كلها مؤهلة، والجذر يُختار بعد ذلك."
+  },
+  {
+   "id": "q5",
+   "concept_id": "c45_root",
+   "bloom_level": "Understand",
+   "question": "In the C4.5 golf example, which attribute is selected at the root?",
+   "question_ar": "في مثال الغولف لـ C4.5، أي خاصية تُختار في الجذر؟",
+   "options": [
+    "Humidity for prediction",
+    "Outlook in this setting",
+    "Temperature in practice",
+    "Wind in this comparison"
+   ],
+   "options_ar": [
+    "الرطوبة كإجابة",
+    "الطقس للمقارنة",
+    "الحرارة كإجابة",
+    "الريح للمقارنة"
+   ],
+   "options_en": [
+    "Humidity for prediction",
+    "Outlook in this setting",
+    "Temperature in practice",
+    "Wind in this comparison"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Outlook has the slightly higher eligible gain ratio and becomes the root. Humidity is close but lower, and the other two fail the average-gain filter.",
+   "explanation_ar": "للطقس نسبة كسب مؤهلة أعلى قليلاً فيصبح الجذر. والرطوبة قريبة لكنها أقل، والخاصيتان الأخريان لا تجتازان فلتر متوسط الكسب."
+  },
+  {
+   "id": "q6",
+   "concept_id": "c45_overcast_leaf",
+   "bloom_level": "Understand",
+   "question": "In the C4.5 golf example, why is the overcast branch a leaf?",
+   "question_ar": "في مثال الغولف لـ C4.5، لماذا فرع الغيم ورقة؟",
+   "options": [
+    "It has missing values for the class",
+    "It is the root for the model output",
+    "It has the largest gain in practice",
+    "All its records are yes in practice"
+   ],
+   "options_ar": [
+    "لديه قيم مفقودة كإجابة",
+    "هو الجذر في هذه الحالة",
+    "لديه أكبر كسب للمقارنة",
+    "كل سجلاته نعم للمقارنة"
+   ],
+   "options_en": [
+    "It has missing values for the class",
+    "It is the root for the model output",
+    "It has the largest gain in practice",
+    "All its records are yes in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The overcast subset contains only yes records, so it is pure and needs no further split. Missing values, root status and gain size do not decide this leaf.",
+   "explanation_ar": "مجموعة الغيم تحتوي سجلات نعم فقط، فهي نقية ولا تحتاج تقسيماً آخر. والقيم المفقودة وكونها جذراً وحجم الكسب لا يحددان هذه الورقة."
+  },
+  {
+   "id": "q7",
+   "concept_id": "c45_sunny_split",
+   "bloom_level": "Understand",
+   "question": "In the C4.5 golf example, which attribute splits the sunny branch?",
+   "question_ar": "في مثال الغولف لـ C4.5، أي خاصية تقسم فرع الشمس؟",
+   "options": [
+    "Humidity for prediction",
+    "Temperature in practice",
+    "Wind in this comparison",
+    "Outlook in this setting"
+   ],
+   "options_ar": [
+    "الرطوبة كإجابة",
+    "الحرارة كإجابة",
+    "الريح للمقارنة",
+    "الطقس للمقارنة"
+   ],
+   "options_en": [
+    "Humidity for prediction",
+    "Temperature in practice",
+    "Wind in this comparison",
+    "Outlook in this setting"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Inside the sunny subset, humidity gives pure high and normal branches and the largest eligible gain ratio. Temperature and wind remain impure.",
+   "explanation_ar": "داخل مجموعة الشمس تعطي الرطوبة فروعاً نقية وأعلى نسبة كسب مؤهلة. أما الحرارة والريح فتبقيان غير نقيتين."
+  },
+  {
+   "id": "q8",
+   "concept_id": "c45_rain_split",
+   "bloom_level": "Understand",
+   "question": "In the C4.5 golf example, after following the rain branch, which test comes next?",
+   "question_ar": "في مثال الغولف لـ C4.5، بعد اتباع فرع المطر، أي اختبار يأتي بعده؟",
+   "options": [
+    "Humidity for prediction",
+    "Temperature in practice",
+    "Wind in this comparison",
+    "Day for the stated task"
+   ],
+   "options_ar": [
+    "الرطوبة كإجابة",
+    "الحرارة كإجابة",
+    "الريح للمقارنة",
+    "اليوم للمقارنة"
+   ],
+   "options_en": [
+    "Humidity for prediction",
+    "Temperature in practice",
+    "Wind in this comparison",
+    "Day for the stated task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Within the rain subset, weak and strong wind produce pure branches, so wind is selected. Humidity and temperature do not separate the classes there.",
+   "explanation_ar": "داخل مجموعة المطر تُنتج الريح الضعيفة والقوية فروعاً نقية، فتُختار الريح. أما الرطوبة والحرارة فلا تفصلان الفئات هناك."
+  },
+  {
+   "id": "q9",
+   "concept_id": "c45_threshold",
+   "bloom_level": "Apply",
+   "question": "In the C4.5 continuous-attribute example, what is the midpoint threshold?",
+   "question_ar": "في مثال الخاصية المستمرة لـ C4.5، ما حد المنتصف؟",
+   "options": [
+    "Sixty-four for prediction",
+    "Seventy-one for the class",
+    "Seventy-eight in practice",
+    "Eighty-one for prediction"
+   ],
+   "options_ar": [
+    "أربعة وستون لهذه الطريقة",
+    "واحد وسبعون لهذه الطريقة",
+    "ثمانية وسبعون في النموذج",
+    "واحد وثمانون لهذه المهمة"
+   ],
+   "options_en": [
+    "Sixty-four for prediction",
+    "Seventy-one for the class",
+    "Seventy-eight in practice",
+    "Eighty-one for prediction"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The candidate threshold is the midpoint between the two adjacent values, which is seventy-one. The endpoints themselves are not the midpoint.",
+   "explanation_ar": "حد التقسيم المرشح هو منتصف القيمتين المتجاورتين، وهو واحد وسبعون. أما الطرفان نفسيهما فليسا المنتصف."
+  },
+  {
+   "id": "q10",
+   "concept_id": "c45_new_record",
+   "bloom_level": "Apply",
+   "question": "In the C4.5 golf example, what is predicted for a rainy record with weak wind?",
+   "question_ar": "في مثال الغولف لـ C4.5، ماذا يتنبأ النموذج لسجل ممطر برريح ضعيفة؟",
+   "options": [
+    "Play is no as a plausible answer",
+    "No prediction in this comparison",
+    "Humidity is tested for the class",
+    "Play is yes for the model output"
+   ],
+   "options_ar": [
+    "اللعب لا لهذه المهمة",
+    "لا تنبؤ لهذه الطريقة",
+    "تُختبر الرطوبة للفئة",
+    "اللعب نعم في النموذج"
+   ],
+   "options_en": [
+    "Play is no as a plausible answer",
+    "No prediction in this comparison",
+    "Humidity is tested for the class",
+    "Play is yes for the model output"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Rain leads to the wind test, and the weak branch is a yes leaf. Temperature and humidity are not used on that path.",
+   "explanation_ar": "يقود المطر إلى اختبار الريح، والفرع الضعيف ورقة نعم. أما الحرارة والرطوبة فلا تُستخدمان في هذا المسار."
+  },
+  {
+   "id": "q11",
+   "concept_id": "c45_unpruned",
+   "bloom_level": "Understand",
+   "question": "In the C4.5 golf example, what is the tree before pruning called?",
+   "question_ar": "في مثال الغولف لـ C4.5، كيف تُسمى الشجرة قبل التقليم؟",
+   "options": [
+    "An unpruned tree in practice",
+    "A smoothed tree in the model",
+    "A pruned tree for prediction",
+    "A stump for the model output"
+   ],
+   "options_ar": [
+    "شجرة غير مُقلَّمة كإجابة",
+    "شجرة مُملَّسة في النموذج",
+    "شجرة مُقلَّمة في النموذج",
+    "جذع شجرة للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "An unpruned tree in practice",
+    "A smoothed tree in the model",
+    "A pruned tree for prediction",
+    "A stump for the model output"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The example builds the full unpruned tree; pruning is a separate later step. Smoothing belongs to another method and a stump is only a root-level tree.",
+   "explanation_ar": "يبني المثال الشجرة الكاملة غير المقلَّمة، والتقليم خطوة لاحقة منفصلة. والتمليس طريقة أخرى، والجذع شجرة من مستوى الجذر فقط."
+  },
+  {
+   "id": "q12",
+   "concept_id": "c45_vs_id3_direct",
+   "bloom_level": "Understand",
+   "question": "In decision trees, which method supports continuous attributes directly?",
+   "question_ar": "في أشجار القرار، أي طريقة تدعم الخصائص المستمرة مباشرة؟",
+   "options": [
+    "The plain gain tree for the class",
+    "Neither method in this comparison",
+    "The gain-ratio tree for the class",
+    "Both equally for the model output"
+   ],
+   "options_ar": [
+    "شجرة الكسب فقط لهذه الطريقة",
+    "لا طريقة منهما لهذه الطريقة",
+    "شجرة نسبة الكسب لهذه المهمة",
+    "كلتاهما بالتساوي في النموذج"
+   ],
+   "options_en": [
+    "The plain gain tree for the class",
+    "Neither method in this comparison",
+    "The gain-ratio tree for the class",
+    "Both equally for the model output"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The gain-ratio method evaluates numeric thresholds; the plain-gain method does not handle continuous attributes directly. They are not equal here.",
+   "explanation_ar": "تقوم طريقة نسبة الكسب بتقييم الحدود العددية، أما طريقة الكسب فقط فلا تتعامل مع الخصائص المستمرة مباشرة. هما لا تتساويان هنا."
+  }
+ ]
+}
