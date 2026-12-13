@@ -10,13 +10,13 @@
 > `QUIZ_PUBLISH_RUNBOOK.md` must point here, never copy numbers out of it.
 > A table keyed only by `ChNN` is forbidden — every row carries its subject id.
 
-> Generated at: 2026-12-13T21:58:37+03:00
+> Generated at: 2026-12-14T00:57:29+03:00
 
 ## Current versions
 
 | Thing | Value |
 |---|---|
-| Live content version | **135** |
+| Live content version | **137** |
 | Portal shell `VERSION` | **1.13.4** |
 | Live manifest source | Supabase content_manifest (live) |
 
@@ -57,7 +57,7 @@ formula or backslash (must be 0). `spr` = option-length spread violations
 | `01_Cyber_Security` | 05 | 17 | 221 | 0 | 36/30 | 32/24 | 0 | 0 | clean |
 | `01_Cyber_Security` | 06 | 10 | 106 | 0 | 18/17 | 12/12 | 0 | 0 | clean |
 | `01_Cyber_Security` | 07 | 10 | 107 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
-| `01_Cyber_Security` | 08 | 10 | 101 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
+| `01_Cyber_Security` | 08 | 10 | 101 | 0 | 0/1 | 0/2 | 0 | 0 | clean |
 | `01_Cyber_Security` | 09 | 10 | 113 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
 | `01_Cyber_Security` | 10 | 10 | 107 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
 | `02_English_Language` | 01 | 6 | 64 | 0 | 6/0 | 8/0 | 0 | 0 | clean |
@@ -71,7 +71,7 @@ formula or backslash (must be 0). `spr` = option-length spread violations
 | `03_Data_Mining` | 05 | 10 | 82 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
 | `03_Data_Mining` | 06 | 7 | 86 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
 | `03_Data_Mining` | 07 | 7 | 86 | 0 | 11/9 | 11/6 | 0 | 0 | clean |
-| `03_Data_Mining` | 08 | 8 | 64 | 0 | 7/6 | 4/3 | 0 | 0 | clean |
+| `03_Data_Mining` | 08 | 8 | 64 | 0 | 6/7 | 3/4 | 0 | 0 | clean |
 | `03_Data_Mining` | 09 | 10 | 100 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
 | `03_Data_Mining` | 10 | 10 | 100 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
 | `04_Advanced_Software_Eng` | 01 | 7 | 56 | 0 | 8/6 | 4/6 | 0 | 0 | clean |
@@ -85,7 +85,7 @@ formula or backslash (must be 0). `spr` = option-length spread violations
 | `04_Advanced_Software_Eng` | 09 | 0 | 0 | 0 | 0/0 | 0/0 | 0 | 0 | not applicable |
 | `05_Soft_Computing` | 01 | 2 | 23 | 1 | 3/4 | 2/3 | 0 | 0 | needs work |
 | `05_Soft_Computing` | 02 | 1 | 10 | 0 | 1/1 | 0/2 | 0 | 0 | clean |
-| `05_Soft_Computing` | 03 | 4 | 39 | 0 | 2/3 | 1/0 | 0 | 0 | clean |
+| `05_Soft_Computing` | 03 | 4 | 39 | 0 | 2/3 | 2/1 | 0 | 0 | clean |
 | `05_Soft_Computing` | 04 | 4 | 33 | 0 | 5/2 | 3/5 | 0 | 0 | clean |
 | `05_Soft_Computing` | 05 | 6 | 53 | 0 | 3/9 | 1/5 | 0 | 0 | clean |
 | `05_Soft_Computing` | 06 | 10 | 100 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
@@ -94,9 +94,9 @@ formula or backslash (must be 0). `spr` = option-length spread violations
 | `06_Artificial_Intelligence` | 02 | 7 | 83 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
 | `06_Artificial_Intelligence` | 03 | 9 | 108 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
 | `06_Artificial_Intelligence` | 04 | 9 | 128 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
-| `06_Artificial_Intelligence` | 05 | 10 | 123 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
-| `06_Artificial_Intelligence` | 06 | 10 | 124 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
-| `06_Artificial_Intelligence` | 07 | 10 | 128 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
+| `06_Artificial_Intelligence` | 05 | 10 | 123 | 0 | 0/0 | 1/0 | 0 | 0 | clean |
+| `06_Artificial_Intelligence` | 06 | 10 | 124 | 0 | 2/3 | 3/4 | 0 | 0 | clean |
+| `06_Artificial_Intelligence` | 07 | 10 | 128 | 0 | 0/5 | 0/6 | 0 | 0 | clean |
 
 ## Source track — local reviewed content
 

@@ -67,7 +67,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Near-equal fitness makes selection effectively uniform, so the search has no gradient to follow.",
-   "explanation_ar": "تقارب اللياقة يجعل الانتقاء شبه موحد فلا يبقى تدرّج يتبعه البحث."
+   "explanation_ar": "عندما تتقارب قيم Fitness تصبح احتمالات الانتقاء شبه متساوية، فلا يبقى فرق واضح يوجّه البحث نحو الحلول الأفضل."
   },
   {
    "id": "q3",
@@ -154,14 +154,14 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Power-law scaling raises fitness to a problem-dependent exponent k.",
-   "explanation_ar": "تحجيم قانون القوة يرفع اللياقة إلى أس k يعتمد على المسألة."
+   "explanation_ar": "يرفع التحجيم بقانون القوة قيمة Fitness إلى أسّ k يعتمد اختياره على طبيعة المسألة."
   },
   {
    "id": "q6",
    "concept_id": "s6_scaling_effect",
    "bloom_level": "Apply",
-   "question": "In the linear scaling example, how does the best individual probability change?",
-   "question_ar": "في مثال التحجيم الخطي، كيف تتغير احتمالية الفرد الأفضل؟",
+   "question": "In roulette selection total fitness F stays at 100. Scaling changes the best fitness f from 80 to 50. Using $p=\\dfrac{f}{F}$, how does its selection probability change?",
+   "question_ar": "في اختيار الروليت، مجموع اللياقة F ثابت عند 100. انخفضت أفضل لياقة f من 80 إلى 50 بعد التحجيم. باستخدام $p=\\dfrac{f}{F}$، كيف تغيّر احتمال اختيار الأفضل؟",
    "options": [
     "It rises from fifty percent to eighty percent in the given model",
     "It stays at exactly twenty five percent for this particular task",
@@ -182,8 +182,8 @@
    ],
    "answer": "D",
    "correct": 3,
-   "explanation": "Scaling keeps the mean and sets the best to twice the mean, so its roulette share falls from eighty to fifty percent.",
-   "explanation_ar": "يحفظ التحجيم المتوسط ويجعل الأفضل ضعفيه، فتنخفض حصته من ثمانين إلى خمسين بالمئة."
+   "explanation": "The share falls from 80/100 to 50/100, so the probability drops from 80% to 50%.",
+   "explanation_ar": "نقسم لياقة الفرد على مجموع اللياقات. قبل التحجيم نحصل على 80 من 100، وبعده على 50 من 100، فينخفض الاحتمال من 80% إلى 50%."
   },
   {
    "id": "q7",
@@ -299,7 +299,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "A GA needs only an encoding and a fitness function, and needs neither derivatives nor continuity.",
-   "explanation_ar": "تحتاج الخوارزمية الجينية ترميزاً ودالة لياقة فقط، ولا تحتاج مشتقات ولا اتصالاً."
+   "explanation_ar": "تحتاج الخوارزمية الجينية إلى ترميز للحلول ودالة Fitness لتقييمها، ولا تشترط المشتقات أو الاستمرارية."
   }
  ]
 }

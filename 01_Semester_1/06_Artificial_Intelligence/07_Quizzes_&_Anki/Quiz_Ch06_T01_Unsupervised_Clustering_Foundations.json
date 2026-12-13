@@ -38,7 +38,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Unsupervised learning uses unlabeled records and discovers structure in them. Targets, answer keys and fixed class names make the task supervised.",
-   "explanation_ar": "يستخدم التعلم غير المُشرف سجلات بلا تسميات ويكتشف بنيتها. أما الأهداف ومفاتيح الإجابة وأسماء الفئات فتجعل المهمة مُشرفة."
+   "explanation_ar": "في Unsupervised Learning يبحث النموذج عن بنية في سجلات غير موسومة. فمثلًا يمكنه جمع النقاط المتشابهة دون أن نزوّده بالفئة الصحيحة لكل نقطة."
   },
   {
    "id": "q2",
@@ -74,7 +74,7 @@
    "concept_id": "cluster_def",
    "bloom_level": "Remember",
    "question": "In clustering, what is a cluster?",
-   "question_ar": "في التجميع، ما العنقود؟",
+   "question_ar": "في Clustering، ما المقصود بمصطلح Cluster؟",
    "options": [
     "A group of nearby points for the class",
     "A single data point in this comparison",
@@ -96,7 +96,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "A cluster is a group of points close to one another and far from other groups. One point, a label and a table are not groups.",
-   "explanation_ar": "العنقود مجموعة نقاط قريبة من بعضها وبعيدة عن المجموعات الأخرى. أما النقطة الواحدة والتسمية والجدول فليست مجموعات."
+   "explanation_ar": "الـ Cluster مجموعة من نقاط البيانات يجمعها التشابه وفق مقياس محدّد. قد تتكوّن المجموعة من نقطة واحدة في بعض مراحل التجميع."
   },
   {
    "id": "q4",
@@ -132,7 +132,7 @@
    "concept_id": "centroid_def",
    "bloom_level": "Understand",
    "question": "In K-Means clustering, what is a centroid?",
-   "question_ar": "في تجميع K-Means، ما المركز؟",
+   "question_ar": "في K-Means، ما المقصود بالـ Centroid؟",
    "options": [
     "The nearest neighbour as a plausible answer",
     "The average of cluster points for the class",
@@ -141,7 +141,7 @@
    ],
    "options_ar": [
     "أقرب جار للمقارنة كإجابة",
-    "متوسط نقاط العنقود للفئة",
+    "متوسط إحداثيات كل بُعد",
     "أبعد نقطة في هذا الإعداد",
     "تسمية فئة ثابتة للمقارنة"
    ],
@@ -154,36 +154,36 @@
    "answer": "B",
    "correct": 1,
    "explanation": "A centroid is the mean of the points assigned to a cluster. Neighbours, farthest points and labels do not define it.",
-   "explanation_ar": "المركز هو متوسط النقاط المسندة إلى العنقود. أما الجيران وأبعد نقطة والتسميات فلا تحدده."
+   "explanation_ar": "نحسب Centroid بأخذ المتوسط الحسابي لكل خاصية على حدة عبر نقاط الـ Cluster. لا نختار أبعد نقطة ولا نستخدم تصويت الجيران."
   },
   {
    "id": "q6",
    "concept_id": "centroid_not_point",
    "bloom_level": "Understand",
-   "question": "In K-Means clustering, must a centroid be one of the data points?",
-   "question_ar": "في تجميع K-Means، هل يجب أن يكون المركز إحدى نقاط البيانات؟",
+   "question": "Must a K-Means centroid coincide with an observation in its cluster?",
+   "question_ar": "في K-Means، هل يجب أن يطابق الـ Centroid إحدى نقاط الـ Cluster؟",
    "options": [
-    "Yes, always for the prediction task",
-    "Only for small data in this setting",
-    "Only with labels in this comparison",
-    "No, it can be imaginary in practice"
+    "Yes, for every possible cluster",
+    "Only when the dataset is small",
+    "Only when the data are labelled",
+    "No, it may lie between points"
    ],
    "options_ar": [
-    "نعم، دائماً في هذا الإعداد",
-    "فقط للبيانات الصغيرة للفئة",
-    "فقط مع التسميات في النموذج",
-    "لا، قد يكون تخيلياً عملياً"
+    "نعم، لكل Cluster دون شرط",
+    "فقط إذا قلّ عدد السجلات",
+    "فقط عند وجود تسميات للفئات",
+    "لا، قد يقع بين المشاهدات"
    ],
    "options_en": [
-    "Yes, always for the prediction task",
-    "Only for small data in this setting",
-    "Only with labels in this comparison",
-    "No, it can be imaginary in practice"
+    "Yes, for every possible cluster",
+    "Only when the dataset is small",
+    "Only when the data are labelled",
+    "No, it may lie between points"
    ],
    "answer": "D",
    "correct": 3,
-   "explanation": "A centroid is an average and need not match any real record. It is not always a point, and data size or labels do not change that.",
-   "explanation_ar": "المركز متوسط وقد لا يطابق أي سجل حقيقي. ليس دائماً نقطة، وحجم البيانات أو التسميات لا يغير ذلك."
+   "explanation": "A centroid is a point in feature space obtained by averaging the coordinates of the cluster members. The mean can differ from every observed point regardless of dataset size or labels.",
+   "explanation_ar": "يمثّل Centroid متوسط إحداثيات نقاط الـ Cluster. قد يقع بين النقاط دون أن يطابق أيّ سجل فعلي."
   },
   {
    "id": "q7",
@@ -212,7 +212,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "Euclidean distance is the ordinary straight-line gap between two points. Counts, file sizes and label matches are not distances.",
-   "explanation_ar": "المسافة الإقليدية هي الفجوة المستقيمة المعتادة بين نقطتين. أما العدّ وحجم الملف وتطابق التسمية فليست مسافات."
+   "explanation_ar": "تقيس Euclidean Distance طول الخط المستقيم بين نقطتين. لا يعبّر عدد السجلات أو حجم الملف أو تطابق التسميات عن هذا الطول."
   },
   {
    "id": "q8",
@@ -241,7 +241,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Assignment gives each point to the centroid it is closest to. Moving a centre is the update step, and choosing k or deleting outliers are other actions.",
-   "explanation_ar": "الإسناد يعطي كل نقطة إلى المركز الأقرب لها. أما نقل المركز فخطوة التحديث، واختيار k أو حذف النقاط الشاذة أفعال أخرى."
+   "explanation_ar": "الإسناد يعطي كل نقطة إلى أقرب Centroid لها. أما نقل المركز فخطوة التحديث، واختيار k أو حذف النقاط الشاذة أفعال أخرى."
   },
   {
    "id": "q9",
@@ -270,7 +270,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Convergence is reached when no point changes cluster, so the run can stop. Creating centres, adding labels and changing k are not convergence.",
-   "explanation_ar": "يحدث التقارب حين لا تغيّر أي نقطة عنقودها، فيمكن إيقاف التشغيل. أما إنشاء المراكز وإضافة التسميات وتغيير k فليست التقارب."
+   "explanation_ar": "يتحقّق التقارب في K-Means عند ثبات إسنادات النقاط إلى الـ Clusters. إنشاء الـ Centroids الأولية خطوة تسبق التكرار."
   },
   {
    "id": "q10",
@@ -357,7 +357,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "K-Means receives no labels and discovers groups, so it is unsupervised. Supervised learning needs labels, reinforcement uses rewards and rule learning is different.",
-   "explanation_ar": "لا يتلقى K-Means تسميات بل يكتشف مجموعات، لذلك هو غير مُشرف. التعلم المُشرف يحتاج تسميات، والمعزز يستخدم مكافآت، وتعلم القواعد مختلف."
+   "explanation_ar": "لا يتلقى K-Means تسميات بل يكتشف مجموعات، لذلك هو غير مُشرف. Supervised Learning يحتاج تسميات، والمعزز يستخدم مكافآت، وتعلم القواعد مختلف."
   }
  ]
 }

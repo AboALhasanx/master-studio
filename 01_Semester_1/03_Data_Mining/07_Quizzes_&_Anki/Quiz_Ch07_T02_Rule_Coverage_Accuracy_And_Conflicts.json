@@ -66,7 +66,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Example: If 40 of 100 students satisfy a rule, coverage = 40 / 100 = 0.40, or 40%.",
-   "explanation_ar": "0.40 أو 40 بالمئة",
+   "explanation_ar": "تقيس التغطية نسبة السجلات التي تحقّق شروط القاعدة من إجمالي السجلات. تحققت الشروط لدى 40 من أصل 100، فتكون التغطية 0.40، أي 40 بالمئة، بصرف النظر عن صحة التنبؤ.",
    "id": "q2"
   },
   {
@@ -95,7 +95,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Rule accuracy is the proportion of records covered by a rule that belong to the class predicted by that rule.",
-   "explanation_ar": "الفئة التي تنبأت بها القاعدة",
+   "explanation_ar": "لا يكفي أن تنطبق القاعدة على السجل ليُحسب ضمن التنبؤات الصحيحة. يجب أن تتطابق فئته الفعلية مع الفئة التي تتنبأ بها القاعدة.",
    "id": "q3"
   },
   {
@@ -124,7 +124,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "Example: If a rule covers 40 students and correctly classifies 36, accuracy = 36 / 40 = 0.90, or 90%.",
-   "explanation_ar": "0.90 أو 90 بالمئة",
+   "explanation_ar": "نحسب دقة القاعدة بين السجلات التي تغطّيها فقط. صنّفت القاعدة 36 من أصل 40 تصنيفًا صحيحًا، فتكون الدقة 0.90، أي 90 بالمئة.",
    "id": "q4"
   },
   {
@@ -182,7 +182,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Conflicting rules may predict different classes.",
-   "explanation_ar": "تتنبأ بفئات مختلفة",
+   "explanation_ar": "ينشأ التعارض عندما تنطبق قاعدتان أو أكثر على السجل نفسه وتتنبأ بفئات مختلفة. تعدّد القواعد المتفقة على الفئة لا يسبّب تعارضًا.",
    "id": "q6"
   },
   {
@@ -211,7 +211,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Rule priority: prefer the rule with higher priority.",
-   "explanation_ar": "القاعدة ذات الأولوية الأعلى",
+   "explanation_ar": "عند التعارض نختار القاعدة ذات الأولوية الأعلى من بين القواعد المنطبقة. يختلف ذلك عن احتساب الأصوات أو اختيار أول قاعدة في قائمة غير مرتبة حسب الأولوية.",
    "id": "q7"
   },
   {
@@ -240,7 +240,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "Rule quality: select the rule with stronger performance on training data.",
-   "explanation_ar": "أداء أقوى على بيانات التدريب",
+   "explanation_ar": "عند المفاضلة بحسب جودة القاعدة يمكن ترجيح القاعدة الأقوى أداءً على بيانات التدريب. المعيار هنا هو الأداء، لا موضع القاعدة في القائمة.",
    "id": "q8"
   },
   {
@@ -269,7 +269,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "Without an order, each matching rule casts one vote and the class with most votes wins.",
-   "explanation_ar": "تصوت القواعد المنطبقة لفئة",
+   "explanation_ar": "في التصويت تمنح كل قاعدة منطبقة صوتًا للفئة التي تتنبأ بها. نعدّ الأصوات لكل فئة بدل الاكتفاء بأول قاعدة منطبقة.",
    "id": "q9"
   },
   {
@@ -298,7 +298,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Rule pruning, rule ordering, default classes, and validation on unseen data can help address these limitations.",
-   "explanation_ar": "ترتيب القواعد",
+   "explanation_ar": "يعتمد أسلوب ترتيب القواعد على فحصها بالتسلسل واعتماد تنبؤ أول قاعدة تنطبق. لا ننتظر بقية القواعد لجمع أصواتها.",
    "id": "q10"
   }
  ]

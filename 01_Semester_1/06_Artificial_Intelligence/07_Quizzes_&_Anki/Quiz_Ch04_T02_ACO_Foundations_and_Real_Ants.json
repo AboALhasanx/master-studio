@@ -38,7 +38,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "ACO imitates the way real ants find the shortest path between their nest and a food source. Bees belong to ABC, birds to particle swarm optimization, and cooling to simulated annealing.",
-   "explanation_ar": "تحاكي خوارزمية مستعمرة النمل طريقة النمل الحقيقي في إيجاد أقصر طريق بين العش ومصدر الغذاء. أما النحل فيخص خوارزمية مستعمرة النحل، والطيور خوارزمية سرب الجزيئات، والتبريد التلدين المحاكى."
+   "explanation_ar": "تحاكي خوارزمية ACO طريقة النمل الحقيقي في إيجاد أقصر طريق بين العش ومصدر الغذاء. أما النحل فيخص خوارزمية ABC، والطيور خوارزمية PSO، والتبريد Simulated Annealing."
   },
   {
    "id": "q2",
@@ -67,36 +67,36 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Marco Dorigo introduced the method in 1992 as the Ant System. Karaboga proposed ABC, while Kennedy and Eberhart introduced particle swarm optimization.",
-   "explanation_ar": "قدّم ماركو دوريغو الطريقة عام 1992 باسم نظام النمل. أما كارابوغا فاقترح خوارزمية النحل، وقدم كينيدي وإيبرهارت سرب الجزيئات."
+   "explanation_ar": "قدّم ماركو دوريغو الطريقة عام 1992 باسم نظام النمل. أما كارابوغا فاقترح خوارزمية ABC، وقدم كينيدي وإيبرهارت PSO."
   },
   {
    "id": "q3",
    "concept_id": "aco_first_application",
    "bloom_level": "Remember",
-   "question": "In ant colony optimization, on which problem was the Ant System first applied?",
-   "question_ar": "في تحسين مستعمرة النمل، على أية مسألة طُبّق نظام النمل أولاً؟",
+   "question": "Which problem was the first application of Ant System?",
+   "question_ar": "ما أول مسألة طُبّق عليها نظام النمل Ant System؟",
    "options": [
-    "The travelling salesman problem , by the ant",
-    "Linear regression on data , for the colony",
-    "Cluster analysis of records , for the colony",
-    "Gradient training of a model , at the update"
+    "Travelling salesman problem",
+    "Linear regression modelling",
+    "Clustering unlabelled records",
+    "Gradient-based model training"
    ],
    "options_ar": [
-    "مسألة بائع السلاح المتجول",
-    "الانحدار الخطي للبيانات",
-    "تحليل عناقيد السجلات بالنملة",
-    "تدريب نموذج بالتدرج بالنملة"
+    "مسألة البائع المتجوّل",
+    "نمذجة الانحدار الخطي",
+    "تجميع سجلات غير موسومة",
+    "تدريب نموذج بالتدرّج"
    ],
    "options_en": [
-    "The travelling salesman problem , by the ant",
-    "Linear regression on data , for the colony",
-    "Cluster analysis of records , for the colony",
-    "Gradient training of a model , at the update"
+    "Travelling salesman problem",
+    "Linear regression modelling",
+    "Clustering unlabelled records",
+    "Gradient-based model training"
    ],
    "answer": "A",
    "correct": 0,
-   "explanation": "The Ant System was first applied to the Travelling Salesman Problem, a discrete routing problem. Regression, clustering and gradient training are not the original application.",
-   "explanation_ar": "طُبّق نظام النمل أولاً على مسألة بائع السلاح المتجول، وهي مسألة توجيه متقطعة. أما الانحدار والعناقيد والتدريب بالتدرج فليست التطبيق الأول."
+   "explanation": "Ant System was first applied to the Travelling Salesman Problem. Each ant constructs a tour through the cities, rather than fitting a regression model, clustering records or following a gradient.",
+   "explanation_ar": "طُبّق Ant System أولًا على مسألة البائع المتجوّل، إذ تبني كل نملة جولة بين المدن. لا تتطلب هذه المسألة ملاءمة نموذج Regression أو تجميع السجلات أو تدريب نموذج بالتدرّج."
   },
   {
    "id": "q4",
@@ -125,7 +125,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Each artificial ant builds a solution city by city, so the natural representation is a path in a graph. Vectors of numbers fit ABC and PSO, not ACO.",
-   "explanation_ar": "كل نملة صناعية تبني الحل مدينة بعد مدينة، فالتمثيل الطبيعي هو مسار في رسم بياني. أما متجهات الأعداد فتناسب خوارزمية النحل وسرب الجزيئات لا خوارزمية النمل."
+   "explanation_ar": "كل نملة صناعية تبني الحل مدينة بعد مدينة، فالتمثيل الطبيعي هو مسار في رسم بياني. أما متجهات الأعداد فتناسب خوارزمية ABC وPSO لا خوارزمية ACO."
   },
   {
    "id": "q5",
@@ -154,7 +154,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Building a path step by step makes ACO a natural fit for discrete problems such as the travelling salesman problem, routing and scheduling. Continuous optimization is the fit of ABC and PSO.",
-   "explanation_ar": "بناء المسار خطوة بخطوة يجعل خوارزمية النمل مناسبة للمسائل المتقطعة مثل بائع السلاح والتوجيه والجدولة. أما التحسين المستمر فهو مجال خوارزمية النحل وسرب الجزيئات."
+   "explanation_ar": "بناء المسار خطوة بخطوة يجعل خوارزمية ACO مناسبة للمسائل المتقطعة مثل البائع المتجوّل والتوجيه والجدولة. أما التحسين المستمر فهو مجال خوارزمية ABC وPSO."
   },
   {
    "id": "q6",
@@ -305,30 +305,30 @@
    "id": "q11",
    "concept_id": "aco_artificial_ant",
    "bloom_level": "Remember",
-   "question": "In ant colony optimization, what does one artificial ant build?",
-   "question_ar": "في تحسين مستعمرة النمل، ماذا تبني النملة الصناعية الواحدة؟",
+   "question": "In the travelling salesman problem, what does one artificial ant construct during an ACO iteration?",
+   "question_ar": "في مسألة البائع المتجوّل، ماذا تبني كل نملة اصطناعية خلال دورة من ACO؟",
    "options": [
-    "One complete tour, city by city , by the ant",
-    "One edge chosen by a leader , for the colony",
-    "One shared pheromone table , for the colony",
-    "One random pair of cities , for the colony"
+    "A complete tour through all cities",
+    "A single edge selected by a leader",
+    "A shared table of pheromone levels",
+    "A randomly selected pair of cities"
    ],
    "options_ar": [
-    "جولة كاملة مدينة بعد مدينة بالنملة",
-    "حافة يختارها قائد في الرسم بالنملة",
-    "جدول فيرومون مشترك عند التحديث",
-    "زوج عشوائي من المدن عند التحديث"
+    "جولة كاملة بين المدن",
+    "حافة واحدة يختارها قائد",
+    "جدول فيرومون مشترك",
+    "زوج مدن مختار عشوائيًا"
    ],
    "options_en": [
-    "One complete tour, city by city , by the ant",
-    "One edge chosen by a leader , for the colony",
-    "One shared pheromone table , for the colony",
-    "One random pair of cities , for the colony"
+    "A complete tour through all cities",
+    "A single edge selected by a leader",
+    "A shared table of pheromone levels",
+    "A randomly selected pair of cities"
    ],
    "answer": "A",
    "correct": 0,
-   "explanation": "An artificial ant is a simple agent that builds one complete solution, for example one travelling-salesman tour, city by city. It does not build a single edge or a shared table, and a random pair is not a tour.",
-   "explanation_ar": "النملة الصناعية عامل بسيط يبني حلاً كاملاً، مثل جولة بائع السلاح، مدينة بعد مدينة. لا تبني حافة واحدة ولا جدولاً مشتركاً، والزوج العشوائي ليس جولة."
+   "explanation": "An artificial ant builds a complete candidate tour city by city. A single edge or city pair is only part of a tour, and the pheromone table is shared information.",
+   "explanation_ar": "تبني النملة جولة مرشّحة كاملة مدينة بعد أخرى. حافة واحدة أو زوج من المدن لا يمثّل جولة كاملة، وجدول الفيرومون معلومات مشتركة بين النمل."
   },
   {
    "id": "q12",

@@ -15,8 +15,8 @@
    "id": "q1",
    "concept_id": "same_first_two_joins",
    "bloom_level": "Understand",
-   "question": "In the two bottom-up examples, how far do single and complete linkage agree before differing?",
-   "question_ar": "في المثالين التجميعيين، إلى أي مدى يتفق الوصل المفرد والكامل قبل الاختلاف؟",
+   "question": "Single linkage merges A with B, C with D, then AB with CD. Complete linkage merges A with B, C with D, then AB with E. How long do the merges agree?",
+   "question_ar": "دمج Single Linkage A مع B ثم C مع D ثم AB مع CD. ودمج Complete Linkage A مع B ثم C مع D ثم AB مع E. حتى أيّ خطوة تتطابق الدمجات؟",
    "options": [
     "Only on the first join in the given model",
     "Through the first two joins for the class",
@@ -125,7 +125,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Average linkage includes every cross pair, not just the closest or farthest one. Ignoring all pairs would give no cluster distance at all.",
-   "explanation_ar": "يشمل الوصل المتوسط كل الأزواج المتقاطعة، لا أقرب زوج أو أبعده فقط. أما تجاهل كل الأزواج فلا يعطي مسافة بين العناقيد."
+   "explanation_ar": "تستخدم Average Linkage جميع أزواج النقاط بين المجموعتين، لا أقرب زوج أو أبعده فقط."
   },
   {
    "id": "q5",
@@ -212,14 +212,14 @@
    "answer": "A",
    "correct": 0,
    "explanation": "Each crossed branch becomes one final cluster. Leaves above the line, matrix rows and label counts do not set the cut result.",
-   "explanation_ar": "كل فرع يعبره الخط يصبح عنقوداً نهائياً. أما الأوراق فوق الخط وصفوف المصفوفة وعدد التسميات فلا تحدد نتيجة القطع."
+   "explanation_ar": "يمثّل كل فرع يعبره خط القطع في Dendrogram مجموعة مستقلة في التقسيم الناتج."
   },
   {
    "id": "q8",
    "concept_id": "same_matrix_different_groups",
    "bloom_level": "Understand",
-   "question": "In the worked clustering examples, why can the same distance matrix give different final groups?",
-   "question_ar": "في أمثلة التجميع المحسوبة، لماذا يمكن للمصفوفة نفسها أن تعطي مجموعات نهائية مختلفة؟",
+   "question": "Why can single and complete linkage produce different partitions from the same point-distance matrix?",
+   "question_ar": "لماذا قد ينتج Single Linkage وComplete Linkage تقسيمين مختلفين رغم استخدام مصفوفة مسافات النقاط نفسها؟",
    "options": [
     "Because the points are changed in the given model",
     "Because the matrix is deleted for the stated task",
@@ -299,7 +299,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Raising the cut merges more branches into the same group, so fewer final clusters remain. More clusters require a lower cut, and zero groups is impossible.",
-   "explanation_ar": "رفع القطع يضم فروعاً أكثر داخل المجموعة نفسها، فيبقى عدد أقل من العناقيد. أما عدد أكبر فيحتاج قطعاً أدنى، ولا يمكن أن يصبح العدد صفراً."
+   "explanation_ar": "رفع خط القطع فوق مستوى دمج إضافي يجمع فروعًا كانت منفصلة، فيقل عدد الـ Clusters."
   },
   {
    "id": "q11",

@@ -1,363 +1,363 @@
 {
-  "schema_version": 2,
-  "subject_id": "01_Cyber_Security",
-  "subject_title": "الأمن السيبراني",
-  "semester": 1,
-  "semester_label": "كورس أول",
-  "instructor_ar": "أ.م.د. هدى لفتة مجيد",
-  "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
-  "subject": "01_Cyber_Security",
-  "quiz_id": "Quiz_Ch04_T03_Asymmetric_Encryption",
-  "topic": "Asymmetric encryption",
-  "topic_ar": "التشفير غير المتماثل",
-  "questions": [
-    {
-      "id": "q1",
-      "concept_id": "asym_definition",
-      "bloom_level": "Remember",
-      "question": "What is the defining feature of asymmetric encryption?",
-      "question_ar": "شنو الخاصية التي تعرّف التشفير غير المتماثل؟",
-      "options": [
-        "It relies only on hiding the algorithm, not a key.",
-        "It applies the symmetric key twice to each message.",
-        "It uses one key changed after every message.",
-        "It uses a related public and private key pair."
-      ],
-      "options_ar": [
-        "يعتمد على إخفاء الخوارزمية ولا يستخدم مفتاحاً.",
-        "يطبق المفتاح المتماثل مرتين على كل رسالة.",
-        "يستخدم مفتاحاً واحداً يتغير بعد كل رسالة.",
-        "يستخدم زوجاً مترابطاً من مفتاح عام ومفتاح خاص."
-      ],
-      "options_en": [
-        "It relies only on hiding the algorithm, not a key.",
-        "It applies the symmetric key twice to each message.",
-        "It uses one key changed after every message.",
-        "It uses a related public and private key pair."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "The two keys are related mathematically, which is what lets one reverse what the other does.",
-      "explanation_ar": "المفتاحان مرتبطان رياضياً، وهذا ما يسمح لأحدهما بعكس ما يفعلّه الآخر."
-    },
-    {
-      "id": "q2",
-      "concept_id": "asym_key_roles",
-      "bloom_level": "Understand",
-      "question": "Which key encrypts and which key decrypts in asymmetric encryption?",
-      "question_ar": "أي مفتاح يشفّر وأي مفتاح يفكّ التشفير بالتشفير غير المتماثل؟",
-      "options": [
-        "The key that encrypts depends on which party is sending the message.",
-        "The public key encrypts and the private key decrypts.",
-        "The private key encrypts and the public key decrypts.",
-        "Both keys encrypt, and only the public key decrypts."
-      ],
-      "options_ar": [
-        "المفتاح الذي يشفّر يعتمد على أي طرف هو المُرسل.",
-        "المفتاح العام يشفّر والمفتاح الخاص يفكّ التشفير.",
-        "المفتاح الخاص يشفّر والمفتاح العام يفكّ التشفير.",
-        "المفتاحان يشفّران، والمفتاح العام وحده يفكّ."
-      ],
-      "options_en": [
-        "The key that encrypts depends on which party is sending the message.",
-        "The public key encrypts and the private key decrypts.",
-        "The private key encrypts and the public key decrypts.",
-        "Both keys encrypt, and only the public key decrypts."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "K_pub is used for encryption and K_priv for decryption, so only the holder of the private key can read the message.",
-      "explanation_ar": "K_pub يُستخدم للتشفير و K_priv لفكّ التشفير، فحامل المفتاح الخاص فقط يقدر يقرأ الرسالة."
-    },
-    {
-      "id": "q3",
-      "concept_id": "asym_eliminates_preshared",
-      "bloom_level": "Understand",
-      "question": "What does asymmetric encryption eliminate?",
-      "question_ar": "شنو يُلغيه التشفير غير المتماثل؟",
-      "options": [
-        "The need to use any key at all, even a public key.",
-        "The need to verify the receiver’s identity.",
-        "The need to share a secret key before communication.",
-        "The need for messages to have an exact and fixed length."
-      ],
-      "options_ar": [
-        "الحاجة إلى استخدام أي مفتاح تشفير على الإطلاق.",
-        "الحاجة إلى التحقق من هوية الطرف المستقبل.",
-        "الحاجة إلى مشاركة مفتاح سري قبل بدء الاتصال.",
-        "الحاجة إلى أن تكون كل رسالة بطول ثابت."
-      ],
-      "options_en": [
-        "The need to use any key at all, even a public key.",
-        "The need to verify the receiver’s identity.",
-        "The need to share a secret key before communication.",
-        "The need for messages to have an exact and fixed length."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "Because the encryption key can be published, no pre-shared secret has to be transported first.",
-      "explanation_ar": "لأن مفتاح التشفير يقدر يُنشر، فلا حاجة لنقل سرّ متفق عليه مسبقاً."
-    },
-    {
-      "id": "q4",
-      "concept_id": "rsa_year_hardness",
-      "bloom_level": "Remember",
-      "question": "On what hard problem is RSA based, and when was it introduced?",
-      "question_ar": "على أي مسألة صعبة تقوم RSA، ومتى طُرحت؟",
-      "options": [
-        "RSA began in 1978 and relies on factoring large integers.",
-        "RSA began in 2001 and relies on factoring large integers.",
-        "RSA began in 1985 and relies on factoring large integers.",
-        "RSA relies on the elliptic-curve discrete-log problem."
-      ],
-      "options_ar": [
-        "ظهر RSA سنة 1978 ويعتمد على تحليل الأعداد الكبيرة.",
-        "ظهر RSA سنة 2001 ويعتمد على تحليل الأعداد الكبيرة.",
-        "ظهر RSA سنة 1985 ويعتمد على تحليل الأعداد الكبيرة.",
-        "يعتمد RSA على اللوغاريتم المتقطع للمنحنيات الإهليلجية."
-      ],
-      "options_en": [
-        "RSA began in 1978 and relies on factoring large integers.",
-        "RSA began in 2001 and relies on factoring large integers.",
-        "RSA began in 1985 and relies on factoring large integers.",
-        "RSA relies on the elliptic-curve discrete-log problem."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "RSA dates from 1978 and rests on the difficulty of factoring large integers.",
-      "explanation_ar": "RSA تعود إلى 1978 وتقوم على صعوبة تحليل الأعداد الكبيرة إلى عواملها."
-    },
-    {
-      "id": "q5",
-      "concept_id": "rsa_encrypt_decrypt",
-      "bloom_level": "Understand",
-      "question": "Which pair of expressions gives RSA encryption and decryption?",
-      "question_ar": "أي زوج من التعبيرات يعطي تشفير RSA وفكّه؟",
-      "options": [
-        "Encrypt with the private exponent, then decrypt with the public one.",
-        "Encrypt with the public key and decrypt with the private key.",
-        "Add the exponents to the message in both operations.",
-        "Replace the modulus with Euler’s totient in both operations."
-      ],
-      "options_ar": [
-        "التشفير بالأس الخاص ثم فكّه بالأس العام.",
-        "التشفير بالأس العام وفك الرسالة بالأس الخاص في RSA.",
-        "إضافة الأسس إلى الرسالة في عمليتي التشفير والفك.",
-        "استخدام دالة أويلر بدلاً من المعامل في العمليتين."
-      ],
-      "options_en": [
-        "Encrypt with the private exponent, then decrypt with the public one.",
-        "Encrypt with the public key and decrypt with the private key.",
-        "Add the exponents to the message in both operations.",
-        "Replace the modulus with Euler’s totient in both operations."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "The plaintext is raised to the public exponent modulo n, and the ciphertext to the private exponent modulo n.",
-      "explanation_ar": "النص الأصلي يُرفع إلى الأس العام modulo n، والنص المشفّر يُرفع إلى الأس الخاص modulo n."
-    },
-    {
-      "id": "q6",
-      "concept_id": "rsa_step_order",
-      "bloom_level": "Analyze",
-      "question": "Which sequence lists the RSA steps in their correct order?",
-      "question_ar": "أي تسلسل يعدّد خطوات RSA بترتيبها الصحيح؟",
-      "options": [
-        "Choose primes, compute Euler's totient, choose e, compute n, compute d, encrypt, decrypt.",
-        "Choose primes, compute n, choose e, compute Euler's totient, compute d, encrypt, decrypt.",
-        "Choose primes, compute n, compute Euler's totient, choose e, compute d, encrypt, decrypt.",
-        "Choose primes, choose e, compute n, compute Euler's totient, compute d, encrypt, decrypt."
-      ],
-      "options_ar": [
-        "اختر العددين الأوليين، احسب دالة أويلر، اختر e، احسب n، احسب d، شفّر، فكّ.",
-        "اختر العددين الأوليين، احسب n، اختر e، احسب دالة أويلر، احسب d، شفّر، فكّ.",
-        "اختر العددين الأوليين، احسب n، احسب دالة أويلر، اختر e، احسب d، شفّر، فكّ.",
-        "اختر العددين الأوليين، اختر e، احسب n، احسب دالة أويلر، احسب d، شفّر، فكّ."
-      ],
-      "options_en": [
-        "Choose primes, compute Euler's totient, choose e, compute n, compute d, encrypt, decrypt.",
-        "Choose primes, compute n, choose e, compute Euler's totient, compute d, encrypt, decrypt.",
-        "Choose primes, compute n, compute Euler's totient, choose e, compute d, encrypt, decrypt.",
-        "Choose primes, choose e, compute n, compute Euler's totient, compute d, encrypt, decrypt."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "The modulus must exist before the totient is computed from it, and the totient must exist before e and d are chosen against it.",
-      "explanation_ar": "المعامل لازم يكون موجوداً قبل حساب دالة أويلر منه، ودالة أويلر لازم تكون موجوداً قبل اختيار e و d بالنسبة لها."
-    },
-    {
-      "id": "q7",
-      "concept_id": "ecc_year_problem",
-      "bloom_level": "Remember",
-      "question": "On what hard problem is elliptic curve cryptography based, and when was it introduced?",
-      "question_ar": "على أي مسألة صعبة تقوم تشفير المنحنيات الإهليلجية، ومتى طُرح؟",
-      "options": [
-        "Factoring large integers into their prime factors, in 1978.",
-        "Factoring large integers into their prime factors, in 1985.",
-        "The elliptic curve discrete logarithm problem, in 1978.",
-        "The elliptic curve discrete logarithm problem, in 1985."
-      ],
-      "options_ar": [
-        "تحليل الأعداد الكبيرة إلى عواملها الأولية، سنة 1978.",
-        "تحليل الأعداد الكبيرة إلى عواملها الأولية، سنة 1985.",
-        "مسألة اللوغاريتم المتقطّع للمنحنى الإهليلجي، سنة 1978.",
-        "مسألة اللوغاريتم المتقطّع للمنحنى الإهليلجي، سنة 1985."
-      ],
-      "options_en": [
-        "Factoring large integers into their prime factors, in 1978.",
-        "Factoring large integers into their prime factors, in 1985.",
-        "The elliptic curve discrete logarithm problem, in 1978.",
-        "The elliptic curve discrete logarithm problem, in 1985."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "ECC dates from 1985 and rests on the Elliptic Curve Discrete Logarithm Problem.",
-      "explanation_ar": "ECC تعود إلى 1985 وتقوم على مسألة اللوغاريتم المتقطّع للمنحنى الإهليلجي."
-    },
-    {
-      "id": "q8",
-      "concept_id": "ecc_key_equivalence",
-      "bloom_level": "Remember",
-      "question": "Which key sizes provide comparable security for ECC and RSA?",
-      "question_ar": "ما أحجام المفاتيح التي توفر مستوى أمن متقارباً في ECC وRSA؟",
-      "options": [
-        "512-bit ECC and 3072-bit RSA.",
-        "1024-bit ECC and 3072-bit RSA.",
-        "256-bit ECC and 2048-bit RSA.",
-        "256-bit ECC and 3072-bit RSA."
-      ],
-      "options_ar": [
-        "ECC بطول 512-bit و RSA بطول 3072-bit.",
-        "ECC بطول 1024-bit و RSA بطول 3072-bit.",
-        "ECC بطول 256-bit و RSA بطول 2048-bit.",
-        "ECC بطول 256-bit و RSA بطول 3072-bit."
-      ],
-      "options_en": [
-        "512-bit ECC and 3072-bit RSA.",
-        "1024-bit ECC and 3072-bit RSA.",
-        "256-bit ECC and 2048-bit RSA.",
-        "256-bit ECC and 3072-bit RSA."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "ECC provides equivalent security with far shorter keys, which is its main practical advantage.",
-      "explanation_ar": "ECC تعطي أماناً مكافئاً بمفاتيح أقصر بكثير، وهذه ميزتها العملية الأساسية."
-    },
-    {
-      "id": "q9",
-      "concept_id": "ecc_efficiency",
-      "bloom_level": "Understand",
-      "question": "In which environments is ECC especially efficient?",
-      "question_ar": "في أي بيئات يكون ECC أكثر كفاءة؟",
-      "options": [
-        "Mobile devices, IoT systems and blockchain networks.",
-        "Mainframes, large data centres and archival storage.",
-        "Satellite links, radio and print communication systems.",
-        "Embedded systems only, without phones or networks."
-      ],
-      "options_ar": [
-        "الأجهزة المحمولة وأنظمة IoT وسلاسل الكتل.",
-        "الخوادم المركزية ومراكز البيانات الكبيرة.",
-        "الوصلات الفضائية والراديو وأنظمة الاتصالات.",
-        "الأنظمة المدمجة وحدها دون أجهزة أخرى."
-      ],
-      "options_en": [
-        "Mobile devices, IoT systems and blockchain networks.",
-        "Mainframes, large data centres and archival storage.",
-        "Satellite links, radio and print communication systems.",
-        "Embedded systems only, without phones or networks."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "Shorter keys mean less computation and less bandwidth, which matters most on constrained and mobile devices.",
-      "explanation_ar": "المفاتيح الأقصر تعني حساباً أقل وعرض نطاق أقل، وهذا يهمّ أكثر بالأجهزة المقيّدة والموبايل."
-    },
-    {
-      "id": "q10",
-      "concept_id": "asym_strength_signatures",
-      "bloom_level": "Understand",
-      "question": "Besides encryption, what can asymmetric cryptography support?",
-      "question_ar": "إلى جانب التشفير، ما الوظائف التي يدعمها التشفير اللامتماثل؟",
-      "options": [
-        "Digital signatures provide user authentication.",
-        "Collision-resistant hashing for any input size.",
-        "Faster bulk encryption than symmetric ciphers.",
-        "Automatic key rotation without user involvement."
-      ],
-      "options_ar": [
-        "التواقيع الرقمية ومصادقة هوية مرسل الرسالة.",
-        "تجزئة مقاومة للتصادم لأي حجم من المدخلات.",
-        "تشفير البيانات الكبيرة بكفاءة أعلى من المتماثل.",
-        "تدوير المفاتيح تلقائياً من دون تدخل المستخدم."
-      ],
-      "options_en": [
-        "Digital signatures provide user authentication.",
-        "Collision-resistant hashing for any input size.",
-        "Faster bulk encryption than symmetric ciphers.",
-        "Automatic key rotation without user involvement."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "The same key pair underpins signatures and authentication, which is why the paradigm is foundational.",
-      "explanation_ar": "نفس زوج المفاتيح يدعم التواقيع والمصادقة، ولهذا النموذج أساسي."
-    },
-    {
-      "id": "q11",
-      "concept_id": "asym_strength_pki",
-      "bloom_level": "Remember",
-      "question": "Which infrastructure relies on asymmetric cryptography as a foundation?",
-      "question_ar": "ما البنية التحتية التي يعتمد تأسيسها على التشفير اللامتماثل؟",
-      "options": [
-        "Hashing and blockchain consensus mechanisms alone.",
-        "Public key infrastructure, certificates, HTTPS and secure email.",
-        "Firewall rules and intrusion detection systems alone in a network.",
-        "Symmetric key exchange and disk encryption, and nothing else at all."
-      ],
-      "options_ar": [
-        "التجزئة وتوافق البلوك تشين وحدهما ضمن الشبكات.",
-        "الشهادات وHTTPS والبريد الآمن تعتمد على PKI.",
-        "قواعد الجدار الناري وأنظمة كشف التسلل فقط.",
-        "تبادل المفاتيح المتماثل وتشفير الأقراص فقط في الشبكات."
-      ],
-      "options_en": [
-        "Hashing and blockchain consensus mechanisms alone.",
-        "Public key infrastructure, certificates, HTTPS and secure email.",
-        "Firewall rules and intrusion detection systems alone in a network.",
-        "Symmetric key exchange and disk encryption, and nothing else at all."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "PKI — certificates, HTTPS and secure email — is built on asymmetric keys.",
-      "explanation_ar": "البنية التحتية للمفاتيح العامة — الشهادات و HTTPS والبريد الآمن — مبنية على المفاتيح غير المتماثلة."
-    },
-    {
-      "id": "q12",
-      "concept_id": "asym_weak_slower",
-      "bloom_level": "Understand",
-      "question": "Approximately how much slower is asymmetric encryption than AES?",
-      "question_ar": "كم يبلغ تقريباً بطء التشفير اللامتماثل مقارنةً بـ AES؟",
-      "options": [
-        "It is faster for large data than symmetric ciphers.",
-        "A little slower by a small constant factor.",
-        "Several orders slower than symmetric encryption.",
-        "Exactly twice as slow for every byte processed."
-      ],
-      "options_ar": [
-        "أسرع للبيانات الكبيرة من الشيفرات المتماثلة.",
-        "أبطأ بدرجة بسيطة بسبب معامل ثابت صغير.",
-        "أبطأ بمراتب كثيرة من التشفير المتماثل.",
-        "أبطأ بمرتين بالضبط لكل بايت تتم معالجته."
-      ],
-      "options_en": [
-        "It is faster for large data than symmetric ciphers.",
-        "A little slower by a small constant factor.",
-        "Several orders slower than symmetric encryption.",
-        "Exactly twice as slow for every byte processed."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "Asymmetric operations are orders of magnitude slower than AES, which is why they are not used for bulk data.",
-      "explanation_ar": "العمليات غير المتماثلة أبطأ من AES بمراتب كثيرة، ولهذا لا تُستخدم للبيانات الكبيرة."
-    }
-  ]
+ "schema_version": 2,
+ "subject_id": "01_Cyber_Security",
+ "subject_title": "الأمن السيبراني",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.م.د. هدى لفتة مجيد",
+ "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
+ "subject": "01_Cyber_Security",
+ "quiz_id": "Quiz_Ch04_T03_Asymmetric_Encryption",
+ "topic": "Asymmetric encryption",
+ "topic_ar": "التشفير غير المتماثل",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "asym_definition",
+   "bloom_level": "Remember",
+   "question": "What is the defining feature of asymmetric encryption?",
+   "question_ar": "شنو الخاصية التي تعرّف التشفير غير المتماثل؟",
+   "options": [
+    "It relies only on hiding the algorithm, not a key.",
+    "It applies the symmetric key twice to each message.",
+    "It uses one key changed after every message.",
+    "It uses a related public and private key pair."
+   ],
+   "options_ar": [
+    "يعتمد على إخفاء الخوارزمية ولا يستخدم مفتاحاً.",
+    "يطبق المفتاح المتماثل مرتين على كل رسالة.",
+    "يستخدم مفتاحاً واحداً يتغير بعد كل رسالة.",
+    "يستخدم زوجاً مترابطاً من مفتاح عام ومفتاح خاص."
+   ],
+   "options_en": [
+    "It relies only on hiding the algorithm, not a key.",
+    "It applies the symmetric key twice to each message.",
+    "It uses one key changed after every message.",
+    "It uses a related public and private key pair."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The two keys are related mathematically, which is what lets one reverse what the other does.",
+   "explanation_ar": "المفتاحان مرتبطان رياضياً، وهذا ما يسمح لأحدهما بعكس ما يفعلّه الآخر."
+  },
+  {
+   "id": "q2",
+   "concept_id": "asym_key_roles",
+   "bloom_level": "Understand",
+   "question": "Which key encrypts and which key decrypts in asymmetric encryption?",
+   "question_ar": "أي مفتاح يشفّر وأي مفتاح يفكّ التشفير بالتشفير غير المتماثل؟",
+   "options": [
+    "The key that encrypts depends on which party is sending the message.",
+    "The public key encrypts and the private key decrypts.",
+    "The private key encrypts and the public key decrypts.",
+    "Both keys encrypt, and only the public key decrypts."
+   ],
+   "options_ar": [
+    "المفتاح الذي يشفّر يعتمد على أي طرف هو المُرسل.",
+    "المفتاح العام يشفّر والمفتاح الخاص يفكّ التشفير.",
+    "المفتاح الخاص يشفّر والمفتاح العام يفكّ التشفير.",
+    "المفتاحان يشفّران، والمفتاح العام وحده يفكّ."
+   ],
+   "options_en": [
+    "The key that encrypts depends on which party is sending the message.",
+    "The public key encrypts and the private key decrypts.",
+    "The private key encrypts and the public key decrypts.",
+    "Both keys encrypt, and only the public key decrypts."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "K_pub is used for encryption and K_priv for decryption, so only the holder of the private key can read the message.",
+   "explanation_ar": "يُستخدم K_pub للتشفير وK_priv لفك التشفير؛ لذلك لا يستطيع قراءة الرسالة إلا حامل Private Key."
+  },
+  {
+   "id": "q3",
+   "concept_id": "asym_eliminates_preshared",
+   "bloom_level": "Understand",
+   "question": "What does asymmetric encryption eliminate?",
+   "question_ar": "شنو يُلغيه التشفير غير المتماثل؟",
+   "options": [
+    "The need to use any key at all, even a public key.",
+    "The need to verify the receiver’s identity.",
+    "The need to share a secret key before communication.",
+    "The need for messages to have an exact and fixed length."
+   ],
+   "options_ar": [
+    "الحاجة إلى استخدام أي مفتاح تشفير على الإطلاق.",
+    "الحاجة إلى التحقق من هوية الطرف المستقبل.",
+    "الحاجة إلى مشاركة مفتاح سري قبل بدء الاتصال.",
+    "الحاجة إلى أن تكون كل رسالة بطول ثابت."
+   ],
+   "options_en": [
+    "The need to use any key at all, even a public key.",
+    "The need to verify the receiver’s identity.",
+    "The need to share a secret key before communication.",
+    "The need for messages to have an exact and fixed length."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Because the encryption key can be published, no pre-shared secret has to be transported first.",
+   "explanation_ar": "لأن مفتاح التشفير يقدر يُنشر، فلا حاجة لنقل سرّ متفق عليه مسبقاً."
+  },
+  {
+   "id": "q4",
+   "concept_id": "rsa_year_hardness",
+   "bloom_level": "Remember",
+   "question": "On what hard problem is RSA based, and when was it introduced?",
+   "question_ar": "على أي مسألة صعبة تقوم RSA، ومتى طُرحت؟",
+   "options": [
+    "RSA began in 1978 and relies on factoring large integers.",
+    "RSA began in 2001 and relies on factoring large integers.",
+    "RSA began in 1985 and relies on factoring large integers.",
+    "RSA relies on the elliptic-curve discrete-log problem."
+   ],
+   "options_ar": [
+    "ظهر RSA سنة 1978 ويعتمد على تحليل الأعداد الكبيرة.",
+    "ظهر RSA سنة 2001 ويعتمد على تحليل الأعداد الكبيرة.",
+    "ظهر RSA سنة 1985 ويعتمد على تحليل الأعداد الكبيرة.",
+    "يعتمد RSA على اللوغاريتم المتقطع للمنحنيات الإهليلجية."
+   ],
+   "options_en": [
+    "RSA began in 1978 and relies on factoring large integers.",
+    "RSA began in 2001 and relies on factoring large integers.",
+    "RSA began in 1985 and relies on factoring large integers.",
+    "RSA relies on the elliptic-curve discrete-log problem."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "RSA dates from 1978 and rests on the difficulty of factoring large integers.",
+   "explanation_ar": "RSA تعود إلى 1978 وتقوم على صعوبة تحليل الأعداد الكبيرة إلى عواملها."
+  },
+  {
+   "id": "q5",
+   "concept_id": "rsa_encrypt_decrypt",
+   "bloom_level": "Understand",
+   "question": "Which pair of expressions gives RSA encryption and decryption?",
+   "question_ar": "أي زوج من التعبيرات يعطي تشفير RSA وفكّه؟",
+   "options": [
+    "Encrypt with the private exponent, then decrypt with the public one.",
+    "Encrypt with the public key and decrypt with the private key.",
+    "Add the exponents to the message in both operations.",
+    "Replace the modulus with Euler’s totient in both operations."
+   ],
+   "options_ar": [
+    "التشفير بالأس الخاص ثم فكّه بالأس العام.",
+    "التشفير بالأس العام وفك الرسالة بالأس الخاص في RSA.",
+    "إضافة الأسس إلى الرسالة في عمليتي التشفير والفك.",
+    "استخدام دالة أويلر بدلاً من المعامل في العمليتين."
+   ],
+   "options_en": [
+    "Encrypt with the private exponent, then decrypt with the public one.",
+    "Encrypt with the public key and decrypt with the private key.",
+    "Add the exponents to the message in both operations.",
+    "Replace the modulus with Euler’s totient in both operations."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The plaintext is raised to the public exponent modulo n, and the ciphertext to the private exponent modulo n.",
+   "explanation_ar": "النص الأصلي يُرفع إلى الأس العام modulo n، والنص المشفّر يُرفع إلى الأس الخاص modulo n."
+  },
+  {
+   "id": "q6",
+   "concept_id": "rsa_step_order",
+   "bloom_level": "Analyze",
+   "question": "Which sequence lists the RSA steps in their correct order?",
+   "question_ar": "أي تسلسل يعدّد خطوات RSA بترتيبها الصحيح؟",
+   "options": [
+    "Choose primes, compute Euler's totient, choose e, compute n, compute d, encrypt, decrypt.",
+    "Choose primes, compute n, choose e, compute Euler's totient, compute d, encrypt, decrypt.",
+    "Choose primes, compute n, compute Euler's totient, choose e, compute d, encrypt, decrypt.",
+    "Choose primes, choose e, compute n, compute Euler's totient, compute d, encrypt, decrypt."
+   ],
+   "options_ar": [
+    "اختر العددين الأوليين، احسب دالة أويلر، اختر e، احسب n، احسب d، شفّر، فكّ.",
+    "اختر العددين الأوليين، احسب n، اختر e، احسب دالة أويلر، احسب d، شفّر، فكّ.",
+    "اختر العددين الأوليين، احسب n، احسب دالة أويلر، اختر e، احسب d، شفّر، فكّ.",
+    "اختر العددين الأوليين، اختر e، احسب n، احسب دالة أويلر، احسب d، شفّر، فكّ."
+   ],
+   "options_en": [
+    "Choose primes, compute Euler's totient, choose e, compute n, compute d, encrypt, decrypt.",
+    "Choose primes, compute n, choose e, compute Euler's totient, compute d, encrypt, decrypt.",
+    "Choose primes, compute n, compute Euler's totient, choose e, compute d, encrypt, decrypt.",
+    "Choose primes, choose e, compute n, compute Euler's totient, compute d, encrypt, decrypt."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The modulus must exist before the totient is computed from it, and the totient must exist before e and d are chosen against it.",
+   "explanation_ar": "المعامل لازم يكون موجوداً قبل حساب دالة أويلر منه، ودالة أويلر لازم تكون موجوداً قبل اختيار e و d بالنسبة لها."
+  },
+  {
+   "id": "q7",
+   "concept_id": "ecc_year_problem",
+   "bloom_level": "Remember",
+   "question": "On what hard problem is elliptic curve cryptography based, and when was it introduced?",
+   "question_ar": "على أي مسألة صعبة تقوم تشفير المنحنيات الإهليلجية، ومتى طُرح؟",
+   "options": [
+    "Factoring large integers into their prime factors, in 1978.",
+    "Factoring large integers into their prime factors, in 1985.",
+    "The elliptic curve discrete logarithm problem, in 1978.",
+    "The elliptic curve discrete logarithm problem, in 1985."
+   ],
+   "options_ar": [
+    "تحليل الأعداد الكبيرة إلى عواملها الأولية، سنة 1978.",
+    "تحليل الأعداد الكبيرة إلى عواملها الأولية، سنة 1985.",
+    "مسألة اللوغاريتم المتقطّع للمنحنى الإهليلجي، سنة 1978.",
+    "مسألة اللوغاريتم المتقطّع للمنحنى الإهليلجي، سنة 1985."
+   ],
+   "options_en": [
+    "Factoring large integers into their prime factors, in 1978.",
+    "Factoring large integers into their prime factors, in 1985.",
+    "The elliptic curve discrete logarithm problem, in 1978.",
+    "The elliptic curve discrete logarithm problem, in 1985."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "ECC dates from 1985 and rests on the Elliptic Curve Discrete Logarithm Problem.",
+   "explanation_ar": "ECC تعود إلى 1985 وتقوم على مسألة اللوغاريتم المتقطّع للمنحنى الإهليلجي."
+  },
+  {
+   "id": "q8",
+   "concept_id": "ecc_key_equivalence",
+   "bloom_level": "Remember",
+   "question": "Which key sizes provide comparable security for ECC and RSA?",
+   "question_ar": "ما أحجام المفاتيح التي توفر مستوى أمن متقارباً في ECC وRSA؟",
+   "options": [
+    "512-bit ECC and 3072-bit RSA.",
+    "1024-bit ECC and 3072-bit RSA.",
+    "256-bit ECC and 2048-bit RSA.",
+    "256-bit ECC and 3072-bit RSA."
+   ],
+   "options_ar": [
+    "ECC بطول 512-bit و RSA بطول 3072-bit.",
+    "ECC بطول 1024-bit و RSA بطول 3072-bit.",
+    "ECC بطول 256-bit و RSA بطول 2048-bit.",
+    "ECC بطول 256-bit و RSA بطول 3072-bit."
+   ],
+   "options_en": [
+    "512-bit ECC and 3072-bit RSA.",
+    "1024-bit ECC and 3072-bit RSA.",
+    "256-bit ECC and 2048-bit RSA.",
+    "256-bit ECC and 3072-bit RSA."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "ECC provides equivalent security with far shorter keys, which is its main practical advantage.",
+   "explanation_ar": "ECC تعطي أماناً مكافئاً بمفاتيح أقصر بكثير، وهذه ميزتها العملية الأساسية."
+  },
+  {
+   "id": "q9",
+   "concept_id": "ecc_efficiency",
+   "bloom_level": "Understand",
+   "question": "In which environments is ECC especially efficient?",
+   "question_ar": "في أي بيئات يكون ECC أكثر كفاءة؟",
+   "options": [
+    "Mobile devices, IoT systems and blockchain networks.",
+    "Mainframes, large data centres and archival storage.",
+    "Satellite links, radio and print communication systems.",
+    "Embedded systems only, without phones or networks."
+   ],
+   "options_ar": [
+    "الأجهزة المحمولة وأنظمة IoT وسلاسل الكتل.",
+    "الخوادم المركزية ومراكز البيانات الكبيرة.",
+    "الوصلات الفضائية والراديو وأنظمة الاتصالات.",
+    "الأنظمة المدمجة وحدها دون أجهزة أخرى."
+   ],
+   "options_en": [
+    "Mobile devices, IoT systems and blockchain networks.",
+    "Mainframes, large data centres and archival storage.",
+    "Satellite links, radio and print communication systems.",
+    "Embedded systems only, without phones or networks."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Shorter keys mean less computation and less bandwidth, which matters most on constrained and mobile devices.",
+   "explanation_ar": "المفاتيح الأقصر تعني حساباً أقل وعرض نطاق أقل، وهذا يهمّ أكثر بالأجهزة المقيّدة والموبايل."
+  },
+  {
+   "id": "q10",
+   "concept_id": "asym_strength_signatures",
+   "bloom_level": "Understand",
+   "question": "Besides encryption, what can asymmetric cryptography support?",
+   "question_ar": "إلى جانب التشفير، ما الوظائف التي يدعمها التشفير اللامتماثل؟",
+   "options": [
+    "Digital signatures provide user authentication.",
+    "Collision-resistant hashing for any input size.",
+    "Faster bulk encryption than symmetric ciphers.",
+    "Automatic key rotation without user involvement."
+   ],
+   "options_ar": [
+    "التواقيع الرقمية ومصادقة هوية مرسل الرسالة.",
+    "تجزئة مقاومة للتصادم لأي حجم من المدخلات.",
+    "تشفير البيانات الكبيرة بكفاءة أعلى من المتماثل.",
+    "تدوير المفاتيح تلقائياً من دون تدخل المستخدم."
+   ],
+   "options_en": [
+    "Digital signatures provide user authentication.",
+    "Collision-resistant hashing for any input size.",
+    "Faster bulk encryption than symmetric ciphers.",
+    "Automatic key rotation without user involvement."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The same key pair underpins signatures and authentication, which is why the paradigm is foundational.",
+   "explanation_ar": "نفس زوج المفاتيح يدعم التواقيع والمصادقة، ولهذا النموذج أساسي."
+  },
+  {
+   "id": "q11",
+   "concept_id": "asym_strength_pki",
+   "bloom_level": "Remember",
+   "question": "Which infrastructure relies on asymmetric cryptography as a foundation?",
+   "question_ar": "ما البنية التحتية التي يعتمد تأسيسها على التشفير اللامتماثل؟",
+   "options": [
+    "Hashing and blockchain consensus mechanisms alone.",
+    "Public key infrastructure, certificates, HTTPS and secure email.",
+    "Firewall rules and intrusion detection systems alone in a network.",
+    "Symmetric key exchange and disk encryption, and nothing else at all."
+   ],
+   "options_ar": [
+    "التجزئة وتوافق البلوك تشين وحدهما ضمن الشبكات.",
+    "الشهادات وHTTPS والبريد الآمن تعتمد على PKI.",
+    "قواعد الجدار الناري وأنظمة كشف التسلل فقط.",
+    "تبادل المفاتيح المتماثل وتشفير الأقراص فقط في الشبكات."
+   ],
+   "options_en": [
+    "Hashing and blockchain consensus mechanisms alone.",
+    "Public key infrastructure, certificates, HTTPS and secure email.",
+    "Firewall rules and intrusion detection systems alone in a network.",
+    "Symmetric key exchange and disk encryption, and nothing else at all."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "PKI — certificates, HTTPS and secure email — is built on asymmetric keys.",
+   "explanation_ar": "البنية التحتية للمفاتيح العامة — الشهادات و HTTPS والبريد الآمن — مبنية على المفاتيح غير المتماثلة."
+  },
+  {
+   "id": "q12",
+   "concept_id": "asym_weak_slower",
+   "bloom_level": "Understand",
+   "question": "Approximately how much slower is asymmetric encryption than AES?",
+   "question_ar": "كم يبلغ تقريباً بطء التشفير اللامتماثل مقارنةً بـ AES؟",
+   "options": [
+    "It is faster for large data than symmetric ciphers.",
+    "A little slower by a small constant factor.",
+    "Several orders slower than symmetric encryption.",
+    "Exactly twice as slow for every byte processed."
+   ],
+   "options_ar": [
+    "أسرع للبيانات الكبيرة من الشيفرات المتماثلة.",
+    "أبطأ بدرجة بسيطة بسبب معامل ثابت صغير.",
+    "أبطأ بمراتب كثيرة من التشفير المتماثل.",
+    "أبطأ بمرتين بالضبط لكل بايت تتم معالجته."
+   ],
+   "options_en": [
+    "It is faster for large data than symmetric ciphers.",
+    "A little slower by a small constant factor.",
+    "Several orders slower than symmetric encryption.",
+    "Exactly twice as slow for every byte processed."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Asymmetric operations are orders of magnitude slower than AES, which is why they are not used for bulk data.",
+   "explanation_ar": "العمليات غير المتماثلة أبطأ من AES بمراتب كثيرة، ولهذا لا تُستخدم للبيانات الكبيرة."
+  }
+ ]
 }

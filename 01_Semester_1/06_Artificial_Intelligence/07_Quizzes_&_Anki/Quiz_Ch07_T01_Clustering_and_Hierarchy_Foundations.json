@@ -73,8 +73,8 @@
    "id": "q3",
    "concept_id": "cluster_definition",
    "bloom_level": "Remember",
-   "question": "In clustering, what is a cluster?",
-   "question_ar": "في التجميع، ما العنقود؟",
+   "question": "In a clustering hierarchy, what does a cluster represent at a given level?",
+   "question_ar": "في Hierarchical Clustering، ماذا يمثّل Cluster عند مستوى محدّد من الشجرة؟",
    "options": [
     "A group of similar points for the stated task",
     "A single data attribute in the training stage",
@@ -96,7 +96,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "A cluster is a group formed from points that are similar to one another. It is not one feature, one label column or one matrix row.",
-   "explanation_ar": "العنقود مجموعة تتكون من نقاط متشابهة فيما بينها. ليس خاصية واحدة ولا عمود تسميات ولا صفاً في مصفوفة المسافات."
+   "explanation_ar": "الـ Cluster مجموعة من نقاط البيانات تتشابه وفق معيار محدّد. لا يُقصد به خاصية أو عمود تسميات أو صف في مصفوفة المسافات."
   },
   {
    "id": "q4",
@@ -125,7 +125,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Points in the same cluster should be similar, not necessarily identical. Being far apart or swapping labels contradicts the grouping goal.",
-   "explanation_ar": "يجب أن تكون نقاط العنقود الواحد متشابهة، ولا يشترط أن تكون مطابقة. أما التباعد أو تبديل التسميات فيناقض هدف التجميع."
+   "explanation_ar": "الهدف أن تتشابه نقاط الـ Cluster نفسه، دون اشتراط تطابقها في جميع الخصائص."
   },
   {
    "id": "q5",
@@ -154,7 +154,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Points in different clusters should be different from each other. Exact matching, a shared label and equal size are not required.",
-   "explanation_ar": "يجب أن تختلف نقاط العناقيد المختلفة فيما بينها. أما التطابق التام أو اشتراك التسمية أو تساوي الحجم فليس شرطاً."
+   "explanation_ar": "نسعى إلى أن تكون النقاط في Clusters مختلفة أقل تشابهًا من النقاط داخل المجموعة الواحدة، ولا نشترط تساوي الأحجام."
   },
   {
    "id": "q6",
@@ -169,7 +169,7 @@
     "The distance between points for the class"
    ],
    "options_ar": [
-    "عدد العناقيد في هذا الإعداد",
+    "عدد الـ Clusters في البيانات",
     "لون الشجرة التجميعية كقاعدة",
     "قطر المصفوفة في هذا الإعداد",
     "المسافة بين النقاط للمقارنة"
@@ -183,7 +183,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Smaller distance normally means greater similarity. Cluster count, drawing colour and the matrix diagonal do not measure similarity between two points.",
-   "explanation_ar": "المسافة الأصغر تعني عادةً تشابهاً أكبر. أما عدد العناقيد ولون الرسم وقطر المصفوفة فليست مقاييس للتشابه بين نقطتين."
+   "explanation_ar": "تشير المسافة الأصغر عادةً إلى تشابه أكبر، بينما لا يصف عدد الـ Clusters مدى تشابه نقطتين."
   },
   {
    "id": "q7",
@@ -219,7 +219,7 @@
    "concept_id": "why_hierarchical_no_k",
    "bloom_level": "Understand",
    "question": "In hierarchical clustering, what removes the need to pick k beforehand?",
-   "question_ar": "في التجميع الهرمي، ما الذي يلغي الحاجة لاختيار عدد العناقيد مسبقاً؟",
+   "question_ar": "في Hierarchical Clustering، لماذا لا يلزم تحديد عدد الـ Clusters مسبقًا؟",
    "options": [
     "Fixing one distance value in the training stage",
     "Deleting the distance matrix in the given model",
@@ -229,7 +229,7 @@
    "options_ar": [
     "تثبيت قيمة مسافة واحدة للمقارنة",
     "حذف مصفوفة المسافات لهذه الحالة",
-    "بناء تسلسل كامل للعناقيد كقاعدة",
+    "بناء تسلسل هرمي لكل الـ Clusters",
     "تسمية كل نقطة أولاً لهذه الحالة"
    ],
    "options_en": [
@@ -270,7 +270,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "The bottom level starts with each point as its own cluster. The single all-points group occurs at the top, not the bottom.",
-   "explanation_ar": "يبدأ المستوى الأدنى بكل نقطة كعنقود مستقل. أما المجموعة الواحدة التي تضم كل النقاط فتقع في الأعلى لا في الأسفل."
+   "explanation_ar": "في أسفل الشجرة تمثّل كل نقطة Cluster مستقلًا. وعند اكتمال الدمج يضمّ المستوى الأعلى جميع النقاط."
   },
   {
    "id": "q10",
@@ -287,7 +287,7 @@
    "options_ar": [
     "نقطة واحدة فقط كقاعدة",
     "أقرب زوج فقط للمقارنة",
-    "لا عناقيد لهذه الحالة",
+    "غياب أيّ Cluster هنا",
     "كل النقاط معاً كقاعدة"
    ],
    "options_en": [
@@ -299,7 +299,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "The top of the hierarchy is one cluster containing every point. A singleton or closest pair appears lower down, and the top is never empty.",
-   "explanation_ar": "قمة التسلسل عنقود واحد يضم كل النقاط. أما النقطة المفردة أو أقرب زوج فيظهران في مستويات أدنى، والقمة ليست فارغة."
+   "explanation_ar": "عند اكتمال التسلسل الهرمي يجمع الجذر كل النقاط في Cluster واحد. تظهر النقاط المفردة في الطرف الآخر من الشجرة."
   },
   {
    "id": "q11",
@@ -335,7 +335,7 @@
    "concept_id": "two_hierarchy_directions",
    "bloom_level": "Remember",
    "question": "Which two construction directions can build a cluster hierarchy?",
-   "question_ar": "أي اتجاهين لبناء التسلسل الهرمي للعناقيد؟",
+   "question_ar": "ما الاتجاهان الرئيسيان لبناء التسلسل في Hierarchical Clustering؟",
    "options": [
     "Left-right and right-left in practice",
     "Random and sorted for the stated task",

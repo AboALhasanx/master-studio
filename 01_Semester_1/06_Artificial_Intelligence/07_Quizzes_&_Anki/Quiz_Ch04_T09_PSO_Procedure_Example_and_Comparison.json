@@ -218,8 +218,8 @@
    "id": "q8",
    "concept_id": "pso_ex_gbest",
    "bloom_level": "Understand",
-   "question": "In particle swarm optimization, which particle starts as the global best in the example?",
-   "question_ar": "في تحسين سرب الجزيئات، أي جزيء يبدأ كأفضل عالمي في المثال؟",
+   "question": "In PSO minimization, how is the initial global best chosen from the particles' personal bests?",
+   "question_ar": "في PSO لتصغير الكلفة، كيف يُختار صاحب أفضل موضع عالمي أولي من بين أفضل المواضع الشخصية؟",
    "options": [
     "The one with the largest velocity , in flight",
     "The one listed last in the table , in flight",
@@ -247,8 +247,8 @@
    "id": "q9",
    "concept_id": "pso_ex_zero_term",
    "bloom_level": "Understand",
-   "question": "In particle swarm optimization, why can a cognitive or social term be zero in the example?",
-   "question_ar": "في تحسين سرب الجزيئات، لماذا يمكن أن يكون الحد المعرفي أو الاجتماعي صفراً في المثال؟",
+   "question": "In PSO with positive acceleration coefficients and random factors, when can a cognitive or social term vanish in one dimension?",
+   "question_ar": "في PSO، إذا كانت معاملات الجذب والأعداد العشوائية موجبة، متى ينعدم الحد المعرفي أو الاجتماعي في بُعد واحد؟",
    "options": [
     "The random factor was set to one , for the particle",
     "The particle already matches that best coordinate",
@@ -276,8 +276,8 @@
    "id": "q10",
    "concept_id": "pso_ex_new_position",
    "bloom_level": "Understand",
-   "question": "In particle swarm optimization, how does a particle get its new position in the example?",
-   "question_ar": "في تحسين سرب الجزيئات، كيف يحصل الجزيء على موضعه الجديد في المثال؟",
+   "question": "In PSO, how is the position updated after computing the new velocity and before enforcing bounds?",
+   "question_ar": "في PSO، كيف نحسب الموضع الجديد للجسيم بعد حساب سرعته الجديدة وقبل تطبيق قيود الحدود؟",
    "options": [
     "By copying the global best directly , at the update",
     "By replacing velocity with fitness , for the particle",
@@ -305,8 +305,8 @@
    "id": "q11",
    "concept_id": "pso_ex_replace_pbest",
    "bloom_level": "Understand",
-   "question": "In particle swarm optimization, why does the first particle replace its personal best in the example?",
-   "question_ar": "في تحسين سرب الجزيئات، لماذا يستبدل الجزيء الأول أفضله الشخصي في المثال؟",
+   "question": "In PSO minimization a particle's previous personal best cost is 5 and its new cost is 0.7625. Why is its personal best updated?",
+   "question_ar": "في PSO لتصغير الكلفة، كانت أفضل كلفة شخصية لجسيم 5 وأصبحت كلفة موضعه الجديد 0.7625. لماذا يُحدّث ذاكرته الشخصية؟",
    "options": [
     "Its new cost is lower than the old best cost",
     "Its velocity became smaller than before",
@@ -363,8 +363,8 @@
    "id": "q13",
    "concept_id": "pso_ex_final_gbest",
    "bloom_level": "Understand",
-   "question": "In particle swarm optimization, what happens to the global best after the example iteration?",
-   "question_ar": "في تحسين سرب الجزيئات، ماذا يحدث للأفضل العالمي بعد تكرار المثال؟",
+   "question": "In PSO minimization the global best cost is 2. New particle costs are 0.7625, 2.0725 and 2.5625. What happens to the global best?",
+   "question_ar": "في PSO لتصغير الكلفة، كانت أفضل كلفة عالمية 2. أصبحت تكاليف الجسيمات 0.7625 و2.0725 و2.5625. ماذا يحدث لأفضل موضع عالمي؟",
    "options": [
     "It remains at the starting particle position",
     "It moves to a newly found lower-cost position",
@@ -392,66 +392,66 @@
    "id": "q14",
    "concept_id": "pso_vs_aco_solution",
    "bloom_level": "Understand",
-   "question": "In particle swarm optimization, how is a candidate represented by an artificial ant?",
-   "question_ar": "في تحسين سرب الجزيئات، كيف تُمثّل النملة الصناعية حلاً مرشحاً؟",
+   "question": "In the travelling salesman problem, how does an artificial ant in ACO represent a candidate tour?",
+   "question_ar": "في مسألة البائع المتجوّل، كيف تُمثّل النملة الاصطناعية في ACO جولة مرشّحة؟",
    "options": [
-    "A vector representing a particle position",
-    "A food source with a fitness value , in flight",
-    "A pheromone-free tabu list , at the update",
-    "A path built one step at a time , in flight"
+    "A particle position vector",
+    "A food source and its fitness",
+    "A list of forbidden moves",
+    "A path built step by step"
    ],
    "options_ar": [
-    "متجه يمثّل موضع جزيء للجزيء",
-    "مصدر غذاء له قيمة صلاحية",
-    "قائمة منع بلا فيرومون للجزيء",
-    "مسار يُبنى خطوة بخطوة للجزيء"
+    "متجه موضع أحد الجسيمات",
+    "مصدر غذاء ودرجة جودته",
+    "قائمة حركات محظورة",
+    "مسار يُبنى تدريجيًا"
    ],
    "options_en": [
-    "A vector representing a particle position",
-    "A food source with a fitness value , in flight",
-    "A pheromone-free tabu list , at the update",
-    "A path built one step at a time , in flight"
+    "A particle position vector",
+    "A food source and its fitness",
+    "A list of forbidden moves",
+    "A path built step by step"
    ],
    "answer": "D",
    "correct": 3,
-   "explanation": "ACO builds a solution as a path in a graph, step by step. A particle vector belongs to PSO and a food source to ABC.",
-   "explanation_ar": "تبني خوارزمية النمل الحل كمسار في رسم بياني خطوة بخطوة. أما متجه الجزيء فيخص سرب الجزيئات، ومصدر الغذاء خوارزمية النحل."
+   "explanation": "An ant builds a path by choosing successive cities. A particle position belongs to PSO, a food source to ABC, and a tabu list records restrictions rather than a tour.",
+   "explanation_ar": "تبني النملة في ACO مسارًا باختيار مدينة بعد أخرى. يمثّل موضع الجسيم حلًا في PSO ومصدر الغذاء حلًا في ABC، أما قائمة المنع فتسجّل حركات مقيّدة ولا تمثّل الجولة."
   },
   {
    "id": "q15",
    "concept_id": "pso_vs_abc_solution",
    "bloom_level": "Understand",
-   "question": "In particle swarm optimization, what plays the part of a candidate in the bee algorithm?",
-   "question_ar": "في تحسين سرب الجزيئات، ما الذي يقوم مقام الحل المرشح في خوارزمية النحل؟",
+   "question": "In continuous optimization with ABC, what represents a candidate solution?",
+   "question_ar": "ما الذي يمثّل حلًا مرشّحًا في التحسين المستمر باستخدام ABC؟",
    "options": [
-    "The position of a food source , in flight",
-    "A tour around a set of cities , in flight",
-    "The velocity of a bird , for the particle",
-    "A list of visited cities , for the particle"
+    "The position of a food source",
+    "A tour through several cities",
+    "The velocity of a particle",
+    "A list of previously visited cities"
    ],
    "options_ar": [
-    "موضع مصدر غذاء للجزيء",
-    "جولة حول مجموعة مدن",
-    "سرعة طائر عند التحديث",
-    "قائمة بالمدن المزارة"
+    "موضع أحد مصادر الغذاء",
+    "جولة بين مجموعة مدن",
+    "متجه سرعة أحد الجسيمات",
+    "قائمة المدن المزارة"
    ],
    "options_en": [
-    "The position of a food source , in flight",
-    "A tour around a set of cities , in flight",
-    "The velocity of a bird , for the particle",
-    "A list of visited cities , for the particle"
+    "The position of a food source",
+    "A tour through several cities",
+    "The velocity of a particle",
+    "A list of previously visited cities"
    ],
    "answer": "A",
    "correct": 0,
-   "explanation": "ABC represents a candidate as the position of a food source, a vector of numbers. Tours and visited-city lists belong to ACO, and velocity to PSO.",
-   "explanation_ar": "تُمثّل خوارزمية النحل الحل المرشح بموضع مصدر غذاء، أي متجه من الأعداد. أما الجولات وقوائم المدن فخص خوارزمية النمل، والسرعة خص سرب الجزيئات."
+   "explanation": "ABC represents a solution by the position of a food source, a vector of values. City tours and visited-city lists occur in ant-based routing, while particle velocity is a PSO quantity.",
+   "explanation_ar": "يمثّل موضع مصدر الغذاء في ABC حلًا مرشّحًا على هيئة متجه من القيم. ترتبط جولات المدن وقوائم المدن المزارة بمسائل التوجيه في ACO، أما سرعة الجسيم فتخصّ PSO."
   },
   {
    "id": "q16",
    "concept_id": "three_algorithm_inspiration",
    "bloom_level": "Remember",
-   "question": "In particle swarm optimization, which matches each algorithm to its natural source?",
-   "question_ar": "في تحسين سرب الجزيئات، أي ربط يطابق كل خوارزمية بمصدرها الطبيعي؟",
+   "question": "Which natural behaviours inspired ACO, ABC and PSO, respectively?",
+   "question_ar": "ما مصادر الإلهام الطبيعية لخوارزميات ACO ثم ABC ثم PSO بالترتيب؟",
    "options": [
     "Bee foraging, bird flocks, ant trails",
     "Bird flocks, ant trails, bee foraging",
@@ -459,10 +459,10 @@
     "Ant trails, bird flocks, bee foraging"
    ],
    "options_ar": [
-    "غذاء النحل وأسراب الطيور وأثر النمل",
-    "أسراب الطيور وأثر النمل وغذاء النحل",
-    "أثر النمل وغذاء النحل وأسراب الطيور",
-    "أثر النمل وأسراب الطيور وغذاء النحل"
+    "بحث النحل عن الغذاء، أسراب الطيور، مسارات النمل",
+    "أسراب الطيور، مسارات النمل، بحث النحل عن الغذاء",
+    "مسارات النمل، بحث النحل عن الغذاء، أسراب الطيور",
+    "مسارات النمل، أسراب الطيور، بحث النحل عن الغذاء"
    ],
    "options_en": [
     "Bee foraging, bird flocks, ant trails",
@@ -472,37 +472,37 @@
    ],
    "answer": "C",
    "correct": 2,
-   "explanation": "In chapter order the sources are ants for ACO, honeybees for ABC and birds or fish for PSO. The other options permute that mapping.",
-   "explanation_ar": "بحسب ترتيب الفصل المصادر هي النمل لخوارزمية النمل، والنحل لخوارزمية النحل، والطيور أو الأسماك لسرب الجزيئات. أما الخيارات الأخرى فتبدّل هذا الربط."
+   "explanation": "ACO draws on ant trails, ABC on how bees forage, and PSO on flocking birds or schooling fish. The order matters because each behaviour belongs to a different algorithm.",
+   "explanation_ar": "تستلهم ACO مسارات النمل، وتستلهم ABC بحث النحل عن الغذاء، بينما تستلهم PSO حركة أسراب الطيور أو الأسماك. تبدّل الخيارات الأخرى ترتيب هذه الروابط."
   },
   {
    "id": "q17",
    "concept_id": "three_algorithm_fit",
    "bloom_level": "Understand",
-   "question": "In particle swarm optimization, which algorithm fits continuous optimization by vector positions?",
-   "question_ar": "في تحسين سرب الجزيئات، أي خوارزمية تناسب التحسين المستمر بمواضع متجهة؟",
+   "question": "Among standard ACO, ABC and PSO, which use real-valued position vectors for continuous optimization?",
+   "question_ar": "أيّ خوارزميات ACO وABC وPSO تستخدم في صيغتها التقليدية متجهات مواضع حقيقية القيم للتحسين المستمر؟",
    "options": [
-    "ACO alone , by greedy choice",
-    "Both ABC and PSO , by the ant",
-    "ABC and ACO together , in flight",
-    "None of the three algorithms"
+    "ACO alone",
+    "ABC and PSO",
+    "ABC and ACO",
+    "None of them"
    ],
    "options_ar": [
-    "خوارزمية النمل وحدها على الأثر على الحافة",
-    "كل من خوارزمية النحل وسرب الجزيئات للجزيء",
-    "خوارزمية النحل والنمل معاً أثناء الطيران",
-    "لا واحدة من الثلاث على الأثر أثناء الحركة"
+    "ACO وحدها",
+    "ABC وPSO",
+    "ABC وACO",
+    "لا واحدة"
    ],
    "options_en": [
-    "ACO alone , by greedy choice",
-    "Both ABC and PSO , by the ant",
-    "ABC and ACO together , in flight",
-    "None of the three algorithms"
+    "ACO alone",
+    "ABC and PSO",
+    "ABC and ACO",
+    "None of them"
    ],
    "answer": "B",
    "correct": 1,
-   "explanation": "ABC and PSO both work with vector positions and are used for continuous optimization. ACO builds a path step by step and fits discrete problems such as routing.",
-   "explanation_ar": "كل من خوارزمية النحل وسرب الجزيئات تعمل بمواضع متجهة وتُستخدم للتحسين المستمر. أما خوارزمية النمل فتبني مساراً خطوة بخطوة وتناسب المسائل المتقطعة مثل التوجيه."
+   "explanation": "ABC uses food-source positions and PSO uses particle positions. Both are real-valued vectors in their standard continuous forms. Standard ACO constructs discrete paths.",
+   "explanation_ar": "تستخدم ABC متجه موضع مصدر الغذاء، وتستخدم PSO متجه موضع الجسيم. كلاهما يمثّل قيمًا حقيقية في الصيغة المستمرة، أما ACO التقليدية فتبني مسارات متقطعة."
   }
  ]
 }

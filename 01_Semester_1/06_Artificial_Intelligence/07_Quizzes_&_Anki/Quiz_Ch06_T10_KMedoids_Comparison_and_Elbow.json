@@ -38,7 +38,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "K-Medoids uses an actual member while K-Means uses a mean that may be imaginary. They are not both means and neither uses labels as centres.",
-   "explanation_ar": "يستخدم K-Medoids عضواً حقيقياً بينما يستخدم K-Means متوسطاً قد يكون تخيلياً. ليسا متوسطين ولا يستخدم أي منهما تسمية كمركز."
+   "explanation_ar": "تختار K-Medoids نقطة من البيانات نفسها، بينما تحسب K-Means متوسطًا قد لا يطابق أي نقطة مسجّلة. لذلك لا تستخدم الطريقتان المتوسط معًا، ولا تستخدم أيّ منهما تسمية الفئة مركزًا."
   },
   {
    "id": "q2",
@@ -55,7 +55,7 @@
    "options_ar": [
     "مسافات مربعة مقابل عادية للفئة",
     "تسميات في الاثنين كقاعدة للفئة",
-    "عدد العناقيد في الاثنين عملياً",
+    "عدد الـ Clusters في الطريقتين",
     "مسافات عادية مقابل مربعة للفئة"
    ],
    "options_en": [
@@ -67,7 +67,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "K-Medoids minimizes a sum of plain distances; K-Means uses squared distances. Neither minimizes labels or cluster counts.",
-   "explanation_ar": "يُقلل K-Medoids مجموع مسافات عادية، ويستخدم K-Means مسافات مربعة. لا يُقلل أي منهما التسميات أو عدد العناقيد."
+   "explanation_ar": "تقلّل K-Medoids مجموع قيم التباعد، بينما تقلّل K-Means مجموع مربّعات المسافات الإقليدية. في الحالتين نختار عدد الـ Clusters مسبقًا."
   },
   {
    "id": "q3",
@@ -102,30 +102,30 @@
    "id": "q4",
    "concept_id": "distance_flex_compare",
    "bloom_level": "Remember",
-   "question": "In K-Medoids versus K-Means, which accepts arbitrary distances?",
-   "question_ar": "في المقارنة بين K-Medoids و K-Means، أيهما يقبل مسافات عشوائية؟",
+   "question": "Which standard method can use a dissimilarity matrix without requiring arithmetic means of the observations?",
+   "question_ar": "أي طريقة في صيغتها التقليدية تقبل مصفوفة تباعد دون اشتراط حساب المتوسطات الحسابية للمشاهدات؟",
    "options": [
-    "K-Means for the model output",
-    "Both equally in this setting",
-    "K-Medoids in this comparison",
-    "Neither for the model output"
+    "K-Means only",
+    "Both methods",
+    "K-Medoids only",
+    "Neither method"
    ],
    "options_ar": [
-    "K-Means للتنبؤ عملياً",
-    "كلاهما بالتساوي للفئة",
-    "K-Medoids لهذه المهمة",
-    "لا واحد للتنبؤ عملياً"
+    "K-Means وحدها",
+    "الطريقتان تصلحان",
+    "K-Medoids وحدها",
+    "لا واحدة منهما"
    ],
    "options_en": [
-    "K-Means for the model output",
-    "Both equally in this setting",
-    "K-Medoids in this comparison",
-    "Neither for the model output"
+    "K-Means only",
+    "Both methods",
+    "K-Medoids only",
+    "Neither method"
    ],
    "answer": "C",
    "correct": 2,
-   "explanation": "K-Medoids works whenever a distance between items can be defined, including text and mixed data. K-Means needs numeric averages.",
-   "explanation_ar": "يعمل K-Medoids متى أمكن تعريف مسافة بين العناصر، بما فيها النصوص والبيانات المختلطة. أما K-Means فيحتاج متوسطات عددية."
+   "explanation": "K-Medoids represents each cluster by an actual observation and can use pairwise dissimilarities directly. Standard K-Means updates centres by taking arithmetic means.",
+   "explanation_ar": "تختار K-Medoids ممثّلًا فعليًا من كل Cluster، فتستطيع استخدام التباعد بين السجلات مباشرةً. أما K-Means فتحسب المتوسطات الحسابية لتحديث الـ Centroids."
   },
   {
    "id": "q5",
@@ -183,7 +183,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "A K-Medoids centre is a real record you can inspect; a K-Means centre may be an imaginary average.",
-   "explanation_ar": "مركز K-Medoids سجل حقيقي يمكن فحصه، أما مركز K-Means فقد يكون متوسطاً تخيلياً."
+   "explanation_ar": "يمكن فحص Medoid مباشرة لأنه سجل فعلي، أما Centroid في K-Means فهو متوسط حسابي قد لا يطابق أي سجل."
   },
   {
    "id": "q7",
@@ -212,14 +212,14 @@
    "answer": "A",
    "correct": 0,
    "explanation": "The elbow method records the best cost for several k values and looks for where the drop becomes small. Labels and files are not involved.",
-   "explanation_ar": "تسجل طريقة الكوع أفضل تكلفة لقيم k متعددة وتبحث حيث يصبح الانخفاض صغيراً. أما التسميات والملفات فغير مشتركة."
+   "explanation_ar": "في Elbow Method نرسم أفضل تكلفة لكل قيمة نجرّبها من k، ثم نبحث عن موضع يبدأ عنده التراجع في التكلفة بالتباطؤ بوضوح. لا تعتمد هذه المقارنة على أسماء الملفات أو تسميات الفئات."
   },
   {
    "id": "q8",
    "concept_id": "elbow_result",
    "bloom_level": "Remember",
-   "question": "In the K-Medoids elbow example, where is the elbow?",
-   "question_ar": "في مثال الكوع لـ K-Medoids، أين الكوع؟",
+   "question": "K-Medoids costs for k from 1 through 4 are 69, 23, 9 and 7 respectively. Where is the plausible elbow region?",
+   "question_ar": "في K-Medoids، تكاليف k من 1 إلى 4 بالترتيب هي 69 و23 و9 و7. أين تبدو منطقة الانعطاف وفق Elbow Method؟",
    "options": [
     "At one in this learning setting",
     "At four only in this comparison",
@@ -241,7 +241,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "The drop is large up to three and tiny from three to four, so the elbow is at two or three. It is not only at one, four or every value.",
-   "explanation_ar": "الانخفاض كبير حتى ثلاثة ثم صغير من ثلاثة إلى أربعة، فالكوع عند اثنين أو ثلاثة. ليس عند واحد أو أربعة فقط ولا عند كل قيمة."
+   "explanation_ar": "ينخفض مجموع المسافات في Elbow Method بمقدار 46 ثم 14 ثم 2 فقط. لذلك تبدو منطقة الانعطاف عند k = 2 أو k = 3."
   },
   {
    "id": "q9",
@@ -334,30 +334,30 @@
    "id": "q12",
    "concept_id": "memory_cost",
    "bloom_level": "Understand",
-   "question": "In K-Medoids clustering, what is a memory concern?",
-   "question_ar": "في تجميع K-Medoids، ما مصدر القلق concerns الذاكرة؟",
+   "question": "In a PAM implementation that precomputes distances, which storage requirement grows quadratically with the number of observations?",
+   "question_ar": "في تطبيق PAM الذي يحسب المسافات مسبقًا، أيّ متطلبات التخزين ينمو تربيعيًا مع عدد المشاهدات؟",
    "options": [
-    "Storing class labels as a plausible answer",
-    "Storing file names for the prediction task",
-    "Storing all pairwise distances in practice",
-    "Storing k values for the task as an answer"
+    "One class label per observation",
+    "One file name per observation",
+    "All pairwise point distances",
+    "One cluster ID per observation"
    ],
    "options_ar": [
-    "تخزين تسميات الفئات للفئة",
-    "تخزين أسماء الملفات للفئة",
-    "تخزين كل المسافات الزوجية",
-    "تخزين قيم k للتنبؤ عملياً"
+    "تسمية فئة لكل مشاهدة",
+    "اسم ملف لكل مشاهدة",
+    "مسافات كل أزواج النقاط",
+    "معرّف Cluster لكل سجل"
    ],
    "options_en": [
-    "Storing class labels as a plausible answer",
-    "Storing file names for the prediction task",
-    "Storing all pairwise distances in practice",
-    "Storing k values for the task as an answer"
+    "One class label per observation",
+    "One file name per observation",
+    "All pairwise point distances",
+    "One cluster ID per observation"
    ],
    "answer": "C",
    "correct": 2,
-   "explanation": "PAM needs a distance matrix, which can consume much memory as data grows. Labels, file names and k values are not the large store.",
-   "explanation_ar": "يحتاج PAM مصفوفة مسافات قد تستهلك ذاكرة كبيرة مع نمو البيانات. أما التسميات وأسماء الملفات وقيم k فليست المخزون الكبير."
+   "explanation": "The number of distinct pairs grows quadratically, so caching all pairwise distances can dominate memory use. Storing one label, name or cluster ID per observation takes linear space for fixed-size entries.",
+   "explanation_ar": "ينمو عدد أزواج النقاط تربيعيًا مع عدد المشاهدات، لذلك قد يستهلك تخزين جميع المسافات في PAM ذاكرة كبيرة. أما تخزين قيمة ثابتة الحجم لكل مشاهدة فينمو خطيًا."
   },
   {
    "id": "q13",
@@ -386,7 +386,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "K-Medoids, like K-Means, prefers round similar-size clusters. Compact groups and real centres are not the limitation.",
-   "explanation_ar": "يفضل K-Medoids مثل K-Means عناقيد مدورة متشابهة الحجم. أما المجموعات المدمجة والمراكز الحقيقية فليست الحد."
+   "explanation_ar": "عند استخدام المسافة الإقليدية قد يصعب على K-Medoids وK-Means تمثيل Clusters شديدة التفاوت في الحجم أو غير منتظمة الشكل."
   },
   {
    "id": "q14",

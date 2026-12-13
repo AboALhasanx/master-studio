@@ -38,7 +38,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "K-Means formalises distance, assignment and centroid update. Priors, pruning and voting belong to other methods.",
-   "explanation_ar": "يصيغ K-Means المسافة والإسناد وتحديث المركز. أما المسبقات والتقليم والتصويت فتخص طرقاً أخرى."
+   "explanation_ar": "يصيغ K-Means المسافة والإسناد وتحديث Centroid. أما المسبقات والتقليم والتصويت فتخص طرقاً أخرى."
   },
   {
    "id": "q2",
@@ -55,7 +55,7 @@
    "options_ar": [
     "عدد مركزين في النموذج",
     "نتيجة تسمية فئة للفئة",
-    "طول اسم العنقود للفئة",
+    "طول اسم الـ Cluster",
     "الفجوة بين نقطة ومركز"
    ],
    "options_en": [
@@ -67,7 +67,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Distance measures how far a point is from a centroid. Counts, label scores and name lengths are not geometric gaps.",
-   "explanation_ar": "تقيس المسافة بُعد نقطة عن مركز. أما الأعداد ونتيجة التسمية وطول الاسم فليست فجوات هندسية."
+   "explanation_ar": "تقيس المسافة بُعد نقطة عن Centroid. أما الأعداد ونتيجة التسمية وطول الاسم فليست فجوات هندسية."
   },
   {
    "id": "q3",
@@ -103,7 +103,7 @@
    "concept_id": "assignment_rule",
    "bloom_level": "Understand",
    "question": "In K-Means clustering, which centre receives a point after distances to all centres are compared?",
-   "question_ar": "في تجميع K-Means، أي مركز يستقبل النقطة بعد مقارنة المسافات مع كل المراكز؟",
+   "question_ar": "في K-Means، كيف نختار الـ Centroid الذي تُسنَد إليه النقطة بعد حساب المسافات؟",
    "options": [
     "To the first centroid for the class",
     "To the largest cluster in this case",
@@ -112,9 +112,9 @@
    ],
    "options_ar": [
     "إلى المركز الأول عملياً",
-    "إلى أكبر عنقود للمقارنة",
+    "إلى أكبر Cluster حجمًا",
     "إلى المركز الأقرب للفئة",
-    "إلى عنقود عشوائي عملياً"
+    "إلى Cluster عشوائي"
    ],
    "options_en": [
     "To the first centroid for the class",
@@ -125,7 +125,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "A point joins the centroid with the smallest distance. First, largest or random choices are not the assignment rule.",
-   "explanation_ar": "تنضم النقطة إلى المركز ذي المسافة الأصغر. أما الاختيار الأول أو الأكبر أو العشوائي فليس قاعدة الإسناد."
+   "explanation_ar": "تنضم النقطة إلى أقرب Centroid. أما الاختيار الأول أو الأكبر أو العشوائي فليس قاعدة الإسناد."
   },
   {
    "id": "q5",
@@ -183,7 +183,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Each centroid moves to the mean of the points assigned to it. The global mean or a single extreme point is not the update.",
-   "explanation_ar": "يتحرك كل مركز إلى متوسط النقاط المسندة إليه. أما المتوسط العام أو نقطة واحدة متطرفة فليسا التحديث."
+   "explanation_ar": "يتحرك كل Centroid إلى متوسط النقاط المسندة إليه. أما المتوسط العام أو نقطة واحدة متطرفة فليسا التحديث."
   },
   {
    "id": "q7",
@@ -299,7 +299,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "An average can fall between records. Hidden labels, a random k or sorting do not create that effect.",
-   "explanation_ar": "المتوسط قد يقع بين السجلات. أما إخفاء التسميات أو عشوائية k أو الترتيب فلا يخلق هذا الأثر."
+   "explanation_ar": "قد يقع Centroid بين نقاط البيانات لأننا نحسبه بأخذ متوسط إحداثياتها. لا يعود ذلك إلى إخفاء التسميات أو اختيار k عشوائيًا أو ترتيب السجلات."
   },
   {
    "id": "q11",
@@ -314,7 +314,7 @@
     "The number of outliers in practice"
    ],
    "options_ar": [
-    "عدد العناقيد لهذه المهمة",
+    "عدد الـ Clusters المطلوب",
     "عدد الخصائص كقاعدة للفئة",
     "عدد التشغيلات في النموذج",
     "عدد النقاط الشاذة عملياً"
@@ -328,7 +328,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "k is the requested number of clusters. Features, runs and outliers are counted by other quantities, not by k.",
-   "explanation_ar": "k هو عدد العناقيد المطلوب. أما الخصائص والتشغيلات والنقاط الشاذة فتُعدّ بكميات أخرى لا بـ k."
+   "explanation_ar": "في K-Means تحدّد k عدد الـ Clusters، ولا تعبّر عن عدد الخصائص أو مرات التشغيل."
   },
   {
    "id": "q12",

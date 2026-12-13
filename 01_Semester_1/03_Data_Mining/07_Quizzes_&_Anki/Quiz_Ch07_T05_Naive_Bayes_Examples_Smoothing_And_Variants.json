@@ -240,7 +240,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "If an attribute value never occurs in a class, its estimated likelihood is zero. Multiplying by zero can make the entire score for that class zero.",
-   "explanation_ar": "يصبح احتمالها المقدّر صفراً",
+   "explanation_ar": "من دون تنعيم، يكون التكرار النسبي لقيمة لم تظهر قط داخل فئة مساويًا للصفر. وعند ضرب احتمالات الخصائص قد تصبح درجة الفئة كلها صفرًا.",
    "id": "q8"
   },
   {
@@ -269,7 +269,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Laplace smoothing adds a small count to each possible value. For a categorical attribute:",
-   "explanation_ar": "عدداً صغيراً",
+   "explanation_ar": "تضيف طريقة Laplace Smoothing مقدارًا موجبًا صغيرًا إلى تكرار كل قيمة ممكنة، مع تعديل المقام بما يناسب ذلك. هكذا لا تحصل قيمة غائبة عن التدريب على احتمال صفري.",
    "id": "q9"
   },
   {
@@ -298,7 +298,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "|Gaussian Naive Bayes|Continuous numeric attributes|Height, weight, laboratory measurements|",
-   "explanation_ar": "عددية مستمرة",
+   "explanation_ar": "يناسب Gaussian Naive Bayes الخصائص العددية المستمرة مثل الطول، لأنه يفترض توزيعًا طبيعيًا لقيم كل خاصية داخل كل فئة.",
    "id": "q10"
   },
   {
@@ -327,7 +327,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "|Multinomial Naive Bayes|Count data|Word counts in documents|",
-   "explanation_ar": "بيانات العدّ",
+   "explanation_ar": "يناسب Multinomial Naive Bayes بيانات العدّ مثل عدد مرات ظهور كل كلمة في مستند، لأن تكرار الكلمة مهم هنا، لا مجرد وجودها.",
    "id": "q11"
   },
   {
@@ -356,7 +356,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "|Bernoulli Naive Bayes|Binary attributes|Whether a word occurs or does not occur|",
-   "explanation_ar": "سمات ثنائية",
+   "explanation_ar": "يناسب Bernoulli Naive Bayes الخصائص الثنائية، مثل وجود كلمة في مستند أو غيابها. لا يميّز هذا التمثيل بين ظهورها مرة وظهورها مرات عدة.",
    "id": "q12"
   },
   {
@@ -414,7 +414,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Performance may be weaker when attributes are strongly dependent.",
-   "explanation_ar": "اعتماد السمات بعضها على بعض بشدة",
+   "explanation_ar": "يفترض Naive Bayes استقلال الخصائص عند معرفة الفئة. إذا ظلّت الخصائص شديدة الارتباط داخل الفئة، فقد يبالغ النموذج في وزن الدليل نفسه.",
    "id": "q14"
   }
  ]

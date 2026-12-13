@@ -189,30 +189,30 @@
    "id": "q7",
    "concept_id": "overestimate_worse",
    "bloom_level": "Analyze",
-   "question": "When comparing search strategies, why is an overestimating heuristic worse than an underestimating one?",
-   "question_ar": "عند مقارنة استراتيجيات البحث، لماذا تكون الدالة المبالغة أسوأ من الدالة المقلِّلة؟",
+   "question": "In A* search, what risk does overestimating the remaining cost introduce when the first goal removed from the frontier is returned?",
+   "question_ar": "في بحث A*، ما الخطر عند المبالغة في تقدير الكلفة المتبقية إذا أعاد البحث أول هدف يسحبه من قائمة الانتظار؟",
    "options": [
-    "It hides the optimal path from view",
-    "It makes the frontier grow too quickly",
-    "It makes the search repeat many states",
-    "It makes the goal test expensive"
+    "It can return a costlier path",
+    "It can alter actual edge costs",
+    "It can change the goal test",
+    "It can remove edges from the graph"
    ],
    "options_ar": [
-    "لأنها تخفي المسار الأمثل",
-    "لأنها تكبر الحدود بسرعة كبيرة",
-    "لأنها تكرر حالات كثيرة جداً",
-    "لأنها تغلي اختبار الهدف"
+    "قد يعيد مسارًا أعلى كلفة",
+    "قد يغيّر أوزان حواف الرسم",
+    "قد يبدّل شرط بلوغ الهدف",
+    "قد يحذف حواف من الرسم"
    ],
    "options_en": [
-    "It hides the optimal path from view",
-    "It makes the frontier grow too quickly",
-    "It makes the search repeat many states",
-    "It makes the goal test expensive"
+    "It can return a costlier path",
+    "It can alter actual edge costs",
+    "It can change the goal test",
+    "It can remove edges from the graph"
    ],
    "answer": "A",
    "correct": 0,
-   "explanation": "An estimate above the true remaining cost makes a promising path look expensive, so the search may abandon it and return a costlier solution. Underestimating only makes the search work harder, which costs time but never costs correctness.",
-   "explanation_ar": "التقدير الأعلى من الكلفة المتبقية الحقيقية يجعل المسار الواعد يبدو مكلفاً، فقد يهجره البحث ويعيد حلاً أكبر كلفة. أما التقليل فيجعل البحث يعمل أكثر، وهذا يكلّف زمناً ولا يكلّف صحة النتيجة."
+   "explanation": "An overestimate can make an optimal path look more expensive than a suboptimal goal. A* may then return that goal first. The estimate changes priorities, not edge costs, the graph or the goal test.",
+   "explanation_ar": "قد تجعل المبالغة في تقدير الكلفة مسارًا أمثل يبدو أغلى من مسار آخر يصل إلى الهدف، فيعيد بحث A* المسار الأعلى كلفة أولًا. يتغيّر ترتيب الفحص، لا أوزان الحواف أو بنية الرسم أو شرط الهدف."
   },
   {
    "id": "q8",
@@ -276,8 +276,8 @@
    "id": "q10",
    "concept_id": "search_admissible",
    "bloom_level": "Understand",
-   "question": "What does it mean to call the search itself admissible?",
-   "question_ar": "ماذا يعني وصف البحث نفسه بأنه مقبول؟",
+   "question": "In heuristic search, what does an admissible search algorithm guarantee when its conditions hold?",
+   "question_ar": "في البحث الاستدلالي، ماذا يضمن وصف خوارزمية البحث نفسها بأنها Admissible عند تحقّق شروطها؟",
    "options": [
     "The search finds any solution quickly",
     "The search finds the optimal solution",

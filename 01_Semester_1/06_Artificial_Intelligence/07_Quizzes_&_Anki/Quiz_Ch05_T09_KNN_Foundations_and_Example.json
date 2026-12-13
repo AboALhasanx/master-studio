@@ -67,7 +67,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "KNN delays computation until a query arrives and keeps the training examples. It does store data, has a query step and does not need a tree.",
-   "explanation_ar": "يؤجل KNN الحساب حتى وصول استعلام ويحتفظ بأمثلة التدريب. يخزن بيانات، وله خطوة استعلام، ولا يحتاج شجرة."
+   "explanation_ar": "تُعدّ KNN مثالًا على Lazy Learning لأنها تحتفظ بأمثلة التدريب وتؤجّل معظم الحسابات إلى وقت الاستعلام. فهي تحتاج إلى تخزين البيانات والبحث عن الجيران، ولا تحتاج إلى بناء شجرة."
   },
   {
    "id": "q3",
@@ -154,7 +154,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Classification counts labels among the chosen neighbors and takes the most frequent class. One neighbor, one feature or one distance is not the voting rule.",
-   "explanation_ar": "يعدّ التصنيف تسميات الجيران المختارين ويأخذ الفئة الأكثر تكراراً. أما جار واحد أو خاصية واحدة أو مسافة واحدة فليست قاعدة التصويت."
+   "explanation_ar": "يعدّ Classification تسميات الجيران المختارين ويأخذ الفئة الأكثر تكراراً. أما جار واحد أو خاصية واحدة أو مسافة واحدة فليست قاعدة التصويت."
   },
   {
    "id": "q6",
@@ -183,7 +183,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "For regression, KNN averages the target values of the nearest examples. Class voting, leaves and gain ratios are not regression outputs.",
-   "explanation_ar": "في الانحدار، متوسط KNN قيم الهدف لأقرب الأمثلة. أما تصويت الفئات والأوراق ونسب الكسب فليست نواتج انحدار."
+   "explanation_ar": "في Regression تحسب KNN متوسط قيم الهدف لأقرب الأمثلة. أما تصويت الفئات والأوراق ونسب الكسب فليست نواتج انحدار."
   },
   {
    "id": "q7",
@@ -241,7 +241,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "A small neighborhood can follow an outlier or noisy point. Over-smoothing comes from a large neighborhood, and labels or distance are not lost.",
-   "explanation_ar": "قد يتبع الجوار الصغير نقطة شاذة أو مشوشة. أما التنعيم الزائد فيأتي من جوار كبير، والتسميات والمسافة لا تُفقد."
+   "explanation_ar": "قد يتبع الجوار الصغير نقطة من نوع Outlier أو نقطة مشوّشة. أما التنعيم الزائد فيأتي من جوار كبير، والتسميات والمسافة لا تُفقد."
   },
   {
    "id": "q9",
@@ -299,14 +299,14 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Distance-based methods can be dominated by a feature with a much larger numeric range. Labels stay categorical, and KNN has no tree or pruning step.",
-   "explanation_ar": "قد تهيمن خاصية بمدى عددي أكبر على المسافة. أما التسميات فتبقى فئوية، ولا يوجد في KNN شجرة أو خطوة تقليم."
+   "explanation_ar": "في KNN قد تهيمن خاصية ذات مدى عددي كبير على حساب المسافة. نستخدم Feature Scaling لضبط مقاييس الخصائص، لا لتغيير تسميات الفئات أو تقليم شجرة."
   },
   {
    "id": "q11",
    "concept_id": "knn_example_query",
    "bloom_level": "Apply",
-   "question": "In the KNN worked example, what class is assigned to the query point?",
-   "question_ar": "في المثال المحسوب لـ KNN، أي فئة تُسنَد إلى نقطة الاستعلام؟",
+   "question": "In unweighted KNN with k = 3, the nearest labels are A, B and A. Which class is assigned to the query?",
+   "question_ar": "في KNN بتصويت غير موزون وk = 3، فئات أقرب الجيران هي A وB وA. ما فئة نقطة الاستعلام؟",
    "options": [
     "Class A in the model",
     "Class B in the model",

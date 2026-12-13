@@ -85,7 +85,7 @@
     "تُجمع المربعات في النموذج",
     "تُعاد تسمية النقاط كقاعدة",
     "تُقطع المصفوفة في النموذج",
-    "يُفصل العنقود لهذه الحالة"
+    "تقسيم Cluster إلى جزأين"
    ],
    "options_en": [
     "The squares are added for the stated task",
@@ -103,7 +103,7 @@
    "concept_id": "single_linkage_rule",
    "bloom_level": "Understand",
    "question": "In agglomerative clustering, how does single linkage measure the distance between two clusters?",
-   "question_ar": "في التجميع التجميعي، كيف تقيس طريقة الوصل المفرد المسافة بين عنقودين؟",
+   "question_ar": "كيف تقيس Single Linkage المسافة بين مجموعتين من النقاط؟",
    "options": [
     "By the farthest pair of points in practice",
     "By all pair averages in the training stage",
@@ -114,7 +114,7 @@
     "بأبعد زوج من النقاط كقاعدة",
     "بمتوسط كل الأزواج للمقارنة",
     "بأقرب زوج من النقاط كقاعدة",
-    "بأسماء العناقيد في النموذج"
+    "بأسماء الـ Clusters فقط"
    ],
    "options_en": [
     "By the farthest pair of points in practice",
@@ -125,14 +125,14 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Single linkage takes the minimum point-to-point distance between the clusters. Maximum and average distances belong to other linkage rules.",
-   "explanation_ar": "يأخذ الوصل المفرد أصغر مسافة بين نقطة من كل عنقود. أما أكبر مسافة أو متوسط المسافات فتنتمي لقواعد وصل أخرى."
+   "explanation_ar": "نأخذ أصغر مسافة بين نقطتين، واحدة من كل Cluster. أمّا أكبر مسافة ومتوسط المسافات فيخصّان قاعدتين مختلفتين."
   },
   {
    "id": "q5",
    "concept_id": "complete_linkage_rule",
    "bloom_level": "Understand",
    "question": "In agglomerative clustering, how does complete linkage measure cluster distance?",
-   "question_ar": "في التجميع التجميعي، كيف تقيس طريقة الوصل الكامل مسافة العنقودين؟",
+   "question_ar": "كيف تقيس Complete Linkage المسافة بين مجموعتين من النقاط؟",
    "options": [
     "By the closest pair of points for the class",
     "By the farthest pair of points for the task",
@@ -154,14 +154,14 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Complete linkage takes the maximum point-to-point distance. The closest pair, the mean and a single chosen point are different rules.",
-   "explanation_ar": "يأخذ الوصل الكامل أكبر مسافة بين نقطة من كل عنقود. أما أقرب زوج أو المتوسط أو نقطة واحدة فقواعد مختلفة."
+   "explanation_ar": "نأخذ أكبر مسافة بين نقطتين، واحدة من كل Cluster. أمّا أقرب زوج فيخصّ Single Linkage."
   },
   {
    "id": "q6",
    "concept_id": "average_linkage_rule",
    "bloom_level": "Understand",
    "question": "In agglomerative clustering, what does average linkage use as the cluster distance?",
-   "question_ar": "في التجميع التجميعي، ما الذي تستخدمه طريقة الوصل المتوسط كمسافة للعنقودين؟",
+   "question_ar": "كيف تحسب Average Linkage المسافة بين مجموعتين من النقاط؟",
    "options": [
     "The smallest cross-pair distance in the given model",
     "The largest cross-pair distance for the stated task",
@@ -171,7 +171,7 @@
    "options_ar": [
     "أصغر مسافة زوج متقاطع لهذه الحالة",
     "أكبر مسافة زوج متقاطع لهذه الحالة",
-    "عدد أسماء العناقيد في هذا الإعداد",
+    "عدد أسماء الـ Clusters المختلفة",
     "متوسط كل مسافات الأزواج المتقاطعة"
    ],
    "options_en": [
@@ -183,14 +183,14 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Average linkage sums every distance between a point of one cluster and a point of the other, then divides by the number of such pairs. Extremes are used by other rules.",
-   "explanation_ar": "يجمع الوصل المتوسط كل المسافات بين نقطة من عنقود ونقطة من الآخر ثم يقسم على عدد هذه الأزواج. أما القيمتان المتطرفتان فتستخدمان في قواعد أخرى."
+   "explanation_ar": "نحسب جميع المسافات بين نقطة من المجموعة الأولى ونقطة من الثانية ثم نقسم مجموعها على عدد الأزواج."
   },
   {
    "id": "q7",
    "concept_id": "average_linkage_denominator",
    "bloom_level": "Understand",
    "question": "In average linkage, what is the divisor when distances between two clusters are summed?",
-   "question_ar": "في الوصل المتوسط، ما المقسوم عليه عند جمع المسافات بين عنقودين؟",
+   "question_ar": "في Average Linkage، على أيّ عدد نقسم مجموع المسافات بين أزواج النقاط من مجموعتين مختلفتين؟",
    "options": [
     "The product of the two cluster sizes for the class",
     "The size of the larger cluster for the stated task",
@@ -198,9 +198,9 @@
     "The total number of labels for the prediction task"
    ],
    "options_ar": [
-    "حاصل ضرب حجمي العنقودين للفئة",
-    "حجم العنقود الأكبر في النموذج",
-    "حجم العنقود الأصغر في النموذج",
+    "حاصل ضرب عددَي نقاط المجموعتين",
+    "عدد نقاط المجموعة الأكبر حجمًا",
+    "عدد نقاط المجموعة الأصغر حجمًا",
     "العدد الكلي للتسميات للمقارنة"
    ],
    "options_en": [
@@ -212,7 +212,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "Every cross pair is counted, so the divisor is the number of points in the first cluster times the number in the second. One cluster size or label count is not enough.",
-   "explanation_ar": "يُحسب كل زوج متقاطع، لذلك المقسوم عليه هو عدد نقاط العنقود الأول مضروباً في عدد نقاط الثاني. أما حجم عنقود واحد أو عدد التسميات فلا يكفي."
+   "explanation_ar": "لكل نقطة من Cluster A زوج مع كل نقطة من Cluster B، لذلك يساوي عدد الأزواج حاصل ضرب عددَي النقاط في المجموعتين."
   },
   {
    "id": "q8",
@@ -241,7 +241,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "The point-to-point gap is the Euclidean distance. Linkage measures are defined later for distances between whole clusters.",
-   "explanation_ar": "الفجوة بين نقطتين هي المسافة الإقليدية. أما مقاييس الوصل فتُعرَّف لاحقاً للمسافات بين العناقيد كاملة."
+   "explanation_ar": "تُحسب Euclidean Distance بين نقطتين، بينما تحدّد Linkage طريقة اشتقاق مسافة بين مجموعتين من مسافات النقاط."
   },
   {
    "id": "q9",
@@ -257,7 +257,7 @@
    ],
    "options_ar": [
     "من تسمية إلى تسمية ومن لون إلى لون للمقارنة",
-    "من نقطة إلى نقطة ومن عنقود إلى عنقود كقاعدة",
+    "مسافة بين نقطتين ومسافة بين مجموعتين من النقاط",
     "من صف إلى صف ومن صفحة إلى صفحة لهذه الطريقة",
     "من قطع إلى قطع ومن شجرة إلى شجرة في النموذج"
    ],
@@ -270,14 +270,14 @@
    "answer": "B",
    "correct": 1,
    "explanation": "The method needs a distance between individual points and a rule for distance between clusters. Labels, colours, pages and cuts are not distance kinds.",
-   "explanation_ar": "يحتاج الأسلوب إلى مسافة بين النقاط الفردية وقاعدة للمسافة بين العناقيد. أما التسميات والألوان والصفحات والقطوع فليست أنواع مسافة."
+   "explanation_ar": "نحتاج إلى مقياس للمسافة بين النقاط وقاعدة Linkage للمسافة بين الـ Clusters."
   },
   {
    "id": "q10",
    "concept_id": "update_single",
    "bloom_level": "Understand",
    "question": "In bottom-up clustering, which old gap does the closest-pair rule pass to the new cluster?",
-   "question_ar": "في التجميع التصاعدي، أي فجوة قديمة تنقلها قاعدة أقرب زوج إلى العنقود الجديد؟",
+   "question_ar": "في Single Linkage، بعد دمج A وB، ما المسافة التي نحتفظ بها من المجموعة الجديدة إلى C؟",
    "options": [
     "The largest old distance for the task",
     "The mean old distance for the learner",
@@ -299,7 +299,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "For the new cluster, single linkage takes the minimum of the old distances to each remaining cluster. Maximum, mean and first values are not its update rule.",
-   "explanation_ar": "يأخذ الوصل المفرد للعنقود الجديد أصغر المسافات السابقة إلى كل عنقود متبقٍ. أما الأكبر أو المتوسط أو الأول فليست قاعدة تحديثه."
+   "explanation_ar": "نأخذ الأصغر من المسافتين من A إلى C ومن B إلى C، ونكرّر ذلك لكل Cluster متبقٍ."
   },
   {
    "id": "q11",
@@ -328,7 +328,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "For the new cluster, complete linkage takes the maximum of the old distances. Minimum, mean and last values belong to other choices.",
-   "explanation_ar": "يأخذ الوصل الكامل للعنقود الجديد أكبر المسافات السابقة. أما الأصغر أو المتوسط أو الأخير فتخص خيارات أخرى."
+   "explanation_ar": "في Complete Linkage نستخدم أكبر المسافتين السابقتين لتحديث مسافة الـ Cluster الجديد إلى كل مجموعة أخرى."
   },
   {
    "id": "q12",
@@ -357,7 +357,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Average linkage updates the new cluster distance with the mean of the earlier pair distances. Minimum, maximum and first values are not used here.",
-   "explanation_ar": "يحدث الوصل المتوسط مسافة العنقود الجديد بمتوسط مسافات الأزواج السابقة. أما الأصغر والأكبر والأولى فلا تستخدم هنا."
+   "explanation_ar": "في Average Linkage نحسب متوسط مسافات كل الأزواج المتقاطعة. عند استخدام متوسطات سابقة نزنها بعدد النقاط في كل Cluster قبل الدمج."
   },
   {
    "id": "q13",
@@ -372,10 +372,10 @@
     "A random pair of clusters for the prediction task"
    ],
    "options_ar": [
-    "أبعد زوج من العناقيد الحالية",
-    "أقرب زوج من العناقيد الحالية",
+    "أبعد مجموعتين وفق المسافات",
+    "أقرب مجموعتين وفق المسافات",
     "أول زوج في الجدول في النموذج",
-    "زوج عشوائي من العناقيد للفئة"
+    "مجموعتين بالاختيار العشوائي"
    ],
    "options_en": [
     "The farthest pair of current clusters in practice",
@@ -386,7 +386,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Each step joins the two closest current clusters. Farthest pairs, table order and randomness do not select the merge.",
-   "explanation_ar": "كل خطوة تضم أقرب عنقودين حاليين. أما أبعد زوج أو ترتيب الجدول أو العشوائية فلا تختار الدمج."
+   "explanation_ar": "نختار أصغر مسافة بين أيّ مجموعتين مختلفتين في المصفوفة الحالية، ثم ندمجهما في Cluster واحد."
   },
   {
    "id": "q14",
@@ -404,7 +404,7 @@
     "كم نقطة تُولَّد عملياً لهذه الحالة للمقارنة",
     "كيف يُلوَّن الرسم الشجري عملياً لهذه الحالة",
     "كيف تُكتب التسميات في النموذج للتنبؤ عملياً",
-    "كيف تتكون المسافات إلى العنقود الجديد للفئة"
+    "كيفية حساب المسافات إلى الـ Cluster الجديد"
    ],
    "options_en": [
     "How many points are generated for this particular task",

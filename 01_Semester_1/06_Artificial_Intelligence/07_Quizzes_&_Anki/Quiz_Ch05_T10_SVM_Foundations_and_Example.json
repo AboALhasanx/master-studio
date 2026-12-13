@@ -38,7 +38,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "SVM selects a separating hyperplane with the widest possible margin between classes. Trees, neighbors and gain belong to other methods.",
-   "explanation_ar": "يختار SVM مستوىً فاصلاً بأوسع هامش ممكن بين الفئات. أما الأشجار والجيران والكسب فتخص طرقاً أخرى."
+   "explanation_ar": "تختار خوارزمية SVM في حالة الفصل التام الـHyperplane الذي يحقق أكبر Margin بين الفئتين. لا يعتمد هذا الاختيار على بناء شجرة أو تصويت الجيران أو حساب كسب المعلومات."
   },
   {
    "id": "q2",
@@ -67,7 +67,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "The hard-margin formulation uses labels of minus one and plus one. Zero-one, yes-no and letter labels are not the convention used for the margin condition.",
-   "explanation_ar": "تستخدم صيغة الهامش الصلب تسميات سالب واحد وموجب واحد. أما صفر وواحد ونعم ولا والأحرف فليست التسمية المستخدمة في شرط الهامش."
+   "explanation_ar": "تستخدم صيغة Hard Margin تسميات سالب واحد وموجب واحد. أما صفر وواحد ونعم ولا والأحرف فليست التسمية المستخدمة في شرط الهامش."
   },
   {
    "id": "q3",
@@ -96,36 +96,36 @@
    "answer": "A",
    "correct": 0,
    "explanation": "A linear SVM fits a hyperplane and uses its score sign for prediction. Trees, distance tables and smoothing counts are not the fitted object here.",
-   "explanation_ar": "يُلاءم SVM الخطي مستوىً فاصلاً ويستخدم إشارة ناتجه للتنبؤ. أما الشجر وجداول المسافات وعدد التنعيم فليست الملاءمة هنا."
+   "explanation_ar": "يتعلّم نموذج SVM الخطي موضع الـHyperplane الفاصل، ثم يستخدم إشارة دالة القرار لتحديد الجهة التي تقع فيها النقطة الجديدة. لا يتعلّم شجرة أو جدول مسافات أو عددًا للتنعيم."
   },
   {
    "id": "q4",
    "concept_id": "svm_support_vectors",
    "bloom_level": "Remember",
-   "question": "In SVM classification, what are support vectors?",
-   "question_ar": "في تصنيف SVM، ما متجهات الدعم؟",
+   "question": "Which training points are support vectors in a hard-margin SVM?",
+   "question_ar": "ما نقاط التدريب التي تمثّل Support Vectors في نموذج SVM ذي الهامش الصلب؟",
    "options": [
-    "All training labels for the prediction task",
-    "The farthest outliers as a plausible answer",
-    "Points on the margin boundaries in practice",
-    "The feature names for the task as an answer"
+    "All points in the larger class",
+    "Points farthest from the separator",
+    "Points on the margin boundaries",
+    "All points sharing the same label"
    ],
    "options_ar": [
-    "كل تسميات التدريب للمقارنة",
-    "النقاط الشاذة الأبعد للفئة",
-    "نقاط على حدود الهامش للفئة",
-    "أسماء الخصائص لهذه الطريقة"
+    "كل نقاط الفئة الأكبر حجمًا",
+    "أبعد النقاط عن الحد الفاصل",
+    "النقاط على حدّي الهامش",
+    "جميع نقاط الفئة نفسها"
    ],
    "options_en": [
-    "All training labels for the prediction task",
-    "The farthest outliers as a plausible answer",
-    "Points on the margin boundaries in practice",
-    "The feature names for the task as an answer"
+    "All points in the larger class",
+    "Points farthest from the separator",
+    "Points on the margin boundaries",
+    "All points sharing the same label"
    ],
    "answer": "C",
    "correct": 2,
-   "explanation": "Support vectors are the training points that lie on the margin boundaries and determine the hyperplane. Labels alone, outliers and names are not support vectors.",
-   "explanation_ar": "متجهات الدعم هي نقاط التدريب الواقعة على حدود الهامش والتي تحدد المستوى الفاصل. أما التسميات وحدها والشواذ والأسماء فليست متجهات دعم."
+   "explanation": "In a hard-margin SVM, support vectors lie on the margin boundaries and determine the separating hyperplane. A shared label or large distance from the separator does not define them.",
+   "explanation_ar": "في نموذج SVM ذي الهامش الصلب Hard Margin تقع نقاط التدريب المسمّاة Support Vectors على حدّي الهامش Margin وتحدّد موضع Hyperplane الفاصل. لا تتحدّد هذه النقاط بحجم الفئة أو تسميتها أو بُعدها الكبير عن الفاصل."
   },
   {
    "id": "q5",
@@ -154,7 +154,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "The two margin boundaries are separated by twice the inverse of the weight norm. Half, the norm alone and class counts are not the full width.",
-   "explanation_ar": "يفصل حدّا الهامش مسافة تساوي ضعف مقلوب معيار الأوزان. أما النصف والمعيار وحده وعدد الفئات فليست العرض الكامل."
+   "explanation_ar": "المسافة بين حدّي Margin تساوي ضعف مقلوب معيار الأوزان. أما النصف والمعيار وحده وعدد الفئات فليست العرض الكامل."
   },
   {
    "id": "q6",
@@ -218,59 +218,59 @@
    "id": "q8",
    "concept_id": "svm_hard_margin",
    "bloom_level": "Remember",
-   "question": "In SVM classification, what does a hard margin require?",
-   "question_ar": "في تصنيف SVM، ماذا يتطلب الهامش الصلب؟",
+   "question": "What must hold for every training point in a hard-margin SVM?",
+   "question_ar": "ما الشرط الواجب تحقّقه لكل نقطة تدريب في نموذج SVM ذي الهامش الصلب؟",
    "options": [
-    "Some violations for prediction",
-    "Equal class sizes in the model",
-    "Perfect separation in practice",
-    "No feature scaling in practice"
+    "Some margin violations are required",
+    "Both classes must have equal sizes",
+    "All points must be classified correctly",
+    "All input features must use the same scale"
    ],
    "options_ar": [
-    "بعض التجاوزات في هذا الإعداد",
-    "تساوي حجم الفئات لهذه المهمة",
-    "فصالاً تاماً للمقارنة كإجابة",
-    "عدم تحجيم الخصائص في النموذج"
+    "يجب وجود تجاوزات للهامش",
+    "يجب تساوي حجمي الفئتين",
+    "يجب فصل الفئتين تمامًا",
+    "يجب توحيد مقاييس الخصائص"
    ],
    "options_en": [
-    "Some violations for prediction",
-    "Equal class sizes in the model",
-    "Perfect separation in practice",
-    "No feature scaling in practice"
+    "Some margin violations are required",
+    "Both classes must have equal sizes",
+    "All points must be classified correctly",
+    "All input features must use the same scale"
    ],
    "answer": "C",
    "correct": 2,
-   "explanation": "A hard margin requires every training point to be correctly separated outside the margin. Soft margins allow violations, and class size or scaling is not the definition.",
-   "explanation_ar": "يتطلب الهامش الصلب أن تفصل كل نقاط التدريب بشكل صحيح خارج الهامش. أما الهامش اللين فيسمح بتجاوزات، وحجم الفئة والتحجيم ليسا التعريف."
+   "explanation": "Every point must be correctly classified and lie on or beyond its own margin boundary. Equality is allowed. Class balance and feature scaling are not the defining constraints.",
+   "explanation_ar": "يتطلّب Hard Margin تصنيف كل نقطة تدريب تصنيفًا صحيحًا على حدّ الهامش الخاص بفئتها أو خارجه. المساواة مسموحة، أما تساوي حجمي الفئتين وتطبيق Feature Scaling فليسا من شروط التعريف."
   },
   {
    "id": "q9",
    "concept_id": "svm_soft_margin",
    "bloom_level": "Understand",
-   "question": "In SVM classification, what does a soft margin allow?",
-   "question_ar": "في تصنيف SVM، ماذا يسمح الهامش اللين؟",
+   "question": "What does a soft-margin SVM permit during training?",
+   "question_ar": "بماذا يسمح نموذج SVM ذو الهامش اللين أثناء التدريب؟",
    "options": [
-    "Perfect separation only in practice",
-    "Some margin violations in the model",
-    "Label deletion for the model output",
-    "Feature removal for the stated task"
+    "Only perfect separation",
+    "Some margin violations",
+    "Deletion of class labels",
+    "Removal of all features"
    ],
    "options_ar": [
-    "فصالاً تاماً فقط للمقارنة",
-    "بعض تجاوزات الهامش كإجابة",
-    "حذف التسميات لهذه الطريقة",
-    "إزالة الخصائص لهذه المهمة"
+    "الفصل التام دون سواه",
+    "بعض تجاوزات الهامش",
+    "حذف تسميات الفئات",
+    "إزالة كل الخصائص"
    ],
    "options_en": [
-    "Perfect separation only in practice",
-    "Some margin violations in the model",
-    "Label deletion for the model output",
-    "Feature removal for the stated task"
+    "Only perfect separation",
+    "Some margin violations",
+    "Deletion of class labels",
+    "Removal of all features"
    ],
    "answer": "B",
    "correct": 1,
-   "explanation": "A soft margin tolerates some points inside or on the wrong side of the margin. It is not limited to perfect separation and does not delete labels or features.",
-   "explanation_ar": "يتسامح الهامش اللين مع بعض النقاط داخل الهامش أو في جهته الخطأ. لا يقتصر على الفصال التام ولا يحذف التسميات أو الخصائص."
+   "explanation": "A soft margin allows points inside the margin or even on the wrong side of the decision boundary, subject to a penalty. It does not require deleting labels or features.",
+   "explanation_ar": "يسمح Soft Margin بوقوع بعض النقاط داخل الهامش أو حتى على الجانب الخطأ من الحدّ الفاصل مع فرض عقوبة. لذلك لا يشترط الفصل التام ولا يتطلّب حذف التسميات أو الخصائص."
   },
   {
    "id": "q10",
@@ -299,43 +299,43 @@
    "answer": "D",
    "correct": 3,
    "explanation": "A larger parameter raises the cost of margin violations, so the fit tolerates them less. It does not ignore everything, delete support vectors or shrink data.",
-   "explanation_ar": "يرفع المعامل الأكبر تكلفة تجاوزات الهامش، فيتسامح معها أقل. لا يتجاهل كل شيء ولا يحذف متجهات الدعم ولا يُصغّر البيانات."
+   "explanation_ar": "في Soft Margin تؤدي زيادة قيمة المعامل C إلى زيادة عقوبة تجاوز الهامش، فيصبح النموذج أقل تسامحًا مع التجاوزات. لا يعني ذلك تجاهلها أو حذف نقاط الدعم أو تصغير البيانات."
   },
   {
    "id": "q11",
    "concept_id": "svm_kernel",
    "bloom_level": "Understand",
-   "question": "In SVM classification, what is a kernel used for?",
-   "question_ar": "في تصنيف SVM، ماذا يُستخدم النواة؟",
+   "question": "What can a nonlinear kernel enable an SVM to do in the original input space?",
+   "question_ar": "ماذا تتيح دالة Kernel غير الخطية لنموذج SVM في فضاء المدخلات الأصلي؟",
    "options": [
-    "Nonlinear boundaries for prediction",
-    "Deleting labels for the stated task",
-    "Counting records in this comparison",
-    "Storing files as a plausible answer"
+    "Model a nonlinear boundary",
+    "Discard the training labels",
+    "Count the training records",
+    "Store the original data files"
    ],
    "options_ar": [
-    "حدوداً غير خطية للمقارنة",
-    "حذف التسميات لهذه المهمة",
-    "عدّ السجلات لهذه الطريقة",
-    "تخزين الملفات في النموذج"
+    "تمثيل حدود قرار غير خطية",
+    "حذف تسميات بيانات التدريب",
+    "عدّ سجلات بيانات التدريب",
+    "تخزين ملفات البيانات الأصلية"
    ],
    "options_en": [
-    "Nonlinear boundaries for prediction",
-    "Deleting labels for the stated task",
-    "Counting records in this comparison",
-    "Storing files as a plausible answer"
+    "Model a nonlinear boundary",
+    "Discard the training labels",
+    "Count the training records",
+    "Store the original data files"
    ],
    "answer": "A",
    "correct": 0,
-   "explanation": "Kernels let a linear learner represent a nonlinear boundary in the original feature space. Labels, counts and storage are not their purpose.",
-   "explanation_ar": "تسمح النوى للمتعلم الخطي بتمثيل حد غير خطي في فضاء الخصائص الأصلي. أما التسميات والعد والتخزين فليست غرضها."
+   "explanation": "A suitable kernel lets a linear separator in a transformed feature space represent a nonlinear decision boundary in the original space. It does not remove labels, count records or store files.",
+   "explanation_ar": "تتيح دالة Kernel المناسبة تمثيل حدّ قرار غير خطي في فضاء المدخلات الأصلي باستخدام فاصل خطي في فضاء الخصائص المحوّل. ليست وظيفتها حذف التسميات أو عدّ السجلات أو تخزين الملفات."
   },
   {
    "id": "q12",
    "concept_id": "svm_example_boundary",
    "bloom_level": "Apply",
-   "question": "In the SVM worked example, what is the decision boundary?",
-   "question_ar": "في المثال المحسوب لـ SVM، ما حد القرار؟",
+   "question": "An SVM has weights (1,0) and bias −2. Using $w_1x_1+w_2x_2+b=0$, what is the decision boundary?",
+   "question_ar": "في SVM، الأوزان (1,0) والانحياز −2. باستخدام $w_1x_1+w_2x_2+b=0$، ما حدّ القرار؟",
    "options": [
     "A horizontal line at two in practice",
     "A vertical line at zero in the model",
@@ -363,8 +363,8 @@
    "id": "q13",
    "concept_id": "svm_example_query",
    "bloom_level": "Apply",
-   "question": "In the SVM worked example, how is the query point classified?",
-   "question_ar": "في المثال المحسوب لـ SVM، كيف تُصنَّف نقطة الاستعلام؟",
+   "question": "An SVM has weights (1,0) and bias −2. Using $f(x)=w_1x_1+w_2x_2+b$, what class does the sign of the score give for (5,2)?",
+   "question_ar": "في SVM، الأوزان (1,0) والانحياز −2. باستخدام $f(x)=w_1x_1+w_2x_2+b$، ما فئة النقطة (5,2) بحسب إشارة الناتج؟",
    "options": [
     "Negative class in practice",
     "Positive class in practice",

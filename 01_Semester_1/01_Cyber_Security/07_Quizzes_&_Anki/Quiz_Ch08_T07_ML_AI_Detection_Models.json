@@ -172,7 +172,7 @@
     "تُسنِد تسمية برنامج خبيث لكل نقطة بيانات تلقائياً عملياً",
     "تحذف كل نقاط البيانات المتقاربة في النموذج للتنبؤ عملياً",
     "تُلغي الحاجة إلى مراقبة أي مقاييس نظام في النموذج للتنبؤ",
-    "تُجمّع السلوك المعتاد في عناقيد تمثّل الطبيعي في النموذج"
+    "تجمع السجلات المتشابهة في Clusters تصف السلوك المعتاد"
    ],
    "options_en": [
     "Assign a malware label to every data point automatically for the stated task",
@@ -183,7 +183,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "These algorithms form clusters of normal behaviour; points outside them can be treated as anomalies.",
-   "explanation_ar": "تُكوّن هذه الخوارزميات عناقيد للسلوك الطبيعي، ويمكن اعتبار النقاط خارجها شذوذاً."
+   "explanation_ar": "تمثّل الـ Clusters أنماط السلوك الطبيعي، وقد تشير النقاط البعيدة عنها إلى سلوك غير معتاد."
   },
   {
    "id": "q7",
@@ -198,9 +198,9 @@
     "The age of the oldest user account in this case for prediction"
    ],
    "options_ar": [
-    "بُعدها عن أقرب مركز عنقود في النموذج للتنبؤ",
+    "المسافة بينها وبين أقرب Centroid في النموذج",
     "سعر الترخيص المستخدم على الجهاز لهذه المهمة",
-    "عدد الملفات المخزّنة في مجلد العنقود عملياً",
+    "عدد الملفات داخل مجلد مخصّص لكل Cluster",
     "عمر أقدم حساب مستخدم لهذه المهمة في النموذج"
    ],
    "options_en": [
@@ -218,8 +218,8 @@
    "id": "q8",
    "concept_id": "distance_threshold",
    "bloom_level": "Apply",
-   "question": "In clustering-based detection, when is a new point flagged as anomalous?",
-   "question_ar": "في الكشف القائم على التجميع، متى تُعلَّم النقطة الجديدة كشذوذ؟",
+   "question": "In a clustering detector that compares distance to the nearest centroid with a fixed threshold, when is a point anomalous?",
+   "question_ar": "في كشف الشذوذ باستخدام Clustering، نقارن المسافة إلى أقرب Centroid بعتبة ثابتة. متى نعدّ النقطة شاذة؟",
    "options": [
     "When it is exactly identical to a stored signature in the model for the task",
     "When the user closes the application as an answer for the class in this case",
@@ -229,8 +229,8 @@
    "options_ar": [
     "عندما تكون مطابقة تماماً لتوقيع مخزّن لهذه الطريقة",
     "عندما يغلق المستخدم التطبيق لهذه المهمة في النموذج",
-    "عندما يتجاوز بُعدها عن أقرب مركز الحد المحدد للفئة",
-    "عندما ينخفض عدد العناقيد إلى صفر في النموذج للتنبؤ"
+    "عندما تتجاوز المسافة إلى أقرب Centroid العتبة المحدّدة",
+    "عندما ينخفض عدد الـ Clusters المتاحة إلى الصفر"
    ],
    "options_en": [
     "When it is exactly identical to a stored signature in the model for the task",

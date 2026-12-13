@@ -1,508 +1,508 @@
 {
-  "schema_version": 2,
-  "subject_id": "01_Cyber_Security",
-  "subject_title": "الأمن السيبراني",
-  "semester": 1,
-  "semester_label": "كورس أول",
-  "instructor_ar": "أ.م.د. هدى لفتة مجيد",
-  "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
-  "subject": "01_Cyber_Security",
-  "quiz_id": "Quiz_Ch05_T11_Detection_Techniques",
-  "topic": "Detection techniques: signature, anomaly and machine learning",
-  "topic_ar": "تقنيات الكشف: التوقيعات والشذوذ والتعلّم الآلي",
-  "questions": [
-    {
-      "id": "q1",
-      "concept_id": "det_signature_logic",
-      "bloom_level": "Remember",
-      "question": "How does signature-based detection identify malicious activity?",
-      "question_ar": "كيف يكشف النهج القائم على التوقيعات النشاط الخبيث؟",
-      "options": [
-        "It models normal behaviour and flags unusual deviations.",
-        "It groups unlabelled traffic flows by their observed features.",
-        "It asks an analyst to classify each network flow manually.",
-        "It matches observed traffic against known threat patterns."
-      ],
-      "options_ar": [
-        "يمثل السلوك الطبيعي ويطلق تنبيهاً عند الانحرافات غير المعتادة.",
-        "يجمع تدفقات الترافيك غير الموسومة وفق خصائصها المرصودة.",
-        "بطلب من المحلّل الأمني تصنيف كل تدفق شبكي بصورة يدوية.",
-        "يطابق الترافيك المرصود مع أنماط التهديد المعروفة مسبقاً."
-      ],
-      "options_en": [
-        "It models normal behaviour and flags unusual deviations.",
-        "It groups unlabelled traffic flows by their observed features.",
-        "It asks an analyst to classify each network flow manually.",
-        "It matches observed traffic against known threat patterns."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "It relies on pattern matching against a database of known threats, so it only sees what someone has already described.",
-      "explanation_ar": "يعتمد على مطابقة الأنماط مع قاعدة بيانات تهديدات معروفة، فما يشوف إلا اللي وصفه أحد سابقاً."
-    },
-    {
-      "id": "q2",
-      "concept_id": "det_signature_strength",
-      "bloom_level": "Understand",
-      "question": "Why is signature-based detection considered efficient?",
-      "question_ar": "ليش يُعدّ الكشف بالتوقيعات فعّالاً؟",
-      "options": [
-        "It operates without maintaining any threat-signature database.",
-        "It detects previously unseen zero-day attacks automatically.",
-        "Matching known patterns is inexpensive and highly precise.",
-        "It first learns a baseline model of normal user behaviour."
-      ],
-      "options_ar": [
-        "يعمل من دون الاحتفاظ بقاعدة توقيعات للتهديدات.",
-        "يكشف هجمات يوم صفر تلقائياً دون توقيعات معروفة.",
-        "مطابقة الأنماط المعروفة قليلة الكلفة وعالية الدقة.",
-        "يتعلم أولاً خط أساس للسلوك الطبيعي للمستخدمين."
-      ],
-      "options_en": [
-        "It operates without maintaining any threat-signature database.",
-        "It detects previously unseen zero-day attacks automatically.",
-        "Matching known patterns is inexpensive and highly precise.",
-        "It first learns a baseline model of normal user behaviour."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "Comparison against a prepared pattern set is fast and produces few false positives when the threat really is in the database.",
-      "explanation_ar": "المقارنة مع مجموعة أنماط مُعدّة سريعة وتنتج إنذارات كاذبة قليلة لمّا يكون التهديد فعلاً بالقاعدة."
-    },
-    {
-      "id": "q3",
-      "concept_id": "det_signature_blindness",
-      "bloom_level": "Understand",
-      "question": "Why is signature-based detection blind to zero-day attacks?",
-      "question_ar": "ليش الكشف بالتوقيعات أعمى عن هجمات يوم صفر؟",
-      "options": [
-        "No signature exists yet for an attack never seen before.",
-        "Zero-day attacks always use encryption that defeats matching.",
-        "The signature database is stored on read-only media.",
-        "Signature matching inspects packet headers only."
-      ],
-      "options_ar": [
-        "لأنه لا يوجد توقيع لهجوم لم يظهر سابقاً.",
-        "لأن تشفير هجمات يوم صفر يهزم المطابقة.",
-        "لأن قاعدة التوقيعات مخزّنة على وسيط للقراءة فقط.",
-        "لأن المطابقة تقتصر على ترويسات الحزم فقط."
-      ],
-      "options_en": [
-        "No signature exists yet for an attack never seen before.",
-        "Zero-day attacks always use encryption that defeats matching.",
-        "The signature database is stored on read-only media.",
-        "Signature matching inspects packet headers only."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "A signature is a description of something already observed, so an attack with no prior observation has nothing to match against.",
-      "explanation_ar": "التوقيع وصف لشيء انشاف سابقاً، فالهجوم بلا مشاهدة سابقة ما عنده شي يطابقه."
-    },
-    {
-      "id": "q4",
-      "concept_id": "det_anomaly_formula",
-      "bloom_level": "Remember",
-      "question": "In the statistical anomaly model, when is an observation flagged?",
-      "question_ar": "بنموذج الشذوذ الإحصائي، متى يُوسم القياس؟",
-      "options": [
-        "When the deviation constant exceeds the observed value.",
-        "When distance from the mean exceeds k standard deviations.",
-        "When distance from the mean stays below k deviations.",
-        "When the observation equals the baseline mean exactly."
-      ],
-      "options_ar": [
-        "عندما يتجاوز ثابت الانحراف قيمة القياس المرصود.",
-        "إذا تجاوز انحراف القياس عن المتوسط k انحرافات.",
-        "عندما يبقى البعد عن المتوسط أقل من k انحرافات.",
-        "عندما تساوي الملاحظة متوسط خط الأساس تماماً."
-      ],
-      "options_en": [
-        "When the deviation constant exceeds the observed value.",
-        "When distance from the mean exceeds k standard deviations.",
-        "When distance from the mean stays below k deviations.",
-        "When the observation equals the baseline mean exactly."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "The rule is a distance test: absolute deviation from the mean compared against k times the standard deviation.",
-      "explanation_ar": "القاعدة اختبار مسافة: الانحراف المطلق عن المتوسط يُقارن بـ k مضروبة بالانحراف المعياري."
-    },
-    {
-      "id": "q5",
-      "concept_id": "det_anomaly_k_sensitivity",
-      "bloom_level": "Analyze",
-      "question": "What does the sensitivity constant k control in that model?",
-      "question_ar": "شنو يتحكّم به ثابت الحساسية k بذلك النموذج؟",
-      "options": [
-        "How many minutes of observations the sensor retains.",
-        "How many network hosts the sensor is allowed to monitor.",
-        "How far a value must depart from normal to raise an alert.",
-        "How many threat signatures are loaded into its database."
-      ],
-      "options_ar": [
-        "مدة الاحتفاظ بدقائق المراقبة المسجلة بالمستشعر.",
-        "عدد المضيفين المسموح للمستشعر أن يراقبهم.",
-        "مقدار البعد عن الطبيعي المطلوب لإطلاق تنبيه.",
-        "عدد توقيعات التهديد المحمّلة في قاعدة النظام."
-      ],
-      "options_en": [
-        "How many minutes of observations the sensor retains.",
-        "How many network hosts the sensor is allowed to monitor.",
-        "How far a value must depart from normal to raise an alert.",
-        "How many threat signatures are loaded into its database."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "A small k makes the detector touchy and noisy, while a large k makes it tolerant and quiet, so k is the sensitivity dial.",
-      "explanation_ar": "k الصغيرة تخلي الكاشف حسّاساً وصاخباً، و k الكبيرة تخليه متسامحاً وهادئاً، فـ k هي مقبض الحساسية."
-    },
-    {
-      "id": "q6",
-      "concept_id": "det_anomaly_fp_problem",
-      "bloom_level": "Understand",
-      "question": "Why does anomaly detection produce many false positives?",
-      "question_ar": "ليش الكشف بالشذوذ ينتج إنذارات كاذبة كثيرة؟",
-      "options": [
-        "Unfamiliar but benign behaviour can also appear anomalous.",
-        "It never establishes a baseline of normal network behaviour.",
-        "It inspects packet headers but cannot examine any payloads.",
-        "Its threat-signature database is updated too slowly."
-      ],
-      "options_ar": [
-        "لأن السلوك البريء وغير المألوف يبدو أيضاً شاذاً.",
-        "لا ينشئ خط أساس للسلوك الطبيعي في الشبكة مطلقاً.",
-        "يفحص ترويسات الحزم ولا يفحص حمولاتها أبداً.",
-        "تتأخر تحديثات قاعدة التوقيعات المستخدمة بالكشف."
-      ],
-      "options_en": [
-        "Unfamiliar but benign behaviour can also appear anomalous.",
-        "It never establishes a baseline of normal network behaviour.",
-        "It inspects packet headers but cannot examine any payloads.",
-        "Its threat-signature database is updated too slowly."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "Novelty and malice are not the same thing, so any legitimate change in behaviour raises an alert until the baseline adapts.",
-      "explanation_ar": "الجدّة والخبث مو نفس الشي، فأي تغيير شرعي بالسلوك يرفع تنبيهاً لحد ما يتكيّف خط الأساس."
-    },
-    {
-      "id": "q7",
-      "concept_id": "det_ml_setup",
-      "bloom_level": "Remember",
-      "question": "In the machine-learning model, what does the classifier map?",
-      "question_ar": "بنموذج التعلّم الآلي، شنو يربطه المصنّف؟",
-      "options": [
-        "A packet header to a routing decision for the network.",
-        "A certificate chain to its trusted public-key root.",
-        "A session key to the negotiated encryption cipher suite.",
-        "A feature vector to benign or malicious traffic labels."
-      ],
-      "options_ar": [
-        "ترويسة الحزمة إلى قرار توجيه مناسب للشبكة.",
-        "سلسلة الشهادات إلى جذر المفاتيح العامة الموثوق.",
-        "مفتاح الجلسة إلى مجموعة التشفير التي جرى تفاوضها.",
-        "متجه السمات إلى تصنيف الترافيك بريء أو خبيث."
-      ],
-      "options_en": [
-        "A packet header to a routing decision for the network.",
-        "A certificate chain to its trusted public-key root.",
-        "A session key to the negotiated encryption cipher suite.",
-        "A feature vector to benign or malicious traffic labels."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "Traffic is converted into a feature vector in d dimensions, and the classifier assigns it a label from a fixed set.",
-      "explanation_ar": "الترافيك يُحوَّل لمتجه سمات ببُعد d، والمصنّف يعطيه تسمية من مجموعة ثابتة."
-    },
-    {
-      "id": "q8",
-      "concept_id": "det_ml_loss",
-      "bloom_level": "Remember",
-      "question": "How is the decision boundary of the classifier optimised?",
-      "question_ar": "كيف يُحسَّن حدّ القرار للمصنّف؟",
-      "options": [
-        "By increasing the number of possible class labels.",
-        "By minimising expected error against labelled ground truth.",
-        "By increasing the number of features extracted from flows.",
-        "By minimising the number of examples in the training set."
-      ],
-      "options_ar": [
-        "بتكبير عدد تسميات الفئات المتاحة للمصنّف.",
-        "بتقليل الخسارة المتوقعة مقارنة بالحقيقة الموسومة.",
-        "بتكبير عدد السمات المستخرجة من تدفقات الشبكة.",
-        "بتقليل عدد الأمثلة الموجودة في مجموعة التدريب."
-      ],
-      "options_en": [
-        "By increasing the number of possible class labels.",
-        "By minimising expected error against labelled ground truth.",
-        "By increasing the number of features extracted from flows.",
-        "By minimising the number of examples in the training set."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "The model adjusts itself whenever its prediction disagrees with the label, and that disagreement is what the loss function measures.",
-      "explanation_ar": "النموذج يعدّل نفسه كل ما اختلف توقّعه عن التسمية، وذلك الاختلاف هو اللي تقيسه دالة الخسارة."
-    },
-    {
-      "id": "q9",
-      "concept_id": "det_ml_algorithms",
-      "bloom_level": "Remember",
-      "question": "Which algorithm families can support machine-learning IDS?",
-      "question_ar": "ما عائلات الخوارزميات التي يمكن أن تدعم أنظمة كشف التسلل بالتعلم الآلي؟",
-      "options": [
-        "Diffie–Hellman, RSA, ECDSA, and ChaCha20 cryptography.",
-        "Round-robin, least-connection, and weighted queue schedulers.",
-        "Decision trees, support vector machines, and neural networks.",
-        "Hash chains, Merkle trees, Bloom filters, and search tries."
-      ],
-      "options_ar": [
-        "Diffie–Hellman وRSA وECDSA وChaCha20 خوارزميات تشفير.",
-        "Round-robin وLeast-connection وجدولة الطوابير الموزونة.",
-        "أشجار القرار وآلات المتجهات الداعمة والشبكات العصبية.",
-        "سلاسل الهاش وأشجار Merkle ومرشحات Bloom ومحركات البحث."
-      ],
-      "options_en": [
-        "Diffie–Hellman, RSA, ECDSA, and ChaCha20 cryptography.",
-        "Round-robin, least-connection, and weighted queue schedulers.",
-        "Decision trees, support vector machines, and neural networks.",
-        "Hash chains, Merkle trees, Bloom filters, and search tries."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "Supervised families such as trees, support vector machines and neural networks are listed alongside unsupervised clustering.",
-      "explanation_ar": "العائلات الخاضعة للإشراف مثل الأشجار وآلات المتجهات الداعمة والشبكات العصبية تُذكر جنباً إلى التجميع غير الخاضع للإشراف."
-    },
-    {
-      "id": "q10",
-      "concept_id": "det_ml_supervised_vs_unsupervised",
-      "bloom_level": "Understand",
-      "question": "What distinguishes supervised from unsupervised learning in this context?",
-      "question_ar": "شنو يميّز التعلّم الخاضع للإشراف عن غير الخاضع بهذا السياق؟",
-      "options": [
-        "Supervised uses labels; unsupervised groups unlabelled data.",
-        "Supervised needs no data; unsupervised requires every record.",
-        "Supervised runs offline; unsupervised runs only online.",
-        "Supervised data is encrypted; unsupervised data is plaintext."
-      ],
-      "options_ar": [
-        "الموجّه يستخدم الموسوم؛ وغير الموجّه يجمع غير الموسوم.",
-        "الموجّه لا يحتاج بيانات، وغير الموجّه يحتاج كل السجلات.",
-        "الموجّه يعمل دون اتصال، وغير الموجّه يعمل متصلاً فقط.",
-        "بيانات الموجّه مشفّرة، وبيانات غير الموجّه نص صريح."
-      ],
-      "options_en": [
-        "Supervised uses labels; unsupervised groups unlabelled data.",
-        "Supervised needs no data; unsupervised requires every record.",
-        "Supervised runs offline; unsupervised runs only online.",
-        "Supervised data is encrypted; unsupervised data is plaintext."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "Labels are the difference: one family learns from known answers, the other looks for structure without being told the answers.",
-      "explanation_ar": "التسميات هي الفرق: عائلة تتعلّم من أجوبة معروفة، والثانية تدوّر على بنية بلا ما تُعطى الأجوبة."
-    },
-    {
-      "id": "q11",
-      "concept_id": "det_ml_data_need",
-      "bloom_level": "Understand",
-      "question": "Why is labelled data a practical constraint for supervised IDS?",
-      "question_ar": "ليش البيانات الموسومة قيد عملي للـ IDS الخاضع للإشراف؟",
-      "options": [
-        "Because labels cannot be stored in a database.",
-        "Because every label must be encrypted before training.",
-        "Because only network sensors are able to produce labels.",
-        "Attacks are rare, leaving few labelled training examples."
-      ],
-      "options_ar": [
-        "لأن التسميات لا يمكن حفظها داخل قاعدة بيانات.",
-        "لأن كل تسمية يجب أن تُشفّر قبل بدء التدريب.",
-        "لأن مستشعرات الشبكة وحدها تستطيع إنتاج التسميات.",
-        "الهجمات نادرة، لذلك أمثلة التدريب الموسومة محدودة."
-      ],
-      "options_en": [
-        "Because labels cannot be stored in a database.",
-        "Because every label must be encrypted before training.",
-        "Because only network sensors are able to produce labels.",
-        "Attacks are rare, leaving few labelled training examples."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "A classifier can only learn classes it has examples of, and real attack traffic with reliable labels is both rare and expensive to produce.",
-      "explanation_ar": "المصنّف ما يتعلّم إلا الفئات اللي عنده أمثلة عليها، وترافيك هجوم حقيقي بتسميات موثوقة نادر ومكلف الإنتاج."
-    },
-    {
-      "id": "q12",
-      "concept_id": "det_ml_evasion",
-      "bloom_level": "Analyze",
-      "question": "Why is an ML-based detector exposed to adversarial evasion?",
-      "question_ar": "ليش الكاشف القائم على التعلّم الآلي معرّض للتهرّب العدائي؟",
-      "options": [
-        "Because it cannot process more than one packet at a time.",
-        "Crafted inputs can cross the model’s decision boundary.",
-        "Because the model’s loss function is never minimised.",
-        "Because it stores its training set on a local disk."
-      ],
-      "options_ar": [
-        "لأنه لا يستطيع معالجة أكثر من حزمة في الوقت الواحد.",
-        "يمكن تصميم المدخلات لتجاوز حد قرار المصنّف.",
-        "لأن دالة خسارة النموذج لا تصل إلى قيمة أقل أبداً.",
-        "لأنه يخزن بيانات التدريب في قرص محلي فقط."
-      ],
-      "options_en": [
-        "Because it cannot process more than one packet at a time.",
-        "Crafted inputs can cross the model’s decision boundary.",
-        "Because the model’s loss function is never minimised.",
-        "Because it stores its training set on a local disk."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "The boundary is learned from data, so an adversary who understands the model can perturb the input until it lands on the benign side.",
-      "explanation_ar": "حدّ القرار مُتعلَّم من البيانات، فخصم يفهم النموذج يقدر يشوّه المدخل لحد ما يقع بالجهة البريئة."
-    },
-    {
-      "id": "q13",
-      "concept_id": "det_compare_three",
-      "bloom_level": "Analyze",
-      "question": "Which statement correctly contrasts the three detection families?",
-      "question_ar": "أي عبارة تقارن العائلات الثلاث بشكل صحيح؟",
-      "options": [
-        "Signatures and anomaly detection both miss unknown attacks equally.",
-        "Machine learning needs no data and outperforms both methods.",
-        "Signatures match known threats; anomalies may reveal new activity.",
-        "Anomaly detection matches known threats; signatures find new ones."
-      ],
-      "options_ar": [
-        "التوقيعات والشذوذ يفشلان بالتساوي أمام الهجمات المجهولة.",
-        "التعلّم الآلي لا يحتاج بيانات ويتفوق على الطريقتين.",
-        "التوقيع يطابق المعروف، والشذوذ قد يكشف نشاطاً جديداً.",
-        "الشذوذ يطابق المعروف، والتوقيع يكشف الهجمات الجديدة."
-      ],
-      "options_en": [
-        "Signatures and anomaly detection both miss unknown attacks equally.",
-        "Machine learning needs no data and outperforms both methods.",
-        "Signatures match known threats; anomalies may reveal new activity.",
-        "Anomaly detection matches known threats; signatures find new ones."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "The trade is between precision on the known and coverage of the unknown, which is exactly why real deployments combine them.",
-      "explanation_ar": "المقايضة بين الدقة على المعروف والتغطية للمجهول، ولهذا بالضبط النشر الواقعي يجمع بينهما."
-    },
-    {
-      "id": "q14",
-      "concept_id": "det_which_for_zero_day",
-      "bloom_level": "Analyze",
-      "question": "Which technique is most likely to catch a genuinely new attack?",
-      "question_ar": "أي تقنية أقرب لمسك هجوم جديد فعلاً؟",
-      "options": [
-        "Anomaly detection, because it does not require a known signature.",
-        "Signature matching, because it is precise for known patterns.",
-        "A larger signature database, because size guarantees coverage.",
-        "A faster matcher, because speed alone reveals new attacks."
-      ],
-      "options_ar": [
-        "الكشف بالشذوذ، لأنه لا يتطلب توقيع هجوم معروف مسبقاً.",
-        "مطابقة التواقيع، لأنها دقيقة للأنماط المعروفة مسبقاً.",
-        "قاعدة توقيعات أكبر، لأن الحجم يضمن تغطية الهجمات.",
-        "محرّك مطابقة أسرع، لأن السرعة وحدها تكشف الجديد."
-      ],
-      "options_en": [
-        "Anomaly detection, because it does not require a known signature.",
-        "Signature matching, because it is precise for known patterns.",
-        "A larger signature database, because size guarantees coverage.",
-        "A faster matcher, because speed alone reveals new attacks."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "Novelty is exactly what a baseline-deviation approach is designed to notice, while a signature approach can only recognise the already described.",
-      "explanation_ar": "الجدّة بالضبط هي اللي صُمّم نهج انحراف خط الأساس لملاحظتها، أما نهج التوقيع فلا يعرف إلا الموصوف سابقاً."
-    },
-    {
-      "id": "q15",
-      "concept_id": "det_which_for_known",
-      "bloom_level": "Understand",
-      "question": "Which technique is best suited to a known, well-described attack?",
-      "question_ar": "أي تقنية تلائم هجوماً معروفاً وموصوفاً جيداً؟",
-      "options": [
-        "Anomaly detection, because it does not need a normal baseline.",
-        "Clustering, because it operates without any labelled examples.",
-        "A wider sensitivity threshold, because it is more restrictive.",
-        "Signature matching, because it is precise and inexpensive."
-      ],
-      "options_ar": [
-        "الكشف بالشذوذ، لأنه لا يحتاج خط أساس طبيعي.",
-        "التجميع، لأنه يعمل من دون أمثلة موسومة مسبقاً.",
-        "عتبة حساسية أوسع، لأنها أكثر تقييداً للنشاط.",
-        "مطابقة التوقيعات، لأنها دقيقة وقليلة الكلفة."
-      ],
-      "options_en": [
-        "Anomaly detection, because it does not need a normal baseline.",
-        "Clustering, because it operates without any labelled examples.",
-        "A wider sensitivity threshold, because it is more restrictive.",
-        "Signature matching, because it is precise and inexpensive."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "If someone has already characterised the attack, matching that description is the cheapest reliable route to detection.",
-      "explanation_ar": "إذا أحد وصف الهجوم سابقاً، فمطابقة ذلك الوصف أرخص طريق موثوق للكشف."
-    },
-    {
-      "id": "q16",
-      "concept_id": "det_signature_maintenance",
-      "bloom_level": "Understand",
-      "question": "What ongoing burden does signature-based detection carry?",
-      "question_ar": "أي عبء مستمر يحمله الكشف بالتوقيعات؟",
-      "options": [
-        "The classifier must be rebuilt separately for every host.",
-        "The sensor must move to a new network segment each day.",
-        "Keep the database current with newly discovered threats.",
-        "The baseline model must be retrained after every alert."
-      ],
-      "options_ar": [
-        "إعادة بناء المصنّف بصورة منفصلة لكل مضيف بالشبكة.",
-        "نقل المستشعر إلى مقطع شبكي مختلف يومياً بصورة دورية.",
-        "إبقاء قاعدة التوقيعات محدّثة مع اكتشاف تهديدات جديدة.",
-        "إعادة تدريب خط الأساس بعد كل تنبيه أمني جديد."
-      ],
-      "options_en": [
-        "The classifier must be rebuilt separately for every host.",
-        "The sensor must move to a new network segment each day.",
-        "Keep the database current with newly discovered threats.",
-        "The baseline model must be retrained after every alert."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "Coverage is a moving target, so a signature database that is not updated is a detector that quietly stops detecting.",
-      "explanation_ar": "التغطية هدف متحرّك، فقاعدة توقيعات ما تُحدَّث هي كاشف يتوقّف عن الكشف بهدوء."
-    },
-    {
-      "id": "q17",
-      "concept_id": "det_hybrid_practice",
-      "bloom_level": "Understand",
-      "question": "Why do real deployments combine signature, anomaly and ML detection?",
-      "question_ar": "ليش النشر الواقعي يجمع التوقيعات والشذوذ والتعلّم الآلي؟",
-      "options": [
-        "Each method covers weaknesses that the other methods leave open.",
-        "Regulations require vendors to include all three detection engines.",
-        "Three separate engines always cost less than a single engine.",
-        "Each engine inspects a different layer of the network protocol."
-      ],
-      "options_ar": [
-        "كل طريقة تغطي ضعفاً تتركه الطرق الأخرى دون معالجة.",
-        "الأنظمة تلزم المورّدين بتضمين محرّكات الكشف الثلاثة.",
-        "ثلاثة محرّكات منفصلة أقل كلفة دائماً من محرّك واحد.",
-        "كل محرّك يفحص طبقة مختلفة من بروتوكول الشبكة."
-      ],
-      "options_en": [
-        "Each method covers weaknesses that the other methods leave open.",
-        "Regulations require vendors to include all three detection engines.",
-        "Three separate engines always cost less than a single engine.",
-        "Each engine inspects a different layer of the network protocol."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "Precision, novelty coverage and adaptability fail in different ways, so layering them compensates for each individual blind spot.",
-      "explanation_ar": "الدقة وتغطية الجديد والقدرة على التكيّف تفشل بطرق مختلفة، فتراكبها يعوّض كل نقطة عمياء منفردة."
-    }
-  ]
+ "schema_version": 2,
+ "subject_id": "01_Cyber_Security",
+ "subject_title": "الأمن السيبراني",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.م.د. هدى لفتة مجيد",
+ "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
+ "subject": "01_Cyber_Security",
+ "quiz_id": "Quiz_Ch05_T11_Detection_Techniques",
+ "topic": "Detection techniques: signature, anomaly and machine learning",
+ "topic_ar": "تقنيات الكشف: التوقيعات والشذوذ والتعلّم الآلي",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "det_signature_logic",
+   "bloom_level": "Remember",
+   "question": "How does signature-based detection identify malicious activity?",
+   "question_ar": "كيف يكشف النهج القائم على التوقيعات النشاط الخبيث؟",
+   "options": [
+    "It models normal behaviour and flags unusual deviations.",
+    "It groups unlabelled traffic flows by their observed features.",
+    "It asks an analyst to classify each network flow manually.",
+    "It matches observed traffic against known threat patterns."
+   ],
+   "options_ar": [
+    "يمثل السلوك الطبيعي ويطلق تنبيهاً عند الانحرافات غير المعتادة.",
+    "يجمع تدفقات الترافيك غير الموسومة وفق خصائصها المرصودة.",
+    "بطلب من المحلّل الأمني تصنيف كل تدفق شبكي بصورة يدوية.",
+    "يطابق الترافيك المرصود مع أنماط التهديد المعروفة مسبقاً."
+   ],
+   "options_en": [
+    "It models normal behaviour and flags unusual deviations.",
+    "It groups unlabelled traffic flows by their observed features.",
+    "It asks an analyst to classify each network flow manually.",
+    "It matches observed traffic against known threat patterns."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "It relies on pattern matching against a database of known threats, so it only sees what someone has already described.",
+   "explanation_ar": "تقارن هذه الطريقة الأنماط بقاعدة توقيعات تهديدات معروفة، لذلك يقتصر الكشف المباشر على الأنماط التي تصفها التوقيعات المتاحة."
+  },
+  {
+   "id": "q2",
+   "concept_id": "det_signature_strength",
+   "bloom_level": "Understand",
+   "question": "Why is signature-based detection considered efficient?",
+   "question_ar": "ليش يُعدّ الكشف بالتوقيعات فعّالاً؟",
+   "options": [
+    "It operates without maintaining any threat-signature database.",
+    "It detects previously unseen zero-day attacks automatically.",
+    "Matching known patterns is inexpensive and highly precise.",
+    "It first learns a baseline model of normal user behaviour."
+   ],
+   "options_ar": [
+    "يعمل من دون الاحتفاظ بقاعدة توقيعات للتهديدات.",
+    "يكشف هجمات يوم صفر تلقائياً دون توقيعات معروفة.",
+    "مطابقة الأنماط المعروفة قليلة الكلفة وعالية الدقة.",
+    "يتعلم أولاً خط أساس للسلوك الطبيعي للمستخدمين."
+   ],
+   "options_en": [
+    "It operates without maintaining any threat-signature database.",
+    "It detects previously unseen zero-day attacks automatically.",
+    "Matching known patterns is inexpensive and highly precise.",
+    "It first learns a baseline model of normal user behaviour."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Comparison against a prepared pattern set is fast and produces few false positives when the threat really is in the database.",
+   "explanation_ar": "المقارنة مع مجموعة أنماط مُعدّة سريعة وتنتج إنذارات كاذبة قليلة لمّا يكون التهديد فعلاً بالقاعدة."
+  },
+  {
+   "id": "q3",
+   "concept_id": "det_signature_blindness",
+   "bloom_level": "Understand",
+   "question": "Why is signature-based detection blind to zero-day attacks?",
+   "question_ar": "ليش الكشف بالتوقيعات أعمى عن هجمات يوم صفر؟",
+   "options": [
+    "No signature exists yet for an attack never seen before.",
+    "Zero-day attacks always use encryption that defeats matching.",
+    "The signature database is stored on read-only media.",
+    "Signature matching inspects packet headers only."
+   ],
+   "options_ar": [
+    "لأنه لا يوجد توقيع لهجوم لم يظهر سابقاً.",
+    "لأن تشفير هجمات يوم صفر يهزم المطابقة.",
+    "لأن قاعدة التوقيعات مخزّنة على وسيط للقراءة فقط.",
+    "لأن المطابقة تقتصر على ترويسات الحزم فقط."
+   ],
+   "options_en": [
+    "No signature exists yet for an attack never seen before.",
+    "Zero-day attacks always use encryption that defeats matching.",
+    "The signature database is stored on read-only media.",
+    "Signature matching inspects packet headers only."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "A signature is a description of something already observed, so an attack with no prior observation has nothing to match against.",
+   "explanation_ar": "التوقيع وصف لشيء انشاف سابقاً، فالهجوم بلا مشاهدة سابقة ما عنده شي يطابقه."
+  },
+  {
+   "id": "q4",
+   "concept_id": "det_anomaly_formula",
+   "bloom_level": "Remember",
+   "question": "In the statistical anomaly model, when is an observation flagged?",
+   "question_ar": "بنموذج الشذوذ الإحصائي، متى يُوسم القياس؟",
+   "options": [
+    "When the deviation constant exceeds the observed value.",
+    "When distance from the mean exceeds k standard deviations.",
+    "When distance from the mean stays below k deviations.",
+    "When the observation equals the baseline mean exactly."
+   ],
+   "options_ar": [
+    "عندما يتجاوز ثابت الانحراف قيمة القياس المرصود.",
+    "إذا تجاوز انحراف القياس عن المتوسط k انحرافات.",
+    "عندما يبقى البعد عن المتوسط أقل من k انحرافات.",
+    "عندما تساوي الملاحظة متوسط خط الأساس تماماً."
+   ],
+   "options_en": [
+    "When the deviation constant exceeds the observed value.",
+    "When distance from the mean exceeds k standard deviations.",
+    "When distance from the mean stays below k deviations.",
+    "When the observation equals the baseline mean exactly."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The rule is a distance test: absolute deviation from the mean compared against k times the standard deviation.",
+   "explanation_ar": "القاعدة اختبار مسافة: الانحراف المطلق عن المتوسط يُقارن بـ k مضروبة بالانحراف المعياري."
+  },
+  {
+   "id": "q5",
+   "concept_id": "det_anomaly_k_sensitivity",
+   "bloom_level": "Analyze",
+   "question": "In anomaly detection with a threshold of the mean plus k standard deviations, what does k control?",
+   "question_ar": "في كشف الشذوذ بعتبة تساوي المتوسط زائد k من الانحرافات المعيارية، ما الذي يتحكّم فيه k؟",
+   "options": [
+    "How many minutes of observations the sensor retains.",
+    "How many network hosts the sensor is allowed to monitor.",
+    "How far a value must depart from normal to raise an alert.",
+    "How many threat signatures are loaded into its database."
+   ],
+   "options_ar": [
+    "مدة الاحتفاظ بدقائق المراقبة المسجلة بالمستشعر.",
+    "عدد المضيفين المسموح للمستشعر أن يراقبهم.",
+    "مقدار البعد عن الطبيعي المطلوب لإطلاق تنبيه.",
+    "عدد توقيعات التهديد المحمّلة في قاعدة النظام."
+   ],
+   "options_en": [
+    "How many minutes of observations the sensor retains.",
+    "How many network hosts the sensor is allowed to monitor.",
+    "How far a value must depart from normal to raise an alert.",
+    "How many threat signatures are loaded into its database."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A small k makes the detector touchy and noisy, while a large k makes it tolerant and quiet, so k is the sensitivity dial.",
+   "explanation_ar": "k الصغيرة تخلي الكاشف حسّاساً وصاخباً، و k الكبيرة تخليه متسامحاً وهادئاً، فـ k هي مقبض الحساسية."
+  },
+  {
+   "id": "q6",
+   "concept_id": "det_anomaly_fp_problem",
+   "bloom_level": "Understand",
+   "question": "Why does anomaly detection produce many false positives?",
+   "question_ar": "ليش الكشف بالشذوذ ينتج إنذارات كاذبة كثيرة؟",
+   "options": [
+    "Unfamiliar but benign behaviour can also appear anomalous.",
+    "It never establishes a baseline of normal network behaviour.",
+    "It inspects packet headers but cannot examine any payloads.",
+    "Its threat-signature database is updated too slowly."
+   ],
+   "options_ar": [
+    "لأن السلوك البريء وغير المألوف يبدو أيضاً شاذاً.",
+    "لا ينشئ خط أساس للسلوك الطبيعي في الشبكة مطلقاً.",
+    "يفحص ترويسات الحزم ولا يفحص حمولاتها أبداً.",
+    "تتأخر تحديثات قاعدة التوقيعات المستخدمة بالكشف."
+   ],
+   "options_en": [
+    "Unfamiliar but benign behaviour can also appear anomalous.",
+    "It never establishes a baseline of normal network behaviour.",
+    "It inspects packet headers but cannot examine any payloads.",
+    "Its threat-signature database is updated too slowly."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Novelty and malice are not the same thing, so any legitimate change in behaviour raises an alert until the baseline adapts.",
+   "explanation_ar": "ليس كل سلوك جديد ضارًا. قد يولّد تغيّر مشروع في النشاط تنبيهًا خاطئًا إلى أن يتكيّف خط الأساس مع السلوك الجديد."
+  },
+  {
+   "id": "q7",
+   "concept_id": "det_ml_setup",
+   "bloom_level": "Remember",
+   "question": "In the machine-learning model, what does the classifier map?",
+   "question_ar": "بنموذج التعلّم الآلي، شنو يربطه المصنّف؟",
+   "options": [
+    "A packet header to a routing decision for the network.",
+    "A certificate chain to its trusted public-key root.",
+    "A session key to the negotiated encryption cipher suite.",
+    "A feature vector to benign or malicious traffic labels."
+   ],
+   "options_ar": [
+    "ترويسة الحزمة إلى قرار توجيه مناسب للشبكة.",
+    "سلسلة الشهادات إلى جذر المفاتيح العامة الموثوق.",
+    "مفتاح الجلسة إلى مجموعة التشفير التي جرى تفاوضها.",
+    "متجه السمات إلى تصنيف الترافيك بريء أو خبيث."
+   ],
+   "options_en": [
+    "A packet header to a routing decision for the network.",
+    "A certificate chain to its trusted public-key root.",
+    "A session key to the negotiated encryption cipher suite.",
+    "A feature vector to benign or malicious traffic labels."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Traffic is converted into a feature vector in d dimensions, and the classifier assigns it a label from a fixed set.",
+   "explanation_ar": "الترافيك يُحوَّل لمتجه سمات ببُعد d، والمصنّف يعطيه تسمية من مجموعة ثابتة."
+  },
+  {
+   "id": "q8",
+   "concept_id": "det_ml_loss",
+   "bloom_level": "Remember",
+   "question": "How is the decision boundary of the classifier optimised?",
+   "question_ar": "كيف يُحسَّن حدّ القرار للمصنّف؟",
+   "options": [
+    "By increasing the number of possible class labels.",
+    "By minimising expected error against labelled ground truth.",
+    "By increasing the number of features extracted from flows.",
+    "By minimising the number of examples in the training set."
+   ],
+   "options_ar": [
+    "بتكبير عدد تسميات الفئات المتاحة للمصنّف.",
+    "بتقليل الخسارة المتوقعة مقارنة بالحقيقة الموسومة.",
+    "بتكبير عدد السمات المستخرجة من تدفقات الشبكة.",
+    "بتقليل عدد الأمثلة الموجودة في مجموعة التدريب."
+   ],
+   "options_en": [
+    "By increasing the number of possible class labels.",
+    "By minimising expected error against labelled ground truth.",
+    "By increasing the number of features extracted from flows.",
+    "By minimising the number of examples in the training set."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The model adjusts itself whenever its prediction disagrees with the label, and that disagreement is what the loss function measures.",
+   "explanation_ar": "تقيس دالة الخسارة الفرق بين توقّع النموذج والتسمية الفعلية. يستخدم التدريب هذه القيمة لتوجيه تعديل معاملات النموذج."
+  },
+  {
+   "id": "q9",
+   "concept_id": "det_ml_algorithms",
+   "bloom_level": "Remember",
+   "question": "Which algorithm families can support machine-learning IDS?",
+   "question_ar": "ما عائلات الخوارزميات التي يمكن أن تدعم أنظمة كشف التسلل بالتعلم الآلي؟",
+   "options": [
+    "Diffie–Hellman, RSA, ECDSA, and ChaCha20 cryptography.",
+    "Round-robin, least-connection, and weighted queue schedulers.",
+    "Decision trees, support vector machines, and neural networks.",
+    "Hash chains, Merkle trees, Bloom filters, and search tries."
+   ],
+   "options_ar": [
+    "Diffie–Hellman وRSA وECDSA وChaCha20 خوارزميات تشفير.",
+    "Round-robin وLeast-connection وجدولة الطوابير الموزونة.",
+    "أشجار القرار وآلات المتجهات الداعمة والشبكات العصبية.",
+    "سلاسل الهاش وأشجار Merkle ومرشحات Bloom ومحركات البحث."
+   ],
+   "options_en": [
+    "Diffie–Hellman, RSA, ECDSA, and ChaCha20 cryptography.",
+    "Round-robin, least-connection, and weighted queue schedulers.",
+    "Decision trees, support vector machines, and neural networks.",
+    "Hash chains, Merkle trees, Bloom filters, and search tries."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Supervised families such as trees, support vector machines and neural networks are listed alongside unsupervised clustering.",
+   "explanation_ar": "العائلات الخاضعة للإشراف مثل الأشجار وآلات المتجهات الداعمة والشبكات العصبية تُذكر جنباً إلى التجميع غير الخاضع للإشراف."
+  },
+  {
+   "id": "q10",
+   "concept_id": "det_ml_supervised_vs_unsupervised",
+   "bloom_level": "Understand",
+   "question": "In machine-learning intrusion detection, how do supervised and unsupervised learning differ in their training data?",
+   "question_ar": "في كشف التسلّل بالتعلّم الآلي، ما الفرق بين التعلّم الخاضع للإشراف وغير الخاضع له من حيث بيانات التدريب؟",
+   "options": [
+    "Supervised uses labels; unsupervised groups unlabelled data.",
+    "Supervised needs no data; unsupervised requires every record.",
+    "Supervised runs offline; unsupervised runs only online.",
+    "Supervised data is encrypted; unsupervised data is plaintext."
+   ],
+   "options_ar": [
+    "الموجّه يستخدم الموسوم؛ وغير الموجّه يجمع غير الموسوم.",
+    "الموجّه لا يحتاج بيانات، وغير الموجّه يحتاج كل السجلات.",
+    "الموجّه يعمل دون اتصال، وغير الموجّه يعمل متصلاً فقط.",
+    "بيانات الموجّه مشفّرة، وبيانات غير الموجّه نص صريح."
+   ],
+   "options_en": [
+    "Supervised uses labels; unsupervised groups unlabelled data.",
+    "Supervised needs no data; unsupervised requires every record.",
+    "Supervised runs offline; unsupervised runs only online.",
+    "Supervised data is encrypted; unsupervised data is plaintext."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Labels are the difference: one family learns from known answers, the other looks for structure without being told the answers.",
+   "explanation_ar": "التسميات هي الفرق: عائلة تتعلّم من أجوبة معروفة، والثانية تدوّر على بنية بلا ما تُعطى الأجوبة."
+  },
+  {
+   "id": "q11",
+   "concept_id": "det_ml_data_need",
+   "bloom_level": "Understand",
+   "question": "Why is labelled data a practical constraint for supervised IDS?",
+   "question_ar": "ليش البيانات الموسومة قيد عملي للـ IDS الخاضع للإشراف؟",
+   "options": [
+    "Because labels cannot be stored in a database.",
+    "Because every label must be encrypted before training.",
+    "Because only network sensors are able to produce labels.",
+    "Attacks are rare, leaving few labelled training examples."
+   ],
+   "options_ar": [
+    "لأن التسميات لا يمكن حفظها داخل قاعدة بيانات.",
+    "لأن كل تسمية يجب أن تُشفّر قبل بدء التدريب.",
+    "لأن مستشعرات الشبكة وحدها تستطيع إنتاج التسميات.",
+    "الهجمات نادرة، لذلك أمثلة التدريب الموسومة محدودة."
+   ],
+   "options_en": [
+    "Because labels cannot be stored in a database.",
+    "Because every label must be encrypted before training.",
+    "Because only network sensors are able to produce labels.",
+    "Attacks are rare, leaving few labelled training examples."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "A classifier can only learn classes it has examples of, and real attack traffic with reliable labels is both rare and expensive to produce.",
+   "explanation_ar": "يحتاج التصنيف الخاضع للإشراف إلى أمثلة موسومة للفئات المراد تعلّمها. ومن الصعب والمكلف جمع بيانات هجمات حقيقية ذات تسميات موثوقة."
+  },
+  {
+   "id": "q12",
+   "concept_id": "det_ml_evasion",
+   "bloom_level": "Analyze",
+   "question": "Why is an ML-based detector exposed to adversarial evasion?",
+   "question_ar": "ليش الكاشف القائم على التعلّم الآلي معرّض للتهرّب العدائي؟",
+   "options": [
+    "Because it cannot process more than one packet at a time.",
+    "Crafted inputs can cross the model’s decision boundary.",
+    "Because the model’s loss function is never minimised.",
+    "Because it stores its training set on a local disk."
+   ],
+   "options_ar": [
+    "لأنه لا يستطيع معالجة أكثر من حزمة في الوقت الواحد.",
+    "يمكن تصميم المدخلات لتجاوز حد قرار المصنّف.",
+    "لأن دالة خسارة النموذج لا تصل إلى قيمة أقل أبداً.",
+    "لأنه يخزن بيانات التدريب في قرص محلي فقط."
+   ],
+   "options_en": [
+    "Because it cannot process more than one packet at a time.",
+    "Crafted inputs can cross the model’s decision boundary.",
+    "Because the model’s loss function is never minimised.",
+    "Because it stores its training set on a local disk."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The boundary is learned from data, so an adversary who understands the model can perturb the input until it lands on the benign side.",
+   "explanation_ar": "حدّ القرار مُتعلَّم من البيانات، فخصم يفهم النموذج يقدر يشوّه المدخل لحد ما يقع بالجهة البريئة."
+  },
+  {
+   "id": "q13",
+   "concept_id": "det_compare_three",
+   "bloom_level": "Analyze",
+   "question": "Which statement correctly contrasts the three detection families?",
+   "question_ar": "أي عبارة تقارن العائلات الثلاث بشكل صحيح؟",
+   "options": [
+    "Signatures and anomaly detection both miss unknown attacks equally.",
+    "Machine learning needs no data and outperforms both methods.",
+    "Signatures match known threats; anomalies may reveal new activity.",
+    "Anomaly detection matches known threats; signatures find new ones."
+   ],
+   "options_ar": [
+    "التوقيعات والشذوذ يفشلان بالتساوي أمام الهجمات المجهولة.",
+    "التعلّم الآلي لا يحتاج بيانات ويتفوق على الطريقتين.",
+    "التوقيع يطابق المعروف، والشذوذ قد يكشف نشاطاً جديداً.",
+    "الشذوذ يطابق المعروف، والتوقيع يكشف الهجمات الجديدة."
+   ],
+   "options_en": [
+    "Signatures and anomaly detection both miss unknown attacks equally.",
+    "Machine learning needs no data and outperforms both methods.",
+    "Signatures match known threats; anomalies may reveal new activity.",
+    "Anomaly detection matches known threats; signatures find new ones."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The trade is between precision on the known and coverage of the unknown, which is exactly why real deployments combine them.",
+   "explanation_ar": "المقايضة بين الدقة على المعروف والتغطية للمجهول، ولهذا بالضبط النشر الواقعي يجمع بينهما."
+  },
+  {
+   "id": "q14",
+   "concept_id": "det_which_for_zero_day",
+   "bloom_level": "Analyze",
+   "question": "Which technique is most likely to catch a genuinely new attack?",
+   "question_ar": "أي تقنية أقرب لمسك هجوم جديد فعلاً؟",
+   "options": [
+    "Anomaly detection, because it does not require a known signature.",
+    "Signature matching, because it is precise for known patterns.",
+    "A larger signature database, because size guarantees coverage.",
+    "A faster matcher, because speed alone reveals new attacks."
+   ],
+   "options_ar": [
+    "الكشف بالشذوذ، لأنه لا يتطلب توقيع هجوم معروف مسبقاً.",
+    "مطابقة التواقيع، لأنها دقيقة للأنماط المعروفة مسبقاً.",
+    "قاعدة توقيعات أكبر، لأن الحجم يضمن تغطية الهجمات.",
+    "محرّك مطابقة أسرع، لأن السرعة وحدها تكشف الجديد."
+   ],
+   "options_en": [
+    "Anomaly detection, because it does not require a known signature.",
+    "Signature matching, because it is precise for known patterns.",
+    "A larger signature database, because size guarantees coverage.",
+    "A faster matcher, because speed alone reveals new attacks."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Novelty is exactly what a baseline-deviation approach is designed to notice, while a signature approach can only recognise the already described.",
+   "explanation_ar": "يستطيع قياس الانحراف عن خط الأساس إبراز سلوك جديد، بينما تعتمد مطابقة التوقيعات على أوصاف لأنماط معروفة مسبقًا."
+  },
+  {
+   "id": "q15",
+   "concept_id": "det_which_for_known",
+   "bloom_level": "Understand",
+   "question": "Which technique is best suited to a known, well-described attack?",
+   "question_ar": "أي تقنية تلائم هجوماً معروفاً وموصوفاً جيداً؟",
+   "options": [
+    "Anomaly detection, because it does not need a normal baseline.",
+    "Clustering, because it operates without any labelled examples.",
+    "A wider sensitivity threshold, because it is more restrictive.",
+    "Signature matching, because it is precise and inexpensive."
+   ],
+   "options_ar": [
+    "الكشف بالشذوذ، لأنه لا يحتاج خط أساس طبيعي.",
+    "التجميع، لأنه يعمل من دون أمثلة موسومة مسبقاً.",
+    "عتبة حساسية أوسع، لأنها أكثر تقييداً للنشاط.",
+    "مطابقة التوقيعات، لأنها دقيقة وقليلة الكلفة."
+   ],
+   "options_en": [
+    "Anomaly detection, because it does not need a normal baseline.",
+    "Clustering, because it operates without any labelled examples.",
+    "A wider sensitivity threshold, because it is more restrictive.",
+    "Signature matching, because it is precise and inexpensive."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "If someone has already characterised the attack, matching that description is the cheapest reliable route to detection.",
+   "explanation_ar": "إذا أحد وصف الهجوم سابقاً، فمطابقة ذلك الوصف أرخص طريق موثوق للكشف."
+  },
+  {
+   "id": "q16",
+   "concept_id": "det_signature_maintenance",
+   "bloom_level": "Understand",
+   "question": "What ongoing burden does signature-based detection carry?",
+   "question_ar": "أي عبء مستمر يحمله الكشف بالتوقيعات؟",
+   "options": [
+    "The classifier must be rebuilt separately for every host.",
+    "The sensor must move to a new network segment each day.",
+    "Keep the database current with newly discovered threats.",
+    "The baseline model must be retrained after every alert."
+   ],
+   "options_ar": [
+    "إعادة بناء المصنّف بصورة منفصلة لكل مضيف بالشبكة.",
+    "نقل المستشعر إلى مقطع شبكي مختلف يومياً بصورة دورية.",
+    "إبقاء قاعدة التوقيعات محدّثة مع اكتشاف تهديدات جديدة.",
+    "إعادة تدريب خط الأساس بعد كل تنبيه أمني جديد."
+   ],
+   "options_en": [
+    "The classifier must be rebuilt separately for every host.",
+    "The sensor must move to a new network segment each day.",
+    "Keep the database current with newly discovered threats.",
+    "The baseline model must be retrained after every alert."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Coverage is a moving target, so a signature database that is not updated is a detector that quietly stops detecting.",
+   "explanation_ar": "التغطية هدف متحرّك، فقاعدة توقيعات ما تُحدَّث هي كاشف يتوقّف عن الكشف بهدوء."
+  },
+  {
+   "id": "q17",
+   "concept_id": "det_hybrid_practice",
+   "bloom_level": "Understand",
+   "question": "Why do real deployments combine signature, anomaly and ML detection?",
+   "question_ar": "ليش النشر الواقعي يجمع التوقيعات والشذوذ والتعلّم الآلي؟",
+   "options": [
+    "Each method covers weaknesses that the other methods leave open.",
+    "Regulations require vendors to include all three detection engines.",
+    "Three separate engines always cost less than a single engine.",
+    "Each engine inspects a different layer of the network protocol."
+   ],
+   "options_ar": [
+    "كل طريقة تغطي ضعفاً تتركه الطرق الأخرى دون معالجة.",
+    "الأنظمة تلزم المورّدين بتضمين محرّكات الكشف الثلاثة.",
+    "ثلاثة محرّكات منفصلة أقل كلفة دائماً من محرّك واحد.",
+    "كل محرّك يفحص طبقة مختلفة من بروتوكول الشبكة."
+   ],
+   "options_en": [
+    "Each method covers weaknesses that the other methods leave open.",
+    "Regulations require vendors to include all three detection engines.",
+    "Three separate engines always cost less than a single engine.",
+    "Each engine inspects a different layer of the network protocol."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Precision, novelty coverage and adaptability fail in different ways, so layering them compensates for each individual blind spot.",
+   "explanation_ar": "الدقة وتغطية الجديد والقدرة على التكيّف تفشل بطرق مختلفة، فتراكبها يعوّض كل نقطة عمياء منفردة."
+  }
+ ]
 }

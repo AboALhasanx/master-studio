@@ -67,7 +67,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Pixel colours are clustered and each pixel is replaced by its centroid colour. Deleting colours, labelling or name sorting is not the method.",
-   "explanation_ar": "تُجمَّع ألوان البكسلات ويُستبدل كل بكسل بلون مركزه. أما حذف الألوان أو تسمية البكسلات أو ترتيبها فليست الطريقة."
+   "explanation_ar": "بعد تجميع ألوان البكسلات نستخدم لون الـ Centroid الذي يمثّل الـ Cluster الخاص بكل بكسل."
   },
   {
    "id": "q3",
@@ -96,7 +96,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "A point far from every centroid is flagged as suspicious. Known labels, shared names and origin proximity are not the criterion.",
-   "explanation_ar": "تُعلَّم النقطة البعيدة عن كل مركز كأنها مشبوهة. أما التسميات المعروفة أو تشابه الاسم أو القرب من الأصل فليست المعيار."
+   "explanation_ar": "تُعلَّم النقطة البعيدة عن كل Centroid كأنها مشبوهة. أما التسميات المعروفة أو تشابه الاسم أو القرب من الأصل فليست المعيار."
   },
   {
    "id": "q4",
@@ -219,7 +219,7 @@
    "concept_id": "shape_limit",
    "bloom_level": "Understand",
    "question": "In K-Means clustering, which cluster geometries violate its round, similar-size assumption?",
-   "question_ar": "في تجميع K-Means، أي أشكال عناقيد تناقض افتراض الاستدارة وتشابه الحجم؟",
+   "question_ar": "ما أشكال الـ Clusters التي يصعب على K-Means تمثيلها بسبب شكلها أو تفاوت أحجامها؟",
    "options": [
     "Compact round groups in this case",
     "Equal-sized groups for prediction",
@@ -241,14 +241,14 @@
    "answer": "C",
    "correct": 2,
    "explanation": "K-Means assumes round, similar-size clusters. Compact, equal and well-separated groups are the cases where it works well.",
-   "explanation_ar": "يفترض K-Means عناقيد مدورة متقاربة الحجم. أما المدمجة والمتساوية وجيدة الفصل فهي الحالات التي يعمل فيها جيداً."
+   "explanation_ar": "تعمل K-Means عادةً بصورة أفضل مع Clusters مدمجة ومتقاربة الحجم، وقد لا تمثّل الأشكال الممتدة أو المتداخلة جيدًا."
   },
   {
    "id": "q9",
    "concept_id": "membership_rule",
    "bloom_level": "Remember",
    "question": "In K-Means clustering, can a point belong to no cluster?",
-   "question_ar": "في تجميع K-Means، هل يمكن أن لا تنتمي نقطة إلى أي عنقود؟",
+   "question_ar": "في K-Means التقليدية، هل يمكن أن تبقى نقطة بلا إسناد بعد اكتمال خطوة الإسناد؟",
    "options": [
     "Yes, always for prediction for the method",
     "No, every point is assigned for the class",
@@ -270,7 +270,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Every point is assigned to exactly one cluster; there is no none-of-them option. Outliers are still assigned somewhere.",
-   "explanation_ar": "كل نقطة تُسنَد إلى عنقود واحد بالضبط، ولا يوجد خيار «لا شيء». حتى النقاط الشاذة تُسنَد إلى مكان ما."
+   "explanation_ar": "تُنسب كل نقطة إلى Cluster واحد حتى إن كانت بعيدة عن جميع الـ Centroids."
   },
   {
    "id": "q10",
@@ -314,7 +314,7 @@
     "Outliers versus distances in this case"
    ],
    "options_ar": [
-    "عناقيد مقابل مصوّتين في النموذج",
+    "عدد الـ Clusters ثم عدد الجيران",
     "خصائص مقابل تسميات كقاعدة للفئة",
     "تشغيلات مقابل مراكز لهذه المهمة",
     "شذوذ مقابل مسافات للتنبؤ عملياً"
@@ -328,7 +328,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "In K-Means k is the number of clusters; in KNN k is the number of neighbours that vote. Features, runs and outliers are not what k counts.",
-   "explanation_ar": "في K-Means عدد العناقيد، وفي KNN عدد الجيران الذين يصوّتون. أما الخصائص والتشغيلات والشذوذ فليست ما يعدّه k."
+   "explanation_ar": "في K-Means تحدّد k عدد الـ Clusters، وفي KNN تحدّد عدد الجيران المشاركين في التصويت."
   },
   {
    "id": "q12",
@@ -357,7 +357,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "K-Means spends work fitting centres then assigns new points cheaply; KNN stores data and costs more at prediction. The costs are not both in one phase.",
-   "explanation_ar": "ينفق K-Means عمله في ملاءمة المراكز ثم يُسنِد النقاط الجديدة بثمن قليل، أما KNN فيخزن البيانات ويكلف أكثر وقت التنبؤ. العبء ليس في مرحلة واحدة لكليهما."
+   "explanation_ar": "تتركز كلفة K-Means في حساب المراكز أثناء التدريب، ثم يسهل إسناد نقطة جديدة إلى أقرب مركز. أما KNN فتخزّن أمثلة التدريب وتتحمّل معظم الكلفة عند البحث عن الجيران وقت التنبؤ."
   }
  ]
 }

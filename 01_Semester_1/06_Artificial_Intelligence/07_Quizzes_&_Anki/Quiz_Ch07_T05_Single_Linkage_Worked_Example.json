@@ -15,8 +15,8 @@
    "id": "q1",
    "concept_id": "single_example_size",
    "bloom_level": "Remember",
-   "question": "In the single-linkage clustering example, how many labelled points are used?",
-   "question_ar": "في مثال التجميع بالوصل المفرد، كم نقطة موسومة تُستخدم؟",
+   "question": "Single linkage starts with one cluster per point. Four binary merges leave a single cluster. How many points were there?",
+   "question_ar": "في Single Linkage، بدأنا بكل نقطة في Cluster منفصل. بعد أربع عمليات دمج ثنائية بقي Cluster واحد. بكم نقطة بدأنا؟",
    "options": [
     "Three points in practice",
     "Five points for the task",
@@ -44,8 +44,8 @@
    "id": "q2",
    "concept_id": "single_example_distance",
    "bloom_level": "Remember",
-   "question": "In the single-linkage clustering example, which point distance is used?",
-   "question_ar": "في مثال التجميع بالوصل المفرد، أي مسافة بين النقاط تُستخدم؟",
+   "question": "A single-linkage run measures point distance as the square root of the sum of squared coordinate differences. What metric is used?",
+   "question_ar": "في التجميع بSingle Linkage نحسب مسافة نقطتين بأخذ الجذر التربيعي لمجموع مربّعات فروق الإحداثيات. ما اسم المسافة؟",
    "options": [
     "Label distance for the stated task",
     "Colour distance in the given model",
@@ -73,25 +73,25 @@
    "id": "q3",
    "concept_id": "single_example_linkage",
    "bloom_level": "Remember",
-   "question": "In the worked clustering example, which linkage rule updates the matrix?",
-   "question_ar": "في مثال التجميع المحسوب، أي قاعدة وصل تحدّث المصفوفة؟",
+   "question": "A hierarchical clustering update uses the smaller of the two old distances to a third cluster. Which linkage rule is this?",
+   "question_ar": "في Hierarchical Clustering، نأخذ أصغر مسافة بين أزواج النقاط من مجموعتين مختلفتين. ما قاعدة Linkage المستخدمة؟",
    "options": [
-    "Single linkage for the class",
-    "Complete linkage in practice",
-    "Average linkage for the task",
-    "Random linkage for the class"
+    "Single linkage",
+    "Complete linkage",
+    "Average linkage",
+    "Random linkage"
    ],
    "options_ar": [
-    "الوصل المفرد كقاعدة",
-    "الوصل الكامل كقاعدة",
-    "الوصل المتوسط للفئة",
-    "وصل عشوائي للمقارنة"
+    "طريقة Single Linkage",
+    "طريقة Complete Linkage",
+    "طريقة Average Linkage",
+    "اختيار مسافة عشوائية"
    ],
    "options_en": [
-    "Single linkage for the class",
-    "Complete linkage in practice",
-    "Average linkage for the task",
-    "Random linkage for the class"
+    "Single linkage",
+    "Complete linkage",
+    "Average linkage",
+    "Random linkage"
    ],
    "answer": "A",
    "correct": 0,
@@ -102,8 +102,8 @@
    "id": "q4",
    "concept_id": "single_first_pair",
    "bloom_level": "Remember",
-   "question": "In the single-linkage clustering example, which pair joins first?",
-   "question_ar": "في مثال التجميع بالوصل المفرد، أي زوج يُدمج أولاً؟",
+   "question": "Single linkage uses Euclidean distances for A(1,1), B(2,1), C(4,3), D(5,4), E(1,4). Which pair merges first?",
+   "question_ar": "في Single Linkage للنقاط A(1,1) وB(2,1) وC(4,3) وD(5,4) وE(1,4)، أيّ زوج يُدمج أولًا بالمسافة الإقليدية؟",
    "options": [
     "C and D",
     "A and E",
@@ -131,124 +131,124 @@
    "id": "q5",
    "concept_id": "single_first_height",
    "bloom_level": "Remember",
-   "question": "In the single-linkage example, at what distance does the first join occur?",
-   "question_ar": "في مثال الوصل المفرد، عند أي مسافة يحدث الضم الأول؟",
+   "question": "Using $d=\\sqrt{(\\Delta x)^2+(\\Delta y)^2}$, in single linkage the closest points are A(1,1) and B(2,1). At what Euclidean distance does the first merge occur?",
+   "question_ar": "باستخدام $d=\\sqrt{(\\Delta x)^2+(\\Delta y)^2}$، في Single Linkage أقرب نقطتين هما A(1,1) وB(2,1). عند أيّ مسافة إقليدية يحدث الدمج الأول؟",
    "options": [
-    "Zero point five zero for the task",
-    "One point zero zero for the class",
-    "One point four one for prediction",
-    "Two point eight three in practice"
+    "Distance 0.50",
+    "Distance 1.00",
+    "Distance 1.41",
+    "Distance 2.83"
    ],
    "options_ar": [
-    "صفر خمسة صفر لهذه الحالة",
-    "واحد صفر صفر لهذه الحالة",
-    "واحد أربعة واحد للمقارنة",
-    "اثنان ثمانية ثلاثة للفئة"
+    "المسافة 0.50",
+    "المسافة 1.00",
+    "المسافة 1.41",
+    "المسافة 2.83"
    ],
    "options_en": [
-    "Zero point five zero for the task",
-    "One point zero zero for the class",
-    "One point four one for prediction",
-    "Two point eight three in practice"
+    "Distance 0.50",
+    "Distance 1.00",
+    "Distance 1.41",
+    "Distance 2.83"
    ],
    "answer": "B",
    "correct": 1,
-   "explanation": "The A and B merge is recorded at one point zero zero, the smallest entry in the initial matrix. The other values occur later or not at all.",
-   "explanation_ar": "يسجَّل ضم أ وبي عند مسافة واحد وصفر وصفر، وهي أصغر قيمة في المصفوفة الابتدائية. أما القيم الأخرى فتظهر لاحقاً أو لا تظهر."
+   "explanation": "Coordinate differences are 1 and 0. The square root of the sum of their squares gives 1.00 to two decimal places.",
+   "explanation_ar": "فرقا الإحداثيات هما 1 و0. بأخذ الجذر التربيعي لمجموع مربّعيهما نحصل على مسافة 1.00 لأقرب منزلتين عشريتين."
   },
   {
    "id": "q6",
    "concept_id": "single_ab_to_c",
    "bloom_level": "Apply",
-   "question": "In the single-linkage example, what is the updated distance from the new AB group to point C?",
-   "question_ar": "في مثال الوصل المفرد، ما المسافة المحدثة من مجموعة أب إلى النقطة سي؟",
+   "question": "Using $d=\\min(d_i)$, in single linkage A and B are 3.61 and 2.83 from C. What is the distance from cluster AB to C?",
+   "question_ar": "باستخدام $d=\\min(d_i)$، في Single Linkage، المسافتان من A وB إلى C هما 3.61 و2.83. ما مسافة Cluster AB إلى C؟",
    "options": [
-    "Three point six one for the class",
-    "Four point two four for the class",
-    "Three point zero zero in practice",
-    "Two point eight three in practice"
+    "Distance 3.61",
+    "Distance 4.24",
+    "Distance 3.00",
+    "Distance 2.83"
    ],
    "options_ar": [
-    "ثلاثة نقطة ستة واحدة للمقارنة",
-    "أربعة نقطة اثنان أربعة كقاعدة",
-    "ثلاثة نقاط صفر صفر في النموذج",
-    "اثنان نقطة ثمانية ثلاثة للفئة"
+    "المسافة 3.61",
+    "المسافة 4.24",
+    "المسافة 3.00",
+    "المسافة 2.83"
    ],
    "options_en": [
-    "Three point six one for the class",
-    "Four point two four for the class",
-    "Three point zero zero in practice",
-    "Two point eight three in practice"
+    "Distance 3.61",
+    "Distance 4.24",
+    "Distance 3.00",
+    "Distance 2.83"
    ],
    "answer": "D",
    "correct": 3,
-   "explanation": "With single linkage the new distance is the minimum of the old distances to C, giving two point eight three. The larger values are not selected by the minimum rule.",
-   "explanation_ar": "مع الوصل المفرد تكون المسافة الجديدة هي أصغر المسافات السابقة إلى سي، فتساوي اثنين وثمانية وثلاثة. أما القيم الأكبر فلا تختارها القاعدة."
+   "explanation": "Apply the linkage rule to the given distances: $\\min(3.61,2.83)=2.83$.",
+   "explanation_ar": "في Single Linkage نأخذ أصغر مسافة من القيم المعطاة: $\\min(3.61,2.83)=2.83$."
   },
   {
    "id": "q7",
    "concept_id": "single_ab_to_d",
    "bloom_level": "Apply",
-   "question": "In the single-linkage clustering example, what value replaces the old AB-to-D gaps after the first join?",
-   "question_ar": "في مثال التجميع بالوصل المفرد، أي قيمة تحل محل مسافات أب إلى دي القديمة بعد الضم الأول؟",
+   "question": "Using $d=\\min(d_i)$, in single linkage A and B are 5.00 and 4.24 from D. What is the distance from cluster AB to D?",
+   "question_ar": "باستخدام $d=\\min(d_i)$، في Single Linkage، المسافتان من A وB إلى D هما 5.00 و4.24. ما مسافة Cluster AB إلى D؟",
    "options": [
-    "Four point two four for the class",
-    "Five point zero zero for the task",
-    "Three point zero zero in practice",
-    "One point four one for prediction"
+    "Distance 4.24",
+    "Distance 5.00",
+    "Distance 3.00",
+    "Distance 1.41"
    ],
    "options_ar": [
-    "أربعة نقاط اثنان أربعة للفئة",
-    "خمسة نقاط صفر صفر في النموذج",
-    "ثلاث نقاط صفر صفر في النموذج",
-    "واحد أربعة واحد لهذه الطريقة"
+    "المسافة 4.24",
+    "المسافة 5.00",
+    "المسافة 3.00",
+    "المسافة 1.41"
    ],
    "options_en": [
-    "Four point two four for the class",
-    "Five point zero zero for the task",
-    "Three point zero zero in practice",
-    "One point four one for prediction"
+    "Distance 4.24",
+    "Distance 5.00",
+    "Distance 3.00",
+    "Distance 1.41"
    ],
    "answer": "A",
    "correct": 0,
-   "explanation": "Single linkage keeps the smaller of the old distances from A and B to D, which is four point two four. The larger values are discarded under this rule.",
-   "explanation_ar": "يحتفظ الوصل المفرد بأصغر المسافتين من أ وبي إلى دي، وهي أربعة نقاط اثنان وأربعون. أما القيم الأكبر فلا تُحتفظ بها في هذه القاعدة."
+   "explanation": "Apply the linkage rule to the given distances: $\\min(5.00,4.24)=4.24$.",
+   "explanation_ar": "في Single Linkage نأخذ أصغر مسافة من القيم المعطاة: $\\min(5.00,4.24)=4.24$."
   },
   {
    "id": "q8",
    "concept_id": "single_ab_to_e",
    "bloom_level": "Apply",
-   "question": "In the single-linkage clustering example, what distance remains from the AB group to E?",
-   "question_ar": "في مثال التجميع بالوصل المفرد، ما المسافة المتبقية من عنقود أب إلى النقطة إي؟",
+   "question": "Using $d=\\min(d_i)$, in single linkage A and B are 3.00 and 3.16 from E. What is the distance from cluster AB to E?",
+   "question_ar": "باستخدام $d=\\min(d_i)$، في Single Linkage، المسافتان من A وB إلى E هما 3.00 و3.16. ما مسافة Cluster AB إلى E؟",
    "options": [
-    "Three point one six for the class",
-    "Two point eight three in practice",
-    "Three point zero zero in practice",
-    "Four point zero zero for the task"
+    "Distance 3.16",
+    "Distance 2.83",
+    "Distance 3.00",
+    "Distance 4.00"
    ],
    "options_ar": [
-    "ثلاثة نقاط ست عشرة لهذه الحالة",
-    "نقطتان وثمانية وثلاثة للمقارنة",
-    "ثلاثة نقاط صفر صفر لهذه الحالة",
-    "أربع نقاط صفر صفر لهذه الطريقة"
+    "المسافة 3.16",
+    "المسافة 2.83",
+    "المسافة 3.00",
+    "المسافة 4.00"
    ],
    "options_en": [
-    "Three point one six for the class",
-    "Two point eight three in practice",
-    "Three point zero zero in practice",
-    "Four point zero zero for the task"
+    "Distance 3.16",
+    "Distance 2.83",
+    "Distance 3.00",
+    "Distance 4.00"
    ],
    "answer": "C",
    "correct": 2,
-   "explanation": "The minimum of the old distances from A and B to E is three point zero zero. The larger and unrelated values are not kept by single linkage.",
-   "explanation_ar": "أصغر المسافتين من أ وبي إلى إي هو ثلاثة نقاط صفر صفر. أما القيم الأكبر أو غير ذات الصلة فلا يحتفظ بها الوصل المفرد."
+   "explanation": "Apply the linkage rule to the given distances: $\\min(3.00,3.16)=3.00$.",
+   "explanation_ar": "في Single Linkage نأخذ أصغر مسافة من القيم المعطاة: $\\min(3.00,3.16)=3.00$."
   },
   {
    "id": "q9",
    "concept_id": "single_second_pair",
    "bloom_level": "Remember",
-   "question": "In the single-linkage clustering example, which points merge after A and B?",
-   "question_ar": "في مثال التجميع بالوصل المفرد، أي نقاط تُدمج بعد أ وبي؟",
+   "question": "Single linkage has clusters AB, C, D and E. C and D are 1.41 apart and all other distances are at least 2.83. Which pair merges next?",
+   "question_ar": "في Single Linkage للمجموعات AB وC وD وE، المسافة بين C وD هي 1.41، وجميع المسافات الأخرى لا تقلّ عن 2.83. أيّ زوج يُدمج تاليًا؟",
    "options": [
     "A and E",
     "C and D",
@@ -276,112 +276,112 @@
    "id": "q10",
    "concept_id": "single_second_height",
    "bloom_level": "Remember",
-   "question": "In the single-linkage clustering example, at what distance do C and D join?",
-   "question_ar": "في مثال الوصل المفرد، عند أي مسافة ينضم سي ودي؟",
+   "question": "Use $d=\\sqrt{(\\Delta x)^2+(\\Delta y)^2}$. Single linkage merges C(4,3) and D(5,4). What is the Euclidean merge height to two decimal places?",
+   "question_ar": "باستخدام $d=\\sqrt{(\\Delta x)^2+(\\Delta y)^2}$، في Single Linkage تُدمج النقطتان C(4,3) وD(5,4). ما ارتفاع الدمج بالمسافة الإقليدية لأقرب منزلتين عشريتين؟",
    "options": [
-    "One point zero zero for the class",
-    "Two point eight three in practice",
-    "Three point zero zero in practice",
-    "One point four one for prediction"
+    "Distance 1.00",
+    "Distance 2.83",
+    "Distance 3.00",
+    "Distance 1.41"
    ],
    "options_ar": [
-    "واحد صفر صفر لهذه الحالة",
-    "اثنان ثمانية ثلاثة للفئة",
-    "ثلاثة صفر صفر في النموذج",
-    "واحد أربعة واحد للمقارنة"
+    "المسافة 1.00",
+    "المسافة 2.83",
+    "المسافة 3.00",
+    "المسافة 1.41"
    ],
    "options_en": [
-    "One point zero zero for the class",
-    "Two point eight three in practice",
-    "Three point zero zero in practice",
-    "One point four one for prediction"
+    "Distance 1.00",
+    "Distance 2.83",
+    "Distance 3.00",
+    "Distance 1.41"
    ],
    "answer": "D",
    "correct": 3,
-   "explanation": "The C and D join is recorded at one point four one. The first join is lower, and later joins are higher.",
-   "explanation_ar": "يسجَّل انضمام سي ودي عند واحد وأربعة وواحد. أما الضم الأول فأقل، والضموم اللاحقة أعلى."
+   "explanation": "Coordinate differences are 1 and 1. The square root of the sum of their squares gives 1.41 to two decimal places.",
+   "explanation_ar": "فرقا الإحداثيات هما 1 و1. بأخذ الجذر التربيعي لمجموع مربّعيهما نحصل على مسافة 1.41 لأقرب منزلتين عشريتين."
   },
   {
    "id": "q11",
    "concept_id": "single_ab_cd_height",
    "bloom_level": "Apply",
-   "question": "In the single-linkage example, at what distance do the AB and CD groups merge?",
-   "question_ar": "في مثال الوصل المفرد، عند أي مسافة يتحد عنقودا أب وسي دي؟",
+   "question": "Using $d=\\min(d_i)$, in single linkage cluster AB is 2.83 from C and 4.24 from D. What is the distance from AB to cluster CD?",
+   "question_ar": "باستخدام $d=\\min(d_i)$، في Single Linkage، مسافتا Cluster AB إلى C وD هما 2.83 و4.24. ما المسافة من AB إلى Cluster CD؟",
    "options": [
-    "Two point eight three in practice",
-    "One point four one for prediction",
-    "Three point one six for the class",
-    "Five point zero zero for the task"
+    "Distance 2.83",
+    "Distance 1.41",
+    "Distance 3.16",
+    "Distance 5.00"
    ],
    "options_ar": [
-    "اثنان ثمانية ثلاثة للفئة",
-    "واحد أربعة واحد للمقارنة",
-    "ثلاثة واحدة ستة للمقارنة",
-    "خمسة صفر صفر لهذه الحالة"
+    "المسافة 2.83",
+    "المسافة 1.41",
+    "المسافة 3.16",
+    "المسافة 5.00"
    ],
    "options_en": [
-    "Two point eight three in practice",
-    "One point four one for prediction",
-    "Three point one six for the class",
-    "Five point zero zero for the task"
+    "Distance 2.83",
+    "Distance 1.41",
+    "Distance 3.16",
+    "Distance 5.00"
    ],
    "answer": "A",
    "correct": 0,
-   "explanation": "The minimum between the old AB-to-C and AB-to-D distances is two point eight three, so that is the third merge height.",
-   "explanation_ar": "أصغر المسافتين القديمتين من أب إلى سي ومن أب إلى دي هو اثنان وثمانية وثلاثة، فيكون ارتفاع الدمج الثالث."
+   "explanation": "Apply the linkage rule to the given distances: $\\min(2.83,4.24)=2.83$.",
+   "explanation_ar": "في Single Linkage نأخذ أصغر مسافة من القيم المعطاة: $\\min(2.83,4.24)=2.83$."
   },
   {
    "id": "q12",
    "concept_id": "single_final_height",
    "bloom_level": "Remember",
-   "question": "In the single-linkage clustering example, at what distance is the last merge made?",
-   "question_ar": "في مثال التجميع بالوصل المفرد، عند أي مسافة يُجرى الدمج الأخير؟",
+   "question": "Use $d=\\min(d_i)$. Only ABCD and E remain in single linkage. Distances from E to the four members are 3.00, 3.16, 3.16 and 4.00. What is the final merge height?",
+   "question_ar": "باستخدام $d=\\min(d_i)$، في Single Linkage بقي Cluster ABCD والنقطة E فقط. مسافات E إلى نقاط Cluster هي 3.00 و3.16 و3.16 و4.00. ما ارتفاع الدمج الأخير؟",
    "options": [
-    "Two point eight three in practice",
-    "Four point zero zero for the task",
-    "Three point zero zero in practice",
-    "Five point zero zero for the task"
+    "Distance 2.83",
+    "Distance 4.00",
+    "Distance 3.00",
+    "Distance 5.00"
    ],
    "options_ar": [
-    "اثنان ثمانية ثلاثة للفئة",
-    "أربعة صفر صفر في النموذج",
-    "ثلاثة صفر صفر في النموذج",
-    "خمسة صفر صفر لهذه الحالة"
+    "المسافة 2.83",
+    "المسافة 4.00",
+    "المسافة 3.00",
+    "المسافة 5.00"
    ],
    "options_en": [
-    "Two point eight three in practice",
-    "Four point zero zero for the task",
-    "Three point zero zero in practice",
-    "Five point zero zero for the task"
+    "Distance 2.83",
+    "Distance 4.00",
+    "Distance 3.00",
+    "Distance 5.00"
    ],
    "answer": "C",
    "correct": 2,
-   "explanation": "The last two groups, ABCD and E, join at three point zero zero. Earlier merges are lower and no merge occurs at four or five here.",
-   "explanation_ar": "ينضم آخر عنقودين، أب سي دي وإي، عند ثلاثة نقاط صفر صفر. أما الدمجات السابقة فأقل، ولا يوجد دمج عند أربعة أو خمسة."
+   "explanation": "Apply the linkage rule to the given distances: $\\min(3.00,3.16,3.16,4.00)=3.00$.",
+   "explanation_ar": "في Single Linkage نأخذ أصغر مسافة من القيم المعطاة: $\\min(3.00,3.16,3.16,4.00)=3.00$."
   },
   {
    "id": "q13",
    "concept_id": "single_cut_at_two",
    "bloom_level": "Apply",
-   "question": "In the single-linkage example, how many clusters result from cutting the tree at height two?",
-   "question_ar": "في مثال الوصل المفرد، كم عنقوداً ينتج عن قطع الشجرة عند ارتفاع اثنين؟",
+   "question": "Single linkage starts with five points and merges at heights 1.00, 1.41, 2.83 and 3.00. How many clusters remain at cut height 2?",
+   "question_ar": "في Single Linkage، بدأنا بخمس نقاط وحدثت الدمجات عند 1.00 و1.41 و2.83 و3.00. ما عدد الـ Clusters عند قطع الشجرة على ارتفاع 2؟",
    "options": [
-    "Two clusters for the class",
-    "Three clusters in practice",
-    "Four clusters for the task",
-    "One cluster for prediction"
+    "Cluster count 2",
+    "Cluster count 3",
+    "Cluster count 4",
+    "Cluster count 1"
    ],
    "options_ar": [
-    "عنقودان لهذه الحالة",
-    "ثلاثة عناقيد كقاعدة",
-    "أربعة عناقيد كقاعدة",
-    "عنقود واحد للمقارنة"
+    "عدد المجموعات 2",
+    "عدد المجموعات 3",
+    "عدد المجموعات 4",
+    "عدد المجموعات 1"
    ],
    "options_en": [
-    "Two clusters for the class",
-    "Three clusters in practice",
-    "Four clusters for the task",
-    "One cluster for prediction"
+    "Cluster count 2",
+    "Cluster count 3",
+    "Cluster count 4",
+    "Cluster count 1"
    ],
    "answer": "B",
    "correct": 1,
@@ -392,8 +392,8 @@
    "id": "q14",
    "concept_id": "single_higher_cut",
    "bloom_level": "Apply",
-   "question": "In the single-linkage clustering example, what groups appear when the tree is cut higher, just below the last merge?",
-   "question_ar": "في مثال التجميع بالوصل المفرد، ما المجموعات الظاهرة عند قطع الشجرة أعلى بقليل من آخر دمج؟",
+   "question": "Single linkage merges A with B, then C with D, then AB with CD. E joins last. Which groups appear just below the final merge?",
+   "question_ar": "في Single Linkage اندمجت A مع B ثم C مع D ثم AB مع CD، وانضمّت E أخيرًا. ما التقسيم عند القطع أسفل الدمج الأخير مباشرة؟",
    "options": [
     "AB alone and CD alone for the learner",
     "Every point alone for the stated task",

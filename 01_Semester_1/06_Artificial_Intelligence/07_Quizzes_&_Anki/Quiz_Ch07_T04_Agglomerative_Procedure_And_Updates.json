@@ -24,8 +24,8 @@
     "Half the points are removed for the class"
    ],
    "options_ar": [
-    "كل النقاط في عنقود واحد كقاعدة",
-    "كل نقطة عنقود مستقل في النموذج",
+    "تجميع جميع النقاط في Cluster واحد",
+    "كل نقطة تبدأ في Cluster مستقل",
     "تُزوَّج النقاط عشوائياً كقاعدة",
     "يُحذف نصف النقاط للتنبؤ عملياً"
    ],
@@ -38,7 +38,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "The process starts with n singleton clusters for n points. One all-points cluster appears at the end, and no points are paired or removed at the start.",
-   "explanation_ar": "يبدأ الأسلوب بعناقيد مفردة بعدد النقاط. أما العنقود الجامع فيظهر في النهاية، ولا تزويج ولا حذف في البداية."
+   "explanation_ar": "في Agglomerative Clustering تبدأ كل نقطة في Cluster مستقل، ولا تجتمع كل النقاط إلا عند اكتمال الدمج."
   },
   {
    "id": "q2",
@@ -67,7 +67,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Agglomerative clustering is bottom-up: singletons merge upward until all points are together. The top-down direction belongs to divisive clustering.",
-   "explanation_ar": "التجميع التجميعي تصاعدي: تدمج العناقيد المفردة صعوداً حتى تجتمع كل النقاط. أما الاتجاه التنازلي فيخص التجميع التقسيمي."
+   "explanation_ar": "تبدأ Agglomerative Clustering من نقاط منفردة وتدمجها تدريجيًا حتى تبني التسلسل الهرمي. أمّا Divisive Clustering فتسير في الاتجاه المعاكس."
   },
   {
    "id": "q3",
@@ -82,8 +82,8 @@
     "The pair in the last row in the given model"
    ],
    "options_ar": [
-    "أقرب زوج من العناقيد للمقارنة",
-    "أبعد زوج من العناقيد للمقارنة",
+    "المجموعتان الأقرب وفق المسافة",
+    "المجموعتان الأبعد وفق المسافة",
     "الزوج ذو الأسماء الأطول للفئة",
     "الزوج في الصف الأخير للمقارنة"
    ],
@@ -103,7 +103,7 @@
    "concept_id": "cluster_count_after_merge",
    "bloom_level": "Understand",
    "question": "In agglomerative clustering, what happens to the number of clusters after each merge?",
-   "question_ar": "في التجميع التجميعي، ما الذي يحدث لعدد العناقيد بعد كل دمج؟",
+   "question_ar": "في Agglomerative Clustering، كيف يتغيّر عدد الـ Clusters بعد كل دمج ثنائي؟",
    "options": [
     "It increases by one in practice",
     "It doubles for the model output",
@@ -125,7 +125,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Two clusters become one, so the count drops by one. It never grows, doubles or stays fixed during a merge.",
-   "explanation_ar": "يتحول عنقودان إلى عنقود واحد، فينقص العدد واحداً. أثناء الدمج لا يزداد العدد ولا يتضاعف ولا يبقى ثابتاً."
+   "explanation_ar": "يحلّ Cluster واحد محل مجموعتين، فينخفض العدد الكلي بمقدار واحد."
   },
   {
    "id": "q5",
@@ -141,7 +141,7 @@
    ],
    "options_ar": [
     "لأن النقاط أُعيدت تسميتها للتنبؤ عملياً",
-    "لأن عنقوداً جديداً حل محل عنقودين للفئة",
+    "لأن الدمج أنشأ Cluster بدل مجموعتين",
     "لأن الشجرة قُطعت لهذه المهمة في النموذج",
     "لأن المصفوفة حُذفت كإجابة في هذه الحالة"
    ],
@@ -154,14 +154,14 @@
    "answer": "B",
    "correct": 1,
    "explanation": "The merged cluster must get distances to every remaining cluster. Relabelling, cutting and deleting do not create that need.",
-   "explanation_ar": "يجب أن يحصل العنقود المدمج على مسافات إلى كل عنقود متبقٍ. أما إعادة التسمية والقطع والحذف فلا تخلق هذه الحاجة."
+   "explanation_ar": "بعد الدمج نحتاج إلى مسافة الـ Cluster الجديد إلى كل مجموعة متبقّية حتى نختار الدمج التالي."
   },
   {
    "id": "q6",
    "concept_id": "new_cluster_distance_source",
    "bloom_level": "Understand",
    "question": "In agglomerative clustering, where do the distances of the new cluster come from?",
-   "question_ar": "في التجميع التجميعي، من أين تأتي مسافات العنقود الجديد؟",
+   "question_ar": "في Agglomerative Clustering، كيف نحسب مسافات الـ Cluster الجديد إلى بقية المجموعات؟",
    "options": [
     "From random new values for the learner in the given model",
     "From the cut height alone in this setting for the learner",
@@ -171,7 +171,7 @@
    "options_ar": [
     "من قيم جديدة عشوائية للمقارنة كإجابة",
     "من ارتفاع القطع وحده للمقارنة كإجابة",
-    "من أسماء العناقيد عملياً لهذه الحالة",
+    "من أسماء الـ Clusters قبل الدمج",
     "من المسافات القديمة بقاعدة وصل للفئة"
    ],
    "options_en": [
@@ -183,36 +183,36 @@
    "answer": "D",
    "correct": 3,
    "explanation": "The linkage rule turns the earlier distances into distances for the merged cluster. Random values, cut height and names are not used for that update.",
-   "explanation_ar": "تحوّل قاعدة الوصل المسافات السابقة إلى مسافات للعنقود المدمج. أما القيم العشوائية وارتفاع القطع والأسماء فلا تستخدم في التحديث."
+   "explanation_ar": "تحدّد قاعدة Linkage كيفية تحديث المسافات بعد الدمج اعتمادًا على المسافات السابقة، لا على أسماء المجموعات أو ترتيبها."
   },
   {
    "id": "q7",
    "concept_id": "merge_heights_grow",
    "bloom_level": "Understand",
-   "question": "In bottom-up clustering, how do recorded merge distances behave as clusters grow?",
-   "question_ar": "في التجميع التصاعدي، كيف تتصرف مسافات الدمج المسجلة مع كبر العناقيد؟",
+   "question": "In bottom-up clustering with single linkage, how do successive merge distances behave?",
+   "question_ar": "في Agglomerative Clustering باستخدام Single Linkage، كيف تتغيّر ارتفاعات الدمج مع تقدّم الخوارزمية؟",
    "options": [
-    "They grow larger for the model output",
-    "They always shrink in the given model",
-    "They become zero for the model output",
-    "They alternate randomly for the class"
+    "Increase or stay equal",
+    "Decrease at every step",
+    "Drop straight to zero",
+    "Alternate up and down"
    ],
    "options_ar": [
-    "تزداد عملياً لهذه الحالة",
-    "تتناقص دائماً في النموذج",
-    "تصبح صفراً للتنبؤ عملياً",
-    "تتناوب عشوائياً للمقارنة"
+    "تزداد أو تبقى متساوية",
+    "تنخفض في كل خطوة دمج",
+    "تهبط مباشرة إلى الصفر",
+    "تتناوب بين صعود وهبوط"
    ],
    "options_en": [
-    "They grow larger for the model output",
-    "They always shrink in the given model",
-    "They become zero for the model output",
-    "They alternate randomly for the class"
+    "Increase or stay equal",
+    "Decrease at every step",
+    "Drop straight to zero",
+    "Alternate up and down"
    ],
    "answer": "A",
    "correct": 0,
-   "explanation": "Later joins happen at larger distances, so dendrogram heights rise upward. Shrinking, zeros and random alternation are not the observed pattern.",
-   "explanation_ar": "تحدث عمليات الضم اللاحقة عند مسافات أكبر، لذا ترتفع ارتفاعات الشجرة إلى الأعلى. أما التناقص والصفر والتناوب العشوائي فليست النمط الملاحظ."
+   "explanation": "Single linkage merges the closest pair. Remaining distances cannot fall below the last minimum, but ties are possible.",
+   "explanation_ar": "نختار أصغر مسافة متاحة في كل خطوة من Single Linkage. قد تتساوى مسافتا دمجين متتاليين، لكن المسافة لا تنخفض."
   },
   {
    "id": "q8",
@@ -227,9 +227,9 @@
     "When the first merge is recorded in the given model"
    ],
    "options_ar": [
-    "عندما يبقى عنقودان في النموذج للتنبؤ",
+    "عندما لا تتبقّى إلا مجموعتان فقط",
     "عندما تمتلئ المصفوفة للمقارنة كإجابة",
-    "عندما يضم عنقود واحد كل النقاط للفئة",
+    "عندما تجتمع كل النقاط في Cluster واحد",
     "عند تسجيل أول دمج عملياً لهذه الحالة"
    ],
    "options_en": [
@@ -241,7 +241,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "The loop continues until all points are in a single cluster. Stopping at two clusters, at matrix fullness or after the first join would not finish the hierarchy.",
-   "explanation_ar": "تستمر الحلقة حتى تصبح كل النقاط في عنقود واحد. أما التوقف عند عنقودين أو امتلاء المصفوفة أو بعد أول ضم فلا يكمل التسلسل."
+   "explanation_ar": "لبناء الشجرة كاملة، يستمر الدمج حتى تنتمي جميع النقاط إلى Cluster واحد."
   },
   {
    "id": "q9",
@@ -343,9 +343,9 @@
     "Distances are deleted then recreated for the method in this setting"
    ],
    "options_ar": [
-    "ينقسم عنقود واحد حتى تصبح كل نقطة وحدها كقاعدة",
+    "نبدأ بمجموعة واحدة ونقسّمها حتى تنفرد كل نقطة",
     "تُرتب التسميات ثم تُمحى لهذه المهمة في النموذج",
-    "تدمج المفردات صعوداً حتى يبقى عنقود واحد للفئة",
+    "نبدأ بنقاط منفردة وندمجها حتى تبقى مجموعة واحدة",
     "تُحذف المسافات ثم تُعاد لهذه المهمة في النموذج"
    ],
    "options_en": [
@@ -357,7 +357,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "The run begins with singletons and ends with one all-points cluster. Splitting from one group is the divisive direction, and sorting or deleting is not the sequence.",
-   "explanation_ar": "تبدأ العملية بالمفردات وتنتهي بعنقود جامع. أما الفصل من مجموعة واحدة فاتجاه تقسيمي، والترتيب أو الحذف ليس التسلسل."
+   "explanation_ar": "تبدأ Agglomerative Clustering بكل نقطة على حدة، وتنتهي عند اكتمال الشجرة بمجموعة واحدة تشمل كل النقاط."
   }
  ]
 }

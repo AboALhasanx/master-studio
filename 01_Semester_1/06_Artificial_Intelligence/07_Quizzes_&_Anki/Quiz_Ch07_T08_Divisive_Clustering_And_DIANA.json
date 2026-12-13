@@ -45,7 +45,7 @@
    "concept_id": "top_down_start",
    "bloom_level": "Remember",
    "question": "In divisive clustering, how many clusters exist at the very beginning?",
-   "question_ar": "في التجميع التقسيمي، كم عنقوداً يوجد في البداية؟",
+   "question_ar": "في Divisive Clustering، ما عدد الـ Clusters عند بدء التشغيل؟",
    "options": [
     "One cluster per point for the model output",
     "Two equal clusters for the prediction task",
@@ -53,10 +53,10 @@
     "One cluster with all points for prediction"
    ],
    "options_ar": [
-    "عنقود لكل نقطة للمقارنة كإجابة",
-    "عنقودان متساويان للتنبؤ عملياً",
-    "لا عناقيد كإجابة في هذه الحالة",
-    "عنقود واحد يضم كل النقاط للفئة"
+    "كل نقطة في Cluster خاص بها",
+    "مجموعتان متساويتان في الحجم",
+    "لا توجد أيّ مجموعة في البداية",
+    "Cluster واحد يضمّ جميع النقاط"
    ],
    "options_en": [
     "One cluster per point for the model output",
@@ -67,7 +67,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "The process starts from a single all-points cluster. Singleton clusters occur at the end, and no valid run starts with two arbitrary groups or none.",
-   "explanation_ar": "تبدأ العملية بعنقود واحد يضم كل النقاط. أما العناقيد المفردة فتظهر في النهاية، ولا تبدأ عملية صحيحة بمجموعتين عشوائيتين أو بلا عناقيد."
+   "explanation_ar": "تبدأ Divisive Clustering بكل النقاط في Cluster واحد، ثم تقسّمه تدريجيًا إلى مجموعات أصغر."
   },
   {
    "id": "q3",
@@ -83,7 +83,7 @@
    ],
    "options_ar": [
     "عندما تصبح كل نقطة وحدها للمقارنة",
-    "عندما يبقى عنقود واحد لهذه الحالة",
+    "عند بقاء Cluster واحد يضمّ النقاط",
     "عندما تمتلئ المصفوفة لهذه الطريقة",
     "عندما تُقطع الشجرة في هذا الإعداد"
    ],
@@ -96,7 +96,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "The top-down run ends with singleton clusters. Stopping at one cluster would mean nothing was split, and matrix fullness or cutting is not the stopping rule.",
-   "explanation_ar": "تنتهي العملية التنازلية بعناقيد مفردة. أما التوقف عند عنقود واحد فيعني أنه لم يحدث فصل، وامتلاء المصفوفة أو القطع ليس قاعدة التوقف."
+   "explanation_ar": "إذا استمر التقسيم حتى اكتمال الشجرة، تنتهي كل نقطة في Cluster مستقل. المجموعة الواحدة التي تضمّ الجميع هي حالة البداية."
   },
   {
    "id": "q4",
@@ -299,7 +299,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "The same procedure is applied recursively to the new clusters until singletons remain. Deletion, becoming a matrix and renaming alone are not the procedure.",
-   "explanation_ar": "تُطبق العملية نفسها على العناقيد الجديدة بشكل متكرر حتى تبقى المفردات. أما الحذف أو التحول إلى مصفوفة أو إعادة التسمية وحدها فليست العملية."
+   "explanation_ar": "نكرّر التقسيم على الـ Clusters الناتجة حتى تنفرد كل نقطة إذا كان المطلوب بناء التسلسل كاملًا."
   },
   {
    "id": "q11",

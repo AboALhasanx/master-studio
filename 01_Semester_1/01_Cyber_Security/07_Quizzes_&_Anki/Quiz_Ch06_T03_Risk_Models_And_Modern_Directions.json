@@ -38,7 +38,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "Three measurable factors are multiplied, which is what lets risks be compared across applications.",
-   "explanation_ar": "ثلاثة عوامل قابلة للقياس تُضرب، وهذا اللي يسمح بمقارنة المخاطر بين التطبيقات."
+   "explanation_ar": "يعتمد النموذج على حاصل ضرب ثلاثة عوامل قابلة للقياس. ويتيح استخدام المقاييس نفسها مقارنة الخطر بين التطبيقات."
   },
   {
    "id": "q2",
@@ -67,7 +67,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "The risk is not the container itself but a policy that differs from one environment to the next, which leaves a gap.",
-   "explanation_ar": "الخطر مو الحاوية نفسها، بل سياسة تختلف من بيئة لبيئة، وهذا يترك فراغاً."
+   "explanation_ar": "ينشأ الخطر هنا من اختلاف السياسات بين بيئات التشغيل، لا من وجود الحاوية بحد ذاته. فقد تفتقر إحدى البيئات إلى حماية مطبّقة في بيئة أخرى."
   },
   {
    "id": "q3",
@@ -241,36 +241,36 @@
    "answer": "D",
    "correct": 3,
    "explanation": "A score near one means almost nothing exploitable is exposed, which is the direct strategic objective in API-first designs.",
-   "explanation_ar": "درجة قريبة من الواحد تعني إن تقريباً ماكو شي قابل للاستغلال مكشوف، وهذا الهدف الاستراتيجي المباشر ببنى API-first."
+   "explanation_ar": "تشير درجة تقترب من الواحد في هذا المقياس إلى ضآلة الجزء المكشوف القابل للاستغلال، وهو هدف أساسي في البنى التي تعتمد أسلوب API-first."
   },
   {
    "id": "q9",
    "concept_id": "w6_asr_worked",
    "bloom_level": "Analyze",
-   "question": "With twenty-five exposed endpoints out of one hundred, what is the score?",
-   "question_ar": "بخمسة وعشرين نقطة مكشوفة من مئة، شنو الدرجة؟",
+   "question": "Of 100 endpoints, 25 are exposed initially and 5 remain exposed later. What are the initial and final ASR scores, respectively?",
+   "question_ar": "من أصل 100 نقطة نهاية، كانت 25 مكشوفة ثم انخفض عددها إلى 5. ما قيمتا ASR قبل التغيير وبعده بالترتيب؟",
    "options": [
-    "0.75; exposure falls to five, raising the score to 0.95.",
-    "0.25; exposure is one quarter of the total amount.",
-    "0.75; exposure falls to five, lowering the score to 0.05.",
-    "1.25; the inverted ratio exceeds the total."
+    "0.75 then 0.95",
+    "0.25 then 0.05",
+    "0.75 then 0.05",
+    "1.25 then 1.05"
    ],
    "options_ar": [
-    "0.75، ونسبة الجزء المكشوف ربع الإجمالي.",
-    "0.25، وتمثل ربع مجموع النقاط الكلية.",
-    "0.75، وتقليل التعرض إلى خمسة يخفضها إلى 0.05.",
-    "1.25، لأن النسبة مقلوبة بين الإجمالي والمكشوف."
+    "0.75 ثم 0.95",
+    "0.25 ثم 0.05",
+    "0.75 ثم 0.05",
+    "1.25 ثم 1.05"
    ],
    "options_en": [
-    "0.75; exposure falls to five, raising the score to 0.95.",
-    "0.25; exposure is one quarter of the total amount.",
-    "0.75; exposure falls to five, lowering the score to 0.05.",
-    "1.25; the inverted ratio exceeds the total."
+    "0.75 then 0.95",
+    "0.25 then 0.05",
+    "0.75 then 0.05",
+    "1.25 then 1.05"
    ],
    "answer": "A",
    "correct": 0,
-   "explanation": "One minus a quarter is three quarters, and cutting exposure to five percent lifts the score to ninety-five hundredths.",
-   "explanation_ar": "واحد ناقص الربع يساوي ثلاثة أرباع، وتقليل التعرض لخمسة بالمئة يرفع الدرجة إلى خمسة وتسعين من المئة."
+   "explanation": "ASR is one minus the exposed fraction. Initially it is 1 − 25/100 = 0.75, and after the change it is 1 − 5/100 = 0.95.",
+   "explanation_ar": "نطرح نسبة النقاط المكشوفة من الواحد. كانت النسبة 0.25 فكانت قيمة ASR تساوي 0.75، ثم انخفضت النسبة إلى 0.05 فارتفعت القيمة إلى 0.95."
   },
   {
    "id": "q10",

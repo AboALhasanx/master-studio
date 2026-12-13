@@ -217,30 +217,30 @@
   {
    "concept_id": "c6_validation_overfit",
    "bloom_level": "Understand",
-   "question": "Which model problem can validation data help detect?",
-   "question_ar": "أي مشكلة في النموذج يمكن لبيانات التحقق أن تساعد على اكتشافها؟",
+   "question": "Training accuracy keeps rising while validation accuracy falls. Which problem does this suggest?",
+   "question_ar": "تستمر دقة التدريب في الارتفاع بينما تنخفض دقة التحقق. ما المشكلة التي يشير إليها ذلك؟",
    "options": [
-    "overfitting in the model",
-    "class labels in practice",
-    "data record in the model",
-    "Naive Bayes in the model"
+    "Model overfitting",
+    "Model underfitting",
+    "Class imbalance",
+    "Data duplication"
    ],
    "options_en": [
-    "overfitting in the model",
-    "class labels in practice",
-    "data record in the model",
-    "Naive Bayes in the model"
+    "Model overfitting",
+    "Model underfitting",
+    "Class imbalance",
+    "Data duplication"
    ],
    "options_ar": [
-    "فرط التكيّف في النموذج",
-    "تسميات الفئات للمقارنة",
-    "سجل بيانات لهذه الحالة",
-    "Naive Bayes في النموذج"
+    "فرط التكيّف",
+    "ضعف التكيّف",
+    "اختلال الفئات",
+    "تكرار السجلات"
    ],
    "answer": "A",
    "correct": 0,
-   "explanation": "Pruning helps avoid overfitting by removing unnecessary branches.",
-   "explanation_ar": "يساعد التقليم على تجنّب فرط التكيّف بإزالة الأفرع غير الضرورية من الشجرة.",
+   "explanation": "The model is fitting the training examples more closely but generalizing less well. This widening gap suggests overfitting rather than a poor fit to the training data.",
+   "explanation_ar": "تحسّن الأداء على أمثلة التدريب مع تراجعه على بيانات التحقق يشير إلى Overfitting. فالنموذج يلائم أمثلة التدريب بصورة أفضل، لكن قدرته على التعميم تتراجع.",
    "id": "q8"
   },
   {

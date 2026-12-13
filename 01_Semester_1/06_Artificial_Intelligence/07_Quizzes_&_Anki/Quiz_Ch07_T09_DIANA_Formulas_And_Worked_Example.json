@@ -16,7 +16,7 @@
    "concept_id": "average_dissimilarity_meaning",
    "bloom_level": "Understand",
    "question": "In DIANA, what does the average dissimilarity of a point describe?",
-   "question_ar": "في ديانا، ما الذي تصفه عدم التشابهة المتوسطة للنقطة؟",
+   "question_ar": "في DIANA، ما المقصود بمتوسط التباعد لنقطة داخل Cluster؟",
    "options": [
     "Its distance to the dendrogram cut in practice",
     "Its mean distance to the others in its cluster",
@@ -25,7 +25,7 @@
    ],
    "options_ar": [
     "بعدها عن خط قطع الشجرة للمقارنة كإجابة",
-    "متوسط بعدها عن بقية نقاط عنقودها للفئة",
+    "متوسط بُعدها عن بقية نقاط الـ Cluster",
     "تكرار تسميتها في النموذج للتنبؤ عملياً",
     "موقعها في المصفوفة لهذه الطريقة كقاعدة"
    ],
@@ -38,7 +38,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "It averages the distance from that point to every other member of its current cluster. Cut height, label frequency and matrix position are not used.",
-   "explanation_ar": "تُمتوسط المسافة من تلك النقطة إلى كل عضو آخر في عنقودها الحالي. أما ارتفاع القطع وتكرار التسمية وموقع المصفوفة فلا تُستخدم."
+   "explanation_ar": "في DIANA نحسب متوسط مسافة النقطة إلى جميع النقاط الأخرى في الـ Cluster نفسه، دون إدخال المسافة الصفرية إلى ذاتها."
   },
   {
    "id": "q2",
@@ -102,8 +102,8 @@
    "id": "q4",
    "concept_id": "positive_move_meaning",
    "bloom_level": "Understand",
-   "question": "In the DIANA worked example, what does C having a positive move value indicate?",
-   "question_ar": "في مثال ديانا المحسوب، ماذا يعني أن قيمة الانتقال عند سي موجبة؟",
+   "question": "DIANA subtracts mean distance to the splinter group from mean distance to the remaining group. What does a positive value for C imply?",
+   "question_ar": "في DIANA نحسب قيمة الانتقال بطرح متوسط البعد عن المجموعة المنشقة من متوسط البعد عن باقي المجموعة الأصلية. ماذا تعني قيمة موجبة للنقطة C؟",
    "options": [
     "C must be deleted for prediction for the method",
     "C already forms the remaining group in practice",
@@ -131,8 +131,8 @@
    "id": "q5",
    "concept_id": "example_largest_average",
    "bloom_level": "Apply",
-   "question": "In the DIANA worked example, which point has the largest average dissimilarity?",
-   "question_ar": "في مثال ديانا المحسوب، أي نقطة ذات متوسط عدم التشابه الأكبر؟",
+   "question": "DIANA mean dissimilarities for A, B, C, D and E are 3.15, 2.81, 2.75, 3.66 and 3.33 respectively. Which point seeds the split?",
+   "question_ar": "في DIANA متوسطات التباعد للنقاط A وB وC وD وE هي 3.15 و2.81 و2.75 و3.66 و3.33 بالترتيب. أيّ نقطة تبدأ الانشقاق؟",
    "options": [
     "A",
     "D",
@@ -160,8 +160,8 @@
    "id": "q6",
    "concept_id": "first_splinter_contents",
    "bloom_level": "Apply",
-   "question": "In the DIANA worked example, what is the splinter group after the seed is chosen?",
-   "question_ar": "في مثال ديانا المحسوب، ما المجموعة الانشقاقية بعد اختيار البذرة؟",
+   "question": "In DIANA, D has the greatest mean dissimilarity among A, B, C, D and E. What is the splinter group immediately after seeding and before any moves?",
+   "question_ar": "في DIANA، للنقطة D أكبر متوسط تباعد بين النقاط A وB وC وD وE. ما محتوى المجموعة المنشقة فور التهيئة وقبل فحص الانتقالات؟",
    "options": [
     "C and D in the training stage",
     "A, B and E in the given model",
@@ -189,8 +189,8 @@
    "id": "q7",
    "concept_id": "first_follower",
    "bloom_level": "Apply",
-   "question": "In the DIANA worked example, which point is the first to follow the seed?",
-   "question_ar": "في مثال ديانا المحسوب، أي نقطة تتبع البذرة أولاً؟",
+   "question": "DIANA starts the splinter group with D. Move scores for A, B, C and E are −2.46, −1.91, 1.79 and −0.89 respectively. Which point moves first?",
+   "question_ar": "في DIANA بدأت المجموعة المنشقة بالنقطة D. قيم الانتقال للنقاط A وB وC وE هي −2.46 و−1.91 و1.79 و−0.89 بالترتيب. أيّ نقطة تنتقل أولًا؟",
    "options": [
     "C",
     "A",
@@ -218,8 +218,8 @@
    "id": "q8",
    "concept_id": "negative_stay_reason",
    "bloom_level": "Understand",
-   "question": "In the DIANA worked example, why do A, B and E remain in the original group?",
-   "question_ar": "في مثال ديانا المحسوب، لماذا تبقى أ وبي وإي في المجموعة الأصلية؟",
+   "question": "In DIANA, A, B and E have mean distances 2.00, 2.08 and 3.08 to their remaining peers and 4.31, 3.54 and 3.58 to the splinter group respectively. Why do they stay?",
+   "question_ar": "في DIANA، متوسطات بُعد A وB وE عن بقية مجموعتها هي 2.00 و2.08 و3.08، وعن المجموعة المنشقة 4.31 و3.54 و3.58 بالترتيب. لماذا تبقى في مجموعتها؟",
    "options": [
     "They have no distances for the prediction task",
     "They are the splinter group in the given model",
@@ -247,8 +247,8 @@
    "id": "q9",
    "concept_id": "second_check_result",
    "bloom_level": "Apply",
-   "question": "In the DIANA worked example, what happens on the second round of move tests?",
-   "question_ar": "في مثال ديانا المحسوب، ما الذي يحدث في جولة اختبارات الانتقال الثانية؟",
+   "question": "In DIANA, after C joins D the remaining move scores are −2.31, −1.46 and −0.50. What happens to the current split?",
+   "question_ar": "في DIANA، بعد انتقال C إلى مجموعة D، أصبحت قيم الانتقال المتبقية −2.31 و−1.46 و−0.50. ما قرار الخوارزمية بشأن الانقسام الحالي؟",
    "options": [
     "Another point moves for the prediction task",
     "All values are negative and the split stops",
@@ -276,8 +276,8 @@
    "id": "q10",
    "concept_id": "diana_first_split_result",
    "bloom_level": "Apply",
-   "question": "In the DIANA worked example, what are the two groups after the first split?",
-   "question_ar": "في مثال ديانا المحسوب، ما المجموعتان بعد أول فصل؟",
+   "question": "DIANA starts with A, B, C, D and E. D seeds a splinter group, C joins it and no other point moves. What is the first partition?",
+   "question_ar": "في DIANA بدأنا بالنقاط A وB وC وD وE. بدأت D مجموعة منشقة، ثم انتقلت إليها C ولم تنتقل أيّ نقطة أخرى. ما ناتج الانقسام الأول؟",
    "options": [
     "ABCD together and E alone for prediction",
     "ABC together and DE together in practice",
@@ -299,7 +299,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "The first split gives A, B, E and C, D. The ABCD-and-E split is the single-linkage result, and the other groupings are not produced.",
-   "explanation_ar": "يعطي الفصل الأول أ وبي وإي، وسي ودي. أما تقسيم أب سي دي وإي فهو نتيجة الوصل المفرد، والتقسيمات الأخرى غير مُنتَجة."
+   "explanation_ar": "بدأت D المجموعة الجديدة وانتقلت إليها C وحدها، فبقيت A وB وE معًا."
   },
   {
    "id": "q11",

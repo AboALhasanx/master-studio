@@ -1,247 +1,247 @@
 {
-  "schema_version": 2,
-  "subject_id": "01_Cyber_Security",
-  "subject_title": "الأمن السيبراني",
-  "semester": 1,
-  "semester_label": "كورس أول",
-  "instructor_ar": "أ.م.د. هدى لفتة مجيد",
-  "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
-  "subject": "01_Cyber_Security",
-  "quiz_id": "Quiz_Ch05_T15_Defense_In_Depth",
-  "topic": "Defense in depth and the five layers",
-  "topic_ar": "الدفاع بالعمق والطبقات الخمس",
-  "questions": [
-    {
-      "id": "q1",
-      "concept_id": "did_definition",
-      "bloom_level": "Remember",
-      "question": "What is defense in depth?",
-      "question_ar": "شنو الدفاع بالعمق؟",
-      "options": [
-        "Replacing diverse controls with one AI-driven detector.",
-        "Relying on one strong perimeter control to stop intrusions.",
-        "Encrypting each layer with a different cryptographic algorithm.",
-        "Layered controls at separate levels cover for one another."
-      ],
-      "options_ar": [
-        "استبدال الضوابط المختلفة بكاشف واحد مدفوع بالذكاء الاصطناعي.",
-        "الاعتماد على ضابط مركزي قوي عند حدود الشبكة لمنع الاختراقات.",
-        "تشفير كل طبقة بخوارزمية مختلفة لتحقيق حماية مستقلة.",
-        "ضوابط طبقية بمستويات مختلفة حتى يُغطّى فشل أي ضابط."
-      ],
-      "options_en": [
-        "Replacing diverse controls with one AI-driven detector.",
-        "Relying on one strong perimeter control to stop intrusions.",
-        "Encrypting each layer with a different cryptographic algorithm.",
-        "Layered controls at separate levels cover for one another."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "It is a layered approach ensuring controls exist at several levels, so that if one fails the others compensate.",
-      "explanation_ar": "هو نهج طبقي يضمن وجود ضوابط بعدة مستويات، بحيث لو فشل واحد يعوّضه غيره."
-    },
-    {
-      "id": "q2",
-      "concept_id": "did_five_layers",
-      "bloom_level": "Remember",
-      "question": "Which five layers make up defense in depth?",
-      "question_ar": "ما الطبقات الخمس التي يتكون منها الدفاع متعدد الطبقات؟",
-      "options": [
-        "Perimeter, detection, application, endpoint and user.",
-        "Ingress, egress, transit, internal and external.",
-        "Hardware, firmware, kernel, service and shell.",
-        "Physical, network, transport, session and presentation."
-      ],
-      "options_ar": [
-        "المحيط والكشف والتطبيق والأجهزة الطرفية والمستخدم.",
-        "الدخول والخروج والعبور والداخلي والخارجي كمسارات للشبكة.",
-        "العتاد والبرمجيات الثابتة والنواة والخدمات وواجهات الصدفة.",
-        "الفيزيائية والشبكة والنقل والجلسة والعرض ضمن طبقات OSI."
-      ],
-      "options_en": [
-        "Perimeter, detection, application, endpoint and user.",
-        "Ingress, egress, transit, internal and external.",
-        "Hardware, firmware, kernel, service and shell.",
-        "Physical, network, transport, session and presentation."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "The five layers identify where controls should coexist: across network, host, application and user environments.",
-      "explanation_ar": "تحدد الطبقات الخمس مواضع تضافر الضوابط عبر الشبكة والمضيف والتطبيق وبيئة المستخدم."
-    },
-    {
-      "id": "q3",
-      "concept_id": "did_residual_formula",
-      "bloom_level": "Remember",
-      "question": "How is residual risk after several layers expressed?",
-      "question_ar": "كيف يُعبَّر عن الخطر المتبقّي بعد عدة طبقات؟",
-      "options": [
-        "Initial risk plus the sum of each control's reduction.",
-        "Initial risk divided by the product of layer reductions.",
-        "Initial risk times every layer's remaining-risk factor.",
-        "Initial risk minus its single largest reduction."
-      ],
-      "options_ar": [
-        "جمع الخطر الابتدائي إلى مجموع الانخفاضات الخاصة بالطبقات.",
-        "قسمة الخطر الابتدائي على حاصل ضرب نسب خفض المخاطر.",
-        "ضرب الخطر الابتدائي في عوامل الخطر المتبقي لكل طبقة.",
-        "طرح أكبر نسبة خفض منفردة من الخطر الابتدائي فقط."
-      ],
-      "options_en": [
-        "Initial risk plus the sum of each control's reduction.",
-        "Initial risk divided by the product of layer reductions.",
-        "Initial risk times every layer's remaining-risk factor.",
-        "Initial risk minus its single largest reduction."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "Each layer keeps only the fraction it does not remove, and those surviving fractions multiply.",
-      "explanation_ar": "كل طبقة تبقي فقط الكسر اللي ما تزيله، وتلك الكسور الباقية تتضارب."
-    },
-    {
-      "id": "q4",
-      "concept_id": "did_worked_example",
-      "bloom_level": "Analyze",
-      "question": "Three layers reduce risk by 40, 50 and 30 percent. What remains?",
-      "question_ar": "ثلاث طبقات تخفّض الخطر بنسب 40 و 50 و 30 بالمئة. شنو يبقى؟",
-      "options": [
-        "About forty percent, the largest reduction.",
-        "About sixty percent, the sum of the reductions.",
-        "About twelve percent, the product of reductions.",
-        "About twenty-one percent of the original risk."
-      ],
-      "options_ar": [
-        "حوالي أربعين بالمئة، أكبر نسبة خفض.",
-        "حوالي ستين بالمئة، مجموع نسب الخفض.",
-        "حوالي اثني عشر بالمئة، حاصل ضرب نسب الخفض.",
-        "حوالي واحد وعشرين بالمئة من الخطر الأصلي."
-      ],
-      "options_en": [
-        "About forty percent, the largest reduction.",
-        "About sixty percent, the sum of the reductions.",
-        "About twelve percent, the product of reductions.",
-        "About twenty-one percent of the original risk."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "The remainders are 0.6, 0.5 and 0.7, and multiplying them gives 0.21, so about a fifth survives.",
-      "explanation_ar": "البقايا هي 0.6 و 0.5 و 0.7، وضربها يعطي 0.21، فما يبقى إلا حوالي الخُمس."
-    },
-    {
-      "id": "q5",
-      "concept_id": "did_multiplicative_not_additive",
-      "bloom_level": "Analyze",
-      "question": "Why are the layer contributions multiplied rather than added?",
-      "question_ar": "ليش مساهمات الطبقات تُضرب بدل ما تُجمع؟",
-      "options": [
-        "Because addition misstates the risk left after controls.",
-        "Because the layers must be installed in a fixed order.",
-        "Each layer cuts the risk left after the previous layer acts.",
-        "Because multiplication costs less than addition here."
-      ],
-      "options_ar": [
-        "لأن جمع التخفيضات يعطي تقديراً غير دقيق للخطر الباقي.",
-        "لأن ترتيب تركيب الطبقات يفرض جمع آثارها بالتتابع.",
-        "كل طبقة تخفّض الخطر الذي يبقى بعد عمل الطبقات السابقة.",
-        "لأن الضرب أقل كلفة حسابية من الجمع في هذا النموذج."
-      ],
-      "options_en": [
-        "Because addition misstates the risk left after controls.",
-        "Because the layers must be installed in a fixed order.",
-        "Each layer cuts the risk left after the previous layer acts.",
-        "Because multiplication costs less than addition here."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "A layer cannot remove risk that another layer already removed, so its effect applies to the remaining portion only.",
-      "explanation_ar": "الطبقة ما تقدر تزيل خطراً أزالته طبقة ثانية، فتأثيرها ينطبق على الجزء المتبقّي فقط."
-    },
-    {
-      "id": "q6",
-      "concept_id": "did_independence_requirement",
-      "bloom_level": "Understand",
-      "question": "What does the multiplicative model require of the layers?",
-      "question_ar": "شنو يشترط النموذج الضربي من الطبقات؟",
-      "options": [
-        "That they are installed inside the same network rack.",
-        "That each reduces risk independently from the others.",
-        "That every layer uses products from one vendor.",
-        "That their implementation costs are roughly equal."
-      ],
-      "options_ar": [
-        "أن تكون الضوابط مركبة داخل الخزانة نفسها في الشبكة.",
-        "أن تخفّض الضوابط الخطر بصورة مستقلة عن بعضها.",
-        "أن تعتمد جميع الطبقات على منتجات المورّد نفسه.",
-        "أن تتقارب كلفة الضوابط عند نشرها في المؤسسة."
-      ],
-      "options_en": [
-        "That they are installed inside the same network rack.",
-        "That each reduces risk independently from the others.",
-        "That every layer uses products from one vendor.",
-        "That their implementation costs are roughly equal."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "If one flaw defeats several layers at once, the real residual risk is higher than the formula suggests.",
-      "explanation_ar": "لو ثغرة واحدة تهزم عدة طبقات دفعة واحدة، فالخطر المتبقّي الحقيقي أعلى من اللي تقوله المعادلة."
-    },
-    {
-      "id": "q7",
-      "concept_id": "did_waf_role",
-      "bloom_level": "Remember",
-      "question": "In which layer does a web application firewall sit?",
-      "question_ar": "بأي طبقة يجلس جدار حماية تطبيقات الويب؟",
-      "options": [
-        "Application controls: secure coding and web application firewalls.",
-        "Perimeter controls: firewalls, VPN gateways and proxies.",
-        "Endpoint controls: antivirus and endpoint detection tools.",
-        "User controls: policies, awareness training and multifactor authentication."
-      ],
-      "options_ar": [
-        "طبقة التطبيق تشمل البرمجة الآمنة وجدران حماية تطبيقات الويب.",
-        "طبقة المحيط تشمل الجدران النارية وبوابات VPN وخدمات البروكسي.",
-        "طبقة الأجهزة تضم مكافحة الفيروسات وأدوات رصد الطرفيات.",
-        "طبقة المستخدم تضم السياسات والتوعية والمصادقة متعددة العوامل."
-      ],
-      "options_en": [
-        "Application controls: secure coding and web application firewalls.",
-        "Perimeter controls: firewalls, VPN gateways and proxies.",
-        "Endpoint controls: antivirus and endpoint detection tools.",
-        "User controls: policies, awareness training and multifactor authentication."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "It inspects HTTP conversations, so it belongs with secure coding rather than with the network perimeter.",
-      "explanation_ar": "يفحص محادثات HTTP، فلهذا ينتمي مع البرمجة الآمنة مو مع محيط الشبكة."
-    },
-    {
-      "id": "q8",
-      "concept_id": "did_edr_role",
-      "bloom_level": "Remember",
-      "question": "In which layer does endpoint detection and response sit?",
-      "question_ar": "بأي طبقة يجلس الكشف والاستجابة الطرفية؟",
-      "options": [
-        "Perimeter controls: firewalls, VPN gateways and proxies.",
-        "Endpoint controls: antivirus and endpoint detection tools.",
-        "Application controls: secure coding and web application firewalls.",
-        "Detection controls: IDS/IPS sensors and SIEM monitoring systems."
-      ],
-      "options_ar": [
-        "طبقة المحيط تشمل الجدران النارية وبوابات VPN وخدمات البروكسي.",
-        "طبقة الأجهزة تضم مكافحة الفيروسات وأدوات رصد الطرفيات.",
-        "طبقة التطبيق تشمل البرمجة الآمنة وجدران حماية تطبيقات الويب.",
-        "طبقة الكشف تضم مستشعرات IDS/IPS وأنظمة SIEM لمراقبة الأحداث."
-      ],
-      "options_en": [
-        "Perimeter controls: firewalls, VPN gateways and proxies.",
-        "Endpoint controls: antivirus and endpoint detection tools.",
-        "Application controls: secure coding and web application firewalls.",
-        "Detection controls: IDS/IPS sensors and SIEM monitoring systems."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "EDR runs on the device and observes process and file behaviour there, which places it in the endpoint layer.",
-      "explanation_ar": "EDR يشتغل على الجهاز ويراقب سلوك العمليات والملفات هناك، وهذا يضعه بطبقة الأجهزة الطرفية."
-    }
-  ]
+ "schema_version": 2,
+ "subject_id": "01_Cyber_Security",
+ "subject_title": "الأمن السيبراني",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.م.د. هدى لفتة مجيد",
+ "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
+ "subject": "01_Cyber_Security",
+ "quiz_id": "Quiz_Ch05_T15_Defense_In_Depth",
+ "topic": "Defense in depth and the five layers",
+ "topic_ar": "الدفاع بالعمق والطبقات الخمس",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "did_definition",
+   "bloom_level": "Remember",
+   "question": "What is defense in depth?",
+   "question_ar": "شنو الدفاع بالعمق؟",
+   "options": [
+    "Replacing diverse controls with one AI-driven detector.",
+    "Relying on one strong perimeter control to stop intrusions.",
+    "Encrypting each layer with a different cryptographic algorithm.",
+    "Layered controls at separate levels cover for one another."
+   ],
+   "options_ar": [
+    "استبدال الضوابط المختلفة بكاشف واحد مدفوع بالذكاء الاصطناعي.",
+    "الاعتماد على ضابط مركزي قوي عند حدود الشبكة لمنع الاختراقات.",
+    "تشفير كل طبقة بخوارزمية مختلفة لتحقيق حماية مستقلة.",
+    "ضوابط طبقية بمستويات مختلفة حتى يُغطّى فشل أي ضابط."
+   ],
+   "options_en": [
+    "Replacing diverse controls with one AI-driven detector.",
+    "Relying on one strong perimeter control to stop intrusions.",
+    "Encrypting each layer with a different cryptographic algorithm.",
+    "Layered controls at separate levels cover for one another."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "It is a layered approach ensuring controls exist at several levels, so that if one fails the others compensate.",
+   "explanation_ar": "هو نهج طبقي يضمن وجود ضوابط بعدة مستويات، بحيث لو فشل واحد يعوّضه غيره."
+  },
+  {
+   "id": "q2",
+   "concept_id": "did_five_layers",
+   "bloom_level": "Remember",
+   "question": "Which five layers make up defense in depth?",
+   "question_ar": "ما الطبقات الخمس التي يتكون منها الدفاع متعدد الطبقات؟",
+   "options": [
+    "Perimeter, detection, application, endpoint and user.",
+    "Ingress, egress, transit, internal and external.",
+    "Hardware, firmware, kernel, service and shell.",
+    "Physical, network, transport, session and presentation."
+   ],
+   "options_ar": [
+    "المحيط والكشف والتطبيق والأجهزة الطرفية والمستخدم.",
+    "الدخول والخروج والعبور والداخلي والخارجي كمسارات للشبكة.",
+    "العتاد والبرمجيات الثابتة والنواة والخدمات وواجهات الصدفة.",
+    "الفيزيائية والشبكة والنقل والجلسة والعرض ضمن طبقات OSI."
+   ],
+   "options_en": [
+    "Perimeter, detection, application, endpoint and user.",
+    "Ingress, egress, transit, internal and external.",
+    "Hardware, firmware, kernel, service and shell.",
+    "Physical, network, transport, session and presentation."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The five layers identify where controls should coexist: across network, host, application and user environments.",
+   "explanation_ar": "تحدد الطبقات الخمس مواضع تضافر الضوابط عبر الشبكة والمضيف والتطبيق وبيئة المستخدم."
+  },
+  {
+   "id": "q3",
+   "concept_id": "did_residual_formula",
+   "bloom_level": "Remember",
+   "question": "How is residual risk after several layers expressed?",
+   "question_ar": "كيف يُعبَّر عن الخطر المتبقّي بعد عدة طبقات؟",
+   "options": [
+    "Initial risk plus the sum of each control's reduction.",
+    "Initial risk divided by the product of layer reductions.",
+    "Initial risk times every layer's remaining-risk factor.",
+    "Initial risk minus its single largest reduction."
+   ],
+   "options_ar": [
+    "جمع الخطر الابتدائي إلى مجموع الانخفاضات الخاصة بالطبقات.",
+    "قسمة الخطر الابتدائي على حاصل ضرب نسب خفض المخاطر.",
+    "ضرب الخطر الابتدائي في عوامل الخطر المتبقي لكل طبقة.",
+    "طرح أكبر نسبة خفض منفردة من الخطر الابتدائي فقط."
+   ],
+   "options_en": [
+    "Initial risk plus the sum of each control's reduction.",
+    "Initial risk divided by the product of layer reductions.",
+    "Initial risk times every layer's remaining-risk factor.",
+    "Initial risk minus its single largest reduction."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Each layer keeps only the fraction it does not remove, and those surviving fractions multiply.",
+   "explanation_ar": "تُبقي كل طبقة جزءًا من الخطر المتبقي بعد الطبقة السابقة. لذلك نضرب النسب المتبقية وفق افتراضات النموذج، ولا نجمعها."
+  },
+  {
+   "id": "q4",
+   "concept_id": "did_worked_example",
+   "bloom_level": "Analyze",
+   "question": "Three layers reduce risk by 40, 50 and 30 percent. What remains?",
+   "question_ar": "ثلاث طبقات تخفّض الخطر بنسب 40 و 50 و 30 بالمئة. شنو يبقى؟",
+   "options": [
+    "About forty percent, the largest reduction.",
+    "About sixty percent, the sum of the reductions.",
+    "About twelve percent, the product of reductions.",
+    "About twenty-one percent of the original risk."
+   ],
+   "options_ar": [
+    "حوالي أربعين بالمئة، أكبر نسبة خفض.",
+    "حوالي ستين بالمئة، مجموع نسب الخفض.",
+    "حوالي اثني عشر بالمئة، حاصل ضرب نسب الخفض.",
+    "حوالي واحد وعشرين بالمئة من الخطر الأصلي."
+   ],
+   "options_en": [
+    "About forty percent, the largest reduction.",
+    "About sixty percent, the sum of the reductions.",
+    "About twelve percent, the product of reductions.",
+    "About twenty-one percent of the original risk."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The remainders are 0.6, 0.5 and 0.7, and multiplying them gives 0.21, so about a fifth survives.",
+   "explanation_ar": "البقايا هي 0.6 و 0.5 و 0.7، وضربها يعطي 0.21، فما يبقى إلا حوالي الخُمس."
+  },
+  {
+   "id": "q5",
+   "concept_id": "did_multiplicative_not_additive",
+   "bloom_level": "Analyze",
+   "question": "Why are the layer contributions multiplied rather than added?",
+   "question_ar": "ليش مساهمات الطبقات تُضرب بدل ما تُجمع؟",
+   "options": [
+    "Because addition misstates the risk left after controls.",
+    "Because the layers must be installed in a fixed order.",
+    "Each layer cuts the risk left after the previous layer acts.",
+    "Because multiplication costs less than addition here."
+   ],
+   "options_ar": [
+    "لأن جمع التخفيضات يعطي تقديراً غير دقيق للخطر الباقي.",
+    "لأن ترتيب تركيب الطبقات يفرض جمع آثارها بالتتابع.",
+    "كل طبقة تخفّض الخطر الذي يبقى بعد عمل الطبقات السابقة.",
+    "لأن الضرب أقل كلفة حسابية من الجمع في هذا النموذج."
+   ],
+   "options_en": [
+    "Because addition misstates the risk left after controls.",
+    "Because the layers must be installed in a fixed order.",
+    "Each layer cuts the risk left after the previous layer acts.",
+    "Because multiplication costs less than addition here."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A layer cannot remove risk that another layer already removed, so its effect applies to the remaining portion only.",
+   "explanation_ar": "الطبقة ما تقدر تزيل خطراً أزالته طبقة ثانية، فتأثيرها ينطبق على الجزء المتبقّي فقط."
+  },
+  {
+   "id": "q6",
+   "concept_id": "did_independence_requirement",
+   "bloom_level": "Understand",
+   "question": "What does the multiplicative model require of the layers?",
+   "question_ar": "شنو يشترط النموذج الضربي من الطبقات؟",
+   "options": [
+    "That they are installed inside the same network rack.",
+    "That each reduces risk independently from the others.",
+    "That every layer uses products from one vendor.",
+    "That their implementation costs are roughly equal."
+   ],
+   "options_ar": [
+    "أن تكون الضوابط مركبة داخل الخزانة نفسها في الشبكة.",
+    "أن تخفّض الضوابط الخطر بصورة مستقلة عن بعضها.",
+    "أن تعتمد جميع الطبقات على منتجات المورّد نفسه.",
+    "أن تتقارب كلفة الضوابط عند نشرها في المؤسسة."
+   ],
+   "options_en": [
+    "That they are installed inside the same network rack.",
+    "That each reduces risk independently from the others.",
+    "That every layer uses products from one vendor.",
+    "That their implementation costs are roughly equal."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "If one flaw defeats several layers at once, the real residual risk is higher than the formula suggests.",
+   "explanation_ar": "إذا أضعف سبب واحد عدة طبقات معًا فلن تكون حالات الإخفاق مستقلة. وقد يكون الخطر المتبقي أعلى من تقدير نموذج الاستقلال."
+  },
+  {
+   "id": "q7",
+   "concept_id": "did_waf_role",
+   "bloom_level": "Remember",
+   "question": "In which layer does a web application firewall sit?",
+   "question_ar": "بأي طبقة يجلس جدار حماية تطبيقات الويب؟",
+   "options": [
+    "Application controls: secure coding and web application firewalls.",
+    "Perimeter controls: firewalls, VPN gateways and proxies.",
+    "Endpoint controls: antivirus and endpoint detection tools.",
+    "User controls: policies, awareness training and multifactor authentication."
+   ],
+   "options_ar": [
+    "طبقة التطبيق تشمل البرمجة الآمنة وجدران حماية تطبيقات الويب.",
+    "طبقة المحيط تشمل الجدران النارية وبوابات VPN وخدمات البروكسي.",
+    "طبقة الأجهزة تضم مكافحة الفيروسات وأدوات رصد الطرفيات.",
+    "طبقة المستخدم تضم السياسات والتوعية والمصادقة متعددة العوامل."
+   ],
+   "options_en": [
+    "Application controls: secure coding and web application firewalls.",
+    "Perimeter controls: firewalls, VPN gateways and proxies.",
+    "Endpoint controls: antivirus and endpoint detection tools.",
+    "User controls: policies, awareness training and multifactor authentication."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "It inspects HTTP conversations, so it belongs with secure coding rather than with the network perimeter.",
+   "explanation_ar": "يتعامل هذا الضابط مع طلبات HTTP واستجاباتها، لذلك يصنّف هنا ضمن حماية التطبيق إلى جانب البرمجة الآمنة، لا ضمن حدود الشبكة."
+  },
+  {
+   "id": "q8",
+   "concept_id": "did_edr_role",
+   "bloom_level": "Remember",
+   "question": "In which layer does endpoint detection and response sit?",
+   "question_ar": "بأي طبقة يجلس الكشف والاستجابة الطرفية؟",
+   "options": [
+    "Perimeter controls: firewalls, VPN gateways and proxies.",
+    "Endpoint controls: antivirus and endpoint detection tools.",
+    "Application controls: secure coding and web application firewalls.",
+    "Detection controls: IDS/IPS sensors and SIEM monitoring systems."
+   ],
+   "options_ar": [
+    "طبقة المحيط تشمل الجدران النارية وبوابات VPN وخدمات البروكسي.",
+    "طبقة الأجهزة تضم مكافحة الفيروسات وأدوات رصد الطرفيات.",
+    "طبقة التطبيق تشمل البرمجة الآمنة وجدران حماية تطبيقات الويب.",
+    "طبقة الكشف تضم مستشعرات IDS/IPS وأنظمة SIEM لمراقبة الأحداث."
+   ],
+   "options_en": [
+    "Perimeter controls: firewalls, VPN gateways and proxies.",
+    "Endpoint controls: antivirus and endpoint detection tools.",
+    "Application controls: secure coding and web application firewalls.",
+    "Detection controls: IDS/IPS sensors and SIEM monitoring systems."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "EDR runs on the device and observes process and file behaviour there, which places it in the endpoint layer.",
+   "explanation_ar": "EDR يشتغل على الجهاز ويراقب سلوك العمليات والملفات هناك، وهذا يضعه بطبقة الأجهزة الطرفية."
+  }
+ ]
 }

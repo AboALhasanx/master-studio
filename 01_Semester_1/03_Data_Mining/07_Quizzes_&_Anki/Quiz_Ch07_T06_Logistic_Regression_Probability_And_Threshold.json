@@ -37,7 +37,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Logistic Regression is a supervised machine learning algorithm used mainly for classification. It estimates the probability that an observation belongs to a particular class. Although its name contains the word “regression,” it is commonly used for classification tasks.",
-   "explanation_ar": "فئة معينة",
+   "explanation_ar": "يقدّر نموذج Logistic Regression احتمال انتماء السجل إلى فئة محددة في ضوء خصائصه، مثل احتمال نجاح طالب بناءً على ساعات الدراسة.",
    "id": "q1"
   },
   {
@@ -66,7 +66,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Course: Data Mining | Topic: Classification Techniques",
-   "explanation_ar": "التصنيف",
+   "explanation_ar": "تُستخدم Logistic Regression أساسًا للتصنيف رغم اسمها، إذ تقدّر احتمال الانتماء إلى فئة ثم تحوّل الاحتمال إلى قرار تصنيفي.",
    "id": "q2"
   },
   {
@@ -95,7 +95,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Binary Logistic Regression: predicts one of two classes, such as Yes or No.",
-   "explanation_ar": "إحدى فئتين",
+   "explanation_ar": "تتعامل Binary Logistic Regression مع فئتين فقط. يقدّر النموذج احتمال إحداهما ويستخدم عتبة القرار للاختيار بينهما.",
    "id": "q3"
   },
   {
@@ -124,7 +124,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Multinomial Logistic Regression: predicts one of three or more unordered classes.",
-   "explanation_ar": "إحدى ثلاث فئات غير مرتبة أو أكثر",
+   "explanation_ar": "تُستخدم Multinomial Logistic Regression للاختيار بين ثلاث فئات أو أكثر لا يجمعها ترتيب طبيعي، مثل أنواع وسائل النقل.",
    "id": "q4"
   },
   {
@@ -153,7 +153,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Ordinal Logistic Regression: models categories that have a meaningful order, such as Low, Medium, and High. Specific ordinal models use assumptions that differ from ordinary binary Logistic Regression.",
-   "explanation_ar": "فئات لها ترتيب ذو معنى",
+   "explanation_ar": "تُستخدم Ordinal Logistic Regression عندما يكون لترتيب الفئات معنى، مثل منخفض ومتوسط ومرتفع، حتى إن لم تكن الفروق بينها متساوية.",
    "id": "q5"
   },
   {
@@ -182,7 +182,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Logistic Regression first calculates a linear score from the input features. It then applies the sigmoid function to convert that score into a value between 0 and 1, interpreted as a probability.",
-   "explanation_ar": "يحسب درجة خطية من خصائص الإدخال",
+   "explanation_ar": "قبل تطبيق دالة Sigmoid، يحسب نموذج Logistic Regression درجة خطية بجمع حاصل ضرب كل خاصية في معاملها وإضافة الحد الثابت. هذه الدرجة ليست احتمالًا بعد.",
    "id": "q6"
   },
   {
@@ -211,7 +211,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "where x is the number of hours studied. The intercept and coefficient are assumed to have been learned during training.",
-   "explanation_ar": "المقطع",
+   "explanation_ar": "يمثّل b₀ الحد الثابت في الدرجة الخطية. إذا كانت قيم جميع الخصائص صفرًا بقي هذا الحد وحده، بخلاف معاملات الخصائص التي تُضرب في قيمها.",
    "id": "q7"
   },
   {
@@ -240,7 +240,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "The sigmoid function maps any real-valued score z to a value strictly between 0 and 1. This output can be interpreted as the estimated probability of the positive class.",
-   "explanation_ar": "بين 0 و1 حصراً",
+   "explanation_ar": "تحوّل دالة Sigmoid أي درجة خطية منتهية إلى احتمال أكبر من 0 وأصغر من 1. يقترب الناتج من الطرفين دون أن يبلغهما.",
    "id": "q8"
   },
   {
@@ -356,7 +356,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Example: if the predicted probability is 0.78 and the threshold is 0.5, the predicted class is 1. This does not mean the model is 78% accurate; it means the model estimates a 78% probability for Class 1.",
-   "explanation_ar": "احتمال 78 بالمئة للفئة 1",
+   "explanation_ar": "تعني القيمة 0.78 أن النموذج يقدّر احتمال انتماء هذا السجل إلى الفئة 1 بنسبة 78 بالمئة. ولا تعني أن دقة النموذج على جميع السجلات تساوي 78 بالمئة.",
    "id": "q12"
   }
  ]

@@ -1,363 +1,363 @@
 {
-  "schema_version": 2,
-  "subject_id": "01_Cyber_Security",
-  "subject_title": "الأمن السيبراني",
-  "semester": 1,
-  "semester_label": "كورس أول",
-  "instructor_ar": "أ.م.د. هدى لفتة مجيد",
-  "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
-  "subject": "01_Cyber_Security",
-  "quiz_id": "Quiz_Ch04_T08_HTTPS_TLS_And_Applications",
-  "topic": "HTTPS, TLS and Real-World Applications",
-  "topic_ar": "بروتوكول HTTPS ومصافحة TLS والتطبيقات الواقعية",
-  "questions": [
-    {
-      "id": "q1",
-      "concept_id": "https_definition",
-      "bloom_level": "Remember",
-      "question": "What is HTTPS?",
-      "question_ar": "شنو هو HTTPS؟",
-      "options": [
-        "HTTP combined with a digital signature scheme.",
-        "HTTP combined only with a symmetric cipher.",
-        "HTTP combined with a certificate authority service.",
-        "HTTP combined with SSL/TLS transport protection."
-      ],
-      "options_ar": [
-        "HTTP مع نظام يستخدم التواقيع الرقمية للتحقق.",
-        "HTTP مع تشفير متماثل فقط لحماية البيانات المنقولة.",
-        "HTTP مع خدمة جهة موثوقة تصدر الشهادات الرقمية.",
-        "HTTP مع بروتوكول حماية SSL/TLS أثناء النقل المشفّر."
-      ],
-      "options_en": [
-        "HTTP combined with a digital signature scheme.",
-        "HTTP combined only with a symmetric cipher.",
-        "HTTP combined with a certificate authority service.",
-        "HTTP combined with SSL/TLS transport protection."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "HTTPS, or HTTP Secure, is simply HTTP layered on top of the SSL/TLS protocols.",
-      "explanation_ar": "الـ HTTPS، أو HTTP Secure، هو ببساطة HTTP فوق بروتوكولات SSL/TLS."
-    },
-    {
-      "id": "q2",
-      "concept_id": "tls_provides",
-      "bloom_level": "Remember",
-      "question": "Which set of properties does TLS provide?",
-      "question_ar": "أي مجموعة خصائص يوفّرها TLS؟",
-      "options": [
-        "Integrity, anonymity and non-repudiation per session.",
-        "Confidentiality, integrity and peer authentication.",
-        "Authentication, compression and redundancy in messages.",
-        "Confidentiality, availability and scalability of services."
-      ],
-      "options_ar": [
-        "السلامة وإخفاء الهوية وعدم التنصل لكل جلسة اتصال.",
-        "السرية وسلامة البيانات ومصادقة الأطراف المتبادلة.",
-        "المصادقة والضغط والتكرار للمحتوى المنقول عبر الشبكة.",
-        "السرية والتوافر وقابلية التوسع لخدمات الشبكة الموزعة."
-      ],
-      "options_en": [
-        "Integrity, anonymity and non-repudiation per session.",
-        "Confidentiality, integrity and peer authentication.",
-        "Authentication, compression and redundancy in messages.",
-        "Confidentiality, availability and scalability of services."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "TLS delivers confidentiality through symmetric encryption, integrity through hashes and MACs, and authentication through certificates and PKI.",
-      "explanation_ar": "الـ TLS يوفّر السرية عبر التشفير المتماثل، والسلامة عبر الهاشات و MACs، والأصالة عبر الشهادات والـ PKI."
-    },
-    {
-      "id": "q3",
-      "concept_id": "handshake_step3_rsa",
-      "bloom_level": "Remember",
-      "question": "In the legacy RSA handshake, how is the session key established?",
-      "question_ar": "بمصافحة RSA القديمة، كيف يُنشأ مفتاح الجلسة؟",
-      "options": [
-        "Both parties derive it from a shared password.",
-        "The certificate authority generates it and signs it.",
-        "The client encrypts it with the server's public key.",
-        "The server encrypts it with the client's public key."
-      ],
-      "options_ar": [
-        "الطرفان يشتقّانه من كلمة مرور مشتركة.",
-        "جهة إصدار الشهادات تولّده وتوقّعه.",
-        "العميل يشفّره بالمفتاح العام للسيرفر.",
-        "السيرفر يشفّره بالمفتاح العام للعميل."
-      ],
-      "options_en": [
-        "Both parties derive it from a shared password.",
-        "The certificate authority generates it and signs it.",
-        "The client encrypts it with the server's public key.",
-        "The server encrypts it with the client's public key."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "In the legacy RSA handshake the client encrypts the session key with the server's public key, so only the server can recover it.",
-      "explanation_ar": "بالمصافحة RSA القديمة يشفّر العميل مفتاح الجلسة بالمفتاح العام للسيرفر، فما يقدر يستعيده إلا السيرفر."
-    },
-    {
-      "id": "q4",
-      "concept_id": "handshake_step3_ecdhe",
-      "bloom_level": "Understand",
-      "question": "What distinguishes the modern ECDHE handshake from the legacy RSA one?",
-      "question_ar": "شنو يميّز مصافحة ECDHE الحديثة عن مصافحة RSA القديمة؟",
-      "options": [
-        "Both derive the same session key through ephemeral curve shares.",
-        "The server reveals its private key for direct encryption.",
-        "The certificate authority creates and shares one session key.",
-        "The client sends a certificate so the server can verify it."
-      ],
-      "options_ar": [
-        "يشتق الطرفان مفتاح الجلسة عبر تبادل مفاتيح إهليلجي مؤقت.",
-        "يكشف السيرفر مفتاحه الخاص حتى يشفّر العميل بيانات الجلسة.",
-        "تولّد جهة الشهادات مفتاح الجلسة ثم تشاركه مع الطرفين.",
-        "يرسل العميل شهادة رقمية حتى يتحقق السيرفر من هويته."
-      ],
-      "options_en": [
-        "Both derive the same session key through ephemeral curve shares.",
-        "The server reveals its private key for direct encryption.",
-        "The certificate authority creates and shares one session key.",
-        "The client sends a certificate so the server can verify it."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "In the modern ECDHE handshake the client and server perform an Elliptic Curve Diffie-Hellman Ephemeral exchange to derive a shared session key, which also gives forward secrecy.",
-      "explanation_ar": "بالمصافحة ECDHE الحديثة يسوي العميل والسيرفر تبادل منحنيات إهليلجية مؤقّت باش يشتقّون مفتاح جلسة مشترك، وهالشي يعطي أيضاً سرية تقدّمية."
-    },
-    {
-      "id": "q5",
-      "concept_id": "handshake_order",
-      "bloom_level": "Analyze",
-      "question": "Which ordering of the TLS handshake steps is correct?",
-      "question_ar": "أي ترتيب لخطوات مصافحة TLS صحيح؟",
-      "options": [
-        "ServerHello, ClientHello, session key, key exchange, encrypted traffic.",
-        "ClientHello, ServerHello and certificate, key exchange, session key, encrypted traffic.",
-        "ClientHello, key exchange, ServerHello and certificate, session key, encrypted traffic.",
-        "ClientHello, ServerHello and certificate, session key, key exchange, encrypted traffic."
-      ],
-      "options_ar": [
-        "ServerHello، ثم ClientHello، ثم مفتاح الجلسة، ثم تبادل المفاتيح، ثم الحركة المشفّرة.",
-        "ClientHello، ثم ServerHello والشهادة، ثم تبادل المفاتيح، ثم مفتاح الجلسة، ثم الحركة المشفّرة.",
-        "ClientHello، ثم تبادل المفاتيح، ثم ServerHello والشهادة، ثم مفتاح الجلسة، ثم الحركة المشفّرة.",
-        "ClientHello، ثم ServerHello والشهادة، ثم مفتاح الجلسة، ثم تبادل المفاتيح، ثم الحركة المشفّرة."
-      ],
-      "options_en": [
-        "ServerHello, ClientHello, session key, key exchange, encrypted traffic.",
-        "ClientHello, ServerHello and certificate, key exchange, session key, encrypted traffic.",
-        "ClientHello, key exchange, ServerHello and certificate, session key, encrypted traffic.",
-        "ClientHello, ServerHello and certificate, session key, key exchange, encrypted traffic."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "The order is fixed: the client greets first, the server answers with its certificate, the two exchange key material, the session key is derived, and only then does encrypted traffic flow.",
-      "explanation_ar": "الترتيب ثابت: العميل يسلّم أولاً، السيرفر يرد بشهادته، يتبادل الطرفان مواد المفتاح، يُشتق مفتاح الجلسة، وبعدها بس تبدأ الحركة المشفّرة."
-    },
-    {
-      "id": "q6",
-      "concept_id": "tls_pki_role",
-      "bloom_level": "Understand",
-      "question": "What role do certificates play inside the TLS handshake?",
-      "question_ar": "شنو دور الشهادات داخل مصافحة TLS؟",
-      "options": [
-        "They compress the traffic before transmission.",
-        "They generate the session key on both sides.",
-        "They provide trust in the identity of the server.",
-        "They encrypt the bulk of the application data."
-      ],
-      "options_ar": [
-        "تضغط الحركة قبل الإرسال.",
-        "تولّد مفتاح الجلسة على الطرفين.",
-        "توفّر الثقة بهوية السيرفر.",
-        "تشفّر معظم بيانات التطبيق."
-      ],
-      "options_en": [
-        "They compress the traffic before transmission.",
-        "They generate the session key on both sides.",
-        "They provide trust in the identity of the server.",
-        "They encrypt the bulk of the application data."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "Certificates, backed by PKI, are what let the client trust that it is talking to the real server and not to an impostor.",
-      "explanation_ar": "الشهادات، المدعومة بالـ PKI، هي اللي تخلي العميل يثق إنه يتكلّم مع السيرفر الحقيقي مو مع منتحل."
-    },
-    {
-      "id": "q7",
-      "concept_id": "email_pgp_vs_smime",
-      "bloom_level": "Understand",
-      "question": "How do PGP and S/MIME differ in their trust model?",
-      "question_ar": "شلون يختلف PGP و S/MIME بموديل الثقة؟",
-      "options": [
-        "Both rely exclusively on certificate authorities.",
-        "Both rely exclusively on users signing each other's keys.",
-        "PGP relies on PKI, while S/MIME uses a web of trust.",
-        "PGP uses a web of trust, while S/MIME relies on PKI."
-      ],
-      "options_ar": [
-        "كلاهما يعتمد حصرياً على جهات إصدار الشهادات.",
-        "كلاهما يعتمد حصرياً على توقيع المستخدمين مفاتيح بعضهم.",
-        "PGP يعتمد على PKI، و S/MIME يستخدم شبكة ثقة.",
-        "PGP يستخدم شبكة ثقة، و S/MIME يعتمد على PKI."
-      ],
-      "options_en": [
-        "Both rely exclusively on certificate authorities.",
-        "Both rely exclusively on users signing each other's keys.",
-        "PGP relies on PKI, while S/MIME uses a web of trust.",
-        "PGP uses a web of trust, while S/MIME relies on PKI."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "The two secure-email standards differ in where trust comes from: PGP uses a web-of-trust model in which people sign each other's keys, while S/MIME is PKI-based and rests on formal certificate authorities.",
-      "explanation_ar": "المعياران للبريد الآمن يختلفان بمصدر الثقة: PGP يستخدم موديل شبكة الثقة اللي يوقّع الناس فيها مفاتيح بعضهم، و S/MIME يعتمد على PKI ويرتكز على جهات إصدار رسمية."
-    },
-    {
-      "id": "q8",
-      "concept_id": "email_primitives",
-      "bloom_level": "Remember",
-      "question": "Which primitives do PGP and S/MIME both combine?",
-      "question_ar": "أي مكوّنات يجمعها PGP و S/MIME كلاهما؟",
-      "options": [
-        "Digital signatures, consensus and stronger key derivation.",
-        "Encryption, side-channel defences and trusted timestamps.",
-        "Hashing, compression and certificate revocation services.",
-        "Hashing, digital signatures and encryption for email security."
-      ],
-      "options_ar": [
-        "التواقيع الرقمية وآليات التوافق وتقوية اشتقاق المفاتيح.",
-        "التشفير ومقاومة القنوات الجانبية والطوابع الزمنية الموثوقة.",
-        "الهاش والضغط وخدمات إبطال الشهادات الرقمية المستخدمة.",
-        "الهاش والتواقيع والتشفير لحماية رسائل البريد الإلكتروني."
-      ],
-      "options_en": [
-        "Digital signatures, consensus and stronger key derivation.",
-        "Encryption, side-channel defences and trusted timestamps.",
-        "Hashing, compression and certificate revocation services.",
-        "Hashing, digital signatures and encryption for email security."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "Both standards combine hashing with SHA-256 for integrity, digital signatures with RSA or ECC for authenticity, and encryption with AES for confidentiality.",
-      "explanation_ar": "المعياران يجمعان هاش SHA-256 للسلامة، وتواقيع رقمية بـ RSA أو ECC للأصالة، وتشفير AES للسرية."
-    },
-    {
-      "id": "q9",
-      "concept_id": "efail_case",
-      "bloom_level": "Analyze",
-      "question": "The EFAIL vulnerability of 2018 did not break any cipher. What does it demonstrate?",
-      "question_ar": "ثغرة EFAIL سنة 2018 ما كسرت أي شيفرة. شنو تبيّن؟",
-      "options": [
-        "That improper integration of components can leak plaintext.",
-        "That AES is unsuitable for encrypting email bodies.",
-        "That SHA-256 digests can be reversed by an attacker.",
-        "That certificate authorities are fundamentally untrustworthy."
-      ],
-      "options_ar": [
-        "إن التكامل الخاطئ بين المكوّنات قد يسرّب النص الصريح.",
-        "إن AES غير مناسب لتشفير أجسام رسائل البريد الإلكتروني.",
-        "إن SHA-256 يسمح بعكس البصمة واستعادة النص الأصلي.",
-        "إن جهات إصدار الشهادات لا يمكن الوثوق بها في أي تطبيق."
-      ],
-      "options_en": [
-        "That improper integration of components can leak plaintext.",
-        "That AES is unsuitable for encrypting email bodies.",
-        "That SHA-256 digests can be reversed by an attacker.",
-        "That certificate authorities are fundamentally untrustworthy."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "EFAIL showed that mixing HTML rendering with encrypted messages can leak plaintext — This example demonstrates that protocol design and implementation matter as much as the algorithms themselves.",
-      "explanation_ar": "ثغرة EFAIL بيّنت إن خلط عرض HTML مع الرسائل المشفّرة يقدر يسرّب النص الصريح — درس الفصل إن تصميم البروتوكول وتنفيذه مهمين بقدر الخوارزميات نفسها."
-    },
-    {
-      "id": "q10",
-      "concept_id": "blockchain_layers",
-      "bloom_level": "Remember",
-      "question": "Which three cryptographic layers are used in blockchain systems?",
-      "question_ar": "ما الطبقات التشفيرية الثلاث المستخدمة في أنظمة البلوك تشين؟",
-      "options": [
-        "Hashes, signatures and network consensus mechanisms.",
-        "Consensus, compression and symmetric cipher algorithms.",
-        "Digital signatures, VPN tunnels and secure key exchange.",
-        "Hashes, certificates and certificate revocation lists."
-      ],
-      "options_ar": [
-        "الهاشات والتواقيع الرقمية وآليات التوافق ضمن الشبكة.",
-        "التوافق والضغط وتشفير الكتل بخوارزميات متماثلة متنوعة.",
-        "التواقيع الرقمية وأنفاق VPN وتبادل المفاتيح الآمن بين الأطراف.",
-        "الهاشات والشهادات الرقمية وقوائم الإبطال في نظام PKI."
-      ],
-      "options_en": [
-        "Hashes, signatures and network consensus mechanisms.",
-        "Consensus, compression and symmetric cipher algorithms.",
-        "Digital signatures, VPN tunnels and secure key exchange.",
-        "Hashes, certificates and certificate revocation lists."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "Blockchain systems such as Bitcoin and Ethereum use cryptography in three layers: hashes for immutability, digital signatures for transaction authenticity, and consensus mechanisms for agreement between nodes.",
-      "explanation_ar": "أنظمة البلوكتشين مثل Bitcoin و Ethereum تستخدم التشفير بثلاث طبقات: هاشات لعدم قابلية التغيير، وتواقيع رقمية لأصالة المعاملات، وآليات توافق للاتفاق بين العقد."
-    },
-    {
-      "id": "q11",
-      "concept_id": "blockchain_consensus",
-      "bloom_level": "Remember",
-      "question": "On what does the security of a blockchain consensus mechanism rest?",
-      "question_ar": "على شنو يرتكز أمن آلية التوافق بالبلوكتشين؟",
-      "options": [
-        "Fast network links among participating blockchain nodes.",
-        "Computational hardness or cryptographic commitment schemes.",
-        "The total number of certificates issued by network authorities.",
-        "Secrecy of the private key held by every network node."
-      ],
-      "options_ar": [
-        "سرعة الاتصال بين العقد المشاركة في شبكة البلوك تشين.",
-        "صعوبة المسائل الحسابية أو الالتزامات التشفيرية للشبكة.",
-        "العدد الإجمالي للشهادات الصادرة عن سلطات الشبكة.",
-        "سرية المفتاح الخاص الذي تحتفظ به كل عقدة في الشبكة."
-      ],
-      "options_en": [
-        "Fast network links among participating blockchain nodes.",
-        "Computational hardness or cryptographic commitment schemes.",
-        "The total number of certificates issued by network authorities.",
-        "Secrecy of the private key held by every network node."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "Consensus security rests on computational hardness in Proof-of-Work or on cryptographic commitments in Proof-of-Stake.",
-      "explanation_ar": "أمن التوافق يرتكز على الصلابة الحسابية بـ Proof-of-Work أو على الالتزامات التشفيرية بـ Proof-of-Stake."
-    },
-    {
-      "id": "q12",
-      "concept_id": "bitcoin_overflow",
-      "bloom_level": "Analyze",
-      "question": "The 2010 Bitcoin overflow bug was not a cryptographic flaw. What does it show?",
-      "question_ar": "ثغرة overflow في Bitcoin سنة 2010 ما كانت خللاً تشفيرياً. شنو تبيّن؟",
-      "options": [
-        "That ECDSA signatures can be forged at low cost.",
-        "That consensus mechanisms are fundamentally unreliable.",
-        "Protocol correctness matters as much as cryptography.",
-        "That SHA-256 is too weak to secure a blockchain."
-      ],
-      "options_ar": [
-        "إن تزوير توقيعات ECDSA ممكن بكلفة منخفضة جداً.",
-        "إن آليات التوافق غير موثوقة بطبيعتها في الشبكات.",
-        "سلامة البروتوكول مهمة بقدر أهمية التشفير في النظام.",
-        "إن SHA-256 ضعيف أكثر من اللازم لحماية سلسلة الكتل."
-      ],
-      "options_en": [
-        "That ECDSA signatures can be forged at low cost.",
-        "That consensus mechanisms are fundamentally unreliable.",
-        "Protocol correctness matters as much as cryptography.",
-        "That SHA-256 is too weak to secure a blockchain."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "The 2010 overflow bug let billions of coins be created through missing integer checks — a protocol flaw, not a cryptographic one — showing that protocol integrity is as important as the primitives themselves.",
-      "explanation_ar": "ثغرة overflow سنة 2010 سمحت بإنشاء مليارات العملات بسبب نقص فحوصات الأعداد الصحيحة — خلل بروتوكولي مو تشفيري — وهالشي يبيّن إن سلامة البروتوكول مهمة بقدر المكوّنات الأولية نفسها."
-    }
-  ]
+ "schema_version": 2,
+ "subject_id": "01_Cyber_Security",
+ "subject_title": "الأمن السيبراني",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.م.د. هدى لفتة مجيد",
+ "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
+ "subject": "01_Cyber_Security",
+ "quiz_id": "Quiz_Ch04_T08_HTTPS_TLS_And_Applications",
+ "topic": "HTTPS, TLS and Real-World Applications",
+ "topic_ar": "بروتوكول HTTPS ومصافحة TLS والتطبيقات الواقعية",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "https_definition",
+   "bloom_level": "Remember",
+   "question": "What is HTTPS?",
+   "question_ar": "شنو هو HTTPS؟",
+   "options": [
+    "HTTP combined with a digital signature scheme.",
+    "HTTP combined only with a symmetric cipher.",
+    "HTTP combined with a certificate authority service.",
+    "HTTP combined with SSL/TLS transport protection."
+   ],
+   "options_ar": [
+    "HTTP مع نظام يستخدم التواقيع الرقمية للتحقق.",
+    "HTTP مع تشفير متماثل فقط لحماية البيانات المنقولة.",
+    "HTTP مع خدمة جهة موثوقة تصدر الشهادات الرقمية.",
+    "HTTP مع بروتوكول حماية SSL/TLS أثناء النقل المشفّر."
+   ],
+   "options_en": [
+    "HTTP combined with a digital signature scheme.",
+    "HTTP combined only with a symmetric cipher.",
+    "HTTP combined with a certificate authority service.",
+    "HTTP combined with SSL/TLS transport protection."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "HTTPS, or HTTP Secure, is simply HTTP layered on top of the SSL/TLS protocols.",
+   "explanation_ar": "الـ HTTPS، أو HTTP Secure، هو ببساطة HTTP فوق بروتوكولات SSL/TLS."
+  },
+  {
+   "id": "q2",
+   "concept_id": "tls_provides",
+   "bloom_level": "Remember",
+   "question": "Which set of properties does TLS provide?",
+   "question_ar": "أي مجموعة خصائص يوفّرها TLS؟",
+   "options": [
+    "Integrity, anonymity and non-repudiation per session.",
+    "Confidentiality, integrity and peer authentication.",
+    "Authentication, compression and redundancy in messages.",
+    "Confidentiality, availability and scalability of services."
+   ],
+   "options_ar": [
+    "السلامة وإخفاء الهوية وعدم التنصل لكل جلسة اتصال.",
+    "السرية وسلامة البيانات ومصادقة الأطراف المتبادلة.",
+    "المصادقة والضغط والتكرار للمحتوى المنقول عبر الشبكة.",
+    "السرية والتوافر وقابلية التوسع لخدمات الشبكة الموزعة."
+   ],
+   "options_en": [
+    "Integrity, anonymity and non-repudiation per session.",
+    "Confidentiality, integrity and peer authentication.",
+    "Authentication, compression and redundancy in messages.",
+    "Confidentiality, availability and scalability of services."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "TLS delivers confidentiality through symmetric encryption, integrity through hashes and MACs, and authentication through certificates and PKI.",
+   "explanation_ar": "الـ TLS يوفّر السرية عبر التشفير المتماثل، والسلامة عبر الهاشات و MACs، والأصالة عبر الشهادات والـ PKI."
+  },
+  {
+   "id": "q3",
+   "concept_id": "handshake_step3_rsa",
+   "bloom_level": "Remember",
+   "question": "In the legacy RSA handshake, how is the session key established?",
+   "question_ar": "بمصافحة RSA القديمة، كيف يُنشأ مفتاح الجلسة؟",
+   "options": [
+    "Both parties derive it from a shared password.",
+    "The certificate authority generates it and signs it.",
+    "The client encrypts it with the server's public key.",
+    "The server encrypts it with the client's public key."
+   ],
+   "options_ar": [
+    "الطرفان يشتقّانه من كلمة مرور مشتركة.",
+    "جهة إصدار الشهادات تولّده وتوقّعه.",
+    "العميل يشفّره بالمفتاح العام للسيرفر.",
+    "السيرفر يشفّره بالمفتاح العام للعميل."
+   ],
+   "options_en": [
+    "Both parties derive it from a shared password.",
+    "The certificate authority generates it and signs it.",
+    "The client encrypts it with the server's public key.",
+    "The server encrypts it with the client's public key."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "In the legacy RSA handshake the client encrypts the session key with the server's public key, so only the server can recover it.",
+   "explanation_ar": "في مصافحة RSA القديمة يستخدم العميل مفتاح Public Key الخاص بالخادم لتشفير السرّ الأولي الذي تُشتق منه مفاتيح الجلسة. لا يستعيد السرّ إلا من يملك المفتاح الخاص المقابل."
+  },
+  {
+   "id": "q4",
+   "concept_id": "handshake_step3_ecdhe",
+   "bloom_level": "Understand",
+   "question": "What distinguishes the modern ECDHE handshake from the legacy RSA one?",
+   "question_ar": "شنو يميّز مصافحة ECDHE الحديثة عن مصافحة RSA القديمة؟",
+   "options": [
+    "Both derive the same session key through ephemeral curve shares.",
+    "The server reveals its private key for direct encryption.",
+    "The certificate authority creates and shares one session key.",
+    "The client sends a certificate so the server can verify it."
+   ],
+   "options_ar": [
+    "يشتق الطرفان مفتاح الجلسة عبر تبادل مفاتيح إهليلجي مؤقت.",
+    "يكشف السيرفر مفتاحه الخاص حتى يشفّر العميل بيانات الجلسة.",
+    "تولّد جهة الشهادات مفتاح الجلسة ثم تشاركه مع الطرفين.",
+    "يرسل العميل شهادة رقمية حتى يتحقق السيرفر من هويته."
+   ],
+   "options_en": [
+    "Both derive the same session key through ephemeral curve shares.",
+    "The server reveals its private key for direct encryption.",
+    "The certificate authority creates and shares one session key.",
+    "The client sends a certificate so the server can verify it."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "In the modern ECDHE handshake the client and server perform an Elliptic Curve Diffie-Hellman Ephemeral exchange to derive a shared session key, which also gives forward secrecy.",
+   "explanation_ar": "بالمصافحة ECDHE الحديثة يسوي العميل والسيرفر تبادل منحنيات إهليلجية مؤقّت باش يشتقّون مفتاح جلسة مشترك، وهالشي يعطي أيضاً سرية تقدّمية."
+  },
+  {
+   "id": "q5",
+   "concept_id": "handshake_order",
+   "bloom_level": "Analyze",
+   "question": "Which ordering of the TLS handshake steps is correct?",
+   "question_ar": "أي ترتيب لخطوات مصافحة TLS صحيح؟",
+   "options": [
+    "ServerHello, ClientHello, session key, key exchange, encrypted traffic.",
+    "ClientHello, ServerHello and certificate, key exchange, session key, encrypted traffic.",
+    "ClientHello, key exchange, ServerHello and certificate, session key, encrypted traffic.",
+    "ClientHello, ServerHello and certificate, session key, key exchange, encrypted traffic."
+   ],
+   "options_ar": [
+    "ServerHello، ثم ClientHello، ثم مفتاح الجلسة، ثم تبادل المفاتيح، ثم الحركة المشفّرة.",
+    "ClientHello، ثم ServerHello والشهادة، ثم تبادل المفاتيح، ثم مفتاح الجلسة، ثم الحركة المشفّرة.",
+    "ClientHello، ثم تبادل المفاتيح، ثم ServerHello والشهادة، ثم مفتاح الجلسة، ثم الحركة المشفّرة.",
+    "ClientHello، ثم ServerHello والشهادة، ثم مفتاح الجلسة، ثم تبادل المفاتيح، ثم الحركة المشفّرة."
+   ],
+   "options_en": [
+    "ServerHello, ClientHello, session key, key exchange, encrypted traffic.",
+    "ClientHello, ServerHello and certificate, key exchange, session key, encrypted traffic.",
+    "ClientHello, key exchange, ServerHello and certificate, session key, encrypted traffic.",
+    "ClientHello, ServerHello and certificate, session key, key exchange, encrypted traffic."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The order is fixed: the client greets first, the server answers with its certificate, the two exchange key material, the session key is derived, and only then does encrypted traffic flow.",
+   "explanation_ar": "الترتيب ثابت: العميل يسلّم أولاً، السيرفر يرد بشهادته، يتبادل الطرفان مواد المفتاح، يُشتق مفتاح الجلسة، وبعدها بس تبدأ الحركة المشفّرة."
+  },
+  {
+   "id": "q6",
+   "concept_id": "tls_pki_role",
+   "bloom_level": "Understand",
+   "question": "What role do certificates play inside the TLS handshake?",
+   "question_ar": "شنو دور الشهادات داخل مصافحة TLS؟",
+   "options": [
+    "They compress the traffic before transmission.",
+    "They generate the session key on both sides.",
+    "They provide trust in the identity of the server.",
+    "They encrypt the bulk of the application data."
+   ],
+   "options_ar": [
+    "تضغط الحركة قبل الإرسال.",
+    "تولّد مفتاح الجلسة على الطرفين.",
+    "توفّر الثقة بهوية السيرفر.",
+    "تشفّر معظم بيانات التطبيق."
+   ],
+   "options_en": [
+    "They compress the traffic before transmission.",
+    "They generate the session key on both sides.",
+    "They provide trust in the identity of the server.",
+    "They encrypt the bulk of the application data."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Certificates, backed by PKI, are what let the client trust that it is talking to the real server and not to an impostor.",
+   "explanation_ar": "يتيح التحقق من الشهادة عبر PKI للعميل التأكد من هوية الخادم المقصود وتمييزه عن خادم ينتحل هويته."
+  },
+  {
+   "id": "q7",
+   "concept_id": "email_pgp_vs_smime",
+   "bloom_level": "Understand",
+   "question": "How do PGP and S/MIME differ in their trust model?",
+   "question_ar": "شلون يختلف PGP و S/MIME بموديل الثقة؟",
+   "options": [
+    "Both rely exclusively on certificate authorities.",
+    "Both rely exclusively on users signing each other's keys.",
+    "PGP relies on PKI, while S/MIME uses a web of trust.",
+    "PGP uses a web of trust, while S/MIME relies on PKI."
+   ],
+   "options_ar": [
+    "كلاهما يعتمد حصرياً على جهات إصدار الشهادات.",
+    "كلاهما يعتمد حصرياً على توقيع المستخدمين مفاتيح بعضهم.",
+    "PGP يعتمد على PKI، و S/MIME يستخدم شبكة ثقة.",
+    "PGP يستخدم شبكة ثقة، و S/MIME يعتمد على PKI."
+   ],
+   "options_en": [
+    "Both rely exclusively on certificate authorities.",
+    "Both rely exclusively on users signing each other's keys.",
+    "PGP relies on PKI, while S/MIME uses a web of trust.",
+    "PGP uses a web of trust, while S/MIME relies on PKI."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The two secure-email standards differ in where trust comes from: PGP uses a web-of-trust model in which people sign each other's keys, while S/MIME is PKI-based and rests on formal certificate authorities.",
+   "explanation_ar": "يختلف المعياران في مصدر الثقة. يستخدم PGP شبكة ثقة يوقّع فيها المستخدمون مفاتيح بعضهم، بينما يعتمد S/MIME على PKI وجهات إصدار موثوقة."
+  },
+  {
+   "id": "q8",
+   "concept_id": "email_primitives",
+   "bloom_level": "Remember",
+   "question": "Which primitives do PGP and S/MIME both combine?",
+   "question_ar": "أي مكوّنات يجمعها PGP و S/MIME كلاهما؟",
+   "options": [
+    "Digital signatures, consensus and stronger key derivation.",
+    "Encryption, side-channel defences and trusted timestamps.",
+    "Hashing, compression and certificate revocation services.",
+    "Hashing, digital signatures and encryption for email security."
+   ],
+   "options_ar": [
+    "التواقيع الرقمية وآليات التوافق وتقوية اشتقاق المفاتيح.",
+    "التشفير ومقاومة القنوات الجانبية والطوابع الزمنية الموثوقة.",
+    "الهاش والضغط وخدمات إبطال الشهادات الرقمية المستخدمة.",
+    "الهاش والتواقيع والتشفير لحماية رسائل البريد الإلكتروني."
+   ],
+   "options_en": [
+    "Digital signatures, consensus and stronger key derivation.",
+    "Encryption, side-channel defences and trusted timestamps.",
+    "Hashing, compression and certificate revocation services.",
+    "Hashing, digital signatures and encryption for email security."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Both standards combine hashing with SHA-256 for integrity, digital signatures with RSA or ECC for authenticity, and encryption with AES for confidentiality.",
+   "explanation_ar": "المعياران يجمعان هاش SHA-256 للسلامة، وتواقيع رقمية بـ RSA أو ECC للأصالة، وتشفير AES للسرية."
+  },
+  {
+   "id": "q9",
+   "concept_id": "efail_case",
+   "bloom_level": "Analyze",
+   "question": "The EFAIL vulnerability of 2018 did not break any cipher. What does it demonstrate?",
+   "question_ar": "ثغرة EFAIL سنة 2018 ما كسرت أي شيفرة. شنو تبيّن؟",
+   "options": [
+    "That improper integration of components can leak plaintext.",
+    "That AES is unsuitable for encrypting email bodies.",
+    "That SHA-256 digests can be reversed by an attacker.",
+    "That certificate authorities are fundamentally untrustworthy."
+   ],
+   "options_ar": [
+    "إن التكامل الخاطئ بين المكوّنات قد يسرّب النص الصريح.",
+    "إن AES غير مناسب لتشفير أجسام رسائل البريد الإلكتروني.",
+    "إن SHA-256 يسمح بعكس البصمة واستعادة النص الأصلي.",
+    "إن جهات إصدار الشهادات لا يمكن الوثوق بها في أي تطبيق."
+   ],
+   "options_en": [
+    "That improper integration of components can leak plaintext.",
+    "That AES is unsuitable for encrypting email bodies.",
+    "That SHA-256 digests can be reversed by an attacker.",
+    "That certificate authorities are fundamentally untrustworthy."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "EFAIL showed that mixing HTML rendering with encrypted messages can leak plaintext — This example demonstrates that protocol design and implementation matter as much as the algorithms themselves.",
+   "explanation_ar": "ثغرة EFAIL بيّنت إن خلط عرض HTML مع الرسائل المشفّرة يقدر يسرّب النص الصريح — درس الفصل إن تصميم البروتوكول وتنفيذه مهمين بقدر الخوارزميات نفسها."
+  },
+  {
+   "id": "q10",
+   "concept_id": "blockchain_layers",
+   "bloom_level": "Remember",
+   "question": "Which three cryptographic layers are used in blockchain systems?",
+   "question_ar": "ما الطبقات التشفيرية الثلاث المستخدمة في أنظمة البلوك تشين؟",
+   "options": [
+    "Hashes, signatures and network consensus mechanisms.",
+    "Consensus, compression and symmetric cipher algorithms.",
+    "Digital signatures, VPN tunnels and secure key exchange.",
+    "Hashes, certificates and certificate revocation lists."
+   ],
+   "options_ar": [
+    "الهاشات والتواقيع الرقمية وآليات التوافق ضمن الشبكة.",
+    "التوافق والضغط وتشفير الكتل بخوارزميات متماثلة متنوعة.",
+    "التواقيع الرقمية وأنفاق VPN وتبادل المفاتيح الآمن بين الأطراف.",
+    "الهاشات والشهادات الرقمية وقوائم الإبطال في نظام PKI."
+   ],
+   "options_en": [
+    "Hashes, signatures and network consensus mechanisms.",
+    "Consensus, compression and symmetric cipher algorithms.",
+    "Digital signatures, VPN tunnels and secure key exchange.",
+    "Hashes, certificates and certificate revocation lists."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Blockchain systems such as Bitcoin and Ethereum use cryptography in three layers: hashes for immutability, digital signatures for transaction authenticity, and consensus mechanisms for agreement between nodes.",
+   "explanation_ar": "أنظمة البلوكتشين مثل Bitcoin و Ethereum تستخدم التشفير بثلاث طبقات: هاشات لعدم قابلية التغيير، وتواقيع رقمية لأصالة المعاملات، وآليات توافق للاتفاق بين العقد."
+  },
+  {
+   "id": "q11",
+   "concept_id": "blockchain_consensus",
+   "bloom_level": "Remember",
+   "question": "On what does the security of a blockchain consensus mechanism rest?",
+   "question_ar": "على شنو يرتكز أمن آلية التوافق بالبلوكتشين؟",
+   "options": [
+    "Fast network links among participating blockchain nodes.",
+    "Computational hardness or cryptographic commitment schemes.",
+    "The total number of certificates issued by network authorities.",
+    "Secrecy of the private key held by every network node."
+   ],
+   "options_ar": [
+    "سرعة الاتصال بين العقد المشاركة في شبكة البلوك تشين.",
+    "صعوبة المسائل الحسابية أو الالتزامات التشفيرية للشبكة.",
+    "العدد الإجمالي للشهادات الصادرة عن سلطات الشبكة.",
+    "سرية المفتاح الخاص الذي تحتفظ به كل عقدة في الشبكة."
+   ],
+   "options_en": [
+    "Fast network links among participating blockchain nodes.",
+    "Computational hardness or cryptographic commitment schemes.",
+    "The total number of certificates issued by network authorities.",
+    "Secrecy of the private key held by every network node."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Consensus security rests on computational hardness in Proof-of-Work or on cryptographic commitments in Proof-of-Stake.",
+   "explanation_ar": "أمن التوافق يرتكز على الصلابة الحسابية بـ Proof-of-Work أو على الالتزامات التشفيرية بـ Proof-of-Stake."
+  },
+  {
+   "id": "q12",
+   "concept_id": "bitcoin_overflow",
+   "bloom_level": "Analyze",
+   "question": "The 2010 Bitcoin overflow bug was not a cryptographic flaw. What does it show?",
+   "question_ar": "ثغرة overflow في Bitcoin سنة 2010 ما كانت خللاً تشفيرياً. شنو تبيّن؟",
+   "options": [
+    "That ECDSA signatures can be forged at low cost.",
+    "That consensus mechanisms are fundamentally unreliable.",
+    "Protocol correctness matters as much as cryptography.",
+    "That SHA-256 is too weak to secure a blockchain."
+   ],
+   "options_ar": [
+    "إن تزوير توقيعات ECDSA ممكن بكلفة منخفضة جداً.",
+    "إن آليات التوافق غير موثوقة بطبيعتها في الشبكات.",
+    "سلامة البروتوكول مهمة بقدر أهمية التشفير في النظام.",
+    "إن SHA-256 ضعيف أكثر من اللازم لحماية سلسلة الكتل."
+   ],
+   "options_en": [
+    "That ECDSA signatures can be forged at low cost.",
+    "That consensus mechanisms are fundamentally unreliable.",
+    "Protocol correctness matters as much as cryptography.",
+    "That SHA-256 is too weak to secure a blockchain."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The 2010 overflow bug let billions of coins be created through missing integer checks — a protocol flaw, not a cryptographic one — showing that protocol integrity is as important as the primitives themselves.",
+   "explanation_ar": "أتاح قصور التحقق من الأعداد الصحيحة عام 2010 إنشاء مليارات الوحدات النقدية بسبب تجاوز السعة. كان الخلل في البروتوكول لا في التشفير، وهو ما يبيّن أهمية سلامة البروتوكول نفسه."
+  }
+ ]
 }

@@ -38,36 +38,36 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Preparation scales features so none dominates and fixes k. Labels, sorting, deleting centres and doubling data are not preparation here.",
-   "explanation_ar": "التحضير يقيّم الخصائص كي لا تهيمن واحدة منها ويحدد k. أما التسميات والترتيب وحذف المراكز ومضاعفة البيانات فليست تحضيراً هنا."
+   "explanation_ar": "نحدّد عدد الـ Clusters بقيمة k، ونستخدم Feature Scaling حتى لا تهيمن خاصية على المسافة لمجرد أن قيمها أكبر عدديًا."
   },
   {
    "id": "q2",
    "concept_id": "initialize_step",
    "bloom_level": "Remember",
-   "question": "In the K-Means procedure, how are starting centroids chosen?",
-   "question_ar": "في إجراء K-Means، كيف تُختار المراكز البداية؟",
+   "question": "How can K-Means choose its initial centroids before the first assignment?",
+   "question_ar": "كيف يمكن اختيار الـ Centroids الأولية في K-Means قبل الإسناد الأول؟",
    "options": [
-    "From the final labels in this comparison",
-    "By sorting the output in this comparison",
-    "By deleting outliers for the stated task",
-    "At random or with K-Means++ in this case"
+    "By reading final cluster labels",
+    "By sorting final assignments",
+    "By removing all extreme values",
+    "Randomly or using K-Means++"
    ],
    "options_ar": [
-    "من التسميات النهائية في النموذج",
-    "بترتيب الناتج في النموذج للتنبؤ",
-    "بحذف النقاط الشاذة كقاعدة للفئة",
-    "عشوائياً أو بـ K-Means++ عملياً"
+    "من تسميات الـ Clusters النهائية",
+    "بفرز نتائج الإسناد النهائية",
+    "بحذف جميع القيم المتطرفة",
+    "عشوائيًا أو عبر K-Means++"
    ],
    "options_en": [
-    "From the final labels in this comparison",
-    "By sorting the output in this comparison",
-    "By deleting outliers for the stated task",
-    "At random or with K-Means++ in this case"
+    "By reading final cluster labels",
+    "By sorting final assignments",
+    "By removing all extreme values",
+    "Randomly or using K-Means++"
    ],
    "answer": "D",
    "correct": 3,
-   "explanation": "Initial centroids are random or selected by K-Means++. Final labels, output sorting and outlier deletion do not initialize the run.",
-   "explanation_ar": "تُختار المراكز البداية عشوائياً أو بـ K-Means++. أما التسميات النهائية وترتيب الناتج وحذف الشذوذ فلا تهيّئ التشغيل."
+   "explanation": "Initial centroids can be sampled randomly or selected using K-Means++. Final assignments are not available yet, and removing outliers alone does not choose the centres.",
+   "explanation_ar": "نختار المراكز الأولية عشوائيًا أو باستخدام K-Means++. لا تتوفر نتائج الإسناد النهائية بعد، وحذف القيم المتطرفة وحده لا يحدّد المراكز."
   },
   {
    "id": "q3",
@@ -125,14 +125,14 @@
    "answer": "C",
    "correct": 2,
    "explanation": "A centroid is replaced by the mean of its assigned points. Points do not move, labels are not created and k is unchanged.",
-   "explanation_ar": "يُستبدل المركز بمتوسط النقاط المسندة إليه. أما النقاط فلا تتحرك، والتسميات لا تُنشأ، و k لا يتغير."
+   "explanation_ar": "يُستبدل Centroid بمتوسط النقاط المسندة إليه. أما النقاط فلا تتحرك، والتسميات لا تُنشأ، و k لا يتغير."
   },
   {
    "id": "q5",
    "concept_id": "empty_cluster",
    "bloom_level": "Remember",
    "question": "In the K-Means procedure, what is done with an empty cluster?",
-   "question_ar": "في إجراء K-Means، ماذا يُفعل بالعنقود الفارغ؟",
+   "question_ar": "في K-Means، ما الإجراء الممكن عند ظهور Cluster فارغ مع الحفاظ على قيمة k؟",
    "options": [
     "It stays empty forever in practice",
     "It is re-seeded in this comparison",
@@ -154,19 +154,19 @@
    "answer": "B",
    "correct": 1,
    "explanation": "An empty cluster is re-seeded so the run can continue. It is not left empty, labelled, or merged with k.",
-   "explanation_ar": "تُعاد بذرة العنقود الفارغ كي يستمر التشغيل. لا يُترك فارغاً ولا يُوسم ولا يُدمج مع k."
+   "explanation_ar": "يمكن اختيار نقطة جديدة لتهيئة Centroid بديل ثم إعادة الإسناد. يختلف التعامل مع الـ Cluster الفارغ بحسب التنفيذ."
   },
   {
    "id": "q6",
    "concept_id": "repeat_pair",
    "bloom_level": "Remember",
-   "question": "In the K-Means procedure, which pair of steps is repeated?",
-   "question_ar": "في إجراء K-Means، أي خطتين تتكرران؟",
+   "question": "Which two steps repeat in the main K-Means loop?",
+   "question_ar": "ما الخطوتان اللتان تتكرّران في الحلقة الرئيسية لخوارزمية K-Means؟",
    "options": [
-    "Prepare, then label in practice",
-    "Sort, then prune for prediction",
-    "Vote, then store for prediction",
-    "Assign, then update in practice"
+    "Prepare, then label",
+    "Sort, then prune",
+    "Vote, then store",
+    "Assign, then update"
    ],
    "options_ar": [
     "التحضير ثم التسمية",
@@ -175,15 +175,15 @@
     "الإسناد ثم التحديث"
    ],
    "options_en": [
-    "Prepare, then label in practice",
-    "Sort, then prune for prediction",
-    "Vote, then store for prediction",
-    "Assign, then update in practice"
+    "Prepare, then label",
+    "Sort, then prune",
+    "Vote, then store",
+    "Assign, then update"
    ],
    "answer": "D",
    "correct": 3,
-   "explanation": "The loop alternates assignment and centroid update. Preparing, labelling, pruning and storage are not the repeated pair.",
-   "explanation_ar": "يتناوب الإجراء بين الإسناد وتحديث المركز. أما التحضير والتسمية والتقليم والتخزين فليسا الزوج المكرر."
+   "explanation": "K-Means assigns each point to the nearest centroid and then updates each nonempty cluster's centroid to the mean of its assigned points. Preparation and initialization precede this loop.",
+   "explanation_ar": "في كل دورة من K-Means نُسنِد كل نقطة إلى أقرب Centroid ثم نحدّث Centroid كل Cluster غير فارغ بحساب متوسط كل إحداثي لنقاطه. تسبق التهيئة هذه الحلقة."
   },
   {
    "id": "q7",
@@ -198,7 +198,7 @@
     "A new point arrives in this comparison"
    ],
    "options_ar": [
-    "لا تغيّر أي نقطة عنقودها للفئة",
+    "عند ثبات إسنادات جميع النقاط",
     "تُضاف تسمية عملياً لهذه الحالة",
     "يصبح k صفراً في النموذج للتنبؤ",
     "تصل نقطة جديدة للمقارنة كإجابة"
@@ -212,7 +212,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "The run stops when assignments no longer change. Adding labels, setting k to zero and new points are not the stop rule.",
-   "explanation_ar": "يتوقف التشغيل حين لا تغيّر أي نقطة عنقودها. أما إضافة التسميات أو جعل k صفراً أو وصول نقطة جديدة فليست شرط التوقف."
+   "explanation_ar": "عند ثبات الإسناد تبقى كل نقطة في الـ Cluster نفسه بين جولتين متتاليتين، فيمكن إيقاف K-Means."
   },
   {
    "id": "q8",
@@ -247,8 +247,8 @@
    "id": "q9",
    "concept_id": "stop_round_limit",
    "bloom_level": "Remember",
-   "question": "In K-Means clustering, what other stop condition limits the run?",
-   "question_ar": "في تجميع K-Means، ما شرط الإيقاف الآخر الذي يحدّد التشغيل؟",
+   "question": "In K-Means, what limit ensures termination even if assignments have not stabilized?",
+   "question_ar": "في K-Means، ما القيد الذي يضمن انتهاء التشغيل حتى إذا لم تستقر إسنادات النقاط؟",
    "options": [
     "A minimum label count in this case",
     "A maximum round limit in this case",

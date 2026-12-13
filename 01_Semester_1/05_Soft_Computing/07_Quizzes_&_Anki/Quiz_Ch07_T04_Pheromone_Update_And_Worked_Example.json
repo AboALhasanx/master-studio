@@ -131,8 +131,8 @@
    "id": "q5",
    "concept_id": "s7_no_evaporation_range",
    "bloom_level": "Apply",
-   "question": "In the worked example, why does the no-evaporation case show only a narrow range of pheromone values?",
-   "question_ar": "في المثال المعمول، لماذا يُظهر غياب التبخر مدى ضيقاً من قيم الفيرومون؟",
+   "question": "In ACO all edges start with pheromone 1 and receive deposits between 0.01 and 0.03 without evaporation. Why are the resulting values close after one update?",
+   "question_ar": "في ACO تبدأ كل الحواف بفيرومون مقداره 1، وتُضاف إيداعات بين 0.01 و0.03 دون تبخّر. لماذا تتقارب القيم بعد دورة واحدة؟",
    "options": [
     "Pheromone is normalised to a single value as an answer for the class in this case for prediction",
     "All edges keep their initial value of one and only small deposits are added for the model output",
@@ -189,8 +189,8 @@
    "id": "q7",
    "concept_id": "s7_after_update_shift",
    "bloom_level": "Understand",
-   "question": "After the pheromone update in the four-city example, why does city B gain probability at the expense of D?",
-   "question_ar": "بعد تحديث الفيرومون في مثال المدن الأربع، لماذا تكتسب المدينة B احتمالاً على حساب D؟",
+   "question": "In ACO, AB and AD initially have equal trails and heuristic values. Two ants traverse AB and only one traverses AD, with equal deposits per traversal and uniform evaporation. Why does B become more likely than D from A?",
+   "question_ar": "في ACO تتساوى جاذبية المسارين من A إلى B وD في البداية. سلكت نملتان الحافة AB وسلكت واحدة فقط AD، بإيداعات متساوية وتبخّر موحّد. لماذا يرجح اختيار B على D بعد التحديث؟",
    "options": [
     "The edge to B gained more pheromone than the edge to D because it lay on both tours for the model output",
     "City B became closer to C after the update for prediction for the method in this setting for the learner",
@@ -211,8 +211,8 @@
    ],
    "answer": "A",
    "correct": 0,
-   "explanation": "Pheromone on the shared edge rises most, shifting the combined probability toward B even though D is nearer.",
-   "explanation_ar": "يرتفع الفيرومون على الحافة المشتركة أكثر، فينزاح الاحتمال المركب نحو B رغم قرب D."
+   "explanation": "AB receives two deposits and AD one. With equal initial attractiveness and evaporation, the stronger trail favours B.",
+   "explanation_ar": "تلقّت الحافة AB إيداعين والحافة AD إيداعًا واحدًا. ومع تساوي الجاذبية الابتدائية والتبخّر، يصبح أثر الفيرومون على AB أقوى."
   },
   {
    "id": "q8",
@@ -241,7 +241,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Typical ACO settings put m at about the number of cities, with alpha one, beta two to five, and rho zero point one to zero point five.",
-   "explanation_ar": "الإعدادات النموذجية تجعل m نحو عدد المدن، وألفا واحد وبيتا من اثنين إلى خمسة ورو من 0.1 إلى 0.5."
+   "explanation_ar": "في الإعدادات النموذجية لخوارزمية ACO يقارب m عدد المدن، وتساوي ألفا واحدًا، وتتراوح بيتا من اثنين إلى خمسة، ورو من 0.1 إلى 0.5."
   },
   {
    "id": "q9",
@@ -299,7 +299,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "ACO fits graph and routing problems such as travelling salesman, vehicle routing, and network routing.",
-   "explanation_ar": "يناسب تحسين مستعمرة النمل مسائل الرسوم والتوجيه مثل بائع متجول وتوجيه المركبات وتوجيه الشبكات."
+   "explanation_ar": "تناسب ACO مسائل الرسوم البيانية والتوجيه، مثل البائع المتجوّل وتوجيه المركبات والشبكات."
   }
  ]
 }

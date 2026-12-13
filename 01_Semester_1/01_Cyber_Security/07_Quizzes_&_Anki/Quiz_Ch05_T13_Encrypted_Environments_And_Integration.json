@@ -1,392 +1,392 @@
 {
-  "schema_version": 2,
-  "subject_id": "01_Cyber_Security",
-  "subject_title": "الأمن السيبراني",
-  "semester": 1,
-  "semester_label": "كورس أول",
-  "instructor_ar": "أ.م.د. هدى لفتة مجيد",
-  "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
-  "subject": "01_Cyber_Security",
-  "quiz_id": "Quiz_Ch05_T13_Encrypted_Environments_And_Integration",
-  "topic": "IDS/IPS in encrypted environments, integration and reliability",
-  "topic_ar": "IDS/IPS في البيئات المشفّرة والتكامل والموثوقية",
-  "questions": [
-    {
-      "id": "q1",
-      "concept_id": "enc_three_solutions",
-      "bloom_level": "Remember",
-      "question": "Which three solutions enable inspection of encrypted traffic?",
-      "question_ar": "ما الحلول الثلاثة التي تتيح فحص الحركة المشفرة؟",
-      "options": [
-        "Key escrow, password recovery and forced downgrade.",
-        "Packet replay, header stripping and port mirroring.",
-        "Signature compression, log rotation and sampling.",
-        "TLS termination, metadata analysis, and flow analytics."
-      ],
-      "options_ar": [
-        "إيداع المفاتيح واستعادة كلمات المرور والتخفيض القسري.",
-        "إعادة إرسال الحزم ونزع الترويسات ونسخ المنافذ.",
-        "ضغط التوقيعات وتدوير السجلات وأخذ العيّنات.",
-        "إنهاء TLS وتحليل الميتاداتا وتحليلات الترافيك."
-      ],
-      "options_en": [
-        "Key escrow, password recovery and forced downgrade.",
-        "Packet replay, header stripping and port mirroring.",
-        "Signature compression, log rotation and sampling.",
-        "TLS termination, metadata analysis, and flow analytics."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "The three routes are to decrypt at a termination point, to analyse handshake metadata, or to model traffic statistics with machine learning.",
-      "explanation_ar": "الطرق الثلاث هي فكّ التشفير عند نقطة إنهاء، أو تحليل ميتاداتا المصافحة، أو نمذجة إحصاءات الترافيك بتعلّم الآلة."
-    },
-    {
-      "id": "q2",
-      "concept_id": "enc_tls_termination_cost",
-      "bloom_level": "Understand",
-      "question": "What is the cost of using TLS termination to inspect encrypted traffic?",
-      "question_ar": "شنو ثمن استخدام إنهاء TLS لفحص الترافيك المشفّر؟",
-      "options": [
-        "The clients must disable certificate validation.",
-        "The server must publish its private key publicly.",
-        "The termination point becomes a high-value target.",
-        "The traffic can no longer be re-encrypted afterwards."
-      ],
-      "options_ar": [
-        "العملاء لازم يعطّلون التحقّق من الشهادات.",
-        "السيرفر لازم ينشر مفتاحه الخاص علناً.",
-        "نقطة الإنهاء تصير هدفاً عالي القيمة.",
-        "الترافيك ما يمكن إعادة تشفيره بعدها."
-      ],
-      "options_en": [
-        "The clients must disable certificate validation.",
-        "The server must publish its private key publicly.",
-        "The termination point becomes a high-value target.",
-        "The traffic can no longer be re-encrypted afterwards."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "Decrypting in the middle means the middle holds the plaintext and the keys, which concentrates risk exactly where the inspection happens.",
-      "explanation_ar": "فكّ التشفير بالوسط يعني إن الوسط يحمل النص الصريح والمفاتيح، وهذا يجمّع الخطر بالضبط وين يصير الفحص."
-    },
-    {
-      "id": "q3",
-      "concept_id": "enc_metadata",
-      "bloom_level": "Understand",
-      "question": "What does metadata analysis inspect instead of the payload?",
-      "question_ar": "شنو يحلّل تحليل الميتاداتا بدل الحمولة؟",
-      "options": [
-        "The private keys stored on the server.",
-        "The certificate revocation lists.",
-        "Handshake fingerprints such as JA3.",
-        "The plaintext of the application messages."
-      ],
-      "options_ar": [
-        "المفاتيح الخاصة المحفوظة على خادم التطبيق.",
-        "قوائم إبطال الشهادات الخاصة بخدمات الخادم.",
-        "بصمات المصافحة الشبكية مثل JA3 وخصائصها.",
-        "النص الصريح لرسائل التطبيق بعد فك التشفير."
-      ],
-      "options_en": [
-        "The private keys stored on the server.",
-        "The certificate revocation lists.",
-        "Handshake fingerprints such as JA3.",
-        "The plaintext of the application messages."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "The handshake itself is visible even when the payload is not, so its fingerprint can identify a client or a tool without decrypting anything.",
-      "explanation_ar": "المصافحة نفسها مرئية حتى لو الحمولة مو مرئية، فبصمتها تقدر تعرّف عميلاً أو أداة بلا فكّ أي تشفير."
-    },
-    {
-      "id": "q4",
-      "concept_id": "enc_eta",
-      "bloom_level": "Remember",
-      "question": "What does encrypted traffic analytics rely on?",
-      "question_ar": "على شنو يعتمد تحليل الترافيك المشفّر؟",
-      "options": [
-        "Certificate pinning at the network edge.",
-        "Models analyse network-flow statistics.",
-        "A complete copy of every decrypted payload.",
-        "Brute-forcing the session keys in real time."
-      ],
-      "options_ar": [
-        "تثبيت الشهادات الرقمية عند حافة الشبكة.",
-        "موديلات تعلّم آلي على إحصاءات الترافيك.",
-        "نسخة كاملة من الحمولات بعد فك تشفيرها.",
-        "كسر مفاتيح الجلسة بالقوة الغاشمة فورياً."
-      ],
-      "options_en": [
-        "Certificate pinning at the network edge.",
-        "Models analyse network-flow statistics.",
-        "A complete copy of every decrypted payload.",
-        "Brute-forcing the session keys in real time."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "It learns what flows look like rather than what they contain, which is why it works without decryption.",
-      "explanation_ar": "يتعلّم شكل التدفقات مو محتواها، ولهذا يشتغل بلا فكّ تشفير."
-    },
-    {
-      "id": "q5",
-      "concept_id": "enc_gmm_formula",
-      "bloom_level": "Remember",
-      "question": "How is the probability density of a flow modelled in that section?",
-      "question_ar": "كيف تُنمذَج كثافة احتمال التدفق بذلك القسم؟",
-      "options": [
-        "A weighted sum of Gaussian components.",
-        "A uniform distribution of feature values.",
-        "One Gaussian fitted to the observed traffic.",
-        "Product of individual feature marginals."
-      ],
-      "options_ar": [
-        "مجموع مرجّح من مكوّنات Gaussian.",
-        "توزيع منتظم لقيم السمات في الفضاء.",
-        "توزيع Gaussian واحد ملائم لحركة المرور.",
-        "حاصل ضرب التوزيعات الهامشية للسمات."
-      ],
-      "options_en": [
-        "A weighted sum of Gaussian components.",
-        "A uniform distribution of feature values.",
-        "One Gaussian fitted to the observed traffic.",
-        "Product of individual feature marginals."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "A mixture allows one model to represent several normal modes of behaviour instead of assuming a single cluster.",
-      "explanation_ar": "الخليط يسمح لنموذج واحد يمثّل عدة أنماط طبيعية للسلوك بدل ما يفترض عنقوداً واحداً."
-    },
-    {
-      "id": "q6",
-      "concept_id": "enc_gmm_threshold",
-      "bloom_level": "Understand",
-      "question": "What does a flow probability below the threshold indicate?",
-      "question_ar": "شنو يعني احتمال تدفق أقل من العتبة؟",
-      "options": [
-        "That the threshold was set in the wrong direction.",
-        "That the flow deviates from the trained model.",
-        "That the model has not completed its training.",
-        "That the flow matches a previously known attack."
-      ],
-      "options_ar": [
-        "إن العتبة مضبوطة بالمقلوب.",
-        "إن التدفق شاذ بالنسبة للنموذج.",
-        "إن النموذج ما اندرّب بعد.",
-        "إن التدفق بالتأكيد هجوم معروف."
-      ],
-      "options_en": [
-        "That the threshold was set in the wrong direction.",
-        "That the flow deviates from the trained model.",
-        "That the model has not completed its training.",
-        "That the flow matches a previously known attack."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "Low likelihood means the flow does not resemble the learned normal modes, which is suspicion and not proof.",
-      "explanation_ar": "الاحتمال المنخفض يعني إن التدفق ما يشبه الأنماط الطبيعية المتعلَّمة، وهذا شك مو دليل."
-    },
-    {
-      "id": "q7",
-      "concept_id": "enc_features",
-      "bloom_level": "Remember",
-      "question": "Which features does the model use for encrypted traffic?",
-      "question_ar": "أي سمات يستخدمها النموذج للترافيك المشفّر؟",
-      "options": [
-        "Payload keywords and regular expressions.",
-        "Usernames and password hashes.",
-        "Certificate subject and issuer names.",
-        "Packet size, timing and direction."
-      ],
-      "options_ar": [
-        "كلمات مفتاحية بالحمولة وتعبيرات نمطية.",
-        "أسماء المستخدمين وهاشات كلمات المرور.",
-        "اسم مالك الشهادة والجهة التي أصدرتها رقمياً.",
-        "حجم الحزمة وتوقيتها واتجاه حركة البيانات."
-      ],
-      "options_en": [
-        "Payload keywords and regular expressions.",
-        "Usernames and password hashes.",
-        "Certificate subject and issuer names.",
-        "Packet size, timing and direction."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "Those three survive encryption because they describe the shape of the conversation rather than its content.",
-      "explanation_ar": "هذي الثلاثة تنجو من التشفير لأنها تصف شكل المحادثة مو محتواها."
-    },
-    {
-      "id": "q8",
-      "concept_id": "case_snort_suricata",
-      "bloom_level": "Remember",
-      "question": "What did Suricata add that Snort did not originally offer?",
-      "question_ar": "شنو أضافت Suricata وما كان Snort يقدّمه أصلاً؟",
-      "options": [
-        "Multithreaded performance for high-throughput networks.",
-        "Hardware acceleration through a dedicated network card.",
-        "A closed signature format that prevents sharing.",
-        "The first anomaly-detection engine for network traffic."
-      ],
-      "options_ar": [
-        "أداء متعدّد الخيوط للشبكات عالية الإنتاجية.",
-        "تسريع عتادي باستخدام بطاقة شبكة مخصصة.",
-        "صيغة توقيعات مغلقة لا يمكن مشاركتها خارجياً.",
-        "أول محرك كشف شذوذ لحركة الشبكات الحديثة."
-      ],
-      "options_en": [
-        "Multithreaded performance for high-throughput networks.",
-        "Hardware acceleration through a dedicated network card.",
-        "A closed signature format that prevents sharing.",
-        "The first anomaly-detection engine for network traffic."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "Snort became the open-source standard, and Suricata addressed the throughput ceiling with multithreading.",
-      "explanation_ar": "أصبح Snort معياراً متاح الشيفرة، وعالج Suricata محدودية الإنتاجية باستخدام الخيوط المتعددة."
-    },
-    {
-      "id": "q9",
-      "concept_id": "siem_role",
-      "bloom_level": "Remember",
-      "question": "What does a SIEM system do with IDS/IPS alerts?",
-      "question_ar": "شنو يسوي نظام SIEM بتنبيهات IDS/IPS؟",
-      "options": [
-        "It re-encrypts the traffic for storage.",
-        "It replaces the signature database entirely.",
-        "It automatically blocks the offending host.",
-        "It correlates events from multiple sources."
-      ],
-      "options_ar": [
-        "يعيد تشفير الترافيك للتخزين.",
-        "يستبدل قاعدة التوقيعات بالكامل.",
-        "يحجب المضيف المخالف تلقائياً.",
-        "يربط الأحداث عبر مصادر متعددة."
-      ],
-      "options_en": [
-        "It re-encrypts the traffic for storage.",
-        "It replaces the signature database entirely.",
-        "It automatically blocks the offending host.",
-        "It correlates events from multiple sources."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "Its value is correlation: a single alert is weak evidence, but several related events together justify an incident.",
-      "explanation_ar": "قيمته بالربط: تنبيه واحد دليل ضعيف، لكن عدة أحداث مترابطة تبرّر إعلان حادثة."
-    },
-    {
-      "id": "q10",
-      "concept_id": "soar_role",
-      "bloom_level": "Remember",
-      "question": "What does a SOAR platform contribute?",
-      "question_ar": "شنو تساهم به منصّة SOAR؟",
-      "options": [
-        "It automates the response actions.",
-        "It signs the alerts cryptographically.",
-        "It stores the raw packet captures.",
-        "It correlates the events into incidents."
-      ],
-      "options_ar": [
-        "يؤتمت إجراءات الاستجابة.",
-        "يوقّع التنبيهات تشفيرياً.",
-        "يخزّن التقاطات الحزم الخام.",
-        "يربط الأحداث إلى حوادث."
-      ],
-      "options_en": [
-        "It automates the response actions.",
-        "It signs the alerts cryptographically.",
-        "It stores the raw packet captures.",
-        "It correlates the events into incidents."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "SIEM decides that something is an incident, while SOAR carries out the playbook, such as opening a ticket or isolating a host.",
-      "explanation_ar": "SIEM يقرّر إن شيئاً حادثة، و SOAR ينفّذ الخطة، مثل فتح تذكرة أو عزل مضيف."
-    },
-    {
-      "id": "q11",
-      "concept_id": "siem_correlation_formula",
-      "bloom_level": "Remember",
-      "question": "How is the correlation score of evidence computed?",
-      "question_ar": "كيف تُحسب نتيجة ربط الأدلة؟",
-      "options": [
-        "A weighted sum of the individual evidence items.",
-        "The maximum weight among all evidence items.",
-        "The count of evidence items divided by their weights.",
-        "A weighted product of the individual evidence items."
-      ],
-      "options_ar": [
-        "مجموع مرجّح لبنود الأدلة المنفردة.",
-        "أكبر وزن بين جميع بنود الأدلة الأمنية.",
-        "عدد بنود الأدلة مقسوماً على أوزانها.",
-        "حاصل ضرب مرجّح لبنود الأدلة المنفردة."
-      ],
-      "options_en": [
-        "A weighted sum of the individual evidence items.",
-        "The maximum weight among all evidence items.",
-        "The count of evidence items divided by their weights.",
-        "A weighted product of the individual evidence items."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "Each piece of evidence contributes in proportion to its weight, and the total is compared against a threshold.",
-      "explanation_ar": "كل بند دليل يساهم بنسبة وزنه، والمجموع يُقارن بعتبة."
-    },
-    {
-      "id": "q12",
-      "concept_id": "ng_cloud_native",
-      "bloom_level": "Remember",
-      "question": "What traffic does a cloud-native IDS mainly monitor?",
-      "question_ar": "أي ترافيك يراقبه نظام كشف سحابي المنشأ أساساً؟",
-      "options": [
-        "Traffic exchanged only between different cloud providers.",
-        "East-west traffic inside virtualised networks.",
-        "North-south traffic at the physical perimeter.",
-        "Only traffic that leaves the cloud provider."
-      ],
-      "options_ar": [
-        "الترافيك بين مزودي الخدمات السحابية المختلفين فقط.",
-        "ترافيك الشرق-الغرب داخل الشبكات الافتراضية.",
-        "ترافيك الشمال-الجنوب عند المحيط الفيزيائي.",
-        "فقط الترافيك اللي يخرج من مزوّد السحابة."
-      ],
-      "options_en": [
-        "Traffic exchanged only between different cloud providers.",
-        "East-west traffic inside virtualised networks.",
-        "North-south traffic at the physical perimeter.",
-        "Only traffic that leaves the cloud provider."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "In cloud fabrics most of the interesting traffic never crosses the old perimeter, so sensors move inside the virtual network.",
-      "explanation_ar": "ببيئات السحابة أغلب الترافيك المهم ما يعبر المحيط القديم أبداً، فالمستشعرات تنتقل داخل الشبكة الافتراضية."
-    },
-    {
-      "id": "q13",
-      "concept_id": "ng_adversarial_ml",
-      "bloom_level": "Understand",
-      "question": "What distinguishes evasion from poisoning as adversarial ML attacks?",
-      "question_ar": "شنو يميّز التهرّب عن التسميم كهجمات على التعلّم الآلي؟",
-      "options": [
-        "Evasion corrupts the training data; poisoning manipulates input.",
-        "Evasion is passive; poisoning requires physical access.",
-        "Evasion alters input; poisoning corrupts training data.",
-        "Evasion targets the sensor; poisoning targets the network."
-      ],
-      "options_ar": [
-        "التهرّب يفسد بيانات التدريب، والتسميم يتلاعب بالمدخل.",
-        "التهرّب سلبي، والتسميم يشترط وصولاً فيزيائياً.",
-        "التهرب يتلاعب بالمدخل، والتسميم يفسد بيانات التدريب.",
-        "التهرّب يستهدف المستشعر، والتسميم يستهدف الشبكة."
-      ],
-      "options_en": [
-        "Evasion corrupts the training data; poisoning manipulates input.",
-        "Evasion is passive; poisoning requires physical access.",
-        "Evasion alters input; poisoning corrupts training data.",
-        "Evasion targets the sensor; poisoning targets the network."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "One is an attack at inference time on a single input, the other is an attack at training time on the model's entire worldview.",
-      "explanation_ar": "واحد هجوم وقت الاستدلال على مدخل واحد، والثاني هجوم وقت التدريب على رؤية النموذج كلها."
-    }
-  ]
+ "schema_version": 2,
+ "subject_id": "01_Cyber_Security",
+ "subject_title": "الأمن السيبراني",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.م.د. هدى لفتة مجيد",
+ "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
+ "subject": "01_Cyber_Security",
+ "quiz_id": "Quiz_Ch05_T13_Encrypted_Environments_And_Integration",
+ "topic": "IDS/IPS in encrypted environments, integration and reliability",
+ "topic_ar": "IDS/IPS في البيئات المشفّرة والتكامل والموثوقية",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "enc_three_solutions",
+   "bloom_level": "Remember",
+   "question": "Which three solutions enable inspection of encrypted traffic?",
+   "question_ar": "ما الحلول الثلاثة التي تتيح فحص الحركة المشفرة؟",
+   "options": [
+    "Key escrow, password recovery and forced downgrade.",
+    "Packet replay, header stripping and port mirroring.",
+    "Signature compression, log rotation and sampling.",
+    "TLS termination, metadata analysis, and flow analytics."
+   ],
+   "options_ar": [
+    "إيداع المفاتيح واستعادة كلمات المرور والتخفيض القسري.",
+    "إعادة إرسال الحزم ونزع الترويسات ونسخ المنافذ.",
+    "ضغط التوقيعات وتدوير السجلات وأخذ العيّنات.",
+    "إنهاء TLS وتحليل الميتاداتا وتحليلات الترافيك."
+   ],
+   "options_en": [
+    "Key escrow, password recovery and forced downgrade.",
+    "Packet replay, header stripping and port mirroring.",
+    "Signature compression, log rotation and sampling.",
+    "TLS termination, metadata analysis, and flow analytics."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The three routes are to decrypt at a termination point, to analyse handshake metadata, or to model traffic statistics with machine learning.",
+   "explanation_ar": "الطرق الثلاث هي فكّ التشفير عند نقطة إنهاء، أو تحليل ميتاداتا المصافحة، أو نمذجة إحصاءات الترافيك بتعلّم الآلة."
+  },
+  {
+   "id": "q2",
+   "concept_id": "enc_tls_termination_cost",
+   "bloom_level": "Understand",
+   "question": "What is the cost of using TLS termination to inspect encrypted traffic?",
+   "question_ar": "شنو ثمن استخدام إنهاء TLS لفحص الترافيك المشفّر؟",
+   "options": [
+    "The clients must disable certificate validation.",
+    "The server must publish its private key publicly.",
+    "The termination point becomes a high-value target.",
+    "The traffic can no longer be re-encrypted afterwards."
+   ],
+   "options_ar": [
+    "العملاء لازم يعطّلون التحقّق من الشهادات.",
+    "السيرفر لازم ينشر مفتاحه الخاص علناً.",
+    "نقطة الإنهاء تصير هدفاً عالي القيمة.",
+    "الترافيك ما يمكن إعادة تشفيره بعدها."
+   ],
+   "options_en": [
+    "The clients must disable certificate validation.",
+    "The server must publish its private key publicly.",
+    "The termination point becomes a high-value target.",
+    "The traffic can no longer be re-encrypted afterwards."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Decrypting in the middle means the middle holds the plaintext and the keys, which concentrates risk exactly where the inspection happens.",
+   "explanation_ar": "فكّ التشفير بالوسط يعني إن الوسط يحمل النص الصريح والمفاتيح، وهذا يجمّع الخطر بالضبط وين يصير الفحص."
+  },
+  {
+   "id": "q3",
+   "concept_id": "enc_metadata",
+   "bloom_level": "Understand",
+   "question": "What does metadata analysis inspect instead of the payload?",
+   "question_ar": "شنو يحلّل تحليل الميتاداتا بدل الحمولة؟",
+   "options": [
+    "The private keys stored on the server.",
+    "The certificate revocation lists.",
+    "Handshake fingerprints such as JA3.",
+    "The plaintext of the application messages."
+   ],
+   "options_ar": [
+    "المفاتيح الخاصة المحفوظة على خادم التطبيق.",
+    "قوائم إبطال الشهادات الخاصة بخدمات الخادم.",
+    "بصمات المصافحة الشبكية مثل JA3 وخصائصها.",
+    "النص الصريح لرسائل التطبيق بعد فك التشفير."
+   ],
+   "options_en": [
+    "The private keys stored on the server.",
+    "The certificate revocation lists.",
+    "Handshake fingerprints such as JA3.",
+    "The plaintext of the application messages."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The handshake itself is visible even when the payload is not, so its fingerprint can identify a client or a tool without decrypting anything.",
+   "explanation_ar": "قد تظل بعض خصائص المصافحة ظاهرة رغم تشفير الحمولة. ويمكن أن تساعد بصمتها في تمييز نوع العميل أو الأداة من دون قراءة المحتوى."
+  },
+  {
+   "id": "q4",
+   "concept_id": "enc_eta",
+   "bloom_level": "Remember",
+   "question": "What does encrypted traffic analytics rely on?",
+   "question_ar": "على شنو يعتمد تحليل الترافيك المشفّر؟",
+   "options": [
+    "Certificate pinning at the network edge.",
+    "Models analyse network-flow statistics.",
+    "A complete copy of every decrypted payload.",
+    "Brute-forcing the session keys in real time."
+   ],
+   "options_ar": [
+    "تثبيت الشهادات الرقمية عند حافة الشبكة.",
+    "موديلات تعلّم آلي على إحصاءات الترافيك.",
+    "نسخة كاملة من الحمولات بعد فك تشفيرها.",
+    "كسر مفاتيح الجلسة بالقوة الغاشمة فورياً."
+   ],
+   "options_en": [
+    "Certificate pinning at the network edge.",
+    "Models analyse network-flow statistics.",
+    "A complete copy of every decrypted payload.",
+    "Brute-forcing the session keys in real time."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "It learns what flows look like rather than what they contain, which is why it works without decryption.",
+   "explanation_ar": "يتعلّم النموذج خصائص التدفقات لا محتوى الرسائل، لذلك يمكنه تحليلها دون فك تشفير الحمولة."
+  },
+  {
+   "id": "q5",
+   "concept_id": "enc_gmm_formula",
+   "bloom_level": "Remember",
+   "question": "When encrypted flow features are modeled with a GMM, how is the probability density of a flow computed?",
+   "question_ar": "في نمذجة سمات التدفّقات المشفّرة باستخدام GMM، كيف تُحسب كثافة احتمال التدفّق؟",
+   "options": [
+    "A weighted sum of Gaussian components.",
+    "A uniform distribution of feature values.",
+    "One Gaussian fitted to the observed traffic.",
+    "Product of individual feature marginals."
+   ],
+   "options_ar": [
+    "مجموع مرجّح من مكوّنات Gaussian.",
+    "توزيع منتظم لقيم السمات في الفضاء.",
+    "توزيع Gaussian واحد ملائم لحركة المرور.",
+    "حاصل ضرب التوزيعات الهامشية للسمات."
+   ],
+   "options_en": [
+    "A weighted sum of Gaussian components.",
+    "A uniform distribution of feature values.",
+    "One Gaussian fitted to the observed traffic.",
+    "Product of individual feature marginals."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "A mixture allows one model to represent several normal modes of behaviour instead of assuming a single cluster.",
+   "explanation_ar": "يسمح GMM بتمثيل عدة أنماط للسلوك بمجموع مرجّح من توزيعات Gaussian بدل افتراض توزيع واحد."
+  },
+  {
+   "id": "q6",
+   "concept_id": "enc_gmm_threshold",
+   "bloom_level": "Understand",
+   "question": "What does a flow probability below the threshold indicate?",
+   "question_ar": "شنو يعني احتمال تدفق أقل من العتبة؟",
+   "options": [
+    "That the threshold was set in the wrong direction.",
+    "That the flow deviates from the trained model.",
+    "That the model has not completed its training.",
+    "That the flow matches a previously known attack."
+   ],
+   "options_ar": [
+    "إن العتبة مضبوطة بالمقلوب.",
+    "إن التدفق شاذ بالنسبة للنموذج.",
+    "إن النموذج ما اندرّب بعد.",
+    "إن التدفق بالتأكيد هجوم معروف."
+   ],
+   "options_en": [
+    "That the threshold was set in the wrong direction.",
+    "That the flow deviates from the trained model.",
+    "That the model has not completed its training.",
+    "That the flow matches a previously known attack."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Low likelihood means the flow does not resemble the learned normal modes, which is suspicion and not proof.",
+   "explanation_ar": "يعني الاحتمال المنخفض أن التدفق لا يشبه الأنماط الطبيعية التي تعلّمها النموذج. وهذا مؤشر يستدعي التحقق، لا دليل قاطع على ضرر."
+  },
+  {
+   "id": "q7",
+   "concept_id": "enc_features",
+   "bloom_level": "Remember",
+   "question": "Which features does the model use for encrypted traffic?",
+   "question_ar": "أي سمات يستخدمها النموذج للترافيك المشفّر؟",
+   "options": [
+    "Payload keywords and regular expressions.",
+    "Usernames and password hashes.",
+    "Certificate subject and issuer names.",
+    "Packet size, timing and direction."
+   ],
+   "options_ar": [
+    "كلمات مفتاحية بالحمولة وتعبيرات نمطية.",
+    "أسماء المستخدمين وهاشات كلمات المرور.",
+    "اسم مالك الشهادة والجهة التي أصدرتها رقمياً.",
+    "حجم الحزمة وتوقيتها واتجاه حركة البيانات."
+   ],
+   "options_en": [
+    "Payload keywords and regular expressions.",
+    "Usernames and password hashes.",
+    "Certificate subject and issuer names.",
+    "Packet size, timing and direction."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Those three survive encryption because they describe the shape of the conversation rather than its content.",
+   "explanation_ar": "تصف الخصائص الثلاث نمط تبادل البيانات لا مضمون الرسائل، ولذلك يمكن ملاحظتها حتى عند تشفير المحتوى."
+  },
+  {
+   "id": "q8",
+   "concept_id": "case_snort_suricata",
+   "bloom_level": "Remember",
+   "question": "What did Suricata add that Snort did not originally offer?",
+   "question_ar": "شنو أضافت Suricata وما كان Snort يقدّمه أصلاً؟",
+   "options": [
+    "Multithreaded performance for high-throughput networks.",
+    "Hardware acceleration through a dedicated network card.",
+    "A closed signature format that prevents sharing.",
+    "The first anomaly-detection engine for network traffic."
+   ],
+   "options_ar": [
+    "أداء متعدّد الخيوط للشبكات عالية الإنتاجية.",
+    "تسريع عتادي باستخدام بطاقة شبكة مخصصة.",
+    "صيغة توقيعات مغلقة لا يمكن مشاركتها خارجياً.",
+    "أول محرك كشف شذوذ لحركة الشبكات الحديثة."
+   ],
+   "options_en": [
+    "Multithreaded performance for high-throughput networks.",
+    "Hardware acceleration through a dedicated network card.",
+    "A closed signature format that prevents sharing.",
+    "The first anomaly-detection engine for network traffic."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Snort became the open-source standard, and Suricata addressed the throughput ceiling with multithreading.",
+   "explanation_ar": "أصبح Snort معياراً متاح الشيفرة، وعالج Suricata محدودية الإنتاجية باستخدام الخيوط المتعددة."
+  },
+  {
+   "id": "q9",
+   "concept_id": "siem_role",
+   "bloom_level": "Remember",
+   "question": "What does a SIEM system do with IDS/IPS alerts?",
+   "question_ar": "شنو يسوي نظام SIEM بتنبيهات IDS/IPS؟",
+   "options": [
+    "It re-encrypts the traffic for storage.",
+    "It replaces the signature database entirely.",
+    "It automatically blocks the offending host.",
+    "It correlates events from multiple sources."
+   ],
+   "options_ar": [
+    "يعيد تشفير الترافيك للتخزين.",
+    "يستبدل قاعدة التوقيعات بالكامل.",
+    "يحجب المضيف المخالف تلقائياً.",
+    "يربط الأحداث عبر مصادر متعددة."
+   ],
+   "options_en": [
+    "It re-encrypts the traffic for storage.",
+    "It replaces the signature database entirely.",
+    "It automatically blocks the offending host.",
+    "It correlates events from multiple sources."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Its value is correlation: a single alert is weak evidence, but several related events together justify an incident.",
+   "explanation_ar": "قيمته بالربط: تنبيه واحد دليل ضعيف، لكن عدة أحداث مترابطة تبرّر إعلان حادثة."
+  },
+  {
+   "id": "q10",
+   "concept_id": "soar_role",
+   "bloom_level": "Remember",
+   "question": "What does a SOAR platform contribute?",
+   "question_ar": "شنو تساهم به منصّة SOAR؟",
+   "options": [
+    "It automates the response actions.",
+    "It signs the alerts cryptographically.",
+    "It stores the raw packet captures.",
+    "It correlates the events into incidents."
+   ],
+   "options_ar": [
+    "يؤتمت إجراءات الاستجابة.",
+    "يوقّع التنبيهات تشفيرياً.",
+    "يخزّن التقاطات الحزم الخام.",
+    "يربط الأحداث إلى حوادث."
+   ],
+   "options_en": [
+    "It automates the response actions.",
+    "It signs the alerts cryptographically.",
+    "It stores the raw packet captures.",
+    "It correlates the events into incidents."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "SIEM decides that something is an incident, while SOAR carries out the playbook, such as opening a ticket or isolating a host.",
+   "explanation_ar": "SIEM يقرّر إن شيئاً حادثة، و SOAR ينفّذ الخطة، مثل فتح تذكرة أو عزل مضيف."
+  },
+  {
+   "id": "q11",
+   "concept_id": "siem_correlation_formula",
+   "bloom_level": "Remember",
+   "question": "How is the correlation score of evidence computed?",
+   "question_ar": "كيف تُحسب نتيجة ربط الأدلة؟",
+   "options": [
+    "A weighted sum of the individual evidence items.",
+    "The maximum weight among all evidence items.",
+    "The count of evidence items divided by their weights.",
+    "A weighted product of the individual evidence items."
+   ],
+   "options_ar": [
+    "مجموع مرجّح لبنود الأدلة المنفردة.",
+    "أكبر وزن بين جميع بنود الأدلة الأمنية.",
+    "عدد بنود الأدلة مقسوماً على أوزانها.",
+    "حاصل ضرب مرجّح لبنود الأدلة المنفردة."
+   ],
+   "options_en": [
+    "A weighted sum of the individual evidence items.",
+    "The maximum weight among all evidence items.",
+    "The count of evidence items divided by their weights.",
+    "A weighted product of the individual evidence items."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Each piece of evidence contributes in proportion to its weight, and the total is compared against a threshold.",
+   "explanation_ar": "كل بند دليل يساهم بنسبة وزنه، والمجموع يُقارن بعتبة."
+  },
+  {
+   "id": "q12",
+   "concept_id": "ng_cloud_native",
+   "bloom_level": "Remember",
+   "question": "What traffic does a cloud-native IDS mainly monitor?",
+   "question_ar": "أي ترافيك يراقبه نظام كشف سحابي المنشأ أساساً؟",
+   "options": [
+    "Traffic exchanged only between different cloud providers.",
+    "East-west traffic inside virtualised networks.",
+    "North-south traffic at the physical perimeter.",
+    "Only traffic that leaves the cloud provider."
+   ],
+   "options_ar": [
+    "الترافيك بين مزودي الخدمات السحابية المختلفين فقط.",
+    "ترافيك الشرق-الغرب داخل الشبكات الافتراضية.",
+    "ترافيك الشمال-الجنوب عند المحيط الفيزيائي.",
+    "فقط الترافيك اللي يخرج من مزوّد السحابة."
+   ],
+   "options_en": [
+    "Traffic exchanged only between different cloud providers.",
+    "East-west traffic inside virtualised networks.",
+    "North-south traffic at the physical perimeter.",
+    "Only traffic that leaves the cloud provider."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "In cloud fabrics most of the interesting traffic never crosses the old perimeter, so sensors move inside the virtual network.",
+   "explanation_ar": "ببيئات السحابة أغلب الترافيك المهم ما يعبر المحيط القديم أبداً، فالمستشعرات تنتقل داخل الشبكة الافتراضية."
+  },
+  {
+   "id": "q13",
+   "concept_id": "ng_adversarial_ml",
+   "bloom_level": "Understand",
+   "question": "What distinguishes evasion from poisoning as adversarial ML attacks?",
+   "question_ar": "شنو يميّز التهرّب عن التسميم كهجمات على التعلّم الآلي؟",
+   "options": [
+    "Evasion corrupts the training data; poisoning manipulates input.",
+    "Evasion is passive; poisoning requires physical access.",
+    "Evasion alters input; poisoning corrupts training data.",
+    "Evasion targets the sensor; poisoning targets the network."
+   ],
+   "options_ar": [
+    "التهرّب يفسد بيانات التدريب، والتسميم يتلاعب بالمدخل.",
+    "التهرّب سلبي، والتسميم يشترط وصولاً فيزيائياً.",
+    "التهرب يتلاعب بالمدخل، والتسميم يفسد بيانات التدريب.",
+    "التهرّب يستهدف المستشعر، والتسميم يستهدف الشبكة."
+   ],
+   "options_en": [
+    "Evasion corrupts the training data; poisoning manipulates input.",
+    "Evasion is passive; poisoning requires physical access.",
+    "Evasion alters input; poisoning corrupts training data.",
+    "Evasion targets the sensor; poisoning targets the network."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "One is an attack at inference time on a single input, the other is an attack at training time on the model's entire worldview.",
+   "explanation_ar": "واحد هجوم وقت الاستدلال على مدخل واحد، والثاني هجوم وقت التدريب على رؤية النموذج كلها."
+  }
+ ]
 }

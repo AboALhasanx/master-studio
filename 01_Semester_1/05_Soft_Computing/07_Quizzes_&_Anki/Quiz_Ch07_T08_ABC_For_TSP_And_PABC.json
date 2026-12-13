@@ -67,7 +67,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "The food source becomes a tour, fitness is one over tour length, and neighbour search uses discrete moves.",
-   "explanation_ar": "يصبح مصدر الغذاء جولة، واللياقة واحدة مقسومة على طولها، والجوار بحركات متقطعة."
+   "explanation_ar": "يمثّل مصدر الغذاء جولة، وتحسب Fitness بمقلوب طول الجولة، وتُنشأ الحلول المجاورة بحركات متقطعة."
   },
   {
    "id": "q3",
@@ -212,7 +212,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "PABC initializes tours with the ACO rule so the starting population already reflects learned edge preferences.",
-   "explanation_ar": "تهيّئ مستعمرة النحل بالفيرومون الجولات بقاعدة مستعمرة النمل كي يعكس المجتمع الابتدائي تفضيلات الحواف المتعلّمة."
+   "explanation_ar": "تستخدم خوارزمية النحل المعتمدة على الفيرومون قاعدة ACO لبناء الجولات الأولية، فتنعكس تفضيلات الحواف المتعلَّمة على المجتمع الابتدائي."
   },
   {
    "id": "q8",
@@ -241,7 +241,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "PABC adopts Karaboga style probability zero point nine times fitness over best fitness plus zero point one.",
-   "explanation_ar": "تتبنى مستعمرة النحل بالفيرومون صيغة كارابوغا: 0.9 في اللياقة على أفضل لياقة زائد 0.1."
+   "explanation_ar": "تعتمد خوارزمية النحل بالفيرومون صيغة كارابوغا: نضرب نسبة Fitness للمصدر إلى أفضل قيمة لها في 0.9 ثم نضيف 0.1."
   },
   {
    "id": "q9",
@@ -299,7 +299,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "PABC keeps ACO pheromone memory while using ABC neighbour moves, greedy choice, and scouts.",
-   "explanation_ar": "تُبقي مستعمرة النحل بالفيرومون ذاكرة فيرومون مستعمرة النمل مع حركات الجوار والاختيار الجشعي والكاشفات من مستعمرة النحل."
+   "explanation_ar": "تجمع الخوارزمية الهجينة بين ذاكرة الفيرومون في ACO وحركات الجوار والاختيار الجشع والنحل الكشّاف في ABC."
   }
  ]
 }

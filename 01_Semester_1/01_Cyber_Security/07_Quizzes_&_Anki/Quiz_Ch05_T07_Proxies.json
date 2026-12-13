@@ -1,421 +1,421 @@
 {
-  "schema_version": 2,
-  "subject_id": "01_Cyber_Security",
-  "subject_title": "الأمن السيبراني",
-  "semester": 1,
-  "semester_label": "كورس أول",
-  "instructor_ar": "أ.م.د. هدى لفتة مجيد",
-  "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
-  "subject": "01_Cyber_Security",
-  "quiz_id": "Quiz_Ch05_T07_Proxies",
-  "topic": "Proxies: mediation, indirection and the encrypted era",
-  "topic_ar": "البروكسيات: التوسّط والتمرير غير المباشر وعصر التشفير",
-  "questions": [
-    {
-      "id": "q1",
-      "concept_id": "proxy_forward_serves",
-      "bloom_level": "Remember",
-      "question": "On whose behalf does a forward proxy act?",
-      "question_ar": "بالنيابة عن من يعمل البروكسي الأمامي؟",
-      "options": [
-        "It represents internal clients requesting external resources.",
-        "It represents public servers answering inbound client connections.",
-        "It represents routers forwarding packets between separate subnets.",
-        "It represents external clients requesting internal network resources."
-      ],
-      "options_ar": [
-        "يمثّل العملاء الداخليين عند طلب موارد من خارج المؤسسة.",
-        "يمثّل الخوادم العامة عند الرد على اتصالات العملاء الواردة.",
-        "يمثّل الموجّهات عند تمرير الحزم بين الشبكات الفرعية.",
-        "يمثّل العملاء الخارجيين عند طلب موارد الشبكة الداخلية."
-      ],
-      "options_en": [
-        "It represents internal clients requesting external resources.",
-        "It represents public servers answering inbound client connections.",
-        "It represents routers forwarding packets between separate subnets.",
-        "It represents external clients requesting internal network resources."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "A forward proxy stands between internal clients and the internet, acting on behalf of those clients.",
-      "explanation_ar": "البروكسي الأمامي يقف بين العملاء الداخليين والإنترنت، ويعمل بالنيابة عن أولئك العملاء."
-    },
-    {
-      "id": "q2",
-      "concept_id": "proxy_forward_uses",
-      "bloom_level": "Remember",
-      "question": "What are common uses for forward proxies?",
-      "question_ar": "ما الاستخدامات الشائعة للوكيل الأمامي؟",
-      "options": [
-        "Caching, content filtering, anonymisation, and user access control.",
-        "Backup, long-term archiving, and management of data retention.",
-        "Load balancing, TLS termination, and application firewall rules.",
-        "Routing, switching, and translation of network addresses."
-      ],
-      "options_ar": [
-        "تخزين مؤقت وتصفية وإخفاء هوية وضبط وصول المستخدمين.",
-        "نسخ احتياطي وأرشفة طويلة وإدارة استبقاء البيانات.",
-        "موازنة حمل وإنهاء TLS وقواعد جدار تطبيقات الويب.",
-        "توجيه وتبديل وترجمة لعناوين حركة الشبكة."
-      ],
-      "options_en": [
-        "Caching, content filtering, anonymisation, and user access control.",
-        "Backup, long-term archiving, and management of data retention.",
-        "Load balancing, TLS termination, and application firewall rules.",
-        "Routing, switching, and translation of network addresses."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "Those four uses are what make a forward proxy a policy point for outbound traffic rather than just a relay.",
-      "explanation_ar": "هذي الاستخدامات الأربعة هي اللي تخلي البروكسي الأمامي نقطة سياسة للترافيك الصادر مو مجرد مُرحّل."
-    },
-    {
-      "id": "q3",
-      "concept_id": "proxy_reverse_position",
-      "bloom_level": "Remember",
-      "question": "Where does a reverse proxy sit?",
-      "question_ar": "وين يجلس البروكسي العكسي؟",
-      "options": [
-        "Within a certificate authority hierarchy that issues identities.",
-        "Behind clients, mediating requests for external network resources.",
-        "Between two routers that share one local network segment.",
-        "In front of servers, mediating inbound client connections."
-      ],
-      "options_ar": [
-        "داخل هرمية جهة إصدار الشهادات التي تمنح الهويات الرقمية.",
-        "خلف العملاء ويتوسط طلباتهم لموارد الشبكة الخارجية.",
-        "بين موجّهين يتصلان بالمقطع الشبكي المحلي نفسه.",
-        "أمام الخوادم ويتوسط اتصالات العملاء الواردة إليها."
-      ],
-      "options_en": [
-        "Within a certificate authority hierarchy that issues identities.",
-        "Behind clients, mediating requests for external network resources.",
-        "Between two routers that share one local network segment.",
-        "In front of servers, mediating inbound client connections."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "It sits in front of the servers and mediates the connections that arrive from the outside.",
-      "explanation_ar": "يجلس أمام السيرفرات ويتوسّط الاتصالات اللي تجي من الخارج."
-    },
-    {
-      "id": "q4",
-      "concept_id": "proxy_reverse_functions",
-      "bloom_level": "Remember",
-      "question": "Which functions does a reverse proxy provide?",
-      "question_ar": "أي وظائف يوفّرها البروكسي العكسي؟",
-      "options": [
-        "Hashing content, signing certificates, and revoking credentials.",
-        "Filtering content, anonymising users, and controlling access.",
-        "Load balancing, TLS termination, caching, and web filtering.",
-        "Routing traffic, translating addresses, and assigning DHCP leases."
-      ],
-      "options_ar": [
-        "تجزئة المحتوى وتوقيع الشهادات وإبطال بيانات الاعتماد.",
-        "تصفية المحتوى وإخفاء المستخدمين وضبط صلاحيات الوصول.",
-        "موازنة الحمل وإنهاء TLS والتخزين المؤقت وفحص الويب.",
-        "توجيه الترافيك وترجمة العناوين وتخصيص عقود DHCP."
-      ],
-      "options_en": [
-        "Hashing content, signing certificates, and revoking credentials.",
-        "Filtering content, anonymising users, and controlling access.",
-        "Load balancing, TLS termination, caching, and web filtering.",
-        "Routing traffic, translating addresses, and assigning DHCP leases."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "The Web Application Firewall is one of its functions, sitting in front of the servers rather than in front of the clients.",
-      "explanation_ar": "جدار حماية تطبيقات الويب هو واحدة من وظائفه، ويجلس أمام السيرفرات مو أمام العملاء."
-    },
-    {
-      "id": "q5",
-      "concept_id": "proxy_direction_distinction",
-      "bloom_level": "Analyze",
-      "question": "What is the essential difference between a forward and a reverse proxy?",
-      "question_ar": "شنو الفرق الجوهري بين البروكسي الأمامي والعكسي؟",
-      "options": [
-        "Whether the proxy stores responses for later client requests.",
-        "Which side of the client-server exchange the proxy represents.",
-        "Whether the proxy uses dedicated hardware for network processing.",
-        "Which cipher suite the proxy prefers for TLS connections."
-      ],
-      "options_ar": [
-        "يعتمد الفرق على تخزين البروكسي للردود في الذاكرة المؤقتة.",
-        "يعتمد على أي طرف من تبادل العميل والخادم يمثله البروكسي.",
-        "يعتمد على تشغيل البروكسي فوق عتاد شبكي مخصص.",
-        "يعتمد على خوارزمية التشفير التي يختارها للاتصالات."
-      ],
-      "options_en": [
-        "Whether the proxy stores responses for later client requests.",
-        "Which side of the client-server exchange the proxy represents.",
-        "Whether the proxy uses dedicated hardware for network processing.",
-        "Which cipher suite the proxy prefers for TLS connections."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "Both mediate and both can cache; the difference is that one represents the clients and the other represents the servers.",
-      "explanation_ar": "الاثنان يتوسّطان والاثنان يقدران يخزّنان؛ الفرق إن واحد يمثّل العملاء والثاني يمثّل السيرفرات."
-    },
-    {
-      "id": "q6",
-      "concept_id": "proxy_encrypted_challenge",
-      "bloom_level": "Understand",
-      "question": "Why do proxies now require decryption to do their job?",
-      "question_ar": "ليش البروكسيات صارت تحتاج فكّ التشفير حتى تسوي شغلها؟",
-      "options": [
-        "Because servers now reject every unencrypted connection.",
-        "Because caches cannot retain any encrypted network object.",
-        "Because clients no longer transmit plaintext protocol headers.",
-        "Because most current application traffic is encrypted with TLS."
-      ],
-      "options_ar": [
-        "لأن الخوادم ترفض حالياً كل اتصال لا يستخدم التشفير.",
-        "لأن التخزين المؤقت لا يحتفظ بأي كائن شبكي مشفّر.",
-        "لأن العملاء لا يرسلون ترويسات بروتوكول صريحة مطلقاً.",
-        "لأن أغلب حركة التطبيقات الحالية مشفّرة ببروتوكول TLS."
-      ],
-      "options_en": [
-        "Because servers now reject every unencrypted connection.",
-        "Because caches cannot retain any encrypted network object.",
-        "Because clients no longer transmit plaintext protocol headers.",
-        "Because most current application traffic is encrypted with TLS."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "With near-universal TLS adoption, content is opaque to the proxy unless the proxy terminates and re-originates the session.",
-      "explanation_ar": "مع التبنّي شبه العالمي لـ TLS، المحتوى يصير معتماً على البروكسي إلا إذا أنهى الجلسة وأعاد إنشاءها."
-    },
-    {
-      "id": "q7",
-      "concept_id": "proxy_decryption_costs",
-      "bloom_level": "Remember",
-      "question": "Which three challenges does decryption introduce for proxies?",
-      "question_ar": "أي ثلاث تحديات يقدّمها فكّ التشفير للبروكسيات؟",
-      "options": [
-        "Clock drift, event-log ordering, and expired authentication tickets.",
-        "Performance overhead, privacy exposure, and certificate management.",
-        "Routing loops, address exhaustion, and transmission-unit limits.",
-        "Key rotation, salt reuse, and collisions of cryptographic nonces."
-      ],
-      "options_ar": [
-        "انحراف الساعة وترتيب سجلّات الأحداث وانتهاء التذاكر.",
-        "كلفة الأداء وانكشاف الخصوصية وإدارة الشهادات الرقمية.",
-        "حلقات التوجيه ونفاد العناوين وحدود وحدة النقل.",
-        "تدوير المفاتيح وإعادة الملح وتصادم القيم العشوائية."
-      ],
-      "options_en": [
-        "Clock drift, event-log ordering, and expired authentication tickets.",
-        "Performance overhead, privacy exposure, and certificate management.",
-        "Routing loops, address exhaustion, and transmission-unit limits.",
-        "Key rotation, salt reuse, and collisions of cryptographic nonces."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "Bulk decryption and re-encryption costs performance, the proxy sees plaintext, and enterprise interception means managing certificates everywhere.",
-      "explanation_ar": "فك وإعادة تشفير كميات كبيرة يكلّف أداءً، والبروكسي يشوف النص الصريح، والاعتراض المؤسسي يعني إدارة شهادات بكل مكان."
-    },
-    {
-      "id": "q8",
-      "concept_id": "proxy_perf_overhead",
-      "bloom_level": "Understand",
-      "question": "What causes the performance overhead of an inspecting proxy?",
-      "question_ar": "شنو يسبّب كلفة الأداء ببروكسي يفحص المحتوى؟",
-      "options": [
-        "Storing each requested object in a local proxy cache.",
-        "Repeating DNS lookups for every user request received.",
-        "Bulk decryption and re-encryption of network traffic.",
-        "Compressing the response body twice before returning it."
-      ],
-      "options_ar": [
-        "تخزين كل كائن مطلوب في الذاكرة المؤقتة للبروكسي.",
-        "إعادة استعلام DNS لكل طلب مستخدم يصل إلى البروكسي.",
-        "فك وإعادة تشفير كميات كبيرة من الترافيك المفحوص.",
-        "ضغط جسم الرد مرتين قبل إرساله إلى العميل."
-      ],
-      "options_en": [
-        "Storing each requested object in a local proxy cache.",
-        "Repeating DNS lookups for every user request received.",
-        "Bulk decryption and re-encryption of network traffic.",
-        "Compressing the response body twice before returning it."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "Every inspected flow has to be decrypted, examined and encrypted again, and that work scales with the volume of traffic.",
-      "explanation_ar": "كل تدفق مفحوص لازم يُفكّ ويُفحص ويُشفَّر من جديد، وهذا الشغل يتناسب مع حجم الترافيك."
-    },
-    {
-      "id": "q9",
-      "concept_id": "proxy_privacy_concern",
-      "bloom_level": "Understand",
-      "question": "What is the privacy concern raised by an inspecting proxy?",
-      "question_ar": "شنو مأخذ الخصوصية اللي يثيره بروكسي فاحص؟",
-      "options": [
-        "It exposes internal network addresses to public internet users.",
-        "It can inspect plaintext content from each intercepted session.",
-        "It forwards all decrypted user traffic to certificate authorities.",
-        "It stores the private encryption keys of every user."
-      ],
-      "options_ar": [
-        "يكشف عناوين الشبكة الداخلية لمستخدمي الإنترنت العام.",
-        "يمكنه فحص المحتوى الصريح لكل جلسة يجري اعتراضها.",
-        "يمرر حركة المستخدم المفكوكة إلى جهات إصدار الشهادات.",
-        "يخزن مفاتيح التشفير الخاصة لجميع المستخدمين."
-      ],
-      "options_en": [
-        "It exposes internal network addresses to public internet users.",
-        "It can inspect plaintext content from each intercepted session.",
-        "It forwards all decrypted user traffic to certificate authorities.",
-        "It stores the private encryption keys of every user."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "Once the proxy terminates TLS it holds the decrypted content, which is a trust shift as much as a technical one.",
-      "explanation_ar": "لمّا ينهي البروكسي TLS يصير يحمل المحتوى المفكوك، وهذا تحوّل بالثقة مو بس تحوّل تقني."
-    },
-    {
-      "id": "q10",
-      "concept_id": "proxy_cert_complexity",
-      "bloom_level": "Understand",
-      "question": "Why is enterprise TLS interception operationally complex?",
-      "question_ar": "ليش اعتراض TLS على مستوى المؤسسة معقّد تشغيلياً؟",
-      "options": [
-        "Every server must issue a replacement public key each day.",
-        "The certificate authority must be shut down during interception.",
-        "Browsers refuse to store any content inspected by proxies.",
-        "Every managed client must trust the interception certificate."
-      ],
-      "options_ar": [
-        "كل خادم يصدر مفتاحاً عاماً بديلاً مرة كل يوم.",
-        "تُغلق جهة إصدار الشهادات أثناء إجراء الاعتراض.",
-        "ترفض المتصفحات تخزين أي محتوى تفحصه الوكلاء.",
-        "كل جهاز مُدار يجب أن يثق بشهادة الاعتراض."
-      ],
-      "options_en": [
-        "Every server must issue a replacement public key each day.",
-        "The certificate authority must be shut down during interception.",
-        "Browsers refuse to store any content inspected by proxies.",
-        "Every managed client must trust the interception certificate."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "The interception works only if the proxy's own certificate is trusted by every device, which is a distribution and lifecycle problem at scale.",
-      "explanation_ar": "الاعتراض يشتغل بس إذا شهادة البروكسي نفسه موثوقة بكل جهاز، وهذه مشكلة توزيع ودورة حياة على نطاق واسع."
-    },
-    {
-      "id": "q11",
-      "concept_id": "proxy_chr_formula",
-      "bloom_level": "Remember",
-      "question": "How is the cache hit ratio of a proxy expressed?",
-      "question_ar": "كيف تُعبَّر نسبة إصابة الذاكرة المؤقتة للبروكسي؟",
-      "options": [
-        "Cache hits divided by total requests received by the proxy.",
-        "Cache hits multiplied by the total number of requests.",
-        "Total requests minus the number of successful cache hits.",
-        "Total requests divided by the number of cache hits."
-      ],
-      "options_ar": [
-        "إصابات الكاش مقسومة على إجمالي الطلبات التي وصلت.",
-        "إصابات الكاش مضروبة بإجمالي عدد الطلبات الواردة.",
-        "إجمالي الطلبات ناقص إصابات الكاش الناجحة.",
-        "إجمالي الطلبات مقسوماً على إصابات الكاش المحققة."
-      ],
-      "options_en": [
-        "Cache hits divided by total requests received by the proxy.",
-        "Cache hits multiplied by the total number of requests.",
-        "Total requests minus the number of successful cache hits.",
-        "Total requests divided by the number of cache hits."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "It is the fraction of requests served from cache, so a higher ratio means more of the load never reaches the origin.",
-      "explanation_ar": "هي نسبة الطلبات اللي تُخدَم من الكاش، فكل ما ارتفعت قلّ الحمل الواصل للمصدر."
-    },
-    {
-      "id": "q12",
-      "concept_id": "proxy_chr_meaning",
-      "bloom_level": "Understand",
-      "question": "What does a high cache hit ratio indicate?",
-      "question_ar": "شنو تدلّ عليه نسبة إصابة عالية بالذاكرة المؤقتة؟",
-      "options": [
-        "Most requests are served without contacting the origin server.",
-        "The proxy decrypts a greater share of traffic than before.",
-        "The origin server responds faster than the local proxy cache.",
-        "Most client requests are blocked by the proxy filtering policy."
-      ],
-      "options_ar": [
-        "معظم الطلبات تُجاب دون الاتصال بالخادم الأصلي.",
-        "يفك البروكسي تشفير نسبة أكبر من الترافيك مقارنة بالسابق.",
-        "الخادم الأصلي يستجيب أسرع من كاش البروكسي المحلي.",
-        "تحجب سياسة التصفية معظم طلبات العملاء عند البروكسي."
-      ],
-      "options_en": [
-        "Most requests are served without contacting the origin server.",
-        "The proxy decrypts a greater share of traffic than before.",
-        "The origin server responds faster than the local proxy cache.",
-        "Most client requests are blocked by the proxy filtering policy."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "A hit is a request served locally, so the ratio measures how much traffic the cache absorbs instead of forwarding.",
-      "explanation_ar": "الإصابة هي طلب يُخدَم محلياً، فالنسبة تقيس شكثر من الترافيك يمتصّه الكاش بدل ما يمرّره."
-    },
-    {
-      "id": "q13",
-      "concept_id": "proxy_l_saved",
-      "bloom_level": "Remember",
-      "question": "How is the total latency saved expressed?",
-      "question_ar": "كيف يُعبَّر عن إجمالي زمن الاستجابة الموفَّر؟",
-      "options": [
-        "All requests multiplied by the saving for each request.",
-        "Cache hits multiplied by the latency saved per request.",
-        "Cache hits divided by the latency saved per request.",
-        "All requests minus the latency saved for each request."
-      ],
-      "options_ar": [
-        "كل الطلبات مضروبة بالوفر المحقق لكل طلب منفرد.",
-        "إصابات الكاش مضروبة بالتأخير الموفّر لكل طلب.",
-        "إصابات الكاش مقسومة على التأخير الموفّر لكل طلب.",
-        "كل الطلبات ناقص التأخير الموفّر عن كل طلب."
-      ],
-      "options_en": [
-        "All requests multiplied by the saving for each request.",
-        "Cache hits multiplied by the latency saved per request.",
-        "Cache hits divided by the latency saved per request.",
-        "All requests minus the latency saved for each request."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "Only the hits save anything, so the total is the number of hits multiplied by the saving each of them produces.",
-      "explanation_ar": "الإصابات وحدها هي اللي توفّر، فالإجمالي هو عدد الإصابات مضروباً بالوفر اللي تنتجه كل واحدة."
-    },
-    {
-      "id": "q14",
-      "concept_id": "proxy_filtering_limit",
-      "bloom_level": "Analyze",
-      "question": "What does the proxy actually do to a malicious attack?",
-      "question_ar": "شنو يسوي البروكسي فعلاً بهجوم ضارّ؟",
-      "options": [
-        "It guarantees the malicious content can never be fetched again.",
-        "It removes the need for protection on client endpoints.",
-        "It reduces access to malicious content, not the attack itself.",
-        "It prevents the attacker from creating the attack at all."
-      ],
-      "options_ar": [
-        "يضمن عدم جلب المحتوى الخبيث مرة ثانية تحت أي ظرف.",
-        "يلغي الحاجة إلى حماية الأجهزة الطرفية للمستخدمين.",
-        "يقلل الوصول للمحتوى الخبيث ولا يزيل الهجوم نفسه.",
-        "يمنع المهاجم من إنشاء الهجوم أو تنفيذه من الأساس."
-      ],
-      "options_en": [
-        "It guarantees the malicious content can never be fetched again.",
-        "It removes the need for protection on client endpoints.",
-        "It reduces access to malicious content, not the attack itself.",
-        "It prevents the attacker from creating the attack at all."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "Filtering lowers the probability that the payload is ever fetched, but it does not make the attacker disappear.",
-      "explanation_ar": "التصفية تنزّل احتمال إن تُجلب الحمولة أصلًا، بس ما تخلي المهاجم يختفي."
-    }
-  ]
+ "schema_version": 2,
+ "subject_id": "01_Cyber_Security",
+ "subject_title": "الأمن السيبراني",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.م.د. هدى لفتة مجيد",
+ "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
+ "subject": "01_Cyber_Security",
+ "quiz_id": "Quiz_Ch05_T07_Proxies",
+ "topic": "Proxies: mediation, indirection and the encrypted era",
+ "topic_ar": "البروكسيات: التوسّط والتمرير غير المباشر وعصر التشفير",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "proxy_forward_serves",
+   "bloom_level": "Remember",
+   "question": "On whose behalf does a forward proxy act?",
+   "question_ar": "بالنيابة عن من يعمل البروكسي الأمامي؟",
+   "options": [
+    "It represents internal clients requesting external resources.",
+    "It represents public servers answering inbound client connections.",
+    "It represents routers forwarding packets between separate subnets.",
+    "It represents external clients requesting internal network resources."
+   ],
+   "options_ar": [
+    "يمثّل العملاء الداخليين عند طلب موارد من خارج المؤسسة.",
+    "يمثّل الخوادم العامة عند الرد على اتصالات العملاء الواردة.",
+    "يمثّل الموجّهات عند تمرير الحزم بين الشبكات الفرعية.",
+    "يمثّل العملاء الخارجيين عند طلب موارد الشبكة الداخلية."
+   ],
+   "options_en": [
+    "It represents internal clients requesting external resources.",
+    "It represents public servers answering inbound client connections.",
+    "It represents routers forwarding packets between separate subnets.",
+    "It represents external clients requesting internal network resources."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "A forward proxy stands between internal clients and the internet, acting on behalf of those clients.",
+   "explanation_ar": "البروكسي الأمامي يقف بين العملاء الداخليين والإنترنت، ويعمل بالنيابة عن أولئك العملاء."
+  },
+  {
+   "id": "q2",
+   "concept_id": "proxy_forward_uses",
+   "bloom_level": "Remember",
+   "question": "What are common uses for forward proxies?",
+   "question_ar": "ما الاستخدامات الشائعة للوكيل الأمامي؟",
+   "options": [
+    "Caching, content filtering, anonymisation, and user access control.",
+    "Backup, long-term archiving, and management of data retention.",
+    "Load balancing, TLS termination, and application firewall rules.",
+    "Routing, switching, and translation of network addresses."
+   ],
+   "options_ar": [
+    "تخزين مؤقت وتصفية وإخفاء هوية وضبط وصول المستخدمين.",
+    "نسخ احتياطي وأرشفة طويلة وإدارة استبقاء البيانات.",
+    "موازنة حمل وإنهاء TLS وقواعد جدار تطبيقات الويب.",
+    "توجيه وتبديل وترجمة لعناوين حركة الشبكة."
+   ],
+   "options_en": [
+    "Caching, content filtering, anonymisation, and user access control.",
+    "Backup, long-term archiving, and management of data retention.",
+    "Load balancing, TLS termination, and application firewall rules.",
+    "Routing, switching, and translation of network addresses."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Those four uses are what make a forward proxy a policy point for outbound traffic rather than just a relay.",
+   "explanation_ar": "تتيح الوظائف الأربع المذكورة للوكيل الأمامي تطبيق سياسات على حركة المرور الصادرة، فيتجاوز دوره مجرد تمرير الطلبات."
+  },
+  {
+   "id": "q3",
+   "concept_id": "proxy_reverse_position",
+   "bloom_level": "Remember",
+   "question": "Where does a reverse proxy sit?",
+   "question_ar": "وين يجلس البروكسي العكسي؟",
+   "options": [
+    "Within a certificate authority hierarchy that issues identities.",
+    "Behind clients, mediating requests for external network resources.",
+    "Between two routers that share one local network segment.",
+    "In front of servers, mediating inbound client connections."
+   ],
+   "options_ar": [
+    "داخل هرمية جهة إصدار الشهادات التي تمنح الهويات الرقمية.",
+    "خلف العملاء ويتوسط طلباتهم لموارد الشبكة الخارجية.",
+    "بين موجّهين يتصلان بالمقطع الشبكي المحلي نفسه.",
+    "أمام الخوادم ويتوسط اتصالات العملاء الواردة إليها."
+   ],
+   "options_en": [
+    "Within a certificate authority hierarchy that issues identities.",
+    "Behind clients, mediating requests for external network resources.",
+    "Between two routers that share one local network segment.",
+    "In front of servers, mediating inbound client connections."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "It sits in front of the servers and mediates the connections that arrive from the outside.",
+   "explanation_ar": "يقع الوكيل العكسي أمام الخوادم، ويتولى استقبال الاتصالات الواردة من الخارج وتمرير الطلبات إلى الخادم المناسب."
+  },
+  {
+   "id": "q4",
+   "concept_id": "proxy_reverse_functions",
+   "bloom_level": "Remember",
+   "question": "Which functions does a reverse proxy provide?",
+   "question_ar": "أي وظائف يوفّرها البروكسي العكسي؟",
+   "options": [
+    "Hashing content, signing certificates, and revoking credentials.",
+    "Filtering content, anonymising users, and controlling access.",
+    "Load balancing, TLS termination, caching, and web filtering.",
+    "Routing traffic, translating addresses, and assigning DHCP leases."
+   ],
+   "options_ar": [
+    "تجزئة المحتوى وتوقيع الشهادات وإبطال بيانات الاعتماد.",
+    "تصفية المحتوى وإخفاء المستخدمين وضبط صلاحيات الوصول.",
+    "موازنة الحمل وإنهاء TLS والتخزين المؤقت وفحص الويب.",
+    "توجيه الترافيك وترجمة العناوين وتخصيص عقود DHCP."
+   ],
+   "options_en": [
+    "Hashing content, signing certificates, and revoking credentials.",
+    "Filtering content, anonymising users, and controlling access.",
+    "Load balancing, TLS termination, caching, and web filtering.",
+    "Routing traffic, translating addresses, and assigning DHCP leases."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The Web Application Firewall is one of its functions, sitting in front of the servers rather than in front of the clients.",
+   "explanation_ar": "يُعد Web Application Firewall إحدى وظائف الوكيل العكسي؛ إذ يقع أمام الخوادم لا أمام العملاء."
+  },
+  {
+   "id": "q5",
+   "concept_id": "proxy_direction_distinction",
+   "bloom_level": "Analyze",
+   "question": "What is the essential difference between a forward and a reverse proxy?",
+   "question_ar": "شنو الفرق الجوهري بين البروكسي الأمامي والعكسي؟",
+   "options": [
+    "Whether the proxy stores responses for later client requests.",
+    "Which side of the client-server exchange the proxy represents.",
+    "Whether the proxy uses dedicated hardware for network processing.",
+    "Which cipher suite the proxy prefers for TLS connections."
+   ],
+   "options_ar": [
+    "يعتمد الفرق على تخزين البروكسي للردود في الذاكرة المؤقتة.",
+    "يعتمد على أي طرف من تبادل العميل والخادم يمثله البروكسي.",
+    "يعتمد على تشغيل البروكسي فوق عتاد شبكي مخصص.",
+    "يعتمد على خوارزمية التشفير التي يختارها للاتصالات."
+   ],
+   "options_en": [
+    "Whether the proxy stores responses for later client requests.",
+    "Which side of the client-server exchange the proxy represents.",
+    "Whether the proxy uses dedicated hardware for network processing.",
+    "Which cipher suite the proxy prefers for TLS connections."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Both mediate and both can cache; the difference is that one represents the clients and the other represents the servers.",
+   "explanation_ar": "الاثنان يتوسّطان والاثنان يقدران يخزّنان؛ الفرق إن واحد يمثّل العملاء والثاني يمثّل السيرفرات."
+  },
+  {
+   "id": "q6",
+   "concept_id": "proxy_encrypted_challenge",
+   "bloom_level": "Understand",
+   "question": "Why do proxies now require decryption to do their job?",
+   "question_ar": "ليش البروكسيات صارت تحتاج فكّ التشفير حتى تسوي شغلها؟",
+   "options": [
+    "Because servers now reject every unencrypted connection.",
+    "Because caches cannot retain any encrypted network object.",
+    "Because clients no longer transmit plaintext protocol headers.",
+    "Because most current application traffic is encrypted with TLS."
+   ],
+   "options_ar": [
+    "لأن الخوادم ترفض حالياً كل اتصال لا يستخدم التشفير.",
+    "لأن التخزين المؤقت لا يحتفظ بأي كائن شبكي مشفّر.",
+    "لأن العملاء لا يرسلون ترويسات بروتوكول صريحة مطلقاً.",
+    "لأن أغلب حركة التطبيقات الحالية مشفّرة ببروتوكول TLS."
+   ],
+   "options_en": [
+    "Because servers now reject every unencrypted connection.",
+    "Because caches cannot retain any encrypted network object.",
+    "Because clients no longer transmit plaintext protocol headers.",
+    "Because most current application traffic is encrypted with TLS."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "With near-universal TLS adoption, content is opaque to the proxy unless the proxy terminates and re-originates the session.",
+   "explanation_ar": "مع التبنّي شبه العالمي لـ TLS، المحتوى يصير معتماً على البروكسي إلا إذا أنهى الجلسة وأعاد إنشاءها."
+  },
+  {
+   "id": "q7",
+   "concept_id": "proxy_decryption_costs",
+   "bloom_level": "Remember",
+   "question": "Which three challenges does decryption introduce for proxies?",
+   "question_ar": "أي ثلاث تحديات يقدّمها فكّ التشفير للبروكسيات؟",
+   "options": [
+    "Clock drift, event-log ordering, and expired authentication tickets.",
+    "Performance overhead, privacy exposure, and certificate management.",
+    "Routing loops, address exhaustion, and transmission-unit limits.",
+    "Key rotation, salt reuse, and collisions of cryptographic nonces."
+   ],
+   "options_ar": [
+    "انحراف الساعة وترتيب سجلّات الأحداث وانتهاء التذاكر.",
+    "كلفة الأداء وانكشاف الخصوصية وإدارة الشهادات الرقمية.",
+    "حلقات التوجيه ونفاد العناوين وحدود وحدة النقل.",
+    "تدوير المفاتيح وإعادة الملح وتصادم القيم العشوائية."
+   ],
+   "options_en": [
+    "Clock drift, event-log ordering, and expired authentication tickets.",
+    "Performance overhead, privacy exposure, and certificate management.",
+    "Routing loops, address exhaustion, and transmission-unit limits.",
+    "Key rotation, salt reuse, and collisions of cryptographic nonces."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Bulk decryption and re-encryption costs performance, the proxy sees plaintext, and enterprise interception means managing certificates everywhere.",
+   "explanation_ar": "فك وإعادة تشفير كميات كبيرة يكلّف أداءً، والبروكسي يشوف النص الصريح، والاعتراض المؤسسي يعني إدارة شهادات بكل مكان."
+  },
+  {
+   "id": "q8",
+   "concept_id": "proxy_perf_overhead",
+   "bloom_level": "Understand",
+   "question": "What causes the performance overhead of an inspecting proxy?",
+   "question_ar": "شنو يسبّب كلفة الأداء ببروكسي يفحص المحتوى؟",
+   "options": [
+    "Storing each requested object in a local proxy cache.",
+    "Repeating DNS lookups for every user request received.",
+    "Bulk decryption and re-encryption of network traffic.",
+    "Compressing the response body twice before returning it."
+   ],
+   "options_ar": [
+    "تخزين كل كائن مطلوب في الذاكرة المؤقتة للبروكسي.",
+    "إعادة استعلام DNS لكل طلب مستخدم يصل إلى البروكسي.",
+    "فك وإعادة تشفير كميات كبيرة من الترافيك المفحوص.",
+    "ضغط جسم الرد مرتين قبل إرساله إلى العميل."
+   ],
+   "options_en": [
+    "Storing each requested object in a local proxy cache.",
+    "Repeating DNS lookups for every user request received.",
+    "Bulk decryption and re-encryption of network traffic.",
+    "Compressing the response body twice before returning it."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Every inspected flow has to be decrypted, examined and encrypted again, and that work scales with the volume of traffic.",
+   "explanation_ar": "كل تدفق مفحوص لازم يُفكّ ويُفحص ويُشفَّر من جديد، وهذا الشغل يتناسب مع حجم الترافيك."
+  },
+  {
+   "id": "q9",
+   "concept_id": "proxy_privacy_concern",
+   "bloom_level": "Understand",
+   "question": "What is the privacy concern raised by an inspecting proxy?",
+   "question_ar": "شنو مأخذ الخصوصية اللي يثيره بروكسي فاحص؟",
+   "options": [
+    "It exposes internal network addresses to public internet users.",
+    "It can inspect plaintext content from each intercepted session.",
+    "It forwards all decrypted user traffic to certificate authorities.",
+    "It stores the private encryption keys of every user."
+   ],
+   "options_ar": [
+    "يكشف عناوين الشبكة الداخلية لمستخدمي الإنترنت العام.",
+    "يمكنه فحص المحتوى الصريح لكل جلسة يجري اعتراضها.",
+    "يمرر حركة المستخدم المفكوكة إلى جهات إصدار الشهادات.",
+    "يخزن مفاتيح التشفير الخاصة لجميع المستخدمين."
+   ],
+   "options_en": [
+    "It exposes internal network addresses to public internet users.",
+    "It can inspect plaintext content from each intercepted session.",
+    "It forwards all decrypted user traffic to certificate authorities.",
+    "It stores the private encryption keys of every user."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Once the proxy terminates TLS it holds the decrypted content, which is a trust shift as much as a technical one.",
+   "explanation_ar": "عندما ينهي الوكيل اتصال TLS يصبح قادرًا على قراءة المحتوى المفكوك. لذلك يتغيّر نطاق الثقة، لا طريقة الاتصال وحدها."
+  },
+  {
+   "id": "q10",
+   "concept_id": "proxy_cert_complexity",
+   "bloom_level": "Understand",
+   "question": "Why is enterprise TLS interception operationally complex?",
+   "question_ar": "ليش اعتراض TLS على مستوى المؤسسة معقّد تشغيلياً؟",
+   "options": [
+    "Every server must issue a replacement public key each day.",
+    "The certificate authority must be shut down during interception.",
+    "Browsers refuse to store any content inspected by proxies.",
+    "Every managed client must trust the interception certificate."
+   ],
+   "options_ar": [
+    "كل خادم يصدر مفتاحاً عاماً بديلاً مرة كل يوم.",
+    "تُغلق جهة إصدار الشهادات أثناء إجراء الاعتراض.",
+    "ترفض المتصفحات تخزين أي محتوى تفحصه الوكلاء.",
+    "كل جهاز مُدار يجب أن يثق بشهادة الاعتراض."
+   ],
+   "options_en": [
+    "Every server must issue a replacement public key each day.",
+    "The certificate authority must be shut down during interception.",
+    "Browsers refuse to store any content inspected by proxies.",
+    "Every managed client must trust the interception certificate."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The interception works only if the proxy's own certificate is trusted by every device, which is a distribution and lifecycle problem at scale.",
+   "explanation_ar": "الاعتراض يشتغل بس إذا شهادة البروكسي نفسه موثوقة بكل جهاز، وهذه مشكلة توزيع ودورة حياة على نطاق واسع."
+  },
+  {
+   "id": "q11",
+   "concept_id": "proxy_chr_formula",
+   "bloom_level": "Remember",
+   "question": "How is the cache hit ratio of a proxy expressed?",
+   "question_ar": "كيف تُعبَّر نسبة إصابة الذاكرة المؤقتة للبروكسي؟",
+   "options": [
+    "Cache hits divided by total requests received by the proxy.",
+    "Cache hits multiplied by the total number of requests.",
+    "Total requests minus the number of successful cache hits.",
+    "Total requests divided by the number of cache hits."
+   ],
+   "options_ar": [
+    "إصابات الكاش مقسومة على إجمالي الطلبات التي وصلت.",
+    "إصابات الكاش مضروبة بإجمالي عدد الطلبات الواردة.",
+    "إجمالي الطلبات ناقص إصابات الكاش الناجحة.",
+    "إجمالي الطلبات مقسوماً على إصابات الكاش المحققة."
+   ],
+   "options_en": [
+    "Cache hits divided by total requests received by the proxy.",
+    "Cache hits multiplied by the total number of requests.",
+    "Total requests minus the number of successful cache hits.",
+    "Total requests divided by the number of cache hits."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "It is the fraction of requests served from cache, so a higher ratio means more of the load never reaches the origin.",
+   "explanation_ar": "تمثّل النسبة حصة الطلبات التي تلبّيها الذاكرة المؤقتة. كلما ارتفعت قلّ عدد الطلبات التي تصل إلى الخادم الأصلي عند ثبات إجمالي الطلبات."
+  },
+  {
+   "id": "q12",
+   "concept_id": "proxy_chr_meaning",
+   "bloom_level": "Understand",
+   "question": "What does a high cache hit ratio indicate?",
+   "question_ar": "شنو تدلّ عليه نسبة إصابة عالية بالذاكرة المؤقتة؟",
+   "options": [
+    "Most requests are served without contacting the origin server.",
+    "The proxy decrypts a greater share of traffic than before.",
+    "The origin server responds faster than the local proxy cache.",
+    "Most client requests are blocked by the proxy filtering policy."
+   ],
+   "options_ar": [
+    "معظم الطلبات تُجاب دون الاتصال بالخادم الأصلي.",
+    "يفك البروكسي تشفير نسبة أكبر من الترافيك مقارنة بالسابق.",
+    "الخادم الأصلي يستجيب أسرع من كاش البروكسي المحلي.",
+    "تحجب سياسة التصفية معظم طلبات العملاء عند البروكسي."
+   ],
+   "options_en": [
+    "Most requests are served without contacting the origin server.",
+    "The proxy decrypts a greater share of traffic than before.",
+    "The origin server responds faster than the local proxy cache.",
+    "Most client requests are blocked by the proxy filtering policy."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "A hit is a request served locally, so the ratio measures how much traffic the cache absorbs instead of forwarding.",
+   "explanation_ar": "الإصابة هي طلب يُخدَم محلياً، فالنسبة تقيس شكثر من الترافيك يمتصّه الكاش بدل ما يمرّره."
+  },
+  {
+   "id": "q13",
+   "concept_id": "proxy_l_saved",
+   "bloom_level": "Remember",
+   "question": "How is the total latency saved expressed?",
+   "question_ar": "كيف يُعبَّر عن إجمالي زمن الاستجابة الموفَّر؟",
+   "options": [
+    "All requests multiplied by the saving for each request.",
+    "Cache hits multiplied by the latency saved per request.",
+    "Cache hits divided by the latency saved per request.",
+    "All requests minus the latency saved for each request."
+   ],
+   "options_ar": [
+    "كل الطلبات مضروبة بالوفر المحقق لكل طلب منفرد.",
+    "إصابات الكاش مضروبة بالتأخير الموفّر لكل طلب.",
+    "إصابات الكاش مقسومة على التأخير الموفّر لكل طلب.",
+    "كل الطلبات ناقص التأخير الموفّر عن كل طلب."
+   ],
+   "options_en": [
+    "All requests multiplied by the saving for each request.",
+    "Cache hits multiplied by the latency saved per request.",
+    "Cache hits divided by the latency saved per request.",
+    "All requests minus the latency saved for each request."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Only the hits save anything, so the total is the number of hits multiplied by the saving each of them produces.",
+   "explanation_ar": "يتحقق الوفر عند تلبية الطلب من الذاكرة المؤقتة. لذلك نضرب عدد الطلبات التي لُبّيت منها في مقدار الوفر لكل طلب."
+  },
+  {
+   "id": "q14",
+   "concept_id": "proxy_filtering_limit",
+   "bloom_level": "Analyze",
+   "question": "What does the proxy actually do to a malicious attack?",
+   "question_ar": "شنو يسوي البروكسي فعلاً بهجوم ضارّ؟",
+   "options": [
+    "It guarantees the malicious content can never be fetched again.",
+    "It removes the need for protection on client endpoints.",
+    "It reduces access to malicious content, not the attack itself.",
+    "It prevents the attacker from creating the attack at all."
+   ],
+   "options_ar": [
+    "يضمن عدم جلب المحتوى الخبيث مرة ثانية تحت أي ظرف.",
+    "يلغي الحاجة إلى حماية الأجهزة الطرفية للمستخدمين.",
+    "يقلل الوصول للمحتوى الخبيث ولا يزيل الهجوم نفسه.",
+    "يمنع المهاجم من إنشاء الهجوم أو تنفيذه من الأساس."
+   ],
+   "options_en": [
+    "It guarantees the malicious content can never be fetched again.",
+    "It removes the need for protection on client endpoints.",
+    "It reduces access to malicious content, not the attack itself.",
+    "It prevents the attacker from creating the attack at all."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Filtering lowers the probability that the payload is ever fetched, but it does not make the attacker disappear.",
+   "explanation_ar": "التصفية تنزّل احتمال إن تُجلب الحمولة أصلًا، بس ما تخلي المهاجم يختفي."
+  }
+ ]
 }

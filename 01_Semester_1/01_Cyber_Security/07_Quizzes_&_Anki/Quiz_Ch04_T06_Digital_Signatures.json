@@ -1,392 +1,392 @@
 {
-  "schema_version": 2,
-  "subject_id": "01_Cyber_Security",
-  "subject_title": "الأمن السيبراني",
-  "semester": 1,
-  "semester_label": "كورس أول",
-  "instructor_ar": "أ.م.د. هدى لفتة مجيد",
-  "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
-  "subject": "01_Cyber_Security",
-  "quiz_id": "Quiz_Ch04_T06_Digital_Signatures",
-  "topic": "Digital signatures",
-  "topic_ar": "التواقيع الرقمية",
-  "questions": [
-    {
-      "id": "q1",
-      "concept_id": "sig_purpose",
-      "bloom_level": "Understand",
-      "question": "Why is a hash alone not enough to establish who sent a message?",
-      "question_ar": "ليش الهاش وحده ما يكفي لتحديد مين أرسل الرسالة؟",
-      "options": [
-        "Because only the intended receiver can calculate the message digest.",
-        "Because its output changes every time the same message is checked.",
-        "Because its digest is always shorter than the sender’s name.",
-        "Anyone can compute a hash; it cannot prove who sent the message."
-      ],
-      "options_ar": [
-        "لأن المستقبل المقصود وحده يستطيع حساب بصمة الرسالة المرسلة.",
-        "لأن مخرجه يتغير كل مرة تُفحص فيها الرسالة نفسها من جديد.",
-        "لأن بصمته تكون دائماً أقصر من اسم الشخص الذي أرسل الرسالة.",
-        "لأن أي شخص يحسبه، فالهاش وحده لا يثبت هوية مرسل الرسالة."
-      ],
-      "options_en": [
-        "Because only the intended receiver can calculate the message digest.",
-        "Because its output changes every time the same message is checked.",
-        "Because its digest is always shorter than the sender’s name.",
-        "Anyone can compute a hash; it cannot prove who sent the message."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "Hashes provide integrity but cannot confirm who created the data, which is exactly the gap a digital signature fills.",
-      "explanation_ar": "الهاش يوفّر السلامة بس ما يقدر يؤكّد منو أنشأ البيانات، وهذه بالضبط الفجوة التي يسدّها التوقيع الرقمي."
-    },
-    {
-      "id": "q2",
-      "concept_id": "sig_three_guarantees",
-      "bloom_level": "Remember",
-      "question": "Which three security properties do digital signatures provide?",
-      "question_ar": "ما خصائص الأمن الثلاث التي توفرها التواقيع الرقمية؟",
-      "options": [
-        "Authenticity, confidentiality and scalability for the signed content.",
-        "Integrity, availability and non-repudiation for the data received.",
-        "Integrity, authenticity and non-repudiation for the signed data.",
-        "Confidentiality, integrity and availability for every signed message."
-      ],
-      "options_ar": [
-        "الأصالة والسرية وقابلية التوسع للمحتوى الذي جرى توقيعه.",
-        "السلامة والتوافر وعدم الإنكار للبيانات التي وصلت للمستقبل.",
-        "السلامة والأصالة وعدم الإنكار للبيانات التي جرى توقيعها.",
-        "السرية والسلامة والتوافر لكل رسالة يجري توقيعها رقمياً."
-      ],
-      "options_en": [
-        "Authenticity, confidentiality and scalability for the signed content.",
-        "Integrity, availability and non-repudiation for the data received.",
-        "Integrity, authenticity and non-repudiation for the signed data.",
-        "Confidentiality, integrity and availability for every signed message."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "the named items are integrity, authenticity and non-repudiation as the three guarantees a signature provides.",
-      "explanation_ar": "الفصل يسمّي السلامة والأصالة وعدم الإنكار الضمانات الثلاثة التي يوفّرها التوقيع."
-    },
-    {
-      "id": "q3",
-      "concept_id": "sig_nonrepudiation_meaning",
-      "bloom_level": "Understand",
-      "question": "What does non-repudiation mean in the context of a digital signature?",
-      "question_ar": "شنو يعني عدم الإنكار بسياق التوقيع الرقمي؟",
-      "options": [
-        "The receiver cannot later deny reading the message they received.",
-        "The signed message cannot be forwarded to another party later.",
-        "The sender cannot later deny creating the message they signed.",
-        "The signature becomes invalid automatically after a fixed period."
-      ],
-      "options_ar": [
-        "لا يستطيع المستقبل إنكار قراءة الرسالة التي استلمها بعد ذلك.",
-        "لا يمكن تمرير الرسالة الموقعة إلى طرف آخر بعد استلامها.",
-        "لا يستطيع المرسل إنكار إنشاء الرسالة التي وقّعها في وقت لاحق.",
-        "يصبح التوقيع غير صالح تلقائياً بعد انقضاء مدة زمنية محددة."
-      ],
-      "options_en": [
-        "The receiver cannot later deny reading the message they received.",
-        "The signed message cannot be forwarded to another party later.",
-        "The sender cannot later deny creating the message they signed.",
-        "The signature becomes invalid automatically after a fixed period."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "Because only the signer holds the private key, a valid signature cannot afterwards be disowned.",
-      "explanation_ar": "لأن الموقّع وحده يملك المفتاح الخاص، فالتوقيع الصحيح ما يقدر يُنكر بعد ذلك."
-    },
-    {
-      "id": "q4",
-      "concept_id": "sig_step2_sign",
-      "bloom_level": "Remember",
-      "question": "How is the signature itself produced?",
-      "question_ar": "كيف يُنتج التوقيع نفسه؟",
-      "options": [
-        "By encrypting the complete message using the sender’s private key.",
-        "By encrypting the message digest with the sender’s private key.",
-        "By encrypting the message digest with the sender’s public key.",
-        "By appending the message digest openly to the original content."
-      ],
-      "options_ar": [
-        "بتشفير الرسالة كاملةً باستخدام المفتاح الخاص العائد للمرسل.",
-        "بتشفير بصمة الرسالة باستخدام المفتاح الخاص العائد للمرسل.",
-        "بتشفير بصمة الرسالة باستخدام المفتاح العام الخاص بالمرسل.",
-        "بإلحاق بصمة الرسالة علناً بمحتوى الرسالة الأصلية المرسلة."
-      ],
-      "options_en": [
-        "By encrypting the complete message using the sender’s private key.",
-        "By encrypting the message digest with the sender’s private key.",
-        "By encrypting the message digest with the sender’s public key.",
-        "By appending the message digest openly to the original content."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "Sig = E_Priv(h(M)) — the digest is what gets signed, not the message itself.",
-      "explanation_ar": "Sig = E_Priv(h(M)) — البصمة هي ما يُوقَّع، لا الرسالة نفسها."
-    },
-    {
-      "id": "q5",
-      "concept_id": "sig_key_reversal_trap",
-      "bloom_level": "Analyze",
-      "question": "A student says that to verify a signature you decrypt it with the sender's private key, just as you decrypt a message with a private key. What is wrong?",
-      "question_ar": "طالب يقول إنك تتحقق من التوقيع بفكّ تشفيره بالمفتاح الخاص للمرسل، تماماً كما تفكّ الرسالة بمفتاح خاص. شنو الخطأ؟",
-      "options": [
-        "Verify with sender’s public key; sign with their private key.",
-        "There is no error because both operations use the private key.",
-        "Verification uses the receiver’s private key instead of the sender’s.",
-        "Verification needs no key because the hash value is sufficient."
-      ],
-      "options_ar": [
-        "التحقق يحتاج عام المرسل؛ أما إنشاء التوقيع فيحتاج مفتاحه الخاص.",
-        "لا يوجد خطأ، لأن عمليتي التشفير والتحقق تستخدمان المفتاح الخاص.",
-        "يستخدم التحقق المفتاح الخاص بالمستقبل بدلاً من مفتاح المرسل.",
-        "لا يحتاج التحقق مفتاحاً لأن قيمة الهاش وحدها تكفي لإتمامه."
-      ],
-      "options_en": [
-        "Verify with sender’s public key; sign with their private key.",
-        "There is no error because both operations use the private key.",
-        "Verification uses the receiver’s private key instead of the sender’s.",
-        "Verification needs no key because the hash value is sufficient."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "Encryption runs public-to-private for confidentiality, while signing runs private-to-public for authenticity. The direction is reversed.",
-      "explanation_ar": "التشفير يسير من العام إلى الخاص من أجل السرّية، أما التوقيع فيسير من الخاص إلى العام من أجل الأصالة. الاتجاه معكوس."
-    },
-    {
-      "id": "q6",
-      "concept_id": "sig_algorithms",
-      "bloom_level": "Remember",
-      "question": "Which signature algorithms are commonly used?",
-      "question_ar": "ما خوارزميات التوقيع المستخدمة عادةً؟",
-      "options": [
-        "AES encryption, ChaCha20 stream cipher and SHA-256 hashing.",
-        "RSA signatures, DSA and ECDSA for signing digital messages.",
-        "MD5, SHA-1 and SHA-256 as digital signature algorithms.",
-        "RSA signatures, DES encryption and Diffie–Hellman key exchange."
-      ],
-      "options_ar": [
-        "تشفير AES وشيفرة ChaCha20 ودالة الهاش SHA-256 للبيانات.",
-        "تواقيع RSA وDSA وECDSA لتوقيع الرسائل والبيانات رقمياً.",
-        "الخوارزميات MD5 وSHA-1 وSHA-256 كتواقيع رقمية للرسائل.",
-        "تواقيع RSA وتشفير DES وبروتوكول Diffie–Hellman للمفاتيح."
-      ],
-      "options_en": [
-        "AES encryption, ChaCha20 stream cipher and SHA-256 hashing.",
-        "RSA signatures, DSA and ECDSA for signing digital messages.",
-        "MD5, SHA-1 and SHA-256 as digital signature algorithms.",
-        "RSA signatures, DES encryption and Diffie–Hellman key exchange."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "The three named are RSA Signatures, DSA and ECDSA.",
-      "explanation_ar": "RSA وDSA وECDSA خوارزميات توقيع؛ أما AES وChaCha20 فللتشفير وSHA-256 للهاش."
-    },
-    {
-      "id": "q7",
-      "concept_id": "sig_dsa_standard",
-      "bloom_level": "Remember",
-      "question": "What is DSA?",
-      "question_ar": "ما المقصود بـ DSA؟",
-      "options": [
-        "A stream cipher standard commonly used within modern TLS sessions.",
-        "A hash-function standard published alongside the SHA-2 family.",
-        "A key-exchange protocol commonly deployed in VPN gateways.",
-        "A United States federal standard for creating digital signatures."
-      ],
-      "options_ar": [
-        "معيار شيفرة تيار يُستخدم عادةً ضمن جلسات TLS الحديثة.",
-        "معيار دالة هاش نُشر إلى جانب عائلة خوارزميات SHA-2.",
-        "بروتوكول تبادل مفاتيح يُنشر عادةً في بوابات VPN.",
-        "معيار فدرالي أمريكي يحدد إنشاء التواقيع الرقمية."
-      ],
-      "options_en": [
-        "A stream cipher standard commonly used within modern TLS sessions.",
-        "A hash-function standard published alongside the SHA-2 family.",
-        "A key-exchange protocol commonly deployed in VPN gateways.",
-        "A United States federal standard for creating digital signatures."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "DSA, the Digital Signature Algorithm, is described as a U.S. federal standard.",
-      "explanation_ar": "DSA، خوارزمية التوقيع الرقمي، موصوفة كمعيار فدرالي أمريكي."
-    },
-    {
-      "id": "q8",
-      "concept_id": "sig_ecdsa_advantage",
-      "bloom_level": "Understand",
-      "question": "What is one advantage of ECDSA?",
-      "question_ar": "ما إحدى مزايا ECDSA؟",
-      "options": [
-        "It can provide strong security while using comparatively small keys.",
-        "It signs faster on devices that have no hardware acceleration.",
-        "It is immune to every known timing and power side-channel attack.",
-        "It can sign unlimited data without computing a digest first."
-      ],
-      "options_ar": [
-        "توفر مستوى أمان قوياً مع استخدام مفاتيح صغيرة نسبياً.",
-        "توقّع أسرع على الأجهزة التي لا تحتوي تسريعاً عتادياً.",
-        "هي محصنة ضد جميع هجمات التوقيت والطاقة الجانبية المعروفة.",
-        "تستطيع توقيع بيانات غير محدودة من دون حساب بصمتها أولاً."
-      ],
-      "options_en": [
-        "It can provide strong security while using comparatively small keys.",
-        "It signs faster on devices that have no hardware acceleration.",
-        "It is immune to every known timing and power side-channel attack.",
-        "It can sign unlimited data without computing a digest first."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "ECDSA gives stronger security with smaller keys, and is used in Bitcoin and modern web services.",
-      "explanation_ar": "ECDSA تعطي أماناً أقوى بمفاتيح أصغر، وتُستخدم بالبيتكوين والخدمات الويب الحديثة."
-    },
-    {
-      "id": "q9",
-      "concept_id": "sig_ecdsa_bitcoin",
-      "bloom_level": "Remember",
-      "question": "Which signature algorithm does Bitcoin use?",
-      "question_ar": "أي خوارزمية توقيع يستخدمها Bitcoin؟",
-      "options": [
-        "RSA signatures, used by Bitcoin to prove control of coins.",
-        "DSA signatures, used by Bitcoin to prove control of coins.",
-        "EdDSA signatures, used by Bitcoin to prove control of coins.",
-        "ECDSA signatures, used by Bitcoin to prove control of coins."
-      ],
-      "options_ar": [
-        "تواقيع RSA لإثبات السيطرة على العملات في شبكة Bitcoin.",
-        "تواقيع DSA لإثبات السيطرة على العملات في شبكة Bitcoin.",
-        "تواقيع EdDSA لإثبات السيطرة على العملات في شبكة Bitcoin.",
-        "تواقيع ECDSA لإثبات السيطرة على العملات في شبكة Bitcoin."
-      ],
-      "options_en": [
-        "RSA signatures, used by Bitcoin to prove control of coins.",
-        "DSA signatures, used by Bitcoin to prove control of coins.",
-        "EdDSA signatures, used by Bitcoin to prove control of coins.",
-        "ECDSA signatures, used by Bitcoin to prove control of coins."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "Bitcoin uses ECDSA signatures to prove coin ownership.",
-      "explanation_ar": "البيتكوين يستخدم تواقيع ECDSA لإثبات ملكية العملة."
-    },
-    {
-      "id": "q10",
-      "concept_id": "sig_usecases",
-      "bloom_level": "Remember",
-      "question": "Which tasks commonly use digital signatures?",
-      "question_ar": "ما المهام التي تستخدم التواقيع الرقمية عادةً؟",
-      "options": [
-        "Software releases, secure email, blockchain payments, contracts.",
-        "Password storage, file checks and audit logs for computer systems.",
-        "Disk encryption, database protection and cloud backup storage.",
-        "Key exchange, certificate issuance and network access control."
-      ],
-      "options_ar": [
-        "إصدارات البرامج والبريد الآمن ومعاملات البلوكتشين والعقود.",
-        "تخزين كلمات المرور وفحص الملفات وسجلات التدقيق للأنظمة الحاسوبية.",
-        "تشفير الأقراص وحماية قواعد البيانات وتخزين النسخ السحابية.",
-        "تبادل المفاتيح وإصدار الشهادات والتحكم بالوصول إلى الشبكات."
-      ],
-      "options_en": [
-        "Software releases, secure email, blockchain payments, contracts.",
-        "Password storage, file checks and audit logs for computer systems.",
-        "Disk encryption, database protection and cloud backup storage.",
-        "Key exchange, certificate issuance and network access control."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "The four listed are operating-system update signing, S/MIME and PGP email, Bitcoin transactions and legally binding e-signatures.",
-      "explanation_ar": "تشمل التطبيقات توقيع تحديثات أنظمة التشغيل وبريد S/MIME وPGP ومعاملات Bitcoin والتواقيع الإلكترونية المعترف بها قانوناً."
-    },
-    {
-      "id": "q11",
-      "concept_id": "sig_attack_key_theft",
-      "bloom_level": "Understand",
-      "question": "What can an attacker do if they obtain a signer's private key?",
-      "question_ar": "شنو يقدر يسوي المهاجم إذا حصل على المفتاح الخاص لموقّع؟",
-      "options": [
-        "Forge new digital signatures that appear to come from that signer.",
-        "Replay only signatures that the signer had already issued before.",
-        "Do nothing, because the message hash still needs to match exactly.",
-        "Read only the messages that were sent to the signer in the past."
-      ],
-      "options_ar": [
-        "تزوير تواقيع رقمية جديدة تبدو كأنها صادرة من ذلك الموقّع.",
-        "إعادة إرسال تواقيع سبق أن أصدرها صاحب المفتاح المسروق فقط.",
-        "لا يفعل شيئاً، لأن هاش الرسالة يجب أن يطابق القيمة المحسوبة.",
-        "قراءة الرسائل التي أُرسلت إلى صاحب التوقيع في وقت سابق فقط."
-      ],
-      "options_en": [
-        "Forge new digital signatures that appear to come from that signer.",
-        "Replay only signatures that the signer had already issued before.",
-        "Do nothing, because the message hash still needs to match exactly.",
-        "Read only the messages that were sent to the signer in the past."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "Private key theft lets an attacker forge any signature, which is why key protection is the central concern.",
-      "explanation_ar": "سرقة المفتاح الخاص تتيح للمهاجم تزوير أي توقيع، ولهذا حماية المفتاح هي محور الاهتمام."
-    },
-    {
-      "id": "q12",
-      "concept_id": "sig_attack_weak_hash",
-      "bloom_level": "Understand",
-      "question": "How does using MD5 or SHA-1 weaken a digital signature?",
-      "question_ar": "كيف يُضعف استخدام MD5 أو SHA-1 التوقيع الرقمي؟",
-      "options": [
-        "They cause a digital signature to become longer than its message.",
-        "Their collisions can enable a forged signature on a second message.",
-        "They prevent a recipient from calculating the message digest.",
-        "They produce digests that are too short for signing to work."
-      ],
-      "options_ar": [
-        "تجعلان التوقيع الرقمي أطول من الرسالة التي يراد توقيعها.",
-        "تصادماتهما قد تتيح تزوير توقيع لرسالة ثانية مختلفة المحتوى.",
-        "تمنعان المستقبل من حساب بصمة الهاش الخاصة بالرسالة المرسلة.",
-        "تنتجان بصمات قصيرة جداً بحيث يتعذر توقيعها رقمياً."
-      ],
-      "options_en": [
-        "They cause a digital signature to become longer than its message.",
-        "Their collisions can enable a forged signature on a second message.",
-        "They prevent a recipient from calculating the message digest.",
-        "They produce digests that are too short for signing to work."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "If the underlying hash is broken, a collision lets an attacker produce a second message that matches a signature made for the first.",
-      "explanation_ar": "إذا كان الهاش الأساسي مكسوراً، فالتصادم يسمح للمهاجم بإنتاج رسالة ثانية تطابق توقيعاً صدر للرسالة الأولى."
-    },
-    {
-      "id": "q13",
-      "concept_id": "sig_attack_sidechannel",
-      "bloom_level": "Understand",
-      "question": "How can implementation flaws compromise a digital signature?",
-      "question_ar": "كيف تقدر عيوب التنفيذ أن تخرّب التوقيع الرقمي؟",
-      "options": [
-        "They make one signature repeat across messages with different content.",
-        "They allow an attacker to derive the public key from the signature.",
-        "Timing or power analysis can leak information about a private key.",
-        "They reduce the digest below the output length that was published."
-      ],
-      "options_ar": [
-        "تجعلان توقيعاً واحداً يتكرر مع رسائل مختلفة المحتوى دائماً.",
-        "تسمحان للمهاجم باشتقاق المفتاح العام مباشرةً من التوقيع.",
-        "قد يكشف تحليل التوقيت أو الطاقة معلومات عن المفتاح الخاص.",
-        "تقللان حجم البصمة عن طول المخرج المنشور للخوارزمية المستخدمة."
-      ],
-      "options_en": [
-        "They make one signature repeat across messages with different content.",
-        "They allow an attacker to derive the public key from the signature.",
-        "Timing or power analysis can leak information about a private key.",
-        "They reduce the digest below the output length that was published."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "Timing and power side channels can leak the private key even when the algorithm itself is sound.",
-      "explanation_ar": "قنوات التوقيت والطاقة الجانبية تقدر تسرّب المفتاح الخاص حتى لو كانت الخوارزمية نفسها سليمة."
-    }
-  ]
+ "schema_version": 2,
+ "subject_id": "01_Cyber_Security",
+ "subject_title": "الأمن السيبراني",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.م.د. هدى لفتة مجيد",
+ "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
+ "subject": "01_Cyber_Security",
+ "quiz_id": "Quiz_Ch04_T06_Digital_Signatures",
+ "topic": "Digital signatures",
+ "topic_ar": "التواقيع الرقمية",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "sig_purpose",
+   "bloom_level": "Understand",
+   "question": "Why is a hash alone not enough to establish who sent a message?",
+   "question_ar": "ليش الهاش وحده ما يكفي لتحديد مين أرسل الرسالة؟",
+   "options": [
+    "Because only the intended receiver can calculate the message digest.",
+    "Because its output changes every time the same message is checked.",
+    "Because its digest is always shorter than the sender’s name.",
+    "Anyone can compute a hash; it cannot prove who sent the message."
+   ],
+   "options_ar": [
+    "لأن المستقبل المقصود وحده يستطيع حساب بصمة الرسالة المرسلة.",
+    "لأن مخرجه يتغير كل مرة تُفحص فيها الرسالة نفسها من جديد.",
+    "لأن بصمته تكون دائماً أقصر من اسم الشخص الذي أرسل الرسالة.",
+    "لأن أي شخص يحسبه، فالهاش وحده لا يثبت هوية مرسل الرسالة."
+   ],
+   "options_en": [
+    "Because only the intended receiver can calculate the message digest.",
+    "Because its output changes every time the same message is checked.",
+    "Because its digest is always shorter than the sender’s name.",
+    "Anyone can compute a hash; it cannot prove who sent the message."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Hashes provide integrity but cannot confirm who created the data, which is exactly the gap a digital signature fills.",
+   "explanation_ar": "الهاش يوفّر السلامة بس ما يقدر يؤكّد منو أنشأ البيانات، وهذه بالضبط الفجوة التي يسدّها التوقيع الرقمي."
+  },
+  {
+   "id": "q2",
+   "concept_id": "sig_three_guarantees",
+   "bloom_level": "Remember",
+   "question": "Which three security properties do digital signatures provide?",
+   "question_ar": "ما خصائص الأمن الثلاث التي توفرها التواقيع الرقمية؟",
+   "options": [
+    "Authenticity, confidentiality and scalability for the signed content.",
+    "Integrity, availability and non-repudiation for the data received.",
+    "Integrity, authenticity and non-repudiation for the signed data.",
+    "Confidentiality, integrity and availability for every signed message."
+   ],
+   "options_ar": [
+    "الأصالة والسرية وقابلية التوسع للمحتوى الذي جرى توقيعه.",
+    "السلامة والتوافر وعدم الإنكار للبيانات التي وصلت للمستقبل.",
+    "السلامة والأصالة وعدم الإنكار للبيانات التي جرى توقيعها.",
+    "السرية والسلامة والتوافر لكل رسالة يجري توقيعها رقمياً."
+   ],
+   "options_en": [
+    "Authenticity, confidentiality and scalability for the signed content.",
+    "Integrity, availability and non-repudiation for the data received.",
+    "Integrity, authenticity and non-repudiation for the signed data.",
+    "Confidentiality, integrity and availability for every signed message."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "the named items are integrity, authenticity and non-repudiation as the three guarantees a signature provides.",
+   "explanation_ar": "الفصل يسمّي السلامة والأصالة وعدم الإنكار الضمانات الثلاثة التي يوفّرها التوقيع."
+  },
+  {
+   "id": "q3",
+   "concept_id": "sig_nonrepudiation_meaning",
+   "bloom_level": "Understand",
+   "question": "What does non-repudiation mean in the context of a digital signature?",
+   "question_ar": "شنو يعني عدم الإنكار بسياق التوقيع الرقمي؟",
+   "options": [
+    "The receiver cannot later deny reading the message they received.",
+    "The signed message cannot be forwarded to another party later.",
+    "The sender cannot later deny creating the message they signed.",
+    "The signature becomes invalid automatically after a fixed period."
+   ],
+   "options_ar": [
+    "لا يستطيع المستقبل إنكار قراءة الرسالة التي استلمها بعد ذلك.",
+    "لا يمكن تمرير الرسالة الموقعة إلى طرف آخر بعد استلامها.",
+    "لا يستطيع المرسل إنكار إنشاء الرسالة التي وقّعها في وقت لاحق.",
+    "يصبح التوقيع غير صالح تلقائياً بعد انقضاء مدة زمنية محددة."
+   ],
+   "options_en": [
+    "The receiver cannot later deny reading the message they received.",
+    "The signed message cannot be forwarded to another party later.",
+    "The sender cannot later deny creating the message they signed.",
+    "The signature becomes invalid automatically after a fixed period."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Because only the signer holds the private key, a valid signature cannot afterwards be disowned.",
+   "explanation_ar": "احتفاظ الموقّع وحده بـ Private Key يتيح نسبة التوقيع الصحيح إليه، وهذا أساس خاصية عدم الإنكار."
+  },
+  {
+   "id": "q4",
+   "concept_id": "sig_step2_sign",
+   "bloom_level": "Remember",
+   "question": "How is the signature itself produced?",
+   "question_ar": "كيف يُنتج التوقيع نفسه؟",
+   "options": [
+    "By encrypting the complete message using the sender’s private key.",
+    "By encrypting the message digest with the sender’s private key.",
+    "By encrypting the message digest with the sender’s public key.",
+    "By appending the message digest openly to the original content."
+   ],
+   "options_ar": [
+    "بتشفير الرسالة كاملةً باستخدام المفتاح الخاص العائد للمرسل.",
+    "بتشفير بصمة الرسالة باستخدام المفتاح الخاص العائد للمرسل.",
+    "بتشفير بصمة الرسالة باستخدام المفتاح العام الخاص بالمرسل.",
+    "بإلحاق بصمة الرسالة علناً بمحتوى الرسالة الأصلية المرسلة."
+   ],
+   "options_en": [
+    "By encrypting the complete message using the sender’s private key.",
+    "By encrypting the message digest with the sender’s private key.",
+    "By encrypting the message digest with the sender’s public key.",
+    "By appending the message digest openly to the original content."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Sig = E_Priv(h(M)) — the digest is what gets signed, not the message itself.",
+   "explanation_ar": "Sig = E_Priv(h(M)) — البصمة هي ما يُوقَّع، لا الرسالة نفسها."
+  },
+  {
+   "id": "q5",
+   "concept_id": "sig_key_reversal_trap",
+   "bloom_level": "Analyze",
+   "question": "A student says that to verify a signature you decrypt it with the sender's private key, just as you decrypt a message with a private key. What is wrong?",
+   "question_ar": "طالب يقول إنك تتحقق من التوقيع بفكّ تشفيره بالمفتاح الخاص للمرسل، تماماً كما تفكّ الرسالة بمفتاح خاص. شنو الخطأ؟",
+   "options": [
+    "Verify with sender’s public key; sign with their private key.",
+    "There is no error because both operations use the private key.",
+    "Verification uses the receiver’s private key instead of the sender’s.",
+    "Verification needs no key because the hash value is sufficient."
+   ],
+   "options_ar": [
+    "التحقق يحتاج عام المرسل؛ أما إنشاء التوقيع فيحتاج مفتاحه الخاص.",
+    "لا يوجد خطأ، لأن عمليتي التشفير والتحقق تستخدمان المفتاح الخاص.",
+    "يستخدم التحقق المفتاح الخاص بالمستقبل بدلاً من مفتاح المرسل.",
+    "لا يحتاج التحقق مفتاحاً لأن قيمة الهاش وحدها تكفي لإتمامه."
+   ],
+   "options_en": [
+    "Verify with sender’s public key; sign with their private key.",
+    "There is no error because both operations use the private key.",
+    "Verification uses the receiver’s private key instead of the sender’s.",
+    "Verification needs no key because the hash value is sufficient."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Encryption runs public-to-private for confidentiality, while signing runs private-to-public for authenticity. The direction is reversed.",
+   "explanation_ar": "التشفير يسير من العام إلى الخاص من أجل السرّية، أما التوقيع فيسير من الخاص إلى العام من أجل الأصالة. الاتجاه معكوس."
+  },
+  {
+   "id": "q6",
+   "concept_id": "sig_algorithms",
+   "bloom_level": "Remember",
+   "question": "Which signature algorithms are commonly used?",
+   "question_ar": "ما خوارزميات التوقيع المستخدمة عادةً؟",
+   "options": [
+    "AES encryption, ChaCha20 stream cipher and SHA-256 hashing.",
+    "RSA signatures, DSA and ECDSA for signing digital messages.",
+    "MD5, SHA-1 and SHA-256 as digital signature algorithms.",
+    "RSA signatures, DES encryption and Diffie–Hellman key exchange."
+   ],
+   "options_ar": [
+    "تشفير AES وشيفرة ChaCha20 ودالة الهاش SHA-256 للبيانات.",
+    "تواقيع RSA وDSA وECDSA لتوقيع الرسائل والبيانات رقمياً.",
+    "الخوارزميات MD5 وSHA-1 وSHA-256 كتواقيع رقمية للرسائل.",
+    "تواقيع RSA وتشفير DES وبروتوكول Diffie–Hellman للمفاتيح."
+   ],
+   "options_en": [
+    "AES encryption, ChaCha20 stream cipher and SHA-256 hashing.",
+    "RSA signatures, DSA and ECDSA for signing digital messages.",
+    "MD5, SHA-1 and SHA-256 as digital signature algorithms.",
+    "RSA signatures, DES encryption and Diffie–Hellman key exchange."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The three named are RSA Signatures, DSA and ECDSA.",
+   "explanation_ar": "RSA وDSA وECDSA خوارزميات توقيع؛ أما AES وChaCha20 فللتشفير وSHA-256 للهاش."
+  },
+  {
+   "id": "q7",
+   "concept_id": "sig_dsa_standard",
+   "bloom_level": "Remember",
+   "question": "What is DSA?",
+   "question_ar": "ما المقصود بـ DSA؟",
+   "options": [
+    "A stream cipher standard commonly used within modern TLS sessions.",
+    "A hash-function standard published alongside the SHA-2 family.",
+    "A key-exchange protocol commonly deployed in VPN gateways.",
+    "A United States federal standard for creating digital signatures."
+   ],
+   "options_ar": [
+    "معيار شيفرة تيار يُستخدم عادةً ضمن جلسات TLS الحديثة.",
+    "معيار دالة هاش نُشر إلى جانب عائلة خوارزميات SHA-2.",
+    "بروتوكول تبادل مفاتيح يُنشر عادةً في بوابات VPN.",
+    "معيار فدرالي أمريكي يحدد إنشاء التواقيع الرقمية."
+   ],
+   "options_en": [
+    "A stream cipher standard commonly used within modern TLS sessions.",
+    "A hash-function standard published alongside the SHA-2 family.",
+    "A key-exchange protocol commonly deployed in VPN gateways.",
+    "A United States federal standard for creating digital signatures."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "DSA, the Digital Signature Algorithm, is described as a U.S. federal standard.",
+   "explanation_ar": "DSA، خوارزمية التوقيع الرقمي، موصوفة كمعيار فدرالي أمريكي."
+  },
+  {
+   "id": "q8",
+   "concept_id": "sig_ecdsa_advantage",
+   "bloom_level": "Understand",
+   "question": "What is one advantage of ECDSA?",
+   "question_ar": "ما إحدى مزايا ECDSA؟",
+   "options": [
+    "It can provide strong security while using comparatively small keys.",
+    "It signs faster on devices that have no hardware acceleration.",
+    "It is immune to every known timing and power side-channel attack.",
+    "It can sign unlimited data without computing a digest first."
+   ],
+   "options_ar": [
+    "توفر مستوى أمان قوياً مع استخدام مفاتيح صغيرة نسبياً.",
+    "توقّع أسرع على الأجهزة التي لا تحتوي تسريعاً عتادياً.",
+    "هي محصنة ضد جميع هجمات التوقيت والطاقة الجانبية المعروفة.",
+    "تستطيع توقيع بيانات غير محدودة من دون حساب بصمتها أولاً."
+   ],
+   "options_en": [
+    "It can provide strong security while using comparatively small keys.",
+    "It signs faster on devices that have no hardware acceleration.",
+    "It is immune to every known timing and power side-channel attack.",
+    "It can sign unlimited data without computing a digest first."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "ECDSA gives stronger security with smaller keys, and is used in Bitcoin and modern web services.",
+   "explanation_ar": "ECDSA تعطي أماناً أقوى بمفاتيح أصغر، وتُستخدم بالبيتكوين والخدمات الويب الحديثة."
+  },
+  {
+   "id": "q9",
+   "concept_id": "sig_ecdsa_bitcoin",
+   "bloom_level": "Remember",
+   "question": "Which signature algorithm does Bitcoin use?",
+   "question_ar": "أي خوارزمية توقيع يستخدمها Bitcoin؟",
+   "options": [
+    "RSA signatures, used by Bitcoin to prove control of coins.",
+    "DSA signatures, used by Bitcoin to prove control of coins.",
+    "EdDSA signatures, used by Bitcoin to prove control of coins.",
+    "ECDSA signatures, used by Bitcoin to prove control of coins."
+   ],
+   "options_ar": [
+    "تواقيع RSA لإثبات السيطرة على العملات في شبكة Bitcoin.",
+    "تواقيع DSA لإثبات السيطرة على العملات في شبكة Bitcoin.",
+    "تواقيع EdDSA لإثبات السيطرة على العملات في شبكة Bitcoin.",
+    "تواقيع ECDSA لإثبات السيطرة على العملات في شبكة Bitcoin."
+   ],
+   "options_en": [
+    "RSA signatures, used by Bitcoin to prove control of coins.",
+    "DSA signatures, used by Bitcoin to prove control of coins.",
+    "EdDSA signatures, used by Bitcoin to prove control of coins.",
+    "ECDSA signatures, used by Bitcoin to prove control of coins."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Bitcoin uses ECDSA signatures to prove coin ownership.",
+   "explanation_ar": "البيتكوين يستخدم تواقيع ECDSA لإثبات ملكية العملة."
+  },
+  {
+   "id": "q10",
+   "concept_id": "sig_usecases",
+   "bloom_level": "Remember",
+   "question": "Which tasks commonly use digital signatures?",
+   "question_ar": "ما المهام التي تستخدم التواقيع الرقمية عادةً؟",
+   "options": [
+    "Software releases, secure email, blockchain payments, contracts.",
+    "Password storage, file checks and audit logs for computer systems.",
+    "Disk encryption, database protection and cloud backup storage.",
+    "Key exchange, certificate issuance and network access control."
+   ],
+   "options_ar": [
+    "إصدارات البرامج والبريد الآمن ومعاملات البلوكتشين والعقود.",
+    "تخزين كلمات المرور وفحص الملفات وسجلات التدقيق للأنظمة الحاسوبية.",
+    "تشفير الأقراص وحماية قواعد البيانات وتخزين النسخ السحابية.",
+    "تبادل المفاتيح وإصدار الشهادات والتحكم بالوصول إلى الشبكات."
+   ],
+   "options_en": [
+    "Software releases, secure email, blockchain payments, contracts.",
+    "Password storage, file checks and audit logs for computer systems.",
+    "Disk encryption, database protection and cloud backup storage.",
+    "Key exchange, certificate issuance and network access control."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The four listed are operating-system update signing, S/MIME and PGP email, Bitcoin transactions and legally binding e-signatures.",
+   "explanation_ar": "تشمل التطبيقات توقيع تحديثات أنظمة التشغيل وبريد S/MIME وPGP ومعاملات Bitcoin والتواقيع الإلكترونية المعترف بها قانوناً."
+  },
+  {
+   "id": "q11",
+   "concept_id": "sig_attack_key_theft",
+   "bloom_level": "Understand",
+   "question": "What can an attacker do if they obtain a signer's private key?",
+   "question_ar": "شنو يقدر يسوي المهاجم إذا حصل على المفتاح الخاص لموقّع؟",
+   "options": [
+    "Forge new digital signatures that appear to come from that signer.",
+    "Replay only signatures that the signer had already issued before.",
+    "Do nothing, because the message hash still needs to match exactly.",
+    "Read only the messages that were sent to the signer in the past."
+   ],
+   "options_ar": [
+    "تزوير تواقيع رقمية جديدة تبدو كأنها صادرة من ذلك الموقّع.",
+    "إعادة إرسال تواقيع سبق أن أصدرها صاحب المفتاح المسروق فقط.",
+    "لا يفعل شيئاً، لأن هاش الرسالة يجب أن يطابق القيمة المحسوبة.",
+    "قراءة الرسائل التي أُرسلت إلى صاحب التوقيع في وقت سابق فقط."
+   ],
+   "options_en": [
+    "Forge new digital signatures that appear to come from that signer.",
+    "Replay only signatures that the signer had already issued before.",
+    "Do nothing, because the message hash still needs to match exactly.",
+    "Read only the messages that were sent to the signer in the past."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Private key theft lets an attacker forge any signature, which is why key protection is the central concern.",
+   "explanation_ar": "قد يتيح كشف Private Key تزوير توقيعات تُنسب إلى صاحبه، لذلك تعتمد موثوقية التوقيع على حماية المفتاح."
+  },
+  {
+   "id": "q12",
+   "concept_id": "sig_attack_weak_hash",
+   "bloom_level": "Understand",
+   "question": "How does using MD5 or SHA-1 weaken a digital signature?",
+   "question_ar": "كيف يُضعف استخدام MD5 أو SHA-1 التوقيع الرقمي؟",
+   "options": [
+    "They cause a digital signature to become longer than its message.",
+    "Their collisions can enable a forged signature on a second message.",
+    "They prevent a recipient from calculating the message digest.",
+    "They produce digests that are too short for signing to work."
+   ],
+   "options_ar": [
+    "تجعلان التوقيع الرقمي أطول من الرسالة التي يراد توقيعها.",
+    "تصادماتهما قد تتيح تزوير توقيع لرسالة ثانية مختلفة المحتوى.",
+    "تمنعان المستقبل من حساب بصمة الهاش الخاصة بالرسالة المرسلة.",
+    "تنتجان بصمات قصيرة جداً بحيث يتعذر توقيعها رقمياً."
+   ],
+   "options_en": [
+    "They cause a digital signature to become longer than its message.",
+    "Their collisions can enable a forged signature on a second message.",
+    "They prevent a recipient from calculating the message digest.",
+    "They produce digests that are too short for signing to work."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "If the underlying hash is broken, a collision lets an attacker produce a second message that matches a signature made for the first.",
+   "explanation_ar": "إذا كان الهاش الأساسي مكسوراً، فالتصادم يسمح للمهاجم بإنتاج رسالة ثانية تطابق توقيعاً صدر للرسالة الأولى."
+  },
+  {
+   "id": "q13",
+   "concept_id": "sig_attack_sidechannel",
+   "bloom_level": "Understand",
+   "question": "How can implementation flaws compromise a digital signature?",
+   "question_ar": "كيف تقدر عيوب التنفيذ أن تخرّب التوقيع الرقمي؟",
+   "options": [
+    "They make one signature repeat across messages with different content.",
+    "They allow an attacker to derive the public key from the signature.",
+    "Timing or power analysis can leak information about a private key.",
+    "They reduce the digest below the output length that was published."
+   ],
+   "options_ar": [
+    "تجعلان توقيعاً واحداً يتكرر مع رسائل مختلفة المحتوى دائماً.",
+    "تسمحان للمهاجم باشتقاق المفتاح العام مباشرةً من التوقيع.",
+    "قد يكشف تحليل التوقيت أو الطاقة معلومات عن المفتاح الخاص.",
+    "تقللان حجم البصمة عن طول المخرج المنشور للخوارزمية المستخدمة."
+   ],
+   "options_en": [
+    "They make one signature repeat across messages with different content.",
+    "They allow an attacker to derive the public key from the signature.",
+    "Timing or power analysis can leak information about a private key.",
+    "They reduce the digest below the output length that was published."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Timing and power side channels can leak the private key even when the algorithm itself is sound.",
+   "explanation_ar": "قد تكشف القنوات الجانبية للتوقيت واستهلاك الطاقة Private Key، حتى عندما تكون الخوارزمية نفسها سليمة."
+  }
+ ]
 }

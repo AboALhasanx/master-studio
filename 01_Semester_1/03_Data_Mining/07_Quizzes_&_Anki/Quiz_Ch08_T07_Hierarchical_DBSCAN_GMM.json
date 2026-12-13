@@ -45,7 +45,7 @@
    "concept_id": "c8_alg_agg",
    "bloom_level": "Remember",
    "question": "Agglomerative clustering is what?",
-   "question_ar": "التجميع التراكمي هو ماذا؟",
+   "question_ar": "كيف تبدأ Agglomerative Clustering بناء التسلسل الهرمي؟",
    "options": [
     "a data compression method",
     "bottom-up each own cluster",
@@ -54,8 +54,8 @@
    ],
    "options_ar": [
     "طريقة ضغط بيانات فقط",
-    "تصاعدي كل عنقود مستقل",
-    "تنازلي الكل عنقود واحد",
+    "تصاعدي من نقاط منفردة",
+    "تنازلي من Cluster واحد",
     "طريقة تتطلب تسميات معروفة"
    ],
    "options_en": [
@@ -74,7 +74,7 @@
    "concept_id": "c8_alg_link_single",
    "bloom_level": "Remember",
    "question": "Single linkage uses what distance?",
-   "question_ar": "الرابط الفردي يستخدم أي مسافة؟",
+   "question_ar": "في Single Linkage، ما المسافة المستخدمة بين مجموعتين عند مقارنة أزواج النقاط من المجموعتين؟",
    "options": [
     "average of cross distances",
     "total within-cluster variance",
@@ -83,9 +83,9 @@
    ],
    "options_ar": [
     "متوسط المسافة بينهما",
-    "تباين داخل العنقود",
-    "أدنى مسافة بين عنقودين",
-    "أقصى مسافة بين عنقودين"
+    "التباين داخل Cluster",
+    "أصغر مسافة بين نقطتين",
+    "أكبر مسافة بين نقطتين"
    ],
    "options_en": [
     "average of cross distances",
@@ -96,14 +96,14 @@
    "answer": "C",
    "correct": 2,
    "explanation": "It uses the minimum distance between any two points of the two clusters.",
-   "explanation_ar": "يستخدم أدنى مسافة بين أي نقطتين من العنقودين."
+   "explanation_ar": "تأخذ Single Linkage أصغر مسافة بين نقطتين، إحداهما من Cluster والأخرى من الثاني."
   },
   {
    "id": "q4",
    "concept_id": "c8_alg_link_complete",
    "bloom_level": "Remember",
    "question": "Complete linkage uses what distance?",
-   "question_ar": "الرابط الكامل يستخدم أي مسافة؟",
+   "question_ar": "في Complete Linkage، ما المسافة المستخدمة بين مجموعتين عند مقارنة أزواج النقاط من المجموعتين؟",
    "options": [
     "minimum cross-cluster distance",
     "average of cross distances",
@@ -111,10 +111,10 @@
     "maximum cross-cluster distance"
    ],
    "options_ar": [
-    "أدنى مسافة بين عنقودين",
+    "أصغر مسافة بين نقطتين",
     "متوسط المسافة بينهما",
-    "تباين داخل العنقود",
-    "أقصى مسافة بين عنقودين"
+    "التباين داخل Cluster",
+    "أكبر مسافة بين نقطتين"
    ],
    "options_en": [
     "minimum cross-cluster distance",
@@ -125,7 +125,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "It uses the maximum distance between any two points of the two clusters.",
-   "explanation_ar": "يستخدم أقصى مسافة بين أي نقطتين من العنقودين."
+   "explanation_ar": "تأخذ Complete Linkage أكبر مسافة بين نقطتين، إحداهما من Cluster والأخرى من الثاني."
   },
   {
    "id": "q5",
@@ -230,7 +230,7 @@
     "تسمية صلبة واحدة فقط",
     "تسمية فئة معروفة تماماً",
     "مضغوط بيانات بسيط جداً",
-    "احتمال الانتماء للعنقود"
+    "احتمال عضوية كل Cluster"
    ],
    "options_en": [
     "one single hard label",
@@ -241,7 +241,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "GMM gives a membership probability, so a point can partly belong to several clusters.",
-   "explanation_ar": "يقدم GMM احتمال الانتماء، فقد ينتمي العنصر جزئياً لعدة عناقيد."
+   "explanation_ar": "يقدّر GMM احتمال انتماء النقطة إلى كل مكوّن، بدل الاكتفاء بإسناد واحد حاسم كما في K-Means."
   }
  ]
 }

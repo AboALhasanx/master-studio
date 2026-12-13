@@ -38,7 +38,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Manhattan distance adds the absolute gaps along each coordinate. Straight-line gap is Euclidean, and products or label counts are not distances.",
-   "explanation_ar": "تجمع مسافة مانهاتن الفروق المطلقة على كل إحداثي. أما الفجوة المستقيمة فإقليدية، والضرب وعدد التسميات ليست مسافات."
+   "explanation_ar": "نحسب Manhattan Distance بجمع القيم المطلقة للفروق بين الإحداثيات المتناظرة. أما Euclidean Distance فتقيس طول الخط المستقيم، ولا نستخدم هنا ضرب الفروق أو عدّ التسميات."
   },
   {
    "id": "q2",
@@ -96,7 +96,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "A point joins the medoid with minimum distance. Priors, feature counts and file order are not part of the assignment rule.",
-   "explanation_ar": "تنضم النقطة إلى الميدويد ذي المسافة الأصغر. أما المسبقات وعدد الخصائص وترتيب الملفات فليست جزءاً من قاعدة الإسناد."
+   "explanation_ar": "تنضم النقطة إلى أقرب Medoid. أما المسبقات وعدد الخصائص وترتيب الملفات فليست جزءاً من قاعدة الإسناد."
   },
   {
    "id": "q4",
@@ -112,7 +112,7 @@
    ],
    "options_ar": [
     "متوسط كل الميدويدات للمقارنة",
-    "عدّ كل العناقيد كقاعدة للفئة",
+    "حساب عدد الـ Clusters الناتجة",
     "جمع كل النقاط المسندة عملياً",
     "أول مسافة فقط في هذا الإعداد"
    ],
@@ -125,7 +125,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Cost sums distances from every point to its own medoid. A medoid average, cluster count or single distance does not give the total.",
-   "explanation_ar": "تجمع التكلفة مسافات كل نقطة إلى ميدويدها. أما متوسط الميدويدات أو عدد العناقيد أو مسافة واحدة فلا تعطي الإجمالي."
+   "explanation_ar": "نجمع مسافة كل نقطة إلى أقرب Medoid. لا يكفي حساب عدد الـ Clusters أو مسافة نقطة واحدة."
   },
   {
    "id": "q5",
@@ -285,7 +285,7 @@
     "Recompute the total cost for the class"
    ],
    "options_ar": [
-    "حذف العنقود للتنبؤ عملياً",
+    "حذف Cluster من البيانات",
     "تغيير k في النموذج للتنبؤ",
     "إضافة تسمية للتنبؤ عملياً",
     "إعادة حساب التكلفة الكلية"
@@ -299,7 +299,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "After a trial swap the points are reassigned and the cost is recomputed to get delta cost. Deleting clusters, changing k and adding labels do not follow.",
-   "explanation_ar": "بعد التبديل التجريبي تُعاد الإسنادات ويُحسب إجمالي التكلفة للحصول على الفرق. أما حذف العنقود وتغيير k وإضافة التسمية فلا يتبعان ذلك."
+   "explanation_ar": "بعد التبديل التجريبي نعيد إسناد النقاط ونحسب التكلفة الجديدة، دون حذف أيّ Cluster أو تغيير k."
   },
   {
    "id": "q11",

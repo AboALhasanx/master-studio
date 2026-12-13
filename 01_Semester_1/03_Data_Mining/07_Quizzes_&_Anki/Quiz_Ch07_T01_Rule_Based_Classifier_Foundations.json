@@ -37,7 +37,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "A rule-based classifier represents classification knowledge in the form: IF condition THEN class.",
-   "explanation_ar": "إذا تحقق الشرط فالفئة",
+   "explanation_ar": "يستخدم المصنّف قواعد IF-THEN تربط شروطًا بفئة متوقعة. يحدّد الجزء الأول متى تنطبق القاعدة، ويحدّد الثاني الفئة التي تتنبأ بها.",
    "id": "q1"
   },
   {
@@ -66,7 +66,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Here, Age < 30 AND Income = High is the antecedent, and LoanStatus = Approved is the consequent.",
-   "explanation_ar": "المقدّمة",
+   "explanation_ar": "تُسمّى مجموعة الشروط التي تأتي بعد IF باسم Antecedent. نختبر هذه الشروط أولًا، أما الفئة المتوقعة فتأتي بعد THEN.",
    "id": "q2"
   },
   {
@@ -95,7 +95,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Here, Age < 30 AND Income = High is the antecedent, and LoanStatus = Approved is the consequent.",
-   "explanation_ar": "النتيجة",
+   "explanation_ar": "تظهر الفئة المتوقعة بعد THEN في الجزء المسمّى Consequent. أما Antecedent فيحدّد شروط انطباق القاعدة ولا يحدّد النتيجة وحده.",
    "id": "q3"
   },
   {
@@ -124,7 +124,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "The AND operator means both conditions must be true for the rule to apply. An OR operator means at least one of its connected conditions must be true.",
-   "explanation_ar": "يجب أن يكون الشرطان صحيحين",
+   "explanation_ar": "عند الربط بـ AND يجب أن يتحقق الشرطان معًا. إذا تحقّق أحدهما فقط فلا تنطبق القاعدة، بخلاف الربط بـ OR.",
    "id": "q4"
   },
   {
@@ -153,7 +153,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "The AND operator means both conditions must be true for the rule to apply. An OR operator means at least one of its connected conditions must be true.",
-   "explanation_ar": "شرط واحد على الأقل",
+   "explanation_ar": "يكفي أن يتحقق شرط واحد على الأقل عند الربط بـ OR. وتظل القاعدة منطبقة إذا تحققت جميع الشروط.",
    "id": "q5"
   },
   {
@@ -211,7 +211,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "|Representation|IF-THEN rules|Tree structure|",
-   "explanation_ar": "قواعد IF-THEN",
+   "explanation_ar": "يتعلّم المصنّف من أمثلة التدريب قواعد IF-THEN تربط خصائص السجل بفئته، ثم يطبّقها على السجلات الجديدة.",
    "id": "q7"
   },
   {
@@ -240,7 +240,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Rules are evaluated in a specific sequence. The first matching rule determines the predicted class. Therefore, rule order can affect the result when multiple rules match.",
-   "explanation_ar": "أول قاعدة منطبقة",
+   "explanation_ar": "يفحص المصنّف القواعد بالترتيب ويتوقف عند أول قاعدة تنطبق على السجل. لذلك قد يتغيّر التنبؤ بتغيير ترتيب القواعد المتعارضة.",
    "id": "q8"
   },
   {
@@ -298,7 +298,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "A default rule handles a record when no explicit rule matches.",
-   "explanation_ar": "عندما لا تنطبق أي قاعدة صريحة",
+   "explanation_ar": "تُستخدم القاعدة الافتراضية إذا انتهى فحص القواعد الصريحة دون أن تنطبق أيّ منها على السجل. وهي تختلف عن آلية حل التعارض بين قواعد منطبقة.",
    "id": "q10"
   },
   {
@@ -327,7 +327,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "A mark of 45 matches neither explicit rule, so the default rule assigns Fail.",
-   "explanation_ar": "القاعدة الافتراضية",
+   "explanation_ar": "الدرجة 45 أقل من 50 لكنها ليست أقل من 40، فلا يتحقّق أيّ من الشرطين المذكورين في السؤال. لذلك تحدّد القاعدة الافتراضية الفئة.",
    "id": "q11"
   },
   {

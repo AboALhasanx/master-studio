@@ -53,7 +53,7 @@
     "Keeps the best result in this case"
    ],
    "options_ar": [
-    "يضمن عنقوداً واحداً عملياً",
+    "يضمن تكوين Cluster وحيد",
     "يزيل الحاجة للتحجيم عملياً",
     "ينشئ تسميات في هذا الإعداد",
     "يحتفظ بأفضل نتيجة للمقارنة"
@@ -67,7 +67,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Repeated starts explore different local minima and the cheapest result is kept. They do not force one cluster, remove scaling or create labels.",
-   "explanation_ar": "البدايات المتعددة تستكشف حدوداً دنيا مختلفة ويُحتفظ بأرخص نتيجة. لا تفرض عنقوداً واحداً ولا تلغي التحجيم ولا تنشئ تسميات."
+   "explanation_ar": "تجرّب البدايات المتعدّدة حلولًا مختلفة وتحتفظ بأقلها تكلفة. عدد الـ Clusters تحدّده k وليس عدد مرات التشغيل."
   },
   {
    "id": "q3",
@@ -212,14 +212,14 @@
    "answer": "A",
    "correct": 0,
    "explanation": "Standardization subtracts each feature mean and divides by its standard deviation. Labels, sorting, deletion and doubling are not standardization.",
-   "explanation_ar": "يطرح التوحيد القياسي متوسط كل خاصية ويقسم على انحرافها المعياري. أما التسميات والترتيب والحذف والمضاعفة فليست التوحيد."
+   "explanation_ar": "عند تطبيق Standardization على خاصية ذات انحراف معياري غير صفري، نطرح متوسطها من كل قيمة ثم نقسم الفرق على انحرافها المعياري. لا يتطلب ذلك إضافة تسميات أو فرز السجلات أو حذفها أو مضاعفتها."
   },
   {
    "id": "q8",
    "concept_id": "scale_effect",
    "bloom_level": "Analyze",
-   "question": "In the customer-scaling example, what does scaling reveal?",
-   "question_ar": "في مثال تحجيم العملاء، ماذا يكشف التحجيم؟",
+   "question": "Two customers are aged 25 and 60 with incomes of 40000 and 41000. Which difference may become more apparent in clustering after putting both features on comparable scales?",
+   "question_ar": "في تجميع العملاء، عمرا عميلين 25 و60 سنة ودخلاهما 40000 و41000. ما الفرق الذي قد يظهر أثره بوضوح بعد توحيد مقياسي العمر والدخل؟",
    "options": [
     "Income disappears for the class",
     "Labels become known in practice",
@@ -248,7 +248,7 @@
    "concept_id": "outlier_harm",
    "bloom_level": "Understand",
    "question": "In K-Means clustering, which effect explains why extreme points distort a cluster centre?",
-   "question_ar": "في تجميع K-Means، أي أثر يفسر تشويه النقاط المتطرفة لمركز العنقود؟",
+   "question_ar": "في K-Means، لماذا تؤثّر القيم المتطرفة في موضع الـ Centroid؟",
    "options": [
     "They add labels for prediction",
     "They pull averages in practice",
@@ -270,7 +270,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "A centroid is an average, so an extreme point drags it away or grabs a cluster. Outliers do not add labels, set k or stop updates.",
-   "explanation_ar": "المركز متوسط، لذلك تسحبه النقطة المتطرفة أو تستحوذ على عنقود. أما التسميات وتثبيت k وإيقاف التحديثات فليست من أثرها."
+   "explanation_ar": "لأن Centroid متوسط حسابي، قد تجذبه نقطة بعيدة نحوها أو تصبح وحدها في Cluster مستقل."
   },
   {
    "id": "q10",

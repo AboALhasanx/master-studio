@@ -1,363 +1,363 @@
 {
-  "schema_version": 2,
-  "subject_id": "01_Cyber_Security",
-  "subject_title": "الأمن السيبراني",
-  "semester": 1,
-  "semester_label": "كورس أول",
-  "instructor_ar": "أ.م.د. هدى لفتة مجيد",
-  "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
-  "subject": "01_Cyber_Security",
-  "quiz_id": "Quiz_Ch04_T07_Certificates_PKI_And_Trust_Model",
-  "topic": "Certificates, PKI and the Trust Model",
-  "topic_ar": "الشهادات والبنية التحتية للمفاتيح العامة ونموذج الثقة",
-  "questions": [
-    {
-      "id": "q1",
-      "concept_id": "cert_definition",
-      "bloom_level": "Remember",
-      "question": "What does a digital certificate bind?",
-      "question_ar": "شنو تربط الشهادة الرقمية؟",
-      "options": [
-        "A public key to the identity of its certificate holder.",
-        "A private key to the authority that issues a certificate.",
-        "A message hash to the digest calculated from that message.",
-        "A public key to a symmetric key created for one session."
-      ],
-      "options_ar": [
-        "مفتاحاً عاماً بهوية الشخص أو الجهة التي تحمل الشهادة.",
-        "مفتاحاً خاصاً بجهة الإصدار المسؤولة عن الشهادة الرقمية.",
-        "هاش رسالة ببصمة تُحسب لمحتوى الرسالة الرقمية ذاتها.",
-        "مفتاحاً عاماً بمفتاح متماثل أُنشئ لاستخدامه في جلسة واحدة."
-      ],
-      "options_en": [
-        "A public key to the identity of its certificate holder.",
-        "A private key to the authority that issues a certificate.",
-        "A message hash to the digest calculated from that message.",
-        "A public key to a symmetric key created for one session."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "A certificate is an electronic credential that binds a public key to an entity's identity.",
-      "explanation_ar": "الشهادة الرقمية وثيقة إلكترونية تربط مفتاحاً عاماً بهوية كيان ما."
-    },
-    {
-      "id": "q2",
-      "concept_id": "cert_x509_fields",
-      "bloom_level": "Remember",
-      "question": "Which of these is NOT among the contents of an X.509 certificate?",
-      "question_ar": "أي من هاي مو من محتويات شهادة X.509؟",
-      "options": [
-        "The dates that mark the certificate’s allowed validity period.",
-        "The original plaintext content of the separate signed message.",
-        "The digital signature created by the certificate issuer.",
-        "The identity and identifying details of the certificate subject."
-      ],
-      "options_ar": [
-        "تاريخ بداية ونهاية الفترة المسموحة لصلاحية الشهادة.",
-        "المحتوى الصريح للرسالة المنفصلة التي يراد توقيعها رقمياً.",
-        "التوقيع الرقمي الذي أنشأته جهة إصدار الشهادة الرقمية.",
-        "هوية صاحب الشهادة والبيانات التي تميّزه ضمن السجل."
-      ],
-      "options_en": [
-        "The dates that mark the certificate’s allowed validity period.",
-        "The original plaintext content of the separate signed message.",
-        "The digital signature created by the certificate issuer.",
-        "The identity and identifying details of the certificate subject."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "An X.509 certificate holds the subject, the public key, the issuer, the validity period and the issuer's digital signature — never the plaintext of the signed message.",
-      "explanation_ar": "شهادة X.509 تحتوي على صاحب الشهادة، والمفتاح العام، وجهة الإصدار، وفترة الصلاحية، وتوقيع جهة الإصدار — وما تحتوي أبداً على النص الصريح للرسالة الموقّعة."
-    },
-    {
-      "id": "q3",
-      "concept_id": "cert_issuer_signature_role",
-      "bloom_level": "Understand",
-      "question": "What turns a digital certificate into a trusted credential rather than a mere claim?",
-      "question_ar": "شنو اللي يحوّل الشهادة الرقمية إلى وثيقة موثوقة بدل مجرد ادعاء؟",
-      "options": [
-        "The public key is hashed together with the subject’s full identity.",
-        "The subject encrypts the certificate using a shared symmetric key.",
-        "The certificate is compressed before it is given to the browser.",
-        "The issuing authority signs the certificate using its own private key."
-      ],
-      "options_ar": [
-        "يُهشّ المفتاح العام مع الهوية الكاملة لصاحب الشهادة.",
-        "يشفّر صاحب الشهادة الملف بمفتاح متماثل مشترك للطرفين.",
-        "تُضغط الشهادة الرقمية قبل تقديمها إلى المتصفح للتحقق.",
-        "توقّع جهة الإصدار الشهادة باستخدام مفتاحها الخاص بها."
-      ],
-      "options_en": [
-        "The public key is hashed together with the subject’s full identity.",
-        "The subject encrypts the certificate using a shared symmetric key.",
-        "The certificate is compressed before it is given to the browser.",
-        "The issuing authority signs the certificate using its own private key."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "The issuer's digital signature is the field that turns a list of claims into a trusted credential, because only the issuing CA could have produced it.",
-      "explanation_ar": "توقيع جهة الإصدار هو الحقل اللي يحوّل قائمة الادعاءات إلى وثيقة موثوقة، لأنه ما يقدر ينتجه إلا الـ CA المُصدِرة."
-    },
-    {
-      "id": "q4",
-      "concept_id": "ca_definition_examples",
-      "bloom_level": "Remember",
-      "question": "Which statement about certificate authorities is correct?",
-      "question_ar": "أي عبارة عن جهات إصدار الشهادات صحيحة؟",
-      "options": [
-        "Government agencies encrypt all public internet traffic by default.",
-        "Attackers intercept certificates while users browse websites online.",
-        "Trusted organizations verify identities and issue digital certificates.",
-        "Web browsers store certificate records for their users and devices."
-      ],
-      "options_ar": [
-        "جهات حكومية تشفر حركة الإنترنت العامة بصورة افتراضية دائماً.",
-        "مهاجمون يعترضون شهادات المواقع عندما يتصفح المستخدمون الإنترنت.",
-        "مؤسسات موثوقة تتحقق من الهويات ثم تصدر الشهادات الرقمية.",
-        "متصفحات تحفظ سجلات الشهادات نيابة عن مستخدميها وأجهزتهم."
-      ],
-      "options_en": [
-        "Government agencies encrypt all public internet traffic by default.",
-        "Attackers intercept certificates while users browse websites online.",
-        "Trusted organizations verify identities and issue digital certificates.",
-        "Web browsers store certificate records for their users and devices."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "CAs are trusted organizations that verify identities and issue certificates; the named items are DigiCert, Let's Encrypt and GlobalSign as examples.",
-      "explanation_ar": "الـ CA منظّمة موثوقة تتحقّق من الهويات وتُصدر الشهادات، والفصل يذكر DigiCert و Let's Encrypt و GlobalSign كأمثلة."
-    },
-    {
-      "id": "q5",
-      "concept_id": "browser_trust_model",
-      "bloom_level": "Understand",
-      "question": "Why does a browser accept a certificate issued by a CA it has never contacted directly?",
-      "question_ar": "ليش المتصفح يقبل شهادة أصدرتها CA ما تواصل معها أبداً بشكل مباشر؟",
-      "options": [
-        "Because it decrypts the certificate using the website's public key.",
-        "Because the website proves ownership with a password challenge.",
-        "Because it trusts recognized CAs and checks the certificate chain.",
-        "Because the internet service provider re-encrypts the certificate."
-      ],
-      "options_ar": [
-        "لأنه يفكّ تشفير الشهادة باستخدام المفتاح العام للموقع.",
-        "لأن الموقع يثبت ملكيته عبر تحقّق بكلمة مرور.",
-        "لأنه يثق بجهات إصدار معروفة ويفحص سلسلة الشهادة.",
-        "لأن مزوّد خدمة الإنترنت يعيد تشفير الشهادة."
-      ],
-      "options_en": [
-        "Because it decrypts the certificate using the website's public key.",
-        "Because the website proves ownership with a password challenge.",
-        "Because it trusts recognized CAs and checks the certificate chain.",
-        "Because the internet service provider re-encrypts the certificate."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "Browsers and operating systems trust certificates signed by recognized CAs, and validation means checking the certificate chain against those trusted roots.",
-      "explanation_ar": "المتصفحات وأنظمة التشغيل تثق بالشهادات الموقّعة من جهات إصدار معترف بها، والتحقّق يعني فحص سلسلة الشهادات مقابل تلك الجذور الموثوقة."
-    },
-    {
-      "id": "q6",
-      "concept_id": "pki_three_operations",
-      "bloom_level": "Remember",
-      "question": "Which of these is NOT one of the three operations through which PKI manages certificates?",
-      "question_ar": "أي من هاي مو من العمليات الثلاث اللي تُدير بها الـ PKI الشهادات؟",
-      "options": [
-        "Replication copies certificate records to every network node.",
-        "Issuance verifies the subject and has the CA sign the certificate.",
-        "Revocation removes certificates that expired or were compromised.",
-        "Validation checks the certificate chain against trusted root records."
-      ],
-      "options_ar": [
-        "النسخ يوزع سجلات الشهادات على جميع عقد الشبكة بصورة دورية.",
-        "الإصدار يتحقق من الهوية ويجعل جهة الإصدار توقع الشهادة.",
-        "الإبطال يوقف الشهادات المنتهية أو التي ثبت اختراقها أمنياً.",
-        "التحقق يفحص سلسلة الشهادات بالرجوع إلى سجلات الجذور الموثوقة."
-      ],
-      "options_en": [
-        "Replication copies certificate records to every network node.",
-        "Issuance verifies the subject and has the CA sign the certificate.",
-        "Revocation removes certificates that expired or were compromised.",
-        "Validation checks the certificate chain against trusted root records."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "PKI manages certificates through three operations — issuance, validation and revocation — supported by policies, technologies and processes.",
-      "explanation_ar": "الـ PKI تُدير الشهادات عبر ثلاث عمليات: الإصدار، والتحقّق، والإبطال، مدعومة بالسياسات والتقنيات والعمليات."
-    },
-    {
-      "id": "q7",
-      "concept_id": "pki_issuance",
-      "bloom_level": "Remember",
-      "question": "What happens during certificate issuance?",
-      "question_ar": "شنو يصير أثناء إصدار الشهادة؟",
-      "options": [
-        "The subject generates a fresh symmetric key for each new session.",
-        "The CA checks the claimed identity and signs the new certificate.",
-        "The client downloads a current list of revoked certificate records.",
-        "The browser removes an expired certificate from its trust store."
-      ],
-      "options_ar": [
-        "ينشئ صاحب الشهادة مفتاحاً متماثلاً جديداً لكل جلسة اتصال.",
-        "تتحقق جهة الإصدار من الهوية المزعومة وتوقع الشهادة الجديدة.",
-        "ينزّل العميل قائمة حديثة بسجلات الشهادات التي جرى إبطالها.",
-        "يحذف المتصفح شهادة منتهية من مخزن الجذور الموثوقة لديه."
-      ],
-      "options_en": [
-        "The subject generates a fresh symmetric key for each new session.",
-        "The CA checks the claimed identity and signs the new certificate.",
-        "The client downloads a current list of revoked certificate records.",
-        "The browser removes an expired certificate from its trust store."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "Issuance is the operation in which the CA verifies the claimed identity and then signs the certificate with its private key.",
-      "explanation_ar": "الإصدار هي العملية اللي تتحقّق فيها الـ CA من الهوية المزعومة وبعدها توقّع الشهادة بمفتاحها الخاص."
-    },
-    {
-      "id": "q8",
-      "concept_id": "crl_vs_ocsp",
-      "bloom_level": "Analyze",
-      "question": "A client must check a single certificate and wants the freshest answer without downloading a large list. Which mechanism fits?",
-      "question_ar": "العميل لازم يتحقّق من شهادة واحدة ويريد أحدث إجابة من دون ما يسحب قائمة كبيرة. أي آلية تلائم؟",
-      "options": [
-        "CRL, because it lists all certificates that the CA has ever issued.",
-        "OCSP, because it replaces the certificate chain during validation.",
-        "OCSP, because it directly checks the current status of one certificate.",
-        "CRL, because it is the only certificate mechanism that works offline."
-      ],
-      "options_ar": [
-        "CRL، لأنها تعرض جميع الشهادات التي أصدرتها جهة الإصدار.",
-        "OCSP، لأنه يستبدل سلسلة الشهادات كاملةً أثناء التحقق.",
-        "OCSP، لأنه يفحص مباشرةً الحالة الحالية لشهادة واحدة.",
-        "CRL، لأنها الآلية الوحيدة لفحص الشهادات عند انقطاع الاتصال."
-      ],
-      "options_en": [
-        "CRL, because it lists all certificates that the CA has ever issued.",
-        "OCSP, because it replaces the certificate chain during validation.",
-        "OCSP, because it directly checks the current status of one certificate.",
-        "CRL, because it is the only certificate mechanism that works offline."
-      ],
-      "answer": "C",
-      "correct": 2,
-      "explanation": "The two mechanisms share one goal — preventing a revoked certificate from being accepted — but a CRL is a list the client pulls, while OCSP is a live query about one certificate.",
-      "explanation_ar": "الآليتان هدفهما واحد — منع قبول شهادة مبطلة — بس الـ CRL قائمة يسحبها العميل، و OCSP استعلام مباشر عن شهادة واحدة."
-    },
-    {
-      "id": "q9",
-      "concept_id": "cert_usecases",
-      "bloom_level": "Remember",
-      "question": "Which option is not a common cybersecurity use of digital certificates?",
-      "question_ar": "أي خيار ليس استخداماً أمنياً شائعاً للشهادات الرقمية؟",
-      "options": [
-        "HTTPS servers authenticate themselves to browsers with certificates.",
-        "Offsite backups preserve user data at a separate storage location.",
-        "Code signing confirms the publisher and integrity of released software.",
-        "VPNs and secure email authenticate users, servers and connected devices."
-      ],
-      "options_ar": [
-        "تُصادق خوادم HTTPS على هويتها أمام المتصفحات بواسطة الشهادات.",
-        "تحفظ النسخ الخارجية بيانات المستخدم بأمان في موقع تخزين منفصل.",
-        "يؤكد توقيع الشيفرة ناشر البرامج وسلامة نسخها التي يجري نشرها.",
-        "تُصادق VPN والبريد الآمن على المستخدمين والخوادم والأجهزة المتصلة."
-      ],
-      "options_en": [
-        "HTTPS servers authenticate themselves to browsers with certificates.",
-        "Offsite backups preserve user data at a separate storage location.",
-        "Code signing confirms the publisher and integrity of released software.",
-        "VPNs and secure email authenticate users, servers and connected devices."
-      ],
-      "answer": "B",
-      "correct": 1,
-      "explanation": "the listed items are three use cases: HTTPS (TLS/SSL), code signing, and VPNs together with secure email — certificates authenticate the parties before any of them proceeds.",
-      "explanation_ar": "الفصل يذكر ثلاث حالات استخدام: HTTPS (TLS/SSL)، وتوقيع الشيفرة، وشبكات VPN مع البريد الآمن — الشهادات تُصادِق على الأطراف قبل أن تكمل أي واحدة منها."
-    },
-    {
-      "id": "q10",
-      "concept_id": "weakness_ca_compromise",
-      "bloom_level": "Understand",
-      "question": "What is the consequence if a certificate authority itself is compromised?",
-      "question_ar": "شنو النتيجة لو اختُرقت جهة إصدار الشهادات نفسها؟",
-      "options": [
-        "Every symmetric session key on the network becomes exposed at once.",
-        "The hash function used by every digital signature becomes reversible.",
-        "Legitimate certificate owners can no longer read their own records.",
-        "Attackers may issue fraudulent certificates that browsers still accept."
-      ],
-      "options_ar": [
-        "تنكشف فوراً جميع مفاتيح الجلسات المتماثلة المستخدمة بالشبكة.",
-        "تصبح دالة الهاش المستخدمة بكل التواقيع قابلةً للعكس.",
-        "يعجز مالكو الشهادات الشرعيون عن قراءة سجلاتهم الخاصة.",
-        "يستطيع المهاجم إصدار شهادات مزيفة وما زالت المتصفحات تقبلها."
-      ],
-      "options_en": [
-        "Every symmetric session key on the network becomes exposed at once.",
-        "The hash function used by every digital signature becomes reversible.",
-        "Legitimate certificate owners can no longer read their own records.",
-        "Attackers may issue fraudulent certificates that browsers still accept."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "If a CA is hacked, attackers can issue fake certificates that still pass validation — the DigiNotar breach of 2011 is the example.",
-      "explanation_ar": "لو اختُرقت جهة إصدار، يقدر المهاجمون يصدرون شهادات مزيّفة تجتاز التحقّق — واختراق DigiNotar سنة 2011 هو مثال الفصل."
-    },
-    {
-      "id": "q11",
-      "concept_id": "weakness_expired_certs",
-      "bloom_level": "Remember",
-      "question": "What lesson does the Microsoft Teams outage of 2020 illustrate?",
-      "question_ar": "أي درس يوضحه انقطاع Microsoft Teams سنة 2020؟",
-      "options": [
-        "An expired certificate causes a service outage if it is not renewed.",
-        "A stolen private key causes a service outage if it is not rotated.",
-        "A compromised CA causes a service outage if it is not replaced.",
-        "A revoked certificate causes a service outage if it is not re-signed."
-      ],
-      "options_ar": [
-        "الشهادة المنتهية تسبّب انقطاع خدمة إذا ما تُجدَّد.",
-        "المفتاح الخاص المسروق يسبّب انقطاع خدمة إذا ما يُبدَّل.",
-        "جهة الإصدار المخترقة تسبّب انقطاع خدمة إذا ما تُستبدل.",
-        "الشهادة المبطلة تسبّب انقطاع خدمة إذا ما يُعاد توقيعها."
-      ],
-      "options_en": [
-        "An expired certificate causes a service outage if it is not renewed.",
-        "A stolen private key causes a service outage if it is not rotated.",
-        "A compromised CA causes a service outage if it is not replaced.",
-        "A revoked certificate causes a service outage if it is not re-signed."
-      ],
-      "answer": "A",
-      "correct": 0,
-      "explanation": "Expired certificates cause service outages when they are not renewed, as happened with Microsoft Teams in 2020.",
-      "explanation_ar": "الشهادات المنتهية تسبّب انقطاعات بالخدمة إذا ما تُجدَّد، مثل ما صار مع Microsoft Teams سنة 2020."
-    },
-    {
-      "id": "q12",
-      "concept_id": "diginotar_case",
-      "bloom_level": "Remember",
-      "question": "Which description matches the DigiNotar case of 2011?",
-      "question_ar": "أي وصف يطابق حالة DigiNotar سنة 2011؟",
-      "options": [
-        "A SHA-256 collision was used to forge certificates for many websites.",
-        "A certificate expired during a live conference and caused a service outage.",
-        "A faulty browser root store rejected every certificate that was valid.",
-        "A Dutch CA was compromised; fake certificates enabled Gmail MITM attacks."
-      ],
-      "options_ar": [
-        "استُخدم تصادم SHA-256 لتزوير شهادات مواقع إلكترونية عديدة.",
-        "انتهت صلاحية شهادة أثناء مؤتمر مباشر، فتسببت بانقطاع الخدمة.",
-        "رفض مخزن جذور متصفح معطّل جميع الشهادات الصحيحة المعتمدة.",
-        "اختُرقت CA هولندية؛ واستُخدمت شهادات مزيفة لهجمات Gmail."
-      ],
-      "options_en": [
-        "A SHA-256 collision was used to forge certificates for many websites.",
-        "A certificate expired during a live conference and caused a service outage.",
-        "A faulty browser root store rejected every certificate that was valid.",
-        "A Dutch CA was compromised; fake certificates enabled Gmail MITM attacks."
-      ],
-      "answer": "D",
-      "correct": 3,
-      "explanation": "DigiNotar was a Dutch CA compromised in 2011, and the fraudulent certificates it issued were used to mount man-in-the-middle attacks on Gmail.",
-      "explanation_ar": "DigiNotar كانت جهة إصدار هولندية اختُرقت سنة 2011، والشهادات المزيّفة اللي أصدرتها استُخدمت بهجمات وسيط على Gmail."
-    }
-  ]
+ "schema_version": 2,
+ "subject_id": "01_Cyber_Security",
+ "subject_title": "الأمن السيبراني",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.م.د. هدى لفتة مجيد",
+ "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
+ "subject": "01_Cyber_Security",
+ "quiz_id": "Quiz_Ch04_T07_Certificates_PKI_And_Trust_Model",
+ "topic": "Certificates, PKI and the Trust Model",
+ "topic_ar": "الشهادات والبنية التحتية للمفاتيح العامة ونموذج الثقة",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "cert_definition",
+   "bloom_level": "Remember",
+   "question": "What does a digital certificate bind?",
+   "question_ar": "شنو تربط الشهادة الرقمية؟",
+   "options": [
+    "A public key to the identity of its certificate holder.",
+    "A private key to the authority that issues a certificate.",
+    "A message hash to the digest calculated from that message.",
+    "A public key to a symmetric key created for one session."
+   ],
+   "options_ar": [
+    "مفتاحاً عاماً بهوية الشخص أو الجهة التي تحمل الشهادة.",
+    "مفتاحاً خاصاً بجهة الإصدار المسؤولة عن الشهادة الرقمية.",
+    "هاش رسالة ببصمة تُحسب لمحتوى الرسالة الرقمية ذاتها.",
+    "مفتاحاً عاماً بمفتاح متماثل أُنشئ لاستخدامه في جلسة واحدة."
+   ],
+   "options_en": [
+    "A public key to the identity of its certificate holder.",
+    "A private key to the authority that issues a certificate.",
+    "A message hash to the digest calculated from that message.",
+    "A public key to a symmetric key created for one session."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "A certificate is an electronic credential that binds a public key to an entity's identity.",
+   "explanation_ar": "الشهادة الرقمية اعتماد إلكتروني يربط Public Key بهوية كيان."
+  },
+  {
+   "id": "q2",
+   "concept_id": "cert_x509_fields",
+   "bloom_level": "Remember",
+   "question": "Which of these is NOT among the contents of an X.509 certificate?",
+   "question_ar": "أي من هاي مو من محتويات شهادة X.509؟",
+   "options": [
+    "The dates that mark the certificate’s allowed validity period.",
+    "The original plaintext content of the separate signed message.",
+    "The digital signature created by the certificate issuer.",
+    "The identity and identifying details of the certificate subject."
+   ],
+   "options_ar": [
+    "تاريخ بداية ونهاية الفترة المسموحة لصلاحية الشهادة.",
+    "المحتوى الصريح للرسالة المنفصلة التي يراد توقيعها رقمياً.",
+    "التوقيع الرقمي الذي أنشأته جهة إصدار الشهادة الرقمية.",
+    "هوية صاحب الشهادة والبيانات التي تميّزه ضمن السجل."
+   ],
+   "options_en": [
+    "The dates that mark the certificate’s allowed validity period.",
+    "The original plaintext content of the separate signed message.",
+    "The digital signature created by the certificate issuer.",
+    "The identity and identifying details of the certificate subject."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "An X.509 certificate holds the subject, the public key, the issuer, the validity period and the issuer's digital signature — never the plaintext of the signed message.",
+   "explanation_ar": "تتضمن شهادة X.509 هوية صاحب الشهادة وPublic Key والجهة المُصدرة وفترة الصلاحية والتوقيع الرقمي للجهة المُصدرة، ولا تتضمن النص الصريح للرسالة الموقعة."
+  },
+  {
+   "id": "q3",
+   "concept_id": "cert_issuer_signature_role",
+   "bloom_level": "Understand",
+   "question": "What turns a digital certificate into a trusted credential rather than a mere claim?",
+   "question_ar": "شنو اللي يحوّل الشهادة الرقمية إلى وثيقة موثوقة بدل مجرد ادعاء؟",
+   "options": [
+    "The public key is hashed together with the subject’s full identity.",
+    "The subject encrypts the certificate using a shared symmetric key.",
+    "The certificate is compressed before it is given to the browser.",
+    "The issuing authority signs the certificate using its own private key."
+   ],
+   "options_ar": [
+    "يُهشّ المفتاح العام مع الهوية الكاملة لصاحب الشهادة.",
+    "يشفّر صاحب الشهادة الملف بمفتاح متماثل مشترك للطرفين.",
+    "تُضغط الشهادة الرقمية قبل تقديمها إلى المتصفح للتحقق.",
+    "توقّع جهة الإصدار الشهادة باستخدام مفتاحها الخاص بها."
+   ],
+   "options_en": [
+    "The public key is hashed together with the subject’s full identity.",
+    "The subject encrypts the certificate using a shared symmetric key.",
+    "The certificate is compressed before it is given to the browser.",
+    "The issuing authority signs the certificate using its own private key."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The issuer's digital signature is the field that turns a list of claims into a trusted credential, because only the issuing CA could have produced it.",
+   "explanation_ar": "توقّع جهة الإصدار CA الشهادة بمفتاحها الخاص. يتيح التحقق من التوقيع التأكد من أن الجهة الموثوق بها أقرّت بيانات الشهادة."
+  },
+  {
+   "id": "q4",
+   "concept_id": "ca_definition_examples",
+   "bloom_level": "Remember",
+   "question": "Which statement about certificate authorities is correct?",
+   "question_ar": "أي عبارة عن جهات إصدار الشهادات صحيحة؟",
+   "options": [
+    "Government agencies encrypt all public internet traffic by default.",
+    "Attackers intercept certificates while users browse websites online.",
+    "Trusted organizations verify identities and issue digital certificates.",
+    "Web browsers store certificate records for their users and devices."
+   ],
+   "options_ar": [
+    "جهات حكومية تشفر حركة الإنترنت العامة بصورة افتراضية دائماً.",
+    "مهاجمون يعترضون شهادات المواقع عندما يتصفح المستخدمون الإنترنت.",
+    "مؤسسات موثوقة تتحقق من الهويات ثم تصدر الشهادات الرقمية.",
+    "متصفحات تحفظ سجلات الشهادات نيابة عن مستخدميها وأجهزتهم."
+   ],
+   "options_en": [
+    "Government agencies encrypt all public internet traffic by default.",
+    "Attackers intercept certificates while users browse websites online.",
+    "Trusted organizations verify identities and issue digital certificates.",
+    "Web browsers store certificate records for their users and devices."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "CAs are trusted organizations that verify identities and issue certificates; the named items are DigiCert, Let's Encrypt and GlobalSign as examples.",
+   "explanation_ar": "الـ CA منظّمة موثوقة تتحقّق من الهويات وتُصدر الشهادات، والفصل يذكر DigiCert و Let's Encrypt و GlobalSign كأمثلة."
+  },
+  {
+   "id": "q5",
+   "concept_id": "browser_trust_model",
+   "bloom_level": "Understand",
+   "question": "Why does a browser accept a certificate issued by a CA it has never contacted directly?",
+   "question_ar": "ليش المتصفح يقبل شهادة أصدرتها CA ما تواصل معها أبداً بشكل مباشر؟",
+   "options": [
+    "Because it decrypts the certificate using the website's public key.",
+    "Because the website proves ownership with a password challenge.",
+    "Because it trusts recognized CAs and checks the certificate chain.",
+    "Because the internet service provider re-encrypts the certificate."
+   ],
+   "options_ar": [
+    "لأنه يفكّ تشفير الشهادة باستخدام المفتاح العام للموقع.",
+    "لأن الموقع يثبت ملكيته عبر تحقّق بكلمة مرور.",
+    "لأنه يثق بجهات إصدار معروفة ويفحص سلسلة الشهادة.",
+    "لأن مزوّد خدمة الإنترنت يعيد تشفير الشهادة."
+   ],
+   "options_en": [
+    "Because it decrypts the certificate using the website's public key.",
+    "Because the website proves ownership with a password challenge.",
+    "Because it trusts recognized CAs and checks the certificate chain.",
+    "Because the internet service provider re-encrypts the certificate."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Browsers and operating systems trust certificates signed by recognized CAs, and validation means checking the certificate chain against those trusted roots.",
+   "explanation_ar": "المتصفحات وأنظمة التشغيل تثق بالشهادات الموقّعة من جهات إصدار معترف بها، والتحقّق يعني فحص سلسلة الشهادات مقابل تلك الجذور الموثوقة."
+  },
+  {
+   "id": "q6",
+   "concept_id": "pki_three_operations",
+   "bloom_level": "Remember",
+   "question": "Which of these is NOT one of the three operations through which PKI manages certificates?",
+   "question_ar": "أي من هاي مو من العمليات الثلاث اللي تُدير بها الـ PKI الشهادات؟",
+   "options": [
+    "Replication copies certificate records to every network node.",
+    "Issuance verifies the subject and has the CA sign the certificate.",
+    "Revocation removes certificates that expired or were compromised.",
+    "Validation checks the certificate chain against trusted root records."
+   ],
+   "options_ar": [
+    "النسخ يوزع سجلات الشهادات على جميع عقد الشبكة بصورة دورية.",
+    "الإصدار يتحقق من الهوية ويجعل جهة الإصدار توقع الشهادة.",
+    "الإبطال يوقف الشهادات المنتهية أو التي ثبت اختراقها أمنياً.",
+    "التحقق يفحص سلسلة الشهادات بالرجوع إلى سجلات الجذور الموثوقة."
+   ],
+   "options_en": [
+    "Replication copies certificate records to every network node.",
+    "Issuance verifies the subject and has the CA sign the certificate.",
+    "Revocation removes certificates that expired or were compromised.",
+    "Validation checks the certificate chain against trusted root records."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "PKI manages certificates through three operations — issuance, validation and revocation — supported by policies, technologies and processes.",
+   "explanation_ar": "الـ PKI تُدير الشهادات عبر ثلاث عمليات: الإصدار، والتحقّق، والإبطال، مدعومة بالسياسات والتقنيات والعمليات."
+  },
+  {
+   "id": "q7",
+   "concept_id": "pki_issuance",
+   "bloom_level": "Remember",
+   "question": "What happens during certificate issuance?",
+   "question_ar": "شنو يصير أثناء إصدار الشهادة؟",
+   "options": [
+    "The subject generates a fresh symmetric key for each new session.",
+    "The CA checks the claimed identity and signs the new certificate.",
+    "The client downloads a current list of revoked certificate records.",
+    "The browser removes an expired certificate from its trust store."
+   ],
+   "options_ar": [
+    "ينشئ صاحب الشهادة مفتاحاً متماثلاً جديداً لكل جلسة اتصال.",
+    "تتحقق جهة الإصدار من الهوية المزعومة وتوقع الشهادة الجديدة.",
+    "ينزّل العميل قائمة حديثة بسجلات الشهادات التي جرى إبطالها.",
+    "يحذف المتصفح شهادة منتهية من مخزن الجذور الموثوقة لديه."
+   ],
+   "options_en": [
+    "The subject generates a fresh symmetric key for each new session.",
+    "The CA checks the claimed identity and signs the new certificate.",
+    "The client downloads a current list of revoked certificate records.",
+    "The browser removes an expired certificate from its trust store."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Issuance is the operation in which the CA verifies the claimed identity and then signs the certificate with its private key.",
+   "explanation_ar": "في إصدار الشهادة، تتحقق CA من الهوية المدعاة ثم توقّع الشهادة باستخدام Private Key الخاص بها."
+  },
+  {
+   "id": "q8",
+   "concept_id": "crl_vs_ocsp",
+   "bloom_level": "Analyze",
+   "question": "A client must check a single certificate and wants the freshest answer without downloading a large list. Which mechanism fits?",
+   "question_ar": "العميل لازم يتحقّق من شهادة واحدة ويريد أحدث إجابة من دون ما يسحب قائمة كبيرة. أي آلية تلائم؟",
+   "options": [
+    "CRL, because it lists all certificates that the CA has ever issued.",
+    "OCSP, because it replaces the certificate chain during validation.",
+    "OCSP, because it directly checks the current status of one certificate.",
+    "CRL, because it is the only certificate mechanism that works offline."
+   ],
+   "options_ar": [
+    "CRL، لأنها تعرض جميع الشهادات التي أصدرتها جهة الإصدار.",
+    "OCSP، لأنه يستبدل سلسلة الشهادات كاملةً أثناء التحقق.",
+    "OCSP، لأنه يفحص مباشرةً الحالة الحالية لشهادة واحدة.",
+    "CRL، لأنها الآلية الوحيدة لفحص الشهادات عند انقطاع الاتصال."
+   ],
+   "options_en": [
+    "CRL, because it lists all certificates that the CA has ever issued.",
+    "OCSP, because it replaces the certificate chain during validation.",
+    "OCSP, because it directly checks the current status of one certificate.",
+    "CRL, because it is the only certificate mechanism that works offline."
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The two mechanisms share one goal — preventing a revoked certificate from being accepted — but a CRL is a list the client pulls, while OCSP is a live query about one certificate.",
+   "explanation_ar": "الآليتان هدفهما واحد — منع قبول شهادة مبطلة — بس الـ CRL قائمة يسحبها العميل، و OCSP استعلام مباشر عن شهادة واحدة."
+  },
+  {
+   "id": "q9",
+   "concept_id": "cert_usecases",
+   "bloom_level": "Remember",
+   "question": "Which option is not a common cybersecurity use of digital certificates?",
+   "question_ar": "أي خيار ليس استخداماً أمنياً شائعاً للشهادات الرقمية؟",
+   "options": [
+    "HTTPS servers authenticate themselves to browsers with certificates.",
+    "Offsite backups preserve user data at a separate storage location.",
+    "Code signing confirms the publisher and integrity of released software.",
+    "VPNs and secure email authenticate users, servers and connected devices."
+   ],
+   "options_ar": [
+    "تُصادق خوادم HTTPS على هويتها أمام المتصفحات بواسطة الشهادات.",
+    "تحفظ النسخ الخارجية بيانات المستخدم بأمان في موقع تخزين منفصل.",
+    "يؤكد توقيع الشيفرة ناشر البرامج وسلامة نسخها التي يجري نشرها.",
+    "تُصادق VPN والبريد الآمن على المستخدمين والخوادم والأجهزة المتصلة."
+   ],
+   "options_en": [
+    "HTTPS servers authenticate themselves to browsers with certificates.",
+    "Offsite backups preserve user data at a separate storage location.",
+    "Code signing confirms the publisher and integrity of released software.",
+    "VPNs and secure email authenticate users, servers and connected devices."
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "the listed items are three use cases: HTTPS (TLS/SSL), code signing, and VPNs together with secure email — certificates authenticate the parties before any of them proceeds.",
+   "explanation_ar": "الفصل يذكر ثلاث حالات استخدام: HTTPS (TLS/SSL)، وتوقيع الشيفرة، وشبكات VPN مع البريد الآمن — الشهادات تُصادِق على الأطراف قبل أن تكمل أي واحدة منها."
+  },
+  {
+   "id": "q10",
+   "concept_id": "weakness_ca_compromise",
+   "bloom_level": "Understand",
+   "question": "What is the consequence if a certificate authority itself is compromised?",
+   "question_ar": "شنو النتيجة لو اختُرقت جهة إصدار الشهادات نفسها؟",
+   "options": [
+    "Every symmetric session key on the network becomes exposed at once.",
+    "The hash function used by every digital signature becomes reversible.",
+    "Legitimate certificate owners can no longer read their own records.",
+    "Attackers may issue fraudulent certificates that browsers still accept."
+   ],
+   "options_ar": [
+    "تنكشف فوراً جميع مفاتيح الجلسات المتماثلة المستخدمة بالشبكة.",
+    "تصبح دالة الهاش المستخدمة بكل التواقيع قابلةً للعكس.",
+    "يعجز مالكو الشهادات الشرعيون عن قراءة سجلاتهم الخاصة.",
+    "يستطيع المهاجم إصدار شهادات مزيفة وما زالت المتصفحات تقبلها."
+   ],
+   "options_en": [
+    "Every symmetric session key on the network becomes exposed at once.",
+    "The hash function used by every digital signature becomes reversible.",
+    "Legitimate certificate owners can no longer read their own records.",
+    "Attackers may issue fraudulent certificates that browsers still accept."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "If a CA is hacked, attackers can issue fake certificates that still pass validation — the DigiNotar breach of 2011 is the example.",
+   "explanation_ar": "لو اختُرقت جهة إصدار، يقدر المهاجمون يصدرون شهادات مزيّفة تجتاز التحقّق — واختراق DigiNotar سنة 2011 هو مثال الفصل."
+  },
+  {
+   "id": "q11",
+   "concept_id": "weakness_expired_certs",
+   "bloom_level": "Remember",
+   "question": "What lesson does the Microsoft Teams outage of 2020 illustrate?",
+   "question_ar": "أي درس يوضحه انقطاع Microsoft Teams سنة 2020؟",
+   "options": [
+    "An expired certificate causes a service outage if it is not renewed.",
+    "A stolen private key causes a service outage if it is not rotated.",
+    "A compromised CA causes a service outage if it is not replaced.",
+    "A revoked certificate causes a service outage if it is not re-signed."
+   ],
+   "options_ar": [
+    "الشهادة المنتهية تسبّب انقطاع خدمة إذا ما تُجدَّد.",
+    "المفتاح الخاص المسروق يسبّب انقطاع خدمة إذا ما يُبدَّل.",
+    "جهة الإصدار المخترقة تسبّب انقطاع خدمة إذا ما تُستبدل.",
+    "الشهادة المبطلة تسبّب انقطاع خدمة إذا ما يُعاد توقيعها."
+   ],
+   "options_en": [
+    "An expired certificate causes a service outage if it is not renewed.",
+    "A stolen private key causes a service outage if it is not rotated.",
+    "A compromised CA causes a service outage if it is not replaced.",
+    "A revoked certificate causes a service outage if it is not re-signed."
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Expired certificates cause service outages when they are not renewed, as happened with Microsoft Teams in 2020.",
+   "explanation_ar": "الشهادات المنتهية تسبّب انقطاعات بالخدمة إذا ما تُجدَّد، مثل ما صار مع Microsoft Teams سنة 2020."
+  },
+  {
+   "id": "q12",
+   "concept_id": "diginotar_case",
+   "bloom_level": "Remember",
+   "question": "Which description matches the DigiNotar case of 2011?",
+   "question_ar": "أي وصف يطابق حالة DigiNotar سنة 2011؟",
+   "options": [
+    "A SHA-256 collision was used to forge certificates for many websites.",
+    "A certificate expired during a live conference and caused a service outage.",
+    "A faulty browser root store rejected every certificate that was valid.",
+    "A Dutch CA was compromised; fake certificates enabled Gmail MITM attacks."
+   ],
+   "options_ar": [
+    "استُخدم تصادم SHA-256 لتزوير شهادات مواقع إلكترونية عديدة.",
+    "انتهت صلاحية شهادة أثناء مؤتمر مباشر، فتسببت بانقطاع الخدمة.",
+    "رفض مخزن جذور متصفح معطّل جميع الشهادات الصحيحة المعتمدة.",
+    "اختُرقت CA هولندية؛ واستُخدمت شهادات مزيفة لهجمات Gmail."
+   ],
+   "options_en": [
+    "A SHA-256 collision was used to forge certificates for many websites.",
+    "A certificate expired during a live conference and caused a service outage.",
+    "A faulty browser root store rejected every certificate that was valid.",
+    "A Dutch CA was compromised; fake certificates enabled Gmail MITM attacks."
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "DigiNotar was a Dutch CA compromised in 2011, and the fraudulent certificates it issued were used to mount man-in-the-middle attacks on Gmail.",
+   "explanation_ar": "كانت DigiNotar جهة إصدار هولندية تعرّضت للاختراق عام 2011. واستُخدمت شهادات مزوّرة صدرت عنها في هجمات وسيط استهدفت Gmail."
+  }
+ ]
 }

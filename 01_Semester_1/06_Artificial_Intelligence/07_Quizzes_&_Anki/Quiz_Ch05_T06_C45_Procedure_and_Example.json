@@ -15,8 +15,8 @@
    "id": "q1",
    "concept_id": "c45_example_size",
    "bloom_level": "Remember",
-   "question": "In the C4.5 golf example, how many records are used?",
-   "question_ar": "في مثال الغولف لـ C4.5، كم سجلاً يُستخدم؟",
+   "question": "A C4.5 golf dataset contains 5 sunny, 4 overcast and 5 rainy days, one record per day. How many records are used?",
+   "question_ar": "في بيانات الغولف لتدريب C4.5 يوجد 5 أيام مشمسة و4 غائمة و5 ممطرة، بسجل لكل يوم. كم سجلًا نستخدم؟",
    "options": [
     "Five in this setting",
     "Fourteen in practice",
@@ -44,8 +44,8 @@
    "id": "q2",
    "concept_id": "c45_day_labels",
    "bloom_level": "Understand",
-   "question": "In the C4.5 golf example, what are the day labels used for?",
-   "question_ar": "في مثال الغولف لـ C4.5، ماذا تُستخدم أسماء الأيام؟",
+   "question": "In C4.5 golf data each row has a unique day code such as D1 alongside weather features and the play decision. What is the role of the day code?",
+   "question_ar": "في بيانات الغولف لخوارزمية C4.5، يحمل كل صف رمز يوم فريدًا مثل D1 إلى جانب خصائص الطقس وقرار اللعب. ما دور رمز اليوم؟",
    "options": [
     "Splitting the tree in practice",
     "Computing gain in this setting",
@@ -73,8 +73,8 @@
    "id": "q3",
    "concept_id": "c45_root_candidates",
    "bloom_level": "Remember",
-   "question": "In the C4.5 golf example, which attributes are evaluated first?",
-   "question_ar": "في مثال الغولف لـ C4.5، أي خصائص تُقيَّم أولاً؟",
+   "question": "A golf table lists day ID, outlook, temperature, humidity, wind and play decision. Which features does C4.5 evaluate for the root when predicting play?",
+   "question_ar": "أعمدة بيانات الغولف هي معرّف اليوم والطقس والحرارة والرطوبة والرياح وقرار اللعب. أيّ الخصائص تقيّمها C4.5 لاختيار الجذر عند التنبؤ باللعب؟",
    "options": [
     "Outlook, temperature, humidity, wind in the model",
     "Day, class, score, count in practice in the model",
@@ -102,8 +102,8 @@
    "id": "q4",
    "concept_id": "c45_eligible",
    "bloom_level": "Analyze",
-   "question": "In the C4.5 golf example, which attributes meet the average-gain condition?",
-   "question_ar": "في مثال الغولف لـ C4.5، أي خصائص تحقق شرط متوسط الكسب؟",
+   "question": "C4.5 information gains for outlook, temperature, humidity and wind are 0.247, 0.029, 0.152 and 0.048 respectively. Which features meet or exceed the average gain?",
+   "question_ar": "في C4.5، كسب المعلومات للطقس والحرارة والرطوبة والرياح بالترتيب 0.247 و0.029 و0.152 و0.048. أيّ الخصائص يبلغ كسبها المتوسط أو يتجاوزه؟",
    "options": [
     "Temperature and wind for prediction",
     "All four attributes in this setting",
@@ -125,14 +125,14 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Outlook and humidity exceed the average information gain; temperature and wind fall below it. Not all four qualify and the root is chosen afterwards.",
-   "explanation_ar": "الطقس والرطوبة يتجاوزان متوسط كسب المعلومات، أما الحرارة والريح فأقل منه. ليست الأربع كلها مؤهلة، والجذر يُختار بعد ذلك."
+   "explanation_ar": "تتجاوز قيمة Information Gain لكلّ من Outlook وHumidity المتوسط، بينما تقع قيمتا Temperature وWind دونه. تتأهل الخاصيتان الأوليان فقط، ثم نقارن قيمتي Gain Ratio لاختيار الجذر."
   },
   {
    "id": "q5",
    "concept_id": "c45_root",
    "bloom_level": "Understand",
-   "question": "In the C4.5 golf example, which attribute is selected at the root?",
-   "question_ar": "في مثال الغولف لـ C4.5، أي خاصية تُختار في الجذر؟",
+   "question": "Only outlook and humidity pass the C4.5 gain filter. Their gain ratios are 0.156 and 0.152 respectively. Which becomes the root?",
+   "question_ar": "في C4.5 اجتاز الطقس والرطوبة فقط شرط الكسب، ونسبة الكسب لهما 0.156 و0.152 بالترتيب. أيّهما يُختار جذرًا؟",
    "options": [
     "Humidity for prediction",
     "Outlook in this setting",
@@ -154,14 +154,14 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Outlook has the slightly higher eligible gain ratio and becomes the root. Humidity is close but lower, and the other two fail the average-gain filter.",
-   "explanation_ar": "للطقس نسبة كسب مؤهلة أعلى قليلاً فيصبح الجذر. والرطوبة قريبة لكنها أقل، والخاصيتان الأخريان لا تجتازان فلتر متوسط الكسب."
+   "explanation_ar": "للطقس قيمة Gain Ratio مؤهلة أعلى قليلاً فيصبح الجذر. والرطوبة قريبة لكنها أقل، والخاصيتان الأخريان لا تجتازان فلتر متوسط الكسب."
   },
   {
    "id": "q6",
    "concept_id": "c45_overcast_leaf",
    "bloom_level": "Understand",
-   "question": "In the C4.5 golf example, why is the overcast branch a leaf?",
-   "question_ar": "في مثال الغولف لـ C4.5، لماذا فرع الغيم ورقة؟",
+   "question": "In a C4.5 golf tree, golf was played on four out of four overcast days. Why does the overcast branch need no further split?",
+   "question_ar": "في شجرة غولف C4.5 سُجّلت أربع حالات لعب من أصل أربعة أيام غائمة. لماذا لا يحتاج فرع الغيوم إلى تقسيم آخر؟",
    "options": [
     "It has missing values for the class",
     "It is the root for the model output",
@@ -189,8 +189,8 @@
    "id": "q7",
    "concept_id": "c45_sunny_split",
    "bloom_level": "Understand",
-   "question": "In the C4.5 golf example, which attribute splits the sunny branch?",
-   "question_ar": "في مثال الغولف لـ C4.5، أي خاصية تقسم فرع الشمس؟",
+   "question": "On the sunny C4.5 branch only temperature and humidity qualify. Humidity gives two pure branches; temperature leaves a mixed branch with lower gain ratio. Which feature is selected?",
+   "question_ar": "في فرع الأيام المشمسة لشجرة C4.5، تأهّلت الحرارة والرطوبة فقط. تقسم الرطوبة السجلات إلى فرعين نقيين، وتترك الحرارة فرعًا مختلطًا بنسبة كسب أقل. أيّ خاصية تُختار؟",
    "options": [
     "Humidity for prediction",
     "Temperature in practice",
@@ -212,14 +212,14 @@
    "answer": "A",
    "correct": 0,
    "explanation": "Inside the sunny subset, humidity gives pure high and normal branches and the largest eligible gain ratio. Temperature and wind remain impure.",
-   "explanation_ar": "داخل مجموعة الشمس تعطي الرطوبة فروعاً نقية وأعلى نسبة كسب مؤهلة. أما الحرارة والريح فتبقيان غير نقيتين."
+   "explanation_ar": "داخل مجموعة الشمس تعطي الرطوبة فروعاً نقية وأعلى قيمة Gain Ratio مؤهلة. أما الحرارة والريح فتبقيان غير نقيتين."
   },
   {
    "id": "q8",
    "concept_id": "c45_rain_split",
    "bloom_level": "Understand",
-   "question": "In the C4.5 golf example, after following the rain branch, which test comes next?",
-   "question_ar": "في مثال الغولف لـ C4.5، بعد اتباع فرع المطر، أي اختبار يأتي بعده؟",
+   "question": "On a C4.5 rain branch the gains for temperature, humidity and wind are 0.020, 0.020 and 0.971 respectively. Which test passes the average-gain filter?",
+   "question_ar": "في فرع المطر لشجرة C4.5، كسب الحرارة والرطوبة والرياح هو 0.020 و0.020 و0.971 بالترتيب. أيّ اختبار يجتاز شرط متوسط الكسب؟",
    "options": [
     "Humidity for prediction",
     "Temperature in practice",
@@ -247,37 +247,37 @@
    "id": "q9",
    "concept_id": "c45_threshold",
    "bloom_level": "Apply",
-   "question": "In the C4.5 continuous-attribute example, what is the midpoint threshold?",
-   "question_ar": "في مثال الخاصية المستمرة لـ C4.5، ما حد المنتصف؟",
+   "question": "In C4.5 adjacent humidity values are 64 and 78. Using $T=\\dfrac{a+b}{2}$, what is the candidate split threshold?",
+   "question_ar": "في C4.5 قيمتا الرطوبة المتجاورتان 64 و78. باستخدام $T=\\dfrac{a+b}{2}$، ما عتبة التقسيم المرشّحة؟",
    "options": [
-    "Sixty-four for prediction",
-    "Seventy-one for the class",
-    "Seventy-eight in practice",
-    "Eighty-one for prediction"
+    "Threshold 64",
+    "Threshold 71",
+    "Threshold 78",
+    "Threshold 81"
    ],
    "options_ar": [
-    "أربعة وستون لهذه الطريقة",
-    "واحد وسبعون لهذه الطريقة",
-    "ثمانية وسبعون في النموذج",
-    "واحد وثمانون لهذه المهمة"
+    "العتبة 64",
+    "العتبة 71",
+    "العتبة 78",
+    "العتبة 81"
    ],
    "options_en": [
-    "Sixty-four for prediction",
-    "Seventy-one for the class",
-    "Seventy-eight in practice",
-    "Eighty-one for prediction"
+    "Threshold 64",
+    "Threshold 71",
+    "Threshold 78",
+    "Threshold 81"
    ],
    "answer": "B",
    "correct": 1,
-   "explanation": "The candidate threshold is the midpoint between the two adjacent values, which is seventy-one. The endpoints themselves are not the midpoint.",
-   "explanation_ar": "حد التقسيم المرشح هو منتصف القيمتين المتجاورتين، وهو واحد وسبعون. أما الطرفان نفسيهما فليسا المنتصف."
+   "explanation": "The midpoint is $T=\\dfrac{64+78}{2}=71$. It is between the two observations.",
+   "explanation_ar": "نأخذ متوسط القيمتين المتجاورتين: $T=\\dfrac{64+78}{2}=71$. تقع العتبة بين القيمتين ولا تساوي أيًّا منهما."
   },
   {
    "id": "q10",
    "concept_id": "c45_new_record",
    "bloom_level": "Apply",
-   "question": "In the C4.5 golf example, what is predicted for a rainy record with weak wind?",
-   "question_ar": "في مثال الغولف لـ C4.5، ماذا يتنبأ النموذج لسجل ممطر برريح ضعيفة؟",
+   "question": "In a C4.5 tree the rain branch tests wind. All weak-wind cases resulted in play and no strong-wind cases did. What is predicted for rain with weak wind?",
+   "question_ar": "في شجرة C4.5 يختبر فرع المطر الرياح. سُجّل اللعب في كل حالات الرياح الضعيفة ولم يحدث في حالات الرياح القوية. ما التنبؤ ليوم ممطر برياح ضعيفة؟",
    "options": [
     "Play is no as a plausible answer",
     "No prediction in this comparison",
@@ -305,8 +305,8 @@
    "id": "q11",
    "concept_id": "c45_unpruned",
    "bloom_level": "Understand",
-   "question": "In the C4.5 golf example, what is the tree before pruning called?",
-   "question_ar": "في مثال الغولف لـ C4.5، كيف تُسمى الشجرة قبل التقليم؟",
+   "question": "What is a fully grown C4.5 tree called before removing any branches to reduce overfitting?",
+   "question_ar": "ما اسم شجرة C4.5 بعد اكتمال بنائها وقبل إزالة أيّ فروع بهدف الحدّ من فرط التكيّف؟",
    "options": [
     "An unpruned tree in practice",
     "A smoothed tree in the model",

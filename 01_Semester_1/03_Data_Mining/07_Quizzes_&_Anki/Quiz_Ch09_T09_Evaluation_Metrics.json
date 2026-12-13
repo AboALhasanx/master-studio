@@ -102,30 +102,30 @@
    "id": "q4",
    "concept_id": "d9_mse_units",
    "bloom_level": "Analyze",
-   "question": "In regression metrics, what is a limitation of mean squared error units?",
-   "question_ar": "في مقاييس الانحدار، ما حدّ وحدات متوسط الخطأ التربيعي؟",
+   "question": "A regression model predicts distances in metres. What units does its mean squared error have?",
+   "question_ar": "يتنبأ نموذج انحدار بالمسافة بالأمتار. ما وحدة متوسط مربعات الأخطاء MSE؟",
    "options": [
-    "It is always measured in percentages for the class",
-    "It uses class labels as units for the model output",
-    "Its units are the squared target units in practice",
-    "It has no units at all in this case for prediction"
+    "Percentages",
+    "Linear metres",
+    "Square metres",
+    "No units at all"
    ],
    "options_ar": [
-    "يُقاس دائماً بالنسب المئوية كإجابة",
-    "يستخدم تسميات الفئات كوحدات كإجابة",
-    "وحداته هي وحدات الهدف مربّعة للفئة",
-    "ليس له وحدات إطلاقاً للتنبؤ عملياً"
+    "نقاط مئوية",
+    "أمتار طولية",
+    "أمتار مربعة",
+    "بلا وحدات"
    ],
    "options_en": [
-    "It is always measured in percentages for the class",
-    "It uses class labels as units for the model output",
-    "Its units are the squared target units in practice",
-    "It has no units at all in this case for prediction"
+    "Percentages",
+    "Linear metres",
+    "Square metres",
+    "No units at all"
    ],
    "answer": "C",
    "correct": 2,
-   "explanation": "This is why the root mean squared error is also reported.",
-   "explanation_ar": "لهذا السبب يُبلَّغ أيضاً عن الجذر التربيعي لمتوسط الخطأ."
+   "explanation": "Each error is measured in metres. Squaring it gives square metres, and averaging preserves that unit. Taking the square root gives RMSE in metres.",
+   "explanation_ar": "نقيس كل خطأ بالأمتار، ثم نربّعه فتكون وحدته المتر المربّع. لا يغيّر حساب المتوسط هذه الوحدة، لذلك يُقاس MSE بالأمتار المربعة، بينما يعود RMSE إلى الأمتار."
   },
   {
    "id": "q5",

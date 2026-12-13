@@ -15,8 +15,8 @@
    "id": "q1",
    "concept_id": "complete_same_input",
    "bloom_level": "Remember",
-   "question": "In the complete-linkage clustering example, what is reused from the single-linkage example?",
-   "question_ar": "في مثال التجميع بالوصل الكامل، ما الذي يُعيد استخدامه من مثال الوصل المفرد؟",
+   "question": "To isolate the effect of switching from single to complete linkage on five points, what should remain fixed across the two runs?",
+   "question_ar": "نقارن Single Linkage والكامل على خمس نقاط لعزل أثر قاعدة الوصل وحدها. ما الذي يجب تثبيته بين التجربتين؟",
    "options": [
     "A different set of points for the stated task",
     "The same five points and matrix for the class",
@@ -44,8 +44,8 @@
    "id": "q2",
    "concept_id": "complete_update_choice",
    "bloom_level": "Understand",
-   "question": "In the complete-linkage clustering example, which old distance is kept after a merge?",
-   "question_ar": "في مثال التجميع بالوصل الكامل، أي مسافة قديمة تُحتفظ بها بعد الدمج؟",
+   "question": "In complete linkage, which of the two previous distances determines the merged cluster's distance to a third cluster?",
+   "question_ar": "في Complete Linkage، كيف نحسب المسافة من Cluster جديد إلى ثالث بعد دمج مجموعتين، باستخدام المسافتين السابقتين؟",
    "options": [
     "The smallest old distance in practice",
     "The mean old distance for the learner",
@@ -67,159 +67,159 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Complete linkage replaces old distances with the maximum pair distance. Minimum and mean choices define single and average linkage instead.",
-   "explanation_ar": "يستبدل الوصل الكامل المسافات القديمة بأكبر مسافة بين الأزواج. أما الأصغر والمتوسط فيعرّفان الوصل المفرد والمتوسط."
+   "explanation_ar": "يستبدل Complete Linkage المسافات القديمة بأكبر مسافة بين الأزواج. أما الأصغر والمتوسط فيعرّفان Single Linkage والمتوسط."
   },
   {
    "id": "q3",
    "concept_id": "complete_ab_c",
    "bloom_level": "Apply",
-   "question": "In the complete-linkage clustering example, which value is taken as the new AB-to-C gap?",
-   "question_ar": "في مثال التجميع بالوصل الكامل، أي قيمة تُؤخذ كفجوة جديدة من أب إلى سي؟",
+   "question": "Using $d=\\max(d_i)$, in complete linkage A and B are 3.61 and 2.83 from C. What is the distance from cluster AB to C?",
+   "question_ar": "باستخدام $d=\\max(d_i)$، في Complete Linkage، المسافتان من A وB إلى C هما 3.61 و2.83. ما مسافة Cluster AB إلى C؟",
    "options": [
-    "Three point six one for the class",
-    "Two point eight three in practice",
-    "Three point zero zero in practice",
-    "One point four one for prediction"
+    "Distance 3.61",
+    "Distance 2.83",
+    "Distance 3.00",
+    "Distance 1.41"
    ],
    "options_ar": [
-    "ثلاثة نقطة ستة واحدة كقاعدة",
-    "اثنان ثمانية ثلاثة للمقارنة",
-    "ثلاثة صفر صفر للتنبؤ عملياً",
-    "واحد أربعة واحد لهذه الحالة"
+    "المسافة 3.61",
+    "المسافة 2.83",
+    "المسافة 3.00",
+    "المسافة 1.41"
    ],
    "options_en": [
-    "Three point six one for the class",
-    "Two point eight three in practice",
-    "Three point zero zero in practice",
-    "One point four one for prediction"
+    "Distance 3.61",
+    "Distance 2.83",
+    "Distance 3.00",
+    "Distance 1.41"
    ],
    "answer": "A",
    "correct": 0,
-   "explanation": "The maximum of the old distances from A and B to C is three point six one. The smaller value belongs to the single-linkage update.",
-   "explanation_ar": "أكبر المسافتين القديمتين من أ وبي إلى سي هو ثلاثة وستة وواحد. أما القيمة الأصغر فتخص تحديث الوصل المفرد."
+   "explanation": "Apply the linkage rule to the given distances: $\\max(3.61,2.83)=3.61$.",
+   "explanation_ar": "في Complete Linkage نأخذ أكبر مسافة من القيم المعطاة: $\\max(3.61,2.83)=3.61$."
   },
   {
    "id": "q4",
    "concept_id": "complete_ab_d",
    "bloom_level": "Apply",
-   "question": "In the complete-linkage clustering example, which AB-to-D distance survives the update?",
-   "question_ar": "في مثال التجميع بالوصل الكامل، أي مسافة من أب إلى دي تبقى بعد التحديث؟",
+   "question": "Using $d=\\max(d_i)$, in complete linkage A and B are 5.00 and 4.24 from D. What is the distance from cluster AB to D?",
+   "question_ar": "باستخدام $d=\\max(d_i)$، في Complete Linkage، المسافتان من A وB إلى D هما 5.00 و4.24. ما مسافة Cluster AB إلى D؟",
    "options": [
-    "Four point two four for the class",
-    "Three point one six for the class",
-    "Five point zero zero for the task",
-    "Two point eight three in practice"
+    "Distance 4.24",
+    "Distance 3.16",
+    "Distance 5.00",
+    "Distance 2.83"
    ],
    "options_ar": [
-    "أربعة اثنان أربعة كقاعدة",
-    "ثلاثة واحدة ستة للمقارنة",
-    "خمسة صفر صفر لهذه الحالة",
-    "اثنان ثمانية ثلاثة للفئة"
+    "المسافة 4.24",
+    "المسافة 3.16",
+    "المسافة 5.00",
+    "المسافة 2.83"
    ],
    "options_en": [
-    "Four point two four for the class",
-    "Three point one six for the class",
-    "Five point zero zero for the task",
-    "Two point eight three in practice"
+    "Distance 4.24",
+    "Distance 3.16",
+    "Distance 5.00",
+    "Distance 2.83"
    ],
    "answer": "C",
    "correct": 2,
-   "explanation": "The larger old distance from A or B to D is five point zero zero. The smaller value would be chosen only under single linkage.",
-   "explanation_ar": "أكبر المسافتين القديمتين من أ أو بي إلى دي هو خمسة وصفر وصفر. أما القيمة الأصغر فتُختار فقط في الوصل المفرد."
+   "explanation": "Apply the linkage rule to the given distances: $\\max(5.00,4.24)=5.00$.",
+   "explanation_ar": "في Complete Linkage نأخذ أكبر مسافة من القيم المعطاة: $\\max(5.00,4.24)=5.00$."
   },
   {
    "id": "q5",
    "concept_id": "complete_ab_e",
    "bloom_level": "Apply",
-   "question": "In the complete-linkage clustering example, what is the AB-to-E distance after the first update?",
-   "question_ar": "في مثال التجميع بالوصل الكامل، ما مسافة أب إلى إي بعد التحديث الأول؟",
+   "question": "Using $d=\\max(d_i)$, in complete linkage A and B are 3.00 and 3.16 from E. What is the distance from cluster AB to E?",
+   "question_ar": "باستخدام $d=\\max(d_i)$، في Complete Linkage، المسافتان من A وB إلى E هما 3.00 و3.16. ما مسافة Cluster AB إلى E؟",
    "options": [
-    "Three point zero zero in practice",
-    "Three point one six for the class",
-    "Two point eight three in practice",
-    "Four point zero zero for the task"
+    "Distance 3.00",
+    "Distance 3.16",
+    "Distance 2.83",
+    "Distance 4.00"
    ],
    "options_ar": [
-    "ثلاثة صفر صفر في النموذج",
-    "ثلاثة واحدة ستة للمقارنة",
-    "اثنان ثمانية ثلاثة للفئة",
-    "أربعة صفر صفر في النموذج"
+    "المسافة 3.00",
+    "المسافة 3.16",
+    "المسافة 2.83",
+    "المسافة 4.00"
    ],
    "options_en": [
-    "Three point zero zero in practice",
-    "Three point one six for the class",
-    "Two point eight three in practice",
-    "Four point zero zero for the task"
+    "Distance 3.00",
+    "Distance 3.16",
+    "Distance 2.83",
+    "Distance 4.00"
    ],
    "answer": "B",
    "correct": 1,
-   "explanation": "The maximum old distance from A and B to E is three point one six, which becomes the smallest next merge distance in this example.",
-   "explanation_ar": "أكبر المسافتين القديمتين من أ وبي إلى إي هو ثلاثة وواحد وستة، فيصبح أصغر مسافة دمج تالية في هذا المثال."
+   "explanation": "Apply the linkage rule to the given distances: $\\max(3.00,3.16)=3.16$.",
+   "explanation_ar": "في Complete Linkage نأخذ أكبر مسافة من القيم المعطاة: $\\max(3.00,3.16)=3.16$."
   },
   {
    "id": "q6",
    "concept_id": "complete_cd_e",
    "bloom_level": "Apply",
-   "question": "In the complete-linkage clustering example, how far is E from the merged C-D pair?",
-   "question_ar": "في مثال التجميع بالوصل الكامل، ما بُعد إي عن الزوج المدمج سي ودي؟",
+   "question": "Using $d=\\max(d_i)$, in complete linkage C and D are 3.16 and 4.00 from E. What is the distance from cluster CD to E?",
+   "question_ar": "باستخدام $d=\\max(d_i)$، في Complete Linkage، المسافتان من C وD إلى E هما 3.16 و4.00. ما مسافة Cluster CD إلى E؟",
    "options": [
-    "Three point one six for the class",
-    "Three point zero zero in practice",
-    "One point four one for prediction",
-    "Four point zero zero for the task"
+    "Distance 3.16",
+    "Distance 3.00",
+    "Distance 1.41",
+    "Distance 4.00"
    ],
    "options_ar": [
-    "ثلاثة واحدة ستة كقاعدة",
-    "ثلاثة صفر صفر للمقارنة",
-    "واحد أربعة واحد كقاعدة",
-    "أربعة صفر صفر للمقارنة"
+    "المسافة 3.16",
+    "المسافة 3.00",
+    "المسافة 1.41",
+    "المسافة 4.00"
    ],
    "options_en": [
-    "Three point one six for the class",
-    "Three point zero zero in practice",
-    "One point four one for prediction",
-    "Four point zero zero for the task"
+    "Distance 3.16",
+    "Distance 3.00",
+    "Distance 1.41",
+    "Distance 4.00"
    ],
    "answer": "D",
    "correct": 3,
-   "explanation": "The farthest pair between the CD group and E gives four point zero zero. The smaller values belong to other group comparisons or to single linkage.",
-   "explanation_ar": "أبعد زوج بين عنقود سي دي وإي يعطي أربعة وصفر وصفر. أما القيم الأصغر فتخص مقارنات أخرى أو الوصل المفرد."
+   "explanation": "Apply the linkage rule to the given distances: $\\max(3.16,4.00)=4.00$.",
+   "explanation_ar": "في Complete Linkage نأخذ أكبر مسافة من القيم المعطاة: $\\max(3.16,4.00)=4.00$."
   },
   {
    "id": "q7",
    "concept_id": "complete_ab_cd",
    "bloom_level": "Apply",
-   "question": "In the complete-linkage clustering example, what distance lies between the AB and CD groups?",
-   "question_ar": "في مثال التجميع بالوصل الكامل، ما المسافة بين عنقودي أب وسي دي؟",
+   "question": "Using $d=\\max(d_i)$, in complete linkage the cross-cluster distances between AB and CD are 3.61, 5.00, 2.83 and 4.24. What is the intercluster distance?",
+   "question_ar": "باستخدام $d=\\max(d_i)$، في Complete Linkage، المسافات بين أزواج النقاط عبر المجموعتين AB وCD هي 3.61 و5.00 و2.83 و4.24. ما المسافة بين المجموعتين؟",
    "options": [
-    "Five point zero zero for the task",
-    "Two point eight three in practice",
-    "Three point one six for the class",
-    "One point four one for prediction"
+    "Distance 5.00",
+    "Distance 2.83",
+    "Distance 3.16",
+    "Distance 1.41"
    ],
    "options_ar": [
-    "خمسة صفر صفر لهذه الحالة",
-    "اثنان ثمانية ثلاثة للفئة",
-    "ثلاثة واحدة ستة للمقارنة",
-    "واحد أربعة واحد للمقارنة"
+    "المسافة 5.00",
+    "المسافة 2.83",
+    "المسافة 3.16",
+    "المسافة 1.41"
    ],
    "options_en": [
-    "Five point zero zero for the task",
-    "Two point eight three in practice",
-    "Three point one six for the class",
-    "One point four one for prediction"
+    "Distance 5.00",
+    "Distance 2.83",
+    "Distance 3.16",
+    "Distance 1.41"
    ],
    "answer": "A",
    "correct": 0,
-   "explanation": "Taking the farthest pair across AB and CD gives five point zero zero. The smaller value is the single-linkage distance between those same groups.",
-   "explanation_ar": "أخذ أبعد زوج بين أب وسي دي يعطي خمسة وصفر وصفر. أما القيمة الأصغر فهي مسافة الوصل المفرد بين العنقودين نفسيهما."
+   "explanation": "Apply the linkage rule to the given distances: $\\max(3.61,5.00,2.83,4.24)=5.00$.",
+   "explanation_ar": "في Complete Linkage نأخذ أكبر مسافة من القيم المعطاة: $\\max(3.61,5.00,2.83,4.24)=5.00$."
   },
   {
    "id": "q8",
    "concept_id": "complete_third_pair",
    "bloom_level": "Understand",
-   "question": "In the complete-linkage clustering example, which point joins A and B in the third merge?",
-   "question_ar": "في مثال التجميع بالوصل الكامل، أي نقطة تنضم إلى أ وبي في الدمج الثالث؟",
+   "question": "Complete linkage has AB, CD and E left. Distances AB–CD, AB–E and CD–E are 5.00, 3.16 and 4.00 respectively. Which single point joins AB next?",
+   "question_ar": "في Complete Linkage تبقّت المجموعات AB وCD وE. المسافات بين AB وCD، وبين AB وE، وبين CD وE هي 5.00 و3.16 و4.00 بالترتيب. أيّ نقطة منفردة تنضمّ إلى AB تاليًا؟",
    "options": [
     "C in the given model",
     "D in the given model",
@@ -247,66 +247,66 @@
    "id": "q9",
    "concept_id": "complete_third_height",
    "bloom_level": "Remember",
-   "question": "In the complete-linkage clustering example, at what distance does the third merge happen?",
-   "question_ar": "في مثال التجميع بالوصل الكامل، عند أي مسافة يحدث الدمج الثالث؟",
+   "question": "Use $d=\\min(d_i)$. After two complete-linkage merges the three intercluster distances are 5.00, 3.16 and 4.00. What is the third merge height?",
+   "question_ar": "باستخدام $d=\\min(d_i)$، بعد دمجين باستخدام Complete Linkage بقيت ثلاث مسافات بين المجموعات: 5.00 و3.16 و4.00. ما ارتفاع الدمج الثالث؟",
    "options": [
-    "One point zero zero for the task",
-    "Three point one six for the task",
-    "One point four one for the class",
-    "Five point zero zero in practice"
+    "Distance 1.00",
+    "Distance 3.16",
+    "Distance 1.41",
+    "Distance 5.00"
    ],
    "options_ar": [
-    "واحد صفر صفر للمقارنة",
-    "ثلاثة واحدة ستة للفئة",
-    "واحد أربعة واحد للفئة",
-    "خمسة صفر صفر للمقارنة"
+    "المسافة 1.00",
+    "المسافة 3.16",
+    "المسافة 1.41",
+    "المسافة 5.00"
    ],
    "options_en": [
-    "One point zero zero for the task",
-    "Three point one six for the task",
-    "One point four one for the class",
-    "Five point zero zero in practice"
+    "Distance 1.00",
+    "Distance 3.16",
+    "Distance 1.41",
+    "Distance 5.00"
    ],
    "answer": "B",
    "correct": 1,
-   "explanation": "A, B and E join at three point one six. The first two joins are lower, and the final join is higher.",
-   "explanation_ar": "ينضم أ وبي وإي عند ثلاثة وواحد وستة. أما الدمجان الأولان فأقل، والدمج الأخير أعلى."
+   "explanation": "The next merge uses the smallest intercluster distance: $\\min(5.00,3.16,4.00)=3.16$.",
+   "explanation_ar": "لارتفاع الدمج التالي نأخذ أصغر مسافة بين المجموعات المتبقية من القيم المعطاة: $\\min(5.00,3.16,4.00)=3.16$."
   },
   {
    "id": "q10",
    "concept_id": "complete_final_height",
    "bloom_level": "Remember",
-   "question": "In the complete-linkage clustering example, at what distance does the final join occur?",
-   "question_ar": "في مثال التجميع بالوصل الكامل، عند أي مسافة يحدث الضم النهائي؟",
+   "question": "Use $d=\\max(d_i)$. Complete linkage ends with ABE and CD. Complete-linkage distances from AB and E to CD are 5.00 and 4.00. What is the final merge height?",
+   "question_ar": "باستخدام $d=\\max(d_i)$، في Complete Linkage بقيت المجموعتان ABE وCD. المسافتان وفق Complete Linkage من AB ومن E إلى CD هما 5.00 و4.00. ما ارتفاع الدمج الأخير؟",
    "options": [
-    "Three point one six for the class",
-    "Three point zero zero in practice",
-    "Two point eight three in practice",
-    "Five point zero zero for the task"
+    "Distance 3.16",
+    "Distance 3.00",
+    "Distance 2.83",
+    "Distance 5.00"
    ],
    "options_ar": [
-    "ثلاثة واحدة ستة للمقارنة",
-    "ثلاثة صفر صفر في النموذج",
-    "اثنان ثمانية ثلاثة للفئة",
-    "خمسة صفر صفر لهذه الحالة"
+    "المسافة 3.16",
+    "المسافة 3.00",
+    "المسافة 2.83",
+    "المسافة 5.00"
    ],
    "options_en": [
-    "Three point one six for the class",
-    "Three point zero zero in practice",
-    "Two point eight three in practice",
-    "Five point zero zero for the task"
+    "Distance 3.16",
+    "Distance 3.00",
+    "Distance 2.83",
+    "Distance 5.00"
    ],
    "answer": "D",
    "correct": 3,
-   "explanation": "The last two groups, ABE and CD, join at five point zero zero under the farthest-pair rule. Lower values belong to earlier steps or to single linkage.",
-   "explanation_ar": "ينضم آخر عنقودين، أب إي وسي دي، عند خمسة وصفر وصفر بقاعدة أبعد زوج. أما القيم الأدنى فتخص خطوات سابقة أو الوصل المفرد."
+   "explanation": "Apply the linkage rule to the given distances: $\\max(5.00,4.00)=5.00$.",
+   "explanation_ar": "في Complete Linkage نأخذ أكبر مسافة من القيم المعطاة: $\\max(5.00,4.00)=5.00$."
   },
   {
    "id": "q11",
    "concept_id": "complete_two_groups",
    "bloom_level": "Apply",
-   "question": "In the complete-linkage clustering example, which two groups appear when the tree is cut into two clusters?",
-   "question_ar": "في مثال التجميع بالوصل الكامل، أي مجموعتين تظهران عند قطع الشجرة إلى عنقودين؟",
+   "question": "Complete linkage merges A with B, then C with D, then adds E to AB. Which two clusters remain before the final merge?",
+   "question_ar": "في Complete Linkage اندمجت A مع B ثم C مع D ثم انضمّت E إلى AB. ما التقسيم قبل الدمج الأخير؟",
    "options": [
     "ABE together and CD together in practice",
     "ABCD together and E alone for prediction",
@@ -328,14 +328,14 @@
    "answer": "A",
    "correct": 0,
    "explanation": "The two final groups are A, B, E and C, D. The ABCD-and-E split is the single-linkage result, and the other groupings are not shown.",
-   "explanation_ar": "المجموعتان النهائيتان هما أ وبي وإي، وسي ودي. أما تقسيم أب سي دي وإي فهو نتيجة الوصل المفرد، والتقسيمات الأخرى غير معروضة."
+   "explanation_ar": "انضمّت E إلى AB وبقيت CD منفصلة، فصار التقسيم ABE وCD."
   },
   {
    "id": "q12",
    "concept_id": "complete_only_change",
    "bloom_level": "Understand",
-   "question": "In the complete-linkage clustering example, what single calculation choice changes the final groups?",
-   "question_ar": "في مثال التجميع بالوصل الكامل، أي اختيار حسابي واحد يغيّر المجموعات النهائية؟",
+   "question": "With identical point distances, what change in the intercluster calculation from single to complete linkage can change the partition?",
+   "question_ar": "على مصفوفة المسافات نفسها، ما التغيير في حساب المسافة بين المجموعات عند الانتقال من Single Linkage إلى Complete Linkage الذي قد يغيّر التقسيم؟",
    "options": [
     "Changing the number of points in this case for prediction",
     "Renaming the matrix in practice in the model for the task",

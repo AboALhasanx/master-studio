@@ -16,7 +16,7 @@
    "concept_id": "kmedoids_centre",
    "bloom_level": "Remember",
    "question": "In K-Medoids clustering, what represents a cluster?",
-   "question_ar": "في تجميع K-Medoids، ما الذي يمثل العنقود؟",
+   "question_ar": "في K-Medoids، ما الذي يمثّل كل Cluster؟",
    "options": [
     "An average point in this setting",
     "A real data point for prediction",
@@ -38,14 +38,14 @@
    "answer": "B",
    "correct": 1,
    "explanation": "A medoid is an actual member of the cluster, unlike a mean that may fall in empty space. Labels and paths are not cluster representatives.",
-   "explanation_ar": "الميدويد عضو حقيقي في العنقود، بخلاف المتوسط الذي قد يقع في فراغ. أما التسميات والمسارات فليست ممثلات للعنقود."
+   "explanation_ar": "الـ Medoid سجل فعلي من الـ Cluster، بخلاف Centroid الذي قد يقع بين السجلات."
   },
   {
    "id": "q2",
    "concept_id": "medoid_def",
    "bloom_level": "Understand",
    "question": "In K-Medoids clustering, which member of a cluster has the smallest total distance to the other members?",
-   "question_ar": "في تجميع K-Medoids، أي عضو في العنقود لديه أصغر مجموع مسافات إلى بقية الأعضاء؟",
+   "question_ar": "في K-Medoids، ماذا نسمّي النقطة ذات أصغر مجموع مسافات إلى سائر نقاط الـ Cluster؟",
    "options": [
     "Point with largest distance in this comparison",
     "The mean of all points for the prediction task",
@@ -67,7 +67,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "The medoid is the member with the smallest total distance to the other members of its cluster. Maximum distance, mean and first record are not the rule.",
-   "explanation_ar": "الميدويد هو العضو ذو أصغر مجموع مسافات إلى بقية أعضاء عنقوده. أما أكبر مسافة أو المتوسط أو السجل الأول فليست القاعدة."
+   "explanation_ar": "نختار Medoid من النقاط الفعلية بحيث يكون مجموع مسافاته إلى بقية نقاط الـ Cluster أصغر ما يمكن."
   },
   {
    "id": "q3",
@@ -103,7 +103,7 @@
    "concept_id": "outlier_robust",
    "bloom_level": "Understand",
    "question": "In K-Medoids clustering, which design choice prevents an extreme point from shifting a cluster centre?",
-   "question_ar": "في تجميع K-Medoids، أي خيار تصميمي يمنع نقطة متطرفة من إزاحة مركز العنقود؟",
+   "question_ar": "في K-Medoids، ما القرار الذي يقلّل حساسية ممثّل الـ Cluster للنقاط المتطرفة مقارنةً بالمتوسط الحسابي؟",
    "options": [
     "Labels are added in this comparison",
     "k is larger for the prediction task",
@@ -190,7 +190,7 @@
    "concept_id": "assignment_medoid",
    "bloom_level": "Understand",
    "question": "In K-Medoids clustering, which selected medoid decides the cluster of a data point?",
-   "question_ar": "في تجميع K-Medoids، أي ميدويد مختار يحدد عنقود النقطة؟",
+   "question_ar": "في K-Medoids، كيف نحدّد الـ Cluster الذي تنتمي إليه نقطة جديدة؟",
    "options": [
     "To the nearest medoid in practice",
     "To the first medoid for the class",
@@ -212,7 +212,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "Each point joins the cluster of its nearest medoid. First, largest or random choices are not the assignment rule.",
-   "explanation_ar": "تنضم كل نقطة إلى عنقود ميدويدها الأقرب. أما الأول أو الأكبر أو العشوائي فليس قاعدة الإسناد."
+   "explanation_ar": "نقارن المسافات إلى الـ Medoids، ثم نُسنِد النقطة إلى الـ Cluster الذي يمثّله أقرب Medoid."
   },
   {
    "id": "q8",
@@ -228,7 +228,7 @@
    ],
    "options_ar": [
     "مجموع تسميات مربعة للمقارنة",
-    "عدد العناقيد في هذا الإعداد",
+    "عدد الـ Clusters بعد التقسيم",
     "مجموع المسافات إلى ميدويدها",
     "عدد الخصائص للمقارنة كإجابة"
    ],
@@ -241,14 +241,14 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Cost is the sum of each point’s distance to the medoid of its own cluster, and the algorithm tries to reduce it. Labels, k and feature counts are not the cost.",
-   "explanation_ar": "التكلفة مجموع مسافة كل نقطة إلى ميدويد عنقودها، ويسعى الخوارزم لتقليلها. أما التسميات و k وعدد الخصائص فليست التكلفة."
+   "explanation_ar": "تكلفة K-Medoids هي مجموع المسافات من كل نقطة إلى الـ Medoid الذي يمثّل الـ Cluster الخاص بها."
   },
   {
    "id": "q9",
    "concept_id": "swap_def",
    "bloom_level": "Remember",
    "question": "In K-Medoids clustering, what change is tested by replacing one centre with a non-centre member?",
-   "question_ar": "في تجميع K-Medoids، أي تغيير يُختبر باستبدال مركز بنقطة غير مركز؟",
+   "question_ar": "ما الذي يختبره PAM في خطوة Swap ضمن K-Medoids؟",
    "options": [
     "Adding a new cluster for the prediction task",
     "Replacing a medoid by a point for prediction",
@@ -256,7 +256,7 @@
     "Renaming a feature for the task as an answer"
    ],
    "options_ar": [
-    "إضافة عنقود جديد في النموذج",
+    "إضافة Cluster إلى المجموعات",
     "استبدال ميدويد بنقطة عملياً",
     "حذف كل النقاط للتنبؤ عملياً",
     "تغيير اسم خاصية لهذه المهمة"
@@ -270,7 +270,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "A swap replaces one medoid with a non-medoid point to see whether cost drops. Adding clusters, deleting points and renaming features are not swaps.",
-   "explanation_ar": "التبديل يستبدل ميدويداً بنقطة غير ميدويد لفحص انخفاض التكلفة. أما إضافة العناقيد وحذف النقاط وتغيير الأسماء فليست تبديلاً."
+   "explanation_ar": "يختبر PAM استبدال Medoid حالي بنقطة غير مختارة ثم يقارن التكلفة. لا يضيف هذا التبديل Cluster جديدًا."
   },
   {
    "id": "q10",
@@ -328,7 +328,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "PAM is Partitioning Around Medoids, the classic algorithm that tests swaps one by one. The other expansions are not the method name.",
-   "explanation_ar": "PAM هيPartitioning Around Medoids، الخوارزمية الكلاسيكية التي تختبر التبديلات واحداً واحداً. أما التوسعات الأخرى فليست اسم الطريقة."
+   "explanation_ar": "يرمز PAM إلى Partitioning Around Medoids، وهي الخوارزمية التقليدية التي تختبر التبديلات واحدًا تلو الآخر. أما العبارات الأخرى فلا تمثّل الاسم الصحيح للخوارزمية."
   },
   {
    "id": "q12",

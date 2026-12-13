@@ -15,8 +15,8 @@
    "id": "q1",
    "concept_id": "nb_example_size",
    "bloom_level": "Remember",
-   "question": "In the naive Bayes golf example, how many records are used?",
-   "question_ar": "في مثال الغولف لـ بايز الساذج، كم سجلاً يُستخدم؟",
+   "question": "A Naive Bayes golf classifier trains on 9 days with play and 5 without, one record per day. How many records were used?",
+   "question_ar": "في تدريب Naive Bayes على قرار لعب الغولف، لدينا 9 أيام لعب و5 أيام دون لعب. كم سجلًا استُخدم إذا كان لكل يوم سجل واحد؟",
    "options": [
     "Five in this setting",
     "Fourteen in practice",
@@ -44,37 +44,37 @@
    "id": "q2",
    "concept_id": "nb_yes_prior",
    "bloom_level": "Remember",
-   "question": "In the naive Bayes golf example, what is the prior for play equals yes?",
-   "question_ar": "في مثال الغولف لـ بايز الساذج، ما المسبق للعب نعم؟",
+   "question": "In Naive Bayes, play occurs on 9 of 14 days. Using $P(C)=\\dfrac{n_C}{N}$, what is the unsmoothed prior for play?",
+   "question_ar": "في Naive Bayes، من أصل 14 يومًا حدث اللعب في 9 أيام. باستخدام $P(C)=\\dfrac{n_C}{N}$، ما الاحتمال القبلي للعب دون تنعيم؟",
    "options": [
-    "Five over fourteen in practice",
-    "Nine over five in this setting",
-    "Fourteen over nine in practice",
-    "Nine over fourteen in practice"
+    "Probability 5/14",
+    "Probability 9/5",
+    "Probability 14/9",
+    "Probability 9/14"
    ],
    "options_ar": [
-    "خمسة على أربعة عشر للفئة",
-    "تسعة على خمسة في النموذج",
-    "أربعة عشر على تسعة للفئة",
-    "تسعة على أربعة عشر للفئة"
+    "الاحتمال 5/14",
+    "الاحتمال 9/5",
+    "الاحتمال 14/9",
+    "الاحتمال 9/14"
    ],
    "options_en": [
-    "Five over fourteen in practice",
-    "Nine over five in this setting",
-    "Fourteen over nine in practice",
-    "Nine over fourteen in practice"
+    "Probability 5/14",
+    "Probability 9/5",
+    "Probability 14/9",
+    "Probability 9/14"
    ],
    "answer": "D",
    "correct": 3,
-   "explanation": "There are nine yes records out of fourteen, so the prior is nine over fourteen. Five over fourteen is the no prior and the other ratios are inverted.",
-   "explanation_ar": "توجد تسعة سجلات نعم من أربعة عشر، فالمسبق تسعة على أربعة عشر. وخمسة على أربعة عشر مسبق لا، والنسب الأخرى مقلوبة."
+   "explanation": "Divide the play count by the total: $P(Y)=\\dfrac{9}{14}$. Five is the no-play count.",
+   "explanation_ar": "نحسب Prior بقسمة عدد أيام اللعب على عدد الأيام كلها: $P(Y)=\\dfrac{9}{14}$. أما 5 فهي عدد الأيام التي لم يحدث فيها لعب."
   },
   {
    "id": "q3",
    "concept_id": "nb_target_instance",
    "bloom_level": "Remember",
-   "question": "In the naive Bayes golf example, what is the target instance?",
-   "question_ar": "في مثال الغولف لـ بايز الساذج، ما المثيل الهدف؟",
+   "question": "A Naive Bayes input encodes outlook, temperature, humidity and wind in order. S denotes sunny, H hot, N normal and 0 no wind. Which description matches (S,H,N,0)?",
+   "question_ar": "يرمّز نموذج Naive Bayes حالة الجو والحرارة والرطوبة ووجود الرياح بالترتيب. إذا كانت S تعني مشمسًا وH حارًا وN عادية و0 غياب الرياح، فما وصف السجل (S,H,N,0)؟",
    "options": [
     "Sunny, hot, normal, not windy for the class",
     "Rainy, cool, high, windy in this comparison",
@@ -102,8 +102,8 @@
    "id": "q4",
    "concept_id": "nb_winning_class",
    "bloom_level": "Understand",
-   "question": "In the naive Bayes golf example, which class has the larger score?",
-   "question_ar": "في مثال الغولف لـ بايز الساذج، أي فئة ناتجها أكبر؟",
+   "question": "A Naive Bayes classifier scores Play = Yes at 0.02116 and Play = No at 0.00343. Which class is predicted with equal error costs?",
+   "question_ar": "في Naive Bayes، درجة فئة اللعب 0.02116 ودرجة عدم اللعب 0.00343. أيّ الفئتين يتنبأ بها المصنّف عند تساوي كلفة الخطأ؟",
    "options": [
     "Play no for the task as an answer",
     "Both are equal in this comparison",
@@ -131,30 +131,30 @@
    "id": "q5",
    "concept_id": "nb_normalized_value",
    "bloom_level": "Remember",
-   "question": "In the naive Bayes golf example, what is the normalized probability for play yes?",
-   "question_ar": "في مثال الغولف لـ بايز الساذج، ما الاحتمال المُعايير للعب نعم؟",
+   "question": "In Naive Bayes, the Yes and No scores are 86 and 14 after common rescaling. Using $P(Y)=\\dfrac{s_Y}{s_Y+s_N}$, what is the normalized Yes probability?",
+   "question_ar": "في Naive Bayes درجتا نعم ولا هما 86 و14 بعد ضربهما في العامل نفسه. باستخدام $P(Y)=\\dfrac{s_Y}{s_Y+s_N}$، ما احتمال نعم بعد التطبيع؟",
    "options": [
-    "Thirteen percent in this setting",
-    "Eighty-six percent for the class",
-    "Fifty percent in this comparison",
-    "Ninety-nine percent in the model"
+    "Probability 14%",
+    "Probability 86%",
+    "Probability 50%",
+    "Probability 99%"
    ],
    "options_ar": [
-    "ثلاثة عشر بالمئة للمقارنة",
-    "ستة وثمانون بالمئة كإجابة",
-    "خمسون بالمئة لهذه الطريقة",
-    "تسعة وتسعون بالمئة كإجابة"
+    "الاحتمال 14%",
+    "الاحتمال 86%",
+    "الاحتمال 50%",
+    "الاحتمال 99%"
    ],
    "options_en": [
-    "Thirteen percent in this setting",
-    "Eighty-six percent for the class",
-    "Fifty percent in this comparison",
-    "Ninety-nine percent in the model"
+    "Probability 14%",
+    "Probability 86%",
+    "Probability 50%",
+    "Probability 99%"
    ],
    "answer": "B",
    "correct": 1,
-   "explanation": "Dividing the yes score by the total gives about eighty-six percent. Thirteen percent belongs to the no class, and the other values are not the computed share.",
-   "explanation_ar": "قسمة ناتج نعم على المجموع تعطي نحو ستة وثمانين بالمئة. وثلاثة عشر بالمئة للفئة لا، والقيمتان الأخريان ليست الحصة المحسوبة."
+   "explanation": "Normalize the Yes score: $\\dfrac{86}{86+14}=0.86$. The remaining 14% belongs to No.",
+   "explanation_ar": "نقسم درجة نعم على مجموع الدرجتين: $\\dfrac{86}{86+14}=0.86$. احتمال نعم 86% واحتمال لا 14%."
   },
   {
    "id": "q6",
@@ -183,7 +183,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "If a feature value never appears in a class, its likelihood is zero. Large sets, high priors and normalization do not create a zero likelihood.",
-   "explanation_ar": "إذا لم تظهر قيمة خاصية في فئة، يكون احتمالها الشرطي صفراً. أما المجموعات الكبيرة والمسبقات المرتفعة والتنعيم فلا تخلق احتمالاً صفرياً."
+   "explanation_ar": "إذا لم تظهر قيمة خاصية في فئة، تكون قيمة Likelihood لها قبل التنعيم صفراً. أما المجموعات الكبيرة والمسبقات المرتفعة والتنعيم فلا تخلق احتمالاً صفرياً."
   },
   {
    "id": "q7",
@@ -241,7 +241,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Laplace smoothing adds one to each categorical count so unseen values receive a nonzero probability. Class counts, feature counts and totals are not the added term.",
-   "explanation_ar": "يضيف تنعيم لابلاس واحداً إلى كل عد فئوي كي تحصل القيم غير المرئية على احتمال غير صفري. أما عدد الفئة والخصائص والإجمالي فليست المضاف."
+   "explanation_ar": "في Laplace Smoothing نضيف واحدًا إلى تكرار كل قيمة ممكنة للخاصية الفئوية، فتحصل حتى القيمة التي لم تظهر في الفئة على احتمال غير صفري. لا نضيف عدد الفئات أو الخصائص أو إجمالي السجلات إلى كل تكرار."
   },
   {
    "id": "q9",
@@ -276,8 +276,8 @@
    "id": "q10",
    "concept_id": "nb_overcast_zero",
    "bloom_level": "Analyze",
-   "question": "In the naive Bayes golf example, why does the no score become zero before smoothing?",
-   "question_ar": "في مثال الغولف لـ بايز الساذج، لماذا يصبح ناتج لا صفراً قبل التنعيم؟",
+   "question": "In unsmoothed Naive Bayes the five no-play cases consist of three sunny and two rainy days. Why is the no-play score zero for an overcast day?",
+   "question_ar": "في Naive Bayes دون تنعيم، تتوزّع حالات عدم اللعب الخمس بين ثلاثة أيام مشمسة ويومين ممطرين. لماذا تصبح درجة عدم اللعب صفرًا ليوم غائم؟",
    "options": [
     "No has no prior in this setting for the learner",
     "The features are sorted for the prediction task",
@@ -299,14 +299,14 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Overcast never appears in a no record, so its likelihood is zero and the product collapses. The no class still has a prior and a nonzero total.",
-   "explanation_ar": "لا يظهر الغيم في أي سجل لا، فاحتماله الشرطي صفر وينهار حاصل الضرب. أما فئة لا فلديها مسبق ومجموع غير صفري."
+   "explanation_ar": "لا تظهر قيمة Overcast في أيّ سجل من الفئة No، فتكون قيمة Likelihood لها صفرًا قبل التنعيم، ويصبح حاصل الضرب صفرًا رغم أن قيمة Prior للفئة No موجبة."
   },
   {
    "id": "q11",
    "concept_id": "nb_smoothing_result",
    "bloom_level": "Understand",
-   "question": "In the naive Bayes golf example, what does smoothing give an unseen value?",
-   "question_ar": "في مثال الغولف لـ بايز الساذج، ماذا يعطي التنعيم للقيمة غير المرئية؟",
+   "question": "In Naive Bayes, what does Laplace smoothing assign to a known categorical value not seen in a given class?",
+   "question_ar": "في Naive Bayes، ما أثر تنعيم Laplace في احتمال قيمة فئوية معروفة لم ترد ضمن سجلات فئة محدّدة؟",
    "options": [
     "A nonzero probability in practice",
     "A zero probability for prediction",
@@ -357,7 +357,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Naive Bayes trains and predicts quickly and works well with many features. It does not capture exact interactions and still estimates probabilities.",
-   "explanation_ar": "بايز الساذج سريع في التدريب والتنبؤ ويعمل جيداً مع خصائص كثيرة. لا يلتقط تفاعلات دقيقة لكنه يقدّر الاحتمالات."
+   "explanation_ar": "Naive Bayes سريع في التدريب والتنبؤ ويعمل جيداً مع خصائص كثيرة. لا يلتقط تفاعلات دقيقة لكنه يقدّر الاحتمالات."
   }
  ]
 }

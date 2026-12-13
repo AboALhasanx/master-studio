@@ -154,7 +154,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "ID3 uses entropy to measure impurity and information gain to choose the attribute. Distance, priors and margins belong to other algorithms.",
-   "explanation_ar": "يستخدم ID3 الإنتروبيا لقياس عدم النقاء وكسب المعلومات لاختيار الخاصية. أما المسافة والاحتمالات المسبقة والهوامش فتخص خوارزميات أخرى."
+   "explanation_ar": "تستخدم خوارزمية ID3 مقياس Entropy لتقدير مدى اختلاط الفئات، ثم تختار الخاصية التي تحقق أكبر Information Gain. لا تعتمد هذه الخطوة على المسافة أو الاحتمالات المسبقة أو الهوامش."
   },
   {
    "id": "q6",
@@ -183,7 +183,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Entropy measures uncertainty or impurity in a dataset. Branch counts, file sizes and class names do not express impurity.",
-   "explanation_ar": "تقيس الإنتروبيا عدم اليقين أو عدم النقاء في البيانات. أما عدد الفروع وحجم الملف واسم الفئة فلا تعبر عن عدم النقاء."
+   "explanation_ar": "يقيس Entropy مقدار عدم اليقين بشأن فئة السجل. يزداد عندما تتوزّع السجلات بالتساوي بين الفئات، ولا يمكن استنتاجه من عدد الفروع أو حجم الملف أو أسماء الفئات."
   },
   {
    "id": "q7",
@@ -212,7 +212,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "For binary classification entropy runs from zero to one. Negative or larger ranges are outside this two-class case.",
-   "explanation_ar": "في التصنيف الثنائي تمتد الإنتروبيا من صفر إلى واحد. أما المدى السالب أو الأكبر فخارج حالة الفئتين."
+   "explanation_ar": "في Classification الثنائي باستخدام لوغاريتم الأساس اثنين، تتراوح قيمة Entropy من صفر إلى واحد. أما المدى السالب أو الأكبر فخارج حالة الفئتين."
   },
   {
    "id": "q8",
@@ -241,7 +241,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "A pure subset contains only one class, so its uncertainty is zero. One, parent entropy and split counts do not describe purity.",
-   "explanation_ar": "تحتوي المجموعة النقية على فئة واحدة فقط، لذا عدم يقينها صفر. أما الواحد وإنتروبيا الأصل وعدد التقسيمات فلا تصف النقاء."
+   "explanation_ar": "تحتوي المجموعة النقية على فئة واحدة فقط، لذا قيمة Entropy لها صفر. أما الواحد وإنتروبيا الأصل وعدد التقسيمات فلا تصف النقاء."
   },
   {
    "id": "q9",
@@ -270,7 +270,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Weighted entropy measures the uncertainty left after splitting by an attribute. The starting uncertainty is plain entropy, not the weighted form.",
-   "explanation_ar": "تقيس الإنتروبيا المرجحة عدم اليقين المتبقي بعد التقسيم. أما عدم اليقين البدائي فهو الإنتروبيا العادية."
+   "explanation_ar": "تقيس Weighted Entropy عدم اليقين المتبقي بعد التقسيم. أما عدم اليقين البدائي فهو الإنتروبيا العادية."
   },
   {
    "id": "q10",
@@ -299,7 +299,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Information gain is the reduction in entropy achieved by splitting on an attribute. It is not the original uncertainty or a simple count.",
-   "explanation_ar": "كسب المعلومات هو مقدار النقص في الإنتروبيا الناتج عن التقسيم حسب خاصية. وليس عدم اليقين الأصلي ولا مجرد عدد."
+   "explanation_ar": "يقيس Information Gain مقدار انخفاض Entropy بعد تقسيم البيانات وفق خاصية محددة. نقارن القيمة قبل التقسيم بالمتوسط المرجّح بعدها، فلا تكفي القيمة الأولى وحدها أو مجرد عدّ السجلات."
   },
   {
    "id": "q11",
@@ -328,7 +328,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "ID3 selects the attribute with the highest information gain. Name length, position and raw value count are not the selection rule.",
-   "explanation_ar": "يختار ID3 الخاصية ذات أعلى كسب معلومات. أما طول الاسم وموقع الخاصية وعدد قيمها فليست قاعدة الاختيار."
+   "explanation_ar": "يختار ID3 الخاصية ذات أعلى Information Gain. أما طول الاسم وموقع الخاصية وعدد قيمها فليست قاعدة الاختيار."
   },
   {
    "id": "q12",

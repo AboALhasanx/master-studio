@@ -38,7 +38,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Individuals are sorted by ascending fitness, the worst gets rank one and the best gets rank N, then a wheel is spun on ranks.",
-   "explanation_ar": "يُفرز الأفراد بلياقة تصاعدية، فيأخذ الأسوأ الرتبة الأولى والأفضل الرتبة N، ثم تُدار عجلة على الرتب."
+   "explanation_ar": "نرتّب الأفراد تصاعديًا بحسب Fitness، فيأخذ الأسوأ الرتبة الأولى والأفضل الرتبة N. ثم نطبّق عجلة الاختيار على الرتب."
   },
   {
    "id": "q2",
@@ -67,7 +67,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Equal fitness values share a rank, which keeps the treatment of tied individuals symmetric.",
-   "explanation_ar": "قيم اللياقة المتساوية تتقاسم رتبة واحدة، فيبقى التعامل مع المتعادلين متماثلاً."
+   "explanation_ar": "تحصل الأفراد المتساوية في قيمة Fitness على الرتبة نفسها، لضمان معاملة المتعادلين بالطريقة ذاتها."
   },
   {
    "id": "q3",
@@ -96,7 +96,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "A small group of N sub u individuals is drawn and the highest-fitness member wins; ties are broken by a coin toss.",
-   "explanation_ar": "تُسحب مجموعة صغيرة من الأفراد ويفوز الأعلى لياقة، وتُحسم التعادلات بقرعة."
+   "explanation_ar": "نختار مجموعة صغيرة ويفوز الفرد ذو أعلى قيمة Fitness فيها، وتُحسم التعادلات بالقرعة."
   },
   {
    "id": "q4",
@@ -183,7 +183,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Boltzmann selection lowers T over the run, so it explores early and exploits late, like simulated annealing.",
-   "explanation_ar": "يخفض انتقاء بولتزمان T خلال التشغيل، فيستكشف في البداية ويستغل في النهاية كما في التلدين المحاكى."
+   "explanation_ar": "يخفض انتقاء بولتزمان درجة الحرارة T تدريجيًا كما في Simulated Annealing، فيشجّع الاستكشاف أولًا ثم يركّز على استغلال الحلول الجيدة."
   },
   {
    "id": "q7",

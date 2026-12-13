@@ -24,7 +24,7 @@
     "How tall the page is for prediction"
    ],
    "options_ar": [
-    "عدد العناقيد الموجودة كقاعدة",
+    "عدد الـ Clusters في تلك المرحلة",
     "مدى تباعدهما للمقارنة كإجابة",
     "أي تسمية تفوز في هذا الإعداد",
     "طول الصفحة في النموذج للتنبؤ"
@@ -38,7 +38,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Distance states how far apart two points are. It is not a count of clusters, a label vote or a page measurement.",
-   "explanation_ar": "تذكر المسافة مدى تباعد نقطتين. ليست عدد العناقيد ولا تصويت تسمية ولا قياس صفحة."
+   "explanation_ar": "تقيس المسافة تباعد نقطتين، ولا تعبّر عن عدد الـ Clusters أو تسميات الفئات."
   },
   {
    "id": "q2",
@@ -67,7 +67,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Euclidean distance is named as the usual geometric distance. Rank, label and colour distances are not the standard measure described here.",
-   "explanation_ar": "المسافة الإقليدية هي المسافة الهندسية المعتادة. أما الرتبة والتسمية واللون فليست المقياس الموصوف هنا."
+   "explanation_ar": "Euclidean Distance هي المسافة الهندسية المعتادة. أما الرتبة والتسمية واللون فليست المقياس الموصوف هنا."
   },
   {
    "id": "q3",
@@ -83,7 +83,7 @@
    ],
    "options_ar": [
     "المسافة لكل زوج من العناصر للمقارنة",
-    "عدد العناقيد النهائي فقط في النموذج",
+    "العدد النهائي للـ Clusters وحده",
     "ألوان النقاط فقط عملياً لهذه الحالة",
     "ارتفاعات الشجرة فقط للمقارنة كإجابة"
    ],
@@ -96,7 +96,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "The matrix holds the distance between every pair of points or clusters. It does not store only the final count, colours or merge heights.",
-   "explanation_ar": "تحتوي المصفوفة على المسافة بين كل زوج من النقاط أو العناقيد. لا تخزن فقط العدد النهائي أو الألوان أو ارتفاعات الدمج."
+   "explanation_ar": "تخزّن Distance Matrix المسافات بين كل زوج من النقاط أو الـ Clusters بحسب مرحلة الخوارزمية."
   },
   {
    "id": "q4",
@@ -143,7 +143,7 @@
     "أكبر مسافة للمقارنة كإجابة",
     "صفر لهذه المهمة في النموذج",
     "تسمية عشوائية لهذه الطريقة",
-    "ارتفاع العنقود لهذه الحالة"
+    "ارتفاع الـ Cluster في الشجرة"
    ],
    "options_en": [
     "The largest distance for the class",
@@ -172,7 +172,7 @@
     "كم عدد النقاط للمقارنة كإجابة",
     "كيف تُطبع التسميات في النموذج",
     "كيف تُحذف المصفوفة في النموذج",
-    "كيف تُقاس المسافة بين عنقودين"
+    "طريقة قياس المسافة بين مجموعتين"
    ],
    "options_en": [
     "How many points exist for the prediction task in practice",
@@ -183,7 +183,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Linkage defines the distance between two clusters, such as closest, farthest or average pair. It does not set the point count, printing or deletion.",
-   "explanation_ar": "يحدد الوصل كيفية قياس المسافة بين عنقودين، كأقرب زوج أو أبعد زوج أو متوسط الأزواج. لا يحدد عدد النقاط أو الطباعة أو الحذف."
+   "explanation_ar": "تحدّد Linkage كيفية قياس المسافة بين مجموعتين من النقاط، مثل أصغر مسافة أو أكبرها أو متوسطها."
   },
   {
    "id": "q7",
@@ -198,8 +198,8 @@
     "Erasing the matrix for the task as an answer"
    ],
    "options_ar": [
-    "ضم أقرب عنقودين في هذا الإعداد",
-    "فصل عنقود إلى عدة عناقيد للفئة",
+    "دمج أقرب مجموعتين من النقاط",
+    "تقسيم Cluster إلى مجموعات أصغر",
     "إعادة تسمية نقطة للتنبؤ عملياً",
     "محو المصفوفة في النموذج للتنبؤ"
    ],
@@ -212,7 +212,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "A merge joins the two closest current clusters into a single cluster. Splitting, renaming and erasing are not merge operations.",
-   "explanation_ar": "الدمج يضم أقرب عنقودين حاليين في عنقود واحد. أما الفصل وإعادة التسمية والمحو فليست عمليات دمج."
+   "explanation_ar": "في Agglomerative Clustering ندمج أقرب مجموعتين وفق قاعدة Linkage، فينتج Cluster واحد منهما."
   },
   {
    "id": "q8",
@@ -259,7 +259,7 @@
     "مسافات الدمج لهذه الطريقة",
     "نقاط البيانات لهذه الحالة",
     "ارتفاع القطع لهذه الطريقة",
-    "أسماء العناقيد في النموذج"
+    "أسماء الـ Clusters الناتجة"
    ],
    "options_en": [
     "The merge distances for the stated task",
@@ -270,7 +270,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Leaves at the bottom are the individual data points. Heights, cut lines and cluster names are drawn above them, not at the leaves.",
-   "explanation_ar": "الأوراق في الأسفل هي نقاط البيانات الفردية. أما الارتفاعات وخط القطع وأسماء العناقيد فتظهر فوقها لا عند الأوراق."
+   "explanation_ar": "تمثّل أوراق Dendrogram نقاط البيانات المفردة، بينما توضّح الفروع كيفية اندماجها."
   },
   {
    "id": "q10",
@@ -314,7 +314,7 @@
     "The hierarchy is reversed for the task as an answer"
    ],
    "options_ar": [
-    "تصبح الفروع المقطوعة عناقيد نهائية",
+    "كل فرع يقطعه الخط يمثّل Cluster",
     "تختفي كل النقاط عملياً لهذه الحالة",
     "تتضاعف مصفوفة المسافات لهذه الحالة",
     "ينعكس التسلسل الهرمي للتنبؤ عملياً"
@@ -335,7 +335,7 @@
    "concept_id": "cut_height_control",
    "bloom_level": "Understand",
    "question": "In hierarchical clustering, which choice controls how many final clusters a cut gives?",
-   "question_ar": "في التجميع الهرمي، أي اختيار يتحكم في عدد العناقيد النهائية الناتجة عن القطع؟",
+   "question_ar": "في Hierarchical Clustering، ما الذي يحدّد عدد الـ Clusters عند قطع Dendrogram؟",
    "options": [
     "The colour of the leaves for the learner",
     "The number of matrix rows for prediction",
@@ -357,7 +357,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Cutting at a different height crosses a different number of branches and therefore gives a different cluster count. Colour, row count and label order do not set it.",
-   "explanation_ar": "القطع عند ارتفاع مختلف يعبر عدداً مختلفاً من الفروع، فيعطي عدداً مختلفاً من العناقيد. أما اللون وعدد الصفوف وترتيب التسميات فلا يحددانه."
+   "explanation_ar": "يحدّد ارتفاع القطع عدد الفروع التي يعبرها الخط، وكل فرع مقطوع يمثّل Cluster واحدًا."
   }
  ]
 }

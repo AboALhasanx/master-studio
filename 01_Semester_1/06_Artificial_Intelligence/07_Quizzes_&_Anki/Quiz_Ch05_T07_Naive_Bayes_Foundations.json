@@ -38,7 +38,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Naive Bayes applies Bayes theorem to compute class probabilities. Distance, margins and gain ratios belong to other classifiers.",
-   "explanation_ar": "يطبق بايز الساذج نظرية بايز لحساب احتمالات الفئات. أما المسافة والهوامش ونسبة الكسب فتخص مصنفات أخرى."
+   "explanation_ar": "يستخدم Naive Bayes نظرية بايز لحساب احتمال كل فئة في ضوء الخصائص المرصودة. أما المسافة والهامش ونسبة الكسب فتخصّ مصنّفات أخرى."
   },
   {
    "id": "q2",
@@ -67,7 +67,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "The method assumes features are conditionally independent given the class. Sorting, equal class sizes and removing labels are not that assumption.",
-   "explanation_ar": "تفترض الطريقة استقلال الخصائص شرطياً بالنسبة للفئة. أما الترتيب وتساوي أحجام الفئات وحذف التسميات فليست هذا الافتراض."
+   "explanation_ar": "يفترض Naive Bayes أن الخصائص مستقلة بعضها عن بعض عند معرفة الفئة. لا يشترط ذلك ترتيب السجلات أو تساوي أحجام الفئات أو حذف التسميات."
   },
   {
    "id": "q3",
@@ -96,7 +96,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "The posterior is the probability of a class after the observed features are taken into account. The prior is before features, and counts are not probabilities.",
-   "explanation_ar": "البعدي هو احتمال الفئة بعد الأخذ بالخصائص الملاحظة. أما المسبق فهو قبل الخصائص، والعدد ليس احتمالاً."
+   "explanation_ar": "يمثّل Posterior احتمال الفئة بعد أخذ الخصائص المرصودة في الحسبان، بينما يمثّل Prior احتمالها قبل ذلك. عدد السجلات وحده ليس احتمالًا."
   },
   {
    "id": "q4",
@@ -125,7 +125,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "A prior is the class probability estimated before looking at the observed features. The posterior comes after features, and likelihood or totals are different terms.",
-   "explanation_ar": "المسبق هو احتمال الفئة المقدَّر قبل النظر إلى الخصائص الملاحظة. أما البعدي فيأتي بعدها، والاحتمال الشرطي ومجموع التنعيم مصطلحان آخران."
+   "explanation_ar": "يمثّل Prior احتمال الفئة قبل النظر إلى خصائص المثال الجديد. بعد ملاحظة الخصائص نحسب Posterior، أما Likelihood فيصف احتمال ملاحظة الخصائص عند معرفة الفئة، ولا يمثّل مجموعًا للتنعيم."
   },
   {
    "id": "q5",
@@ -154,7 +154,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "A likelihood is the probability of observing a feature value given a particular class. Class probability alone, counts and margins are different quantities.",
-   "explanation_ar": "الاحتمال الشرطي هو احتمال ملاحظة قيمة خاصية بالنسبة لفئة معينة. أما احتمال الفئة وحدها والعدد والهامش فكميات مختلفة."
+   "explanation_ar": "يعبّر Likelihood هنا عن احتمال ملاحظة قيمة معيّنة للخاصية عند معرفة الفئة. يختلف ذلك عن احتمال الفئة نفسها، وعن عدد السجلات أو عرض الهامش."
   },
   {
    "id": "q6",
@@ -183,7 +183,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Evidence is the overall probability of the observed features. Priors, leaf values and thresholds are not the denominator in Bayes theorem.",
-   "explanation_ar": "الدليل هو الاحتمال الكلي للخصائص الملاحظة. أما الاحتمالات المسبقة وقيم الأوراق وحدود التقسيم فليست المقام في نظرية بايز."
+   "explanation_ar": "يمثّل Evidence الاحتمال الكلي لملاحظة الخصائص عبر جميع الفئات، وهو مقام صيغة بايز. لا يحلّ محلّه احتمال فئة واحدة أو قيمة ورقة أو عتبة تقسيم."
   },
   {
    "id": "q7",
@@ -212,7 +212,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "The unnormalized score multiplies the class prior by the likelihoods of the observed features. Addition, distances and gain ratios are not used for that score.",
-   "explanation_ar": "الناتج غير المُعايير هو ضرب الاحتمال المسبق للفئة في الاحتمالات الشرطية للخصائص الملاحظة. أما الجمع والمسافات ونسب الكسب فلا تُستخدم لذلك."
+   "explanation_ar": "لحساب درجة الفئة قبل التطبيع، نضرب Prior الخاص بها في حاصل ضرب قيم Likelihood للخصائص المرصودة عند تلك الفئة. نستخدم الضرب هنا لا الجمع أو المسافات أو نسب الكسب."
   },
   {
    "id": "q8",
@@ -270,7 +270,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "The evidence term is common to all classes, so it does not change their ranking. It is not necessarily zero, does not replace the prior and is not a feature count.",
-   "explanation_ar": "حد الدليل مشترك بين كل الفئات، لذلك لا يغير ترتيبها. ليس بالضرورة صفراً، ولا يحل محل المسبق، ولا يعدّ الخصائص."
+   "explanation_ar": "مقام Evidence مشترك بين كل الفئات، لذلك لا يغير ترتيبها. ليس بالضرورة صفراً، ولا يحل محل Prior، ولا يعدّ الخصائص."
   },
   {
    "id": "q10",
@@ -328,7 +328,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "For categorical values, likelihood is the count of that value inside the class divided by the total records in the class. The other ratios describe priors or unrelated counts.",
-   "explanation_ar": "للقيم الفئوية يكون الاحتمال الشرطي هو عدد ظهور القيمة داخل الفئة مقسوماً على سجلات الفئة. أما النسب الأخرى فتصف المسبق أو Counting آخر."
+   "explanation_ar": "للقيم الفئوية يكون تقدير Likelihood هو عدد ظهور القيمة داخل الفئة مقسوماً على سجلات الفئة. أما النسب الأخرى فتصف المسبق أو Counting آخر."
   },
   {
    "id": "q12",

@@ -38,7 +38,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "The support is every point whose membership grade is greater than zero.",
-   "explanation_ar": "الدعم هو كل نقطة درجتها أكبر من الصفر."
+   "explanation_ar": "يتكوّن الدعم من جميع النقاط التي تزيد قيمة Membership Grade لها على الصفر، فتُستبعد النقاط ذات الدرجة الصفرية."
   },
   {
    "id": "q2",
@@ -67,7 +67,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "The core is every point whose membership grade equals one.",
-   "explanation_ar": "النواة هي كل نقطة درجتها تساوي الواحد."
+   "explanation_ar": "تضمّ النواة النقاط التي تساوي قيمة Membership Grade لها الواحد، لأن عضويتها كاملة. لا يكفي أن تكون الدرجة موجبة فقط."
   },
   {
    "id": "q3",
@@ -96,7 +96,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "An empty fuzzy set has membership zero at every point of the universe.",
-   "explanation_ar": "المجموعة الفارغة درجتها صفر عند كل نقطة في الفضاء."
+   "explanation_ar": "تكون Fuzzy Set فارغة عندما تساوي درجة عضوية كل عنصر في مجالها صفرًا."
   },
   {
    "id": "q4",
@@ -270,7 +270,7 @@
    "answer": "C",
    "explanation": "A membership grade is the degree of compatibility with a vague concept, not the probability that an event occurs.",
    "correct": 2,
-   "explanation_ar": "هذا مثال «مدينة الراحة» الوارد في الكتيّب (X = كل مدن الهند، A = مدينة الراحة، ونيودلهي بدرجة 0.7). التحذير الصريح على الشريحة: درجة العضوية ليست احتمالاً — إنها درجة التوافق مع مفهوم لغوي غامض، مو احتمال وقوع حدث."
+   "explanation_ar": "في مثال «مدينة الراحة» تمثّل X جميع مدن الهند، وتمثّل A مجموعة المدن المريحة. تبلغ قيمة Membership Grade لنيودلهي 0.7، وهي درجة انطباق وصف الراحة على المدينة، لا احتمال وقوع حدث."
   },
   {
    "id": "q10",
@@ -299,7 +299,7 @@
    "answer": "C",
    "explanation": "The membership function maps each element of the universe into the closed interval from zero to one, so both endpoints are allowed.",
    "correct": 2,
-   "explanation_ar": "التعريف الرسمي: دالة العضوية ترفع كل عنصر من مجال الخطاب X إلى درجة في المجال [0, 1] والطرفان مضغمان (both inclusive) — أي أن الصفر والواحد قيمتان مشروعتان تماماً. μ = 1 انتماء كامل، μ = 0 لا انتماء، وما بينهما انتماء جزئي."
+   "explanation_ar": "تُسنِد Membership Function إلى كل عنصر في المجال X درجة ضمن [0, 1] مع شمول الطرفين. تعني μ = 1 انتماءً كاملًا، وتعني μ = 0 عدم الانتماء، وما بينهما انتماء جزئي."
   },
   {
    "id": "q11",
@@ -328,7 +328,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Zero is the bottom of the range, so the element is not in the fuzzy set at all.",
-   "explanation_ar": "الصفر هو أدنى المدى، فالعنصر ليس في المجموعة الضبابية إطلاقاً."
+   "explanation_ar": "الصفر أدنى درجة للعضوية، ويعني أن العنصر لا ينتمي إلى Fuzzy Set المعنية."
   }
  ]
 }

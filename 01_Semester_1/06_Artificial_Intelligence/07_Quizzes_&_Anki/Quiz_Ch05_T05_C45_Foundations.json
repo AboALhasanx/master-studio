@@ -67,7 +67,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "C4.5 selects attributes by gain ratio, which adjusts information gain. Plain gain is the ID3 criterion, while distance and voting are not tree split criteria here.",
-   "explanation_ar": "يختار C4.5 الخصائص بنسبة الكسب التي تُعدل كسب المعلومات. أما الكسب فقط فهو معيار ID3، والمسافة والتصويت ليست معايير تقسيم هنا."
+   "explanation_ar": "تستخدم C4.5 معيار Gain Ratio لتعديل Information Gain بحسب توزيع السجلات بين الفروع. أما ID3 فتعتمد الكسب وحده، ولا نختار التقسيم هنا بالمسافة أو التصويت."
   },
   {
    "id": "q3",
@@ -96,7 +96,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "Gain ratio normalizes information gain by split information, reducing preference for many-valued attributes. Classes, labels and sorting are not that correction.",
-   "explanation_ar": "تُطبّع نسبة الكسب كسب المعلومات باستخدام معلومات التقسيم، فتقلل تفضيل الخصائص كثيرة القيم. أما الفئات والتسميات والترتيب فليست هذا التصحيح."
+   "explanation_ar": "تُحسب Gain Ratio بقسمة Information Gain على Split Information بشرط أن يكون المقام موجبًا، فتقلل تفضيل الخصائص كثيرة القيم. أما الفئات والتسميات والترتيب فليست هذا التصحيح."
   },
   {
    "id": "q4",
@@ -125,7 +125,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Split information measures how records are distributed among the resulting subsets. It is not class purity, distance or a count of leaves.",
-   "explanation_ar": "تقيس معلومات التقسيم كيفية توزع السجلات على المجموعات الناتجة. ليست نقاء الفئة ولا المسافة ولا عدد الأوراق."
+   "explanation_ar": "يقيس Split Information كيف تتوزّع السجلات بين الفروع الناتجة عن التقسيم، بصرف النظر عن فئاتها. لذلك لا يقيس نقاء الفئات أو المسافات أو عدد أوراق الشجرة."
   },
   {
    "id": "q5",
@@ -154,7 +154,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Split information depends on subset sizes, not class labels. Values and totals are still involved in the split description, so labels are the ignored part.",
-   "explanation_ar": "تعتمد معلومات التقسيم على أحجام المجموعات لا على تسميات الفئات. أما القيم والإجمالي فداخل وصف التقسيم، والمتجاهل هو التسميات."
+   "explanation_ar": "تعتمد قيمة Split Information على أحجام المجموعات لا على تسميات الفئات. أما القيم والإجمالي فداخل وصف التقسيم، والمتجاهل هو التسميات."
   },
   {
    "id": "q6",
@@ -183,7 +183,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Gain ratio penalizes attributes with many distinct values. It does not correct for few records, long names or file ordering.",
-   "explanation_ar": "تعاقب نسبة الكسب الخصائص كثيرة القيم المختلفة. لا تعالج قلة السجلات أو طول الأسماء أو ترتيب الملفات."
+   "explanation_ar": "تعاقب قيمة Gain Ratio الخصائص كثيرة القيم المختلفة. لا تعالج قلة السجلات أو طول الأسماء أو ترتيب الملفات."
   },
   {
    "id": "q7",
@@ -212,7 +212,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "C4.5 considers attributes whose information gain is at least the average; others are filtered out before comparing gain ratios.",
-   "explanation_ar": "يعتبر C4.5 الخصائص التي كسب معلوماتها لا يقل عن المتوسط، وُيستبعد الباقي قبل مقارنة نسب الكسب."
+   "explanation_ar": "تُبقي C4.5 الخصائص التي تبلغ قيمة Information Gain لها المتوسط أو تتجاوزه. بعد ذلك تقارن قيم Gain Ratio بين الخصائص المؤهلة فقط."
   },
   {
    "id": "q8",
@@ -241,7 +241,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Attributes with zero split information are excluded because the ratio would be undefined. Record count, name length and labels are not the exclusion rule.",
-   "explanation_ar": "تُستبعد الخصائص التي معلومات تقسيمها صفر لأن النسبة ستكون غير معرَّفة. أما عدد السجلات وطول الاسم والتسميات فليست قاعدة الاستبعاد."
+   "explanation_ar": "إذا كانت قيمة Split Information صفرًا، تصبح قسمة الكسب عليها غير معرّفة، فلا يمكن حساب Gain Ratio. هذا هو سبب الاستبعاد، وليس عدد السجلات أو طول اسم الخاصية أو أسماء الفئات."
   },
   {
    "id": "q9",
@@ -328,7 +328,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "Pruning removes parts of the tree that fit noise, reducing overfitting. It does not add leaves, create labels or sort values.",
-   "explanation_ar": "يزيل التقليم أجزاء من الشجرة تخص الضجيج، فيقلل فرط التخصيص. لا يضيف أوراقاً ولا ينشئ تسميات ولا يرتب القيم."
+   "explanation_ar": "يزيل التقليم أجزاء من الشجرة تخص الضجيج، فيقلل Overfitting. لا يضيف أوراقاً ولا ينشئ تسميات ولا يرتب القيم."
   },
   {
    "id": "q12",

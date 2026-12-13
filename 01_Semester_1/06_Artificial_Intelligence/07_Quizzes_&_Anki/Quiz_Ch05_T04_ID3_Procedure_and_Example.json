@@ -38,7 +38,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "ID3 starts from the complete training dataset, then measures entropy and gains. Leaves, test files and empty trees are results or other stages.",
-   "explanation_ar": "يبدأ ID3 من مجموعة التدريب كاملة، ثم يقيس الإنتروبيا والكسب. أما الأوراق وملفات الاختبار والشجرة الفارغة فنتائج أو مراحل أخرى."
+   "explanation_ar": "تبدأ ID3 بمجموعة التدريب كاملة، فتحسب Entropy للمجموعة ثم Information Gain لكل خاصية مرشحة. لا تبدأ من أوراق الشجرة أو بيانات الاختبار، والشجرة الفارغة لا توفّر سجلات للحساب."
   },
   {
    "id": "q2",
@@ -67,7 +67,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "The procedure starts by calculating the entropy of the dataset before comparing attributes. Distances, priors and margins are not part of this step.",
-   "explanation_ar": "يبدأ الإجراء بحساب إنتروبيا البيانات قبل مقارنة الخصائص. أما المسافات والاحتمالات المسبقة والهوامش فليست جزءاً من هذه الخطوة."
+   "explanation_ar": "يبدأ الإجراء بحساب قيمة Entropy للبيانات قبل مقارنة الخصائص. أما المسافات والاحتمالات المسبقة والهوامش فليست جزءاً من هذه الخطوة."
   },
   {
    "id": "q3",
@@ -96,7 +96,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "ID3 computes information gain for each available attribute and chooses the largest. Priors, norms and smoothing counts belong to other methods.",
-   "explanation_ar": "يحسب ID3 كسب المعلومات لكل خاصية متاحة ويختار الأكبر. أما الاحتمالات المسبقة والمعايير وعدد التنعيم فتخص طرقاً أخرى."
+   "explanation_ar": "يحسب ID3 Information Gain لكل خاصية متاحة ويختار الأكبر. أما الاحتمالات المسبقة والمعايير وعدد التنعيم فتخص طرقاً أخرى."
   },
   {
    "id": "q4",
@@ -189,8 +189,8 @@
    "id": "q7",
    "concept_id": "id3_target",
    "bloom_level": "Remember",
-   "question": "In the ID3 worked example, what is the target variable?",
-   "question_ar": "في المثال المحسوب لـ ID3، ما المتغير الهدف؟",
+   "question": "ID3 uses weather and temperature to predict a decision about outdoor play. Which variable is the target?",
+   "question_ar": "يتعلّم ID3 من الطقس والحرارة للتنبؤ بقرار اللعب في الخارج. ما المتغيّر الهدف؟",
    "options": [
     "Whether the person plays for prediction",
     "The weather station for the stated task",
@@ -218,8 +218,8 @@
    "id": "q8",
    "concept_id": "id3_dataset_size",
    "bloom_level": "Remember",
-   "question": "In the ID3 worked example, how many records are in the dataset?",
-   "question_ar": "في المثال المحسوب لـ ID3، كم سجلاً في البيانات؟",
+   "question": "An ID3 training set has three Yes records and two No records with no other classes. How many records are there?",
+   "question_ar": "في بيانات تدريب ID3، هناك ثلاثة سجلات لفئة نعم وسجلان لفئة لا فقط. كم سجلًا في المجموعة؟",
    "options": [
     "Three in practice",
     "Seven in practice",
@@ -247,8 +247,8 @@
    "id": "q9",
    "concept_id": "id3_gain_compare",
    "bloom_level": "Analyze",
-   "question": "In the ID3 worked example, how does temperature gain compare with weather gain?",
-   "question_ar": "في المثال المحسوب لـ ID3، كيف يقارن كسب الحرارة بكسب الطقس؟",
+   "question": "An ID3 split on weather gives pure branches, whereas temperature leaves a mixed branch. How does temperature's information gain compare with weather's?",
+   "question_ar": "في ID3 ينتج التقسيم بالطقس فروعًا نقيّة، بينما يترك التقسيم بالحرارة فرعًا مختلطًا. كيف يقارن كسب المعلومات للحرارة بكسب الطقس؟",
    "options": [
     "Higher than weather in practice",
     "Lower than weather in the model",
@@ -276,8 +276,8 @@
    "id": "q10",
    "concept_id": "id3_root_choice",
    "bloom_level": "Understand",
-   "question": "In the ID3 worked example, which attribute becomes the root?",
-   "question_ar": "في المثال المحسوب لـ ID3، أي خاصية تصبح الجذر؟",
+   "question": "ID3 has only two candidate features: weather with information gain 0.971 and temperature with 0.420. Which becomes the root?",
+   "question_ar": "في ID3، كسب المعلومات للطقس 0.971 وللحرارة 0.420 وهما المرشّحان الوحيدان. أيّهما يصبح الجذر؟",
    "options": [
     "Temperature for prediction",
     "Play decision in the model",
@@ -299,14 +299,14 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Weather has the highest information gain and is chosen as the root. Temperature has lower gain, and the decision or record number is not an input attribute.",
-   "explanation_ar": "للطقس أعلى كسب معلومات، لذلك اختير جذراً. أما الحرارة فكسبها أقل، والقرار أو رقم السجل ليس خاصية إدخال."
+   "explanation_ar": "للطقس أعلى Information Gain، لذلك اختير جذراً. أما الحرارة فكسبها أقل، والقرار أو رقم السجل ليس خاصية إدخال."
   },
   {
    "id": "q11",
    "concept_id": "id3_pure_branches",
    "bloom_level": "Understand",
-   "question": "In the ID3 worked example, why are all root branches leaves?",
-   "question_ar": "في المثال المحسوب لـ ID3، لماذا كل فروع الجذر أوراق؟",
+   "question": "An ID3 weather split yields Sunny: No, No; Overcast: Yes; Rain: Yes, Yes. Why does each branch end in a leaf?",
+   "question_ar": "في شجرة ID3 كانت نتائج اللعب للمشمس «لا، لا»، وللغائم «نعم»، وللممطر «نعم، نعم». لماذا ينتهي كل فرع للطقس بورقة؟",
    "options": [
     "Each subset is pure for prediction",
     "Attributes are missing in practice",
@@ -334,8 +334,8 @@
    "id": "q12",
    "concept_id": "id3_new_record",
    "bloom_level": "Apply",
-   "question": "In the ID3 worked example, what is predicted for a rainy record?",
-   "question_ar": "في المثال المحسوب لـ ID3، ماذا يتنبأ النموذج لسجل ممطر؟",
+   "question": "After an ID3 weather split, the person played on both of the only two rainy days. What does the tree predict for another rainy day?",
+   "question_ar": "بعد تقسيم بيانات اللعب بالطقس في ID3، لعب الشخص في الحالتين الممطرتين الوحيدتين. ما التنبؤ ليوم ممطر جديد؟",
    "options": [
     "Play is no in practice in the model",
     "No prediction as a plausible answer",

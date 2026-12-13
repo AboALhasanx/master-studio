@@ -38,7 +38,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Selection builds the mating pool by favouring fit parents; random choice would ignore fitness.",
-   "explanation_ar": "يبني الانتقاء حوض التزاوج بتفضيل الوالدين الأليق، فالاختيار العشوائي يتجاهل اللياقة."
+   "explanation_ar": "يفضّل الانتقاء الأفراد ذوي القيم الأعلى لمقياس Fitness عند تكوين حوض التزاوج. أما الاختيار العشوائي المنتظم فيتجاهل تفاوت الجودة."
   },
   {
    "id": "q2",
@@ -67,7 +67,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "A smaller cost should give higher fitness, so one over cost is used for minimization.",
-   "explanation_ar": "الكلفة الأصغر يجب أن تعطي لياقة أعلى، لذلك يُستخدم مقلوب الكلفة عند التصغير."
+   "explanation_ar": "عند التصغير ينبغي أن تقابل الكلفة الأقل قيمة Fitness أعلى، لذلك يمكن استخدام مقلوب الكلفة إذا كانت موجبة."
   },
   {
    "id": "q3",
@@ -96,7 +96,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "The expected count is the ratio of individual fitness to average fitness, so a ratio of one point six means about one point six copies.",
-   "explanation_ar": "العدد المتوقع هو نسبة لياقة الفرد إلى متوسط اللياقة، فنسبة 1.6 تعني نحو 1.6 نسخة."
+   "explanation_ar": "نقسم قيمة Fitness للفرد على متوسطها في المجتمع. إذا كانت النسبة 1.6 فالعدد المتوقع لنسخ هذا الفرد هو 1.6 نسخة."
   },
   {
    "id": "q4",
@@ -125,7 +125,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Each slice of the wheel is proportional to fitness, and the slices together sum to one.",
-   "explanation_ar": "كل قطعة من العجلة تتناسب مع اللياقة، ومجموع القطع يساوي واحداً."
+   "explanation_ar": "تتناسب حصة كل فرد في عجلة الاختيار مع قيمة Fitness له، ومجموع الحصص يساوي واحدًا."
   },
   {
    "id": "q5",
@@ -247,8 +247,8 @@
    "id": "q9",
    "concept_id": "s6_expected_vs_tally",
    "bloom_level": "Apply",
-   "question": "In the roulette example, how can an individual have zero selections despite a non-zero expected count?",
-   "question_ar": "في مثال الروليت، كيف يمكن ألا يُختار فرد رغم أن عدّه المتوقع غير صفري؟",
+   "question": "In roulette-wheel selection, how can an individual with positive expected count be missed in a finite set of spins?",
+   "question_ar": "في اختيار عجلة الروليت، كيف يمكن ألّا يُختار فرد في عدد محدود من السحوبات رغم أن عدد اختياراته المتوقع موجب؟",
    "options": [
     "Expected counts are always integers in practice in this case for prediction for the method",
     "No random draw lands in its interval on that particular set of spins in the training stage",
@@ -299,7 +299,7 @@
    "answer": "D",
    "correct": 3,
    "explanation": "Ranking compresses a dominant fitness gap into a fixed rank gap, so the best gets fewer copies.",
-   "explanation_ar": "الترتيب يضغط فجوة اللياقة المهيمنة إلى فجوة رتبة ثابتة، فيأخذ الأفضل نسخاً أقل."
+   "explanation_ar": "يستبدل الانتقاء بالرتبة الفروق الكبيرة في Fitness بفروق ثابتة بين الرتب المتتالية، فيحدّ من هيمنة أفضل فرد على عدد النسخ."
   }
  ]
 }

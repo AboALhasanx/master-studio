@@ -124,7 +124,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Precision asks what share of the records flagged positive really are positive.",
-   "explanation_ar": "الدقة الموجبة تسأل عن نسبة ما وُسم موجباً وهو موجب فعلاً.",
+   "explanation_ar": "يقيس Precision نسبة الحالات الموجبة فعلًا من بين الحالات التي صنّفها النموذج على أنها موجبة.",
    "id": "q4"
   },
   {
@@ -153,7 +153,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Precision is important when false positive predictions are costly.",
-   "explanation_ar": "عندما تكون التنبؤات الإيجابية الكاذبة مكلفة",
+   "explanation_ar": "نعطي الأولوية لمقياس Precision عندما تكون كلفة الإيجابيات الكاذبة مرتفعة، لأنه يقيس مدى صحة التنبؤات الموجبة.",
    "id": "q5"
   },
   {
@@ -211,7 +211,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "Recall asks what share of the truly positive cases the model managed to catch.",
-   "explanation_ar": "الاستدعاء يسأل عن نسبة الحالات الموجبة فعلاً التي أمسك بها النموذج.",
+   "explanation_ar": "يقيس Recall نسبة الحالات الموجبة التي اكتشفها النموذج من مجموع الحالات الموجبة فعلًا.",
    "id": "q7"
   },
   {
@@ -240,7 +240,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "Recall is especially important when missing a positive case can have serious consequences.",
-   "explanation_ar": "الاستدعاء مهم بشكل خاص عندما يكون تفويت حالة موجبة ذا عواقب خطيرة، كتفويت مريض مصاب.",
+   "explanation_ar": "تزداد أهمية Recall عندما تكون عواقب تفويت حالة موجبة خطيرة، مثل عدم اكتشاف مريض مصاب.",
    "id": "q8"
   },
   {
@@ -327,7 +327,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "F1-score combines precision and recall into one measure.",
-   "explanation_ar": "يجمع مقياس F1 بين الدقة والاستدعاء في مقياس واحد يوازن بينهما.",
+   "explanation_ar": "يجمع مقياس F1 بين Precision وRecall باستخدام المتوسط التوافقي، فينخفض إذا كان أحدهما منخفضًا.",
    "id": "q11"
   },
   {

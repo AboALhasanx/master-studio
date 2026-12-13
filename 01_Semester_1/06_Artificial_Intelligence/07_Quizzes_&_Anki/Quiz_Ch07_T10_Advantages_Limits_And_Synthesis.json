@@ -16,7 +16,7 @@
    "concept_id": "advantage_no_k",
    "bloom_level": "Remember",
    "question": "In hierarchical clustering, which practical advantage comes from not needing k in advance?",
-   "question_ar": "في التجميع الهرمي، أي ميزة عملية ناتجة عن عدم الحاجة لعدد العناقيد مسبقاً؟",
+   "question_ar": "ما الميزة العملية لبناء Hierarchical Clustering دون تحديد عدد الـ Clusters مسبقًا؟",
    "options": [
     "No distance is ever computed for prediction",
     "The user can choose a cut later in practice",
@@ -27,7 +27,7 @@
     "لا تُحسب أي مسافة لهذه المهمة في النموذج",
     "يمكن للمستخدم اختيار القطع لاحقاً كقاعدة",
     "تحصل كل نقطة على تسمية أولاً لهذه الحالة",
-    "يمكن وجود عنقودين فقط عملياً لهذه الحالة"
+    "إمكان استخراج مجموعتين فقط دون سواهما"
    ],
    "options_en": [
     "No distance is ever computed for prediction",
@@ -38,7 +38,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "Because the full hierarchy is built, the final grouping can be selected afterwards. Skipping distance, prelabelling and a two-cluster limit are not advantages described here.",
-   "explanation_ar": "لأن التسلسل الكامل يُبنى، يمكن اختيار التجميع النهائي لاحقاً. أما تخطي المسافة والتسمية المسبقة والحد بعنقودين فليست مزايا موصوفة هنا."
+   "explanation_ar": "يمكن اختيار عدد الـ Clusters لاحقًا بتغيير ارتفاع القطع في الشجرة نفسها، دون قصر النتيجة على مجموعتين."
   },
   {
    "id": "q2",
@@ -189,8 +189,8 @@
    "id": "q7",
    "concept_id": "merge_cannot_undo",
    "bloom_level": "Remember",
-   "question": "In agglomerative clustering, what happens to an earlier merge later in the run?",
-   "question_ar": "في التجميع التجميعي، ما الذي يحدث لعملية دمج سابقة لاحقاً؟",
+   "question": "In standard agglomerative hierarchical clustering, what happens to an earlier merge as the run proceeds?",
+   "question_ar": "في Agglomerative Clustering، هل يمكن التراجع عن دمج مجموعتين في خطوة لاحقة من التشغيل نفسه؟",
    "options": [
     "It cannot be undone in the given model",
     "It is always undone in the given model",
@@ -212,7 +212,7 @@
    "answer": "A",
    "correct": 0,
    "explanation": "Once two clusters are joined, that join is fixed and cannot be reversed. Undoing, converting it into a split or storing it as a label are not part of the method.",
-   "explanation_ar": "بمجرد ضم عنقودين لا يمكن التراجع عن ذلك الضم. أما إلغاؤه أو تحويله إلى فصل أو تخزينه كتسمية فليس من طريقة العمل."
+   "explanation_ar": "في Agglomerative Clustering تستمر عمليات الدمج دون فصل ما دُمج سابقًا."
   },
   {
    "id": "q8",
@@ -334,30 +334,30 @@
    "id": "q12",
    "concept_id": "diana_synthesis",
    "bloom_level": "Understand",
-   "question": "In the clustering comparison, which statement summarizes DIANA against the two bottom-up results?",
-   "question_ar": "في مقارنة التجميع، أي عبارة تلخص ديانا مقابل نتيجتي الأسلوب التصاعدي؟",
+   "question": "DIANA splits five points into {A,B,E} and {C,D}. Starting with {A,B}, {C,D} and {E}, single linkage merges AB with CD, while complete linkage merges AB with E. Which method reproduces the DIANA split?",
+   "question_ar": "قسّمت DIANA النقاط إلى {A,B,E} و{C,D}. بدءًا من {A,B} و{C,D} و{E}، تدمج Single Linkage المجموعة AB مع CD، وتدمج Complete Linkage المجموعة AB مع E. أيّهما يعطي تقسيم DIANA نفسه؟",
    "options": [
-    "It matches single linkage, not complete linkage as an answer for the class",
-    "It matches both exactly in practice in the model for the task as an answer",
-    "Its first split matches complete linkage, not single linkage for the class",
-    "It produces no split at all for the method in this setting for the learner"
+    "Single linkage alone",
+    "Both linkage methods",
+    "Complete linkage only",
+    "Neither linkage method"
    ],
    "options_ar": [
-    "تطابق الوصل المفرد لا الكامل لهذه الحالة",
-    "تطابق الاثنين تماماً لهذه الطريقة كقاعدة",
-    "فصلها الأول يطابق الوصل الكامل لا المفرد",
-    "لا تنتج فصالاً إطلاقاً في النموذج للتنبؤ"
+    "الوصل المفرد وحده",
+    "طريقتا الوصل معًا",
+    "الوصل الكامل وحده",
+    "لا واحدة من الطريقتين"
    ],
    "options_en": [
-    "It matches single linkage, not complete linkage as an answer for the class",
-    "It matches both exactly in practice in the model for the task as an answer",
-    "Its first split matches complete linkage, not single linkage for the class",
-    "It produces no split at all for the method in this setting for the learner"
+    "Single linkage alone",
+    "Both linkage methods",
+    "Complete linkage only",
+    "Neither linkage method"
    ],
    "answer": "C",
    "correct": 2,
-   "explanation": "DIANA first splits into ABE and CD, matching complete linkage; single linkage instead gives ABCD and E. It does not match both and it does produce a split.",
-   "explanation_ar": "يفصل ديانا أولاً إلى أب إي وسي دي، مطابقاً الوصل الكامل؛ أما الوصل المفرد فيعطي أب سي دي وإي. لا يطابق الاثنين ولا يخلو من الفصل."
+   "explanation": "DIANA first separates A, B and E from C and D. Complete linkage yields that partition, while single linkage groups A, B, C and D together and leaves E alone.",
+   "explanation_ar": "يفصل الانقسام الأول في DIANA النقاط A وB وE عن C وD، وهي نتيجة الوصل الكامل. أما الوصل المفرد فيجمع A وB وC وD معًا ويترك E وحدها."
   },
   {
    "id": "q13",
