@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "03_Data_Mining",
+ "subject_title": "تنقيب البيانات",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.م.د. أحمد شاكر عبد الرضا",
+ "instructor": "Asst. Prof. Dr. Ahmed Shakir Abd Al-Rida",
+ "subject": "03_Data_Mining",
+ "quiz_id": "Quiz_Ch10_T01_Anomaly_Detection_Foundations",
+ "topic": "Anomaly detection foundations",
+ "topic_ar": "أساسيات كشف الشذوذ",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "d10_anomaly_definition",
+   "bloom_level": "Understand",
+   "question": "In anomaly detection, what is an anomaly?",
+   "question_ar": "في كشف الشذوذ، ما الشذوذ؟",
+   "options": [
+    "A measure of the average of all observations for this particular task",
+    "A data object that does not follow the general pattern of the dataset",
+    "A record that perfectly matches every other record in the given model",
+    "A label assigned after a model is trained in this case for prediction"
+   ],
+   "options_ar": [
+    "مقياس لمتوسط كل الملاحظات لهذه المهمة في النموذج",
+    "كائن بيانات لا يتبع النمط العام لمجموعة البيانات",
+    "سجل يطابق كل السجلات الأخرى تماماً للتنبؤ عملياً",
+    "تسمية تُسند بعد تدريب النموذج عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "A measure of the average of all observations for this particular task",
+    "A data object that does not follow the general pattern of the dataset",
+    "A record that perfectly matches every other record in the given model",
+    "A label assigned after a model is trained in this case for prediction"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Anomalies are also called outliers, abnormal observations, or deviations.",
+   "explanation_ar": "يُسمى الشذوذ أيضاً القيم الشاذة أو الملاحظات غير الطبيعية أو الانحرافات."
+  },
+  {
+   "id": "q2",
+   "concept_id": "d10_synonyms",
+   "bloom_level": "Remember",
+   "question": "In anomaly detection, which terms describe unusual observations?",
+   "question_ar": "في كشف الشذوذ، أي مصطلحات تصف الملاحظات غير المعتادة؟",
+   "options": [
+    "Clusters, centroids, and memberships for the prediction task",
+    "Predictors, targets, and residuals in the model for the task",
+    "Classes, labels, and probabilities in the model for the task",
+    "Outliers, abnormal observations, and deviations as an answer"
+   ],
+   "options_ar": [
+    "التجمعات والمراكز والانتماءات عملياً لهذه الحالة",
+    "المتنبئات والأهداف والبواقي للفئة في هذا الإعداد",
+    "الفئات والتسميات والاحتمالات لهذه الطريقة كقاعدة",
+    "القيم الشاذة والملاحظات غير الطبيعية والانحرافات"
+   ],
+   "options_en": [
+    "Clusters, centroids, and memberships for the prediction task",
+    "Predictors, targets, and residuals in the model for the task",
+    "Classes, labels, and probabilities in the model for the task",
+    "Outliers, abnormal observations, and deviations as an answer"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "These names all point to records that depart from the common pattern.",
+   "explanation_ar": "كل هذه الأسماء تشير إلى سجلات تنحرف عن النمط السائد."
+  },
+  {
+   "id": "q3",
+   "concept_id": "d10_goal_rare_records",
+   "bloom_level": "Understand",
+   "question": "Which goal of anomaly detection concerns finding rare records in a dataset?",
+   "question_ar": "ما هدف كشف الشذوذ الذي يخص العثور على سجلات نادرة في البيانات؟",
+   "options": [
+    "Identifying unusual observations as an answer",
+    "Maximising the number of clusters in practice",
+    "Removing every numerical feature as an answer",
+    "Labelling every record as normal as an answer"
+   ],
+   "options_ar": [
+    "تحديد الملاحظات غير المعتادة للفئة",
+    "تكبير عدد التجمعات للمقارنة كإجابة",
+    "إزالة كل خاصية عددية للتنبؤ عملياً",
+    "تسمية كل سجل كطبيعي في هذا الإعداد"
+   ],
+   "options_en": [
+    "Identifying unusual observations as an answer",
+    "Maximising the number of clusters in practice",
+    "Removing every numerical feature as an answer",
+    "Labelling every record as normal as an answer"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The first stated objective is to spot observations that stand apart.",
+   "explanation_ar": "الهدف الأول هو تمييز الملاحظات التي تبرز عن غيرها."
+  },
+  {
+   "id": "q4",
+   "concept_id": "d10_goal_suspicious_activity",
+   "bloom_level": "Understand",
+   "question": "Which goal concerns flagging suspicious or abnormal activity?",
+   "question_ar": "أي هدف يخص الإبلاغ عن نشاط مشبوه أو غير طبيعي؟",
+   "options": [
+    "Predicting a continuous sales value for the class",
+    "Sorting records alphabetically in the given model",
+    "Detecting suspicious behaviour in the given model",
+    "Grouping customers by spending level as an answer"
+   ],
+   "options_ar": [
+    "التنبؤ بقيمة مبيعات مستمرة في النموذج",
+    "ترتيب السجلات أبجدياً للمقارنة كإجابة",
+    "كشف السلوك المشبوه عملياً لهذه الحالة",
+    "تجميع العملاء حسب مستوى الإنفاق للفئة"
+   ],
+   "options_en": [
+    "Predicting a continuous sales value for the class",
+    "Sorting records alphabetically in the given model",
+    "Detecting suspicious behaviour in the given model",
+    "Grouping customers by spending level as an answer"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "This objective is central in fraud and intrusion monitoring.",
+   "explanation_ar": "هذا الهدف محوري في مراقبة الاحتيال والاختراق."
+  },
+  {
+   "id": "q5",
+   "concept_id": "d10_goal_data_errors",
+   "bloom_level": "Analyze",
+   "question": "Which goal of anomaly detection relates to data-quality problems?",
+   "question_ar": "أي هدف لكشف الشذوذ يرتبط بمشاكل جودة البيانات؟",
+   "options": [
+    "Replacing every label with a class as an answer for the class",
+    "Identifying potential errors or unexpected events in practice",
+    "Increasing the storage capacity for prediction for the method",
+    "Deleting all unusual records automatically in the given model"
+   ],
+   "options_ar": [
+    "استبدال كل تسمية بفئة كإجابة في هذه الحالة لهذه الطريقة",
+    "تحديد الأخطاء المحتملة أو الأحداث غير المتوقعة للمقارنة",
+    "زيادة سعة التخزين في هذا الإعداد لهذه المهمة في النموذج",
+    "حذف كل السجلات غير المعتادة تلقائياً عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "Replacing every label with a class as an answer for the class",
+    "Identifying potential errors or unexpected events in practice",
+    "Increasing the storage capacity for prediction for the method",
+    "Deleting all unusual records automatically in the given model"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "An odd value may be a genuine error, so it deserves examination.",
+   "explanation_ar": "القيمة الغريبة قد تكون خطأً حقيقياً، لذا تستحق الفحص."
+  },
+  {
+   "id": "q6",
+   "concept_id": "d10_goal_decision_support",
+   "bloom_level": "Understand",
+   "question": "Which objective links anomaly detection to management choices?",
+   "question_ar": "أي هدف يربط كشف الشذوذ بقرارات الإدارة؟",
+   "options": [
+    "Producing a fully labelled training set in the given model",
+    "Guaranteeing that no alerts are raised for the stated task",
+    "Removing the need for any analysis for the prediction task",
+    "Supporting decision-making and risk management in practice"
+   ],
+   "options_ar": [
+    "إنتاج مجموعة تدريب موسومة بالكامل كقاعدة",
+    "ضمان ألا تُطلق أي تنبيهات في هذا الإعداد",
+    "إلغاء الحاجة إلى أي تحليل في هذا الإعداد",
+    "دعم اتخاذ القرار وإدارة المخاطر للمقارنة"
+   ],
+   "options_en": [
+    "Producing a fully labelled training set in the given model",
+    "Guaranteeing that no alerts are raised for the stated task",
+    "Removing the need for any analysis for the prediction task",
+    "Supporting decision-making and risk management in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Findings from anomalies feed risk assessment and response planning.",
+   "explanation_ar": "نتائج كشف الشذوذ تُغذّي تقييم المخاطر وتخطيط الاستجابة."
+  },
+  {
+   "id": "q7",
+   "concept_id": "d10_transaction_outlier",
+   "bloom_level": "Apply",
+   "question": "In the credit-card transaction example, which amount stands out?",
+   "question_ar": "في مثال معاملات بطاقة الائتمان، أي مبلغ يبرز عن الباقي؟",
+   "options": [
+    "The amount far above the other ordinary amounts",
+    "The smallest ordinary amount in the given model",
+    "Each amount equally in this case for prediction",
+    "The average of the ordinary amounts in practice"
+   ],
+   "options_ar": [
+    "المبلغ الأعلى بكثير من المبالغ العادية الأخرى للفئة",
+    "أصغر مبلغ عادي لهذه المهمة في النموذج للتنبؤ عملياً",
+    "كل مبلغ بالتساوي للتنبؤ عملياً لهذه الحالة للمقارنة",
+    "متوسط المبالغ العادية لهذه المهمة في النموذج للتنبؤ"
+   ],
+   "options_en": [
+    "The amount far above the other ordinary amounts",
+    "The smallest ordinary amount in the given model",
+    "Each amount equally in this case for prediction",
+    "The average of the ordinary amounts in practice"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "One transaction is dramatically larger than the rest of the cluster.",
+   "explanation_ar": "إحدى المعاملات أكبر بكثير من بقية المجموعة."
+  },
+  {
+   "id": "q8",
+   "concept_id": "d10_not_always_fraud",
+   "bloom_level": "Evaluate",
+   "question": "In anomaly detection, why should an unusual transaction be investigated before being judged?",
+   "question_ar": "في كشف الشذوذ، لماذا يجب التحقق من المعاملة غير المعتادة قبل الحكم عليها؟",
+   "options": [
+    "Unusual records are always deleted as an answer for the class",
+    "The model never produces false alarms for the prediction task",
+    "An unusual record is not necessarily fraudulent for the class",
+    "Every unusual record is proven fraud for this particular task"
+   ],
+   "options_ar": [
+    "تُحذف السجلات غير المعتادة دائماً للتنبؤ عملياً",
+    "النموذج لا يُنتج إنذارات خاطئة أبداً في النموذج",
+    "السجل غير المعتاد ليس بالضرورة احتيالياً كقاعدة",
+    "كل سجل غير معتاد احتيال مؤكد عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "Unusual records are always deleted as an answer for the class",
+    "The model never produces false alarms for the prediction task",
+    "An unusual record is not necessarily fraudulent for the class",
+    "Every unusual record is proven fraud for this particular task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A deviation signals a need for review, not a final accusation.",
+   "explanation_ar": "الانحراف يُشير إلى الحاجة للمراجعة، لا إلى اتهام نهائي."
+  },
+  {
+   "id": "q9",
+   "concept_id": "d10_reference_normal",
+   "bloom_level": "Understand",
+   "question": "In anomaly detection, what is used as the reference for judging an observation?",
+   "question_ar": "في كشف الشذوذ، ما المرجع للحكم على ملاحظة؟",
+   "options": [
+    "The number of attributes only in the training stage",
+    "The general pattern of normal behaviour in practice",
+    "A single randomly chosen record for the stated task",
+    "The largest value in the dataset in the given model"
+   ],
+   "options_ar": [
+    "عدد الخصائص فقط لهذه الطريقة كقاعدة",
+    "النمط العام للسلوك الطبيعي للمقارنة",
+    "سجل واحد مختار عشوائياً لهذه المهمة",
+    "أكبر قيمة في البيانات للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "The number of attributes only in the training stage",
+    "The general pattern of normal behaviour in practice",
+    "A single randomly chosen record for the stated task",
+    "The largest value in the dataset in the given model"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "An object is anomalous relative to the behaviour of the rest.",
+   "explanation_ar": "يكون الكائن شاذاً بالنسبة إلى سلوك بقية البيانات."
+  },
+  {
+   "id": "q10",
+   "concept_id": "d10_patterns_sought",
+   "bloom_level": "Understand",
+   "question": "In anomaly detection, what kind of patterns does the task aim to discover?",
+   "question_ar": "في كشف الشذوذ، أي أنماط يهدف المهمة إلى اكتشافها؟",
+   "options": [
+    "Patterns identical to every previous record for the class",
+    "Only patterns with the highest average in the given model",
+    "Only patterns used for classification for the stated task",
+    "Patterns that differ from normal behaviour for the method"
+   ],
+   "options_ar": [
+    "أنماط مطابقة لكل سجل سابق في هذا الإعداد",
+    "أنماط ذات المتوسط الأعلى فقط لهذه المهمة",
+    "أنماط مستخدمة للتصنيف فقط في هذا الإعداد",
+    "أنماط تختلف عن السلوك الطبيعي في النموذج"
+   ],
+   "options_en": [
+    "Patterns identical to every previous record for the class",
+    "Only patterns with the highest average in the given model",
+    "Only patterns used for classification for the stated task",
+    "Patterns that differ from normal behaviour for the method"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Discovery of deviation, not repetition, drives the task.",
+   "explanation_ar": "اكتشاف الانحراف لا التكرار هو ما يحرك المهمة."
+  }
+ ]
+}

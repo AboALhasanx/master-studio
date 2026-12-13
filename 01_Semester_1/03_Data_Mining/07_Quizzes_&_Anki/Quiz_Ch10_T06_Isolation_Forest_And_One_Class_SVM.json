@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "03_Data_Mining",
+ "subject_title": "تنقيب البيانات",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.م.د. أحمد شاكر عبد الرضا",
+ "instructor": "Asst. Prof. Dr. Ahmed Shakir Abd Al-Rida",
+ "subject": "03_Data_Mining",
+ "quiz_id": "Quiz_Ch10_T06_Isolation_Forest_And_One_Class_SVM",
+ "topic": "Isolation forest and one-class support vector machines",
+ "topic_ar": "غابة العزل وآلة متجه الدعم أحادية الفئة",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "d10_if_core",
+   "bloom_level": "Understand",
+   "question": "In isolation forest, what is the central idea for spotting anomalies?",
+   "question_ar": "في غابة العزل، ما الفكرة المركزية لتمييز الشذوذات؟",
+   "options": [
+    "Anomalies are removed before splitting for the stated task",
+    "Anomalies are easier to isolate than ordinary observations",
+    "Anomalies always sit at the densest region for the learner",
+    "Anomalies must be labelled before training for the learner"
+   ],
+   "options_ar": [
+    "تُزال الشذوذات قبل التقسيم لهذه المهمة في النموذج",
+    "الشذوذات أسهل في العزل من الملاحظات العادية للفئة",
+    "الشذوذات تقع دائماً في المنطقة الأكثر كثافة للفئة",
+    "يجب وسم الشذوذات قبل التدريب للفئة في هذا الإعداد"
+   ],
+   "options_en": [
+    "Anomalies are removed before splitting for the stated task",
+    "Anomalies are easier to isolate than ordinary observations",
+    "Anomalies always sit at the densest region for the learner",
+    "Anomalies must be labelled before training for the learner"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The algorithm measures how quickly a point can be separated.",
+   "explanation_ar": "تقيس الخوارزمية سرعة فصل النقطة عن غيرها."
+  },
+  {
+   "id": "q2",
+   "concept_id": "d10_if_random_feature",
+   "bloom_level": "Remember",
+   "question": "In isolation forest, what is chosen randomly at each step?",
+   "question_ar": "في غابة العزل، ماذا يُختار عشوائياً في كل خطوة؟",
+   "options": [
+    "The final anomaly label for the learner in the given model",
+    "The number of observations to delete in the training stage",
+    "The target variable of the task as an answer for the class",
+    "A feature and a split value for that feature for the class"
+   ],
+   "options_ar": [
+    "تسمية الشذوذ النهائية لهذه المهمة",
+    "عدد الملاحظات المراد حذفها كقاعدة",
+    "متغيّر الهدف في المهمة في النموذج",
+    "خاصية وقيمة تقسيم لها لهذه المهمة"
+   ],
+   "options_en": [
+    "The final anomaly label for the learner in the given model",
+    "The number of observations to delete in the training stage",
+    "The target variable of the task as an answer for the class",
+    "A feature and a split value for that feature for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Randomness makes the isolation procedure intentionally simple.",
+   "explanation_ar": "العشوائية تجعل إجراء العزل بسيطاً قصداً."
+  },
+  {
+   "id": "q3",
+   "concept_id": "d10_if_partition",
+   "bloom_level": "Understand",
+   "question": "In isolation forest, what happens after a split value is chosen?",
+   "question_ar": "في غابة العزل، ماذا يحدث بعد اختيار قيمة التقسيم؟",
+   "options": [
+    "The data are divided into two groups and splitting continues in practice",
+    "All observations are labelled normal immediately for the prediction task",
+    "The process stops after one split always in this setting for the learner",
+    "The largest feature is removed permanently for prediction for the method"
+   ],
+   "options_ar": [
+    "تُقسَّم البيانات إلى مجموعتين ويستمر التقسيم للفئة",
+    "تُوسَّم كل الملاحظات كطبيعية فوراً للمقارنة كإجابة",
+    "يتوقف الإجراء بعد تقسيم واحد دائماً في هذا الإعداد",
+    "تُزال أكبر خاصية نهائياً للتنبؤ عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "The data are divided into two groups and splitting continues in practice",
+    "All observations are labelled normal immediately for the prediction task",
+    "The process stops after one split always in this setting for the learner",
+    "The largest feature is removed permanently for prediction for the method"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The procedure repeats until observations are isolated.",
+   "explanation_ar": "يتكرر الإجراء حتى تُعزل الملاحظات، ثم تُقاس سهولة عزل كل منها."
+  },
+  {
+   "id": "q4",
+   "concept_id": "d10_if_split_count",
+   "bloom_level": "Understand",
+   "question": "In isolation forest, what is counted for each observation?",
+   "question_ar": "في غابة العزل، ماذا يُعدّ لكل ملاحظة؟",
+   "options": [
+    "The number of neighbours it has in the training stage",
+    "The number of clusters it joins in the training stage",
+    "The number of splits needed to isolate it in practice",
+    "The number of class labels it owns in the given model"
+   ],
+   "options_ar": [
+    "عدد جيرانها للتنبؤ عملياً لهذه الحالة",
+    "عدد التجمعات التي تنضم إليها للمقارنة",
+    "عدد التقسيمات اللازمة لعزلها للمقارنة",
+    "عدد التسميات الفئات التي تملكها للفئة"
+   ],
+   "options_en": [
+    "The number of neighbours it has in the training stage",
+    "The number of clusters it joins in the training stage",
+    "The number of splits needed to isolate it in practice",
+    "The number of class labels it owns in the given model"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Fewer splits signal greater abnormality.",
+   "explanation_ar": "التقسيمات الأقل تُشير إلى شذوذ أكبر."
+  },
+  {
+   "id": "q5",
+   "concept_id": "d10_if_fewer_splits",
+   "bloom_level": "Analyze",
+   "question": "In isolation forest, why do anomalous points need fewer splits?",
+   "question_ar": "في غابة العزل، لماذا تحتاج النقاط الشاذة تقسيمات أقل؟",
+   "options": [
+    "They never participate in random splitting for this particular task",
+    "They differ from most observations and separate early for the class",
+    "They are always in the densest region for prediction for the method",
+    "They are given special labels in advance as an answer for the class"
+   ],
+   "options_ar": [
+    "لأنها لا تشارك في التقسيم العشوائي للمقارنة",
+    "لأنها تختلف عن معظم الملاحظات فتنفصل مبكراً",
+    "لأنها دائماً في المنطقة الأكثر كثافة كقاعدة",
+    "لأنها تُعطى تسميات خاصة مسبقاً لهذه الطريقة"
+   ],
+   "options_en": [
+    "They never participate in random splitting for this particular task",
+    "They differ from most observations and separate early for the class",
+    "They are always in the densest region for prediction for the method",
+    "They are given special labels in advance as an answer for the class"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Their isolation path is shorter than that of clustered points.",
+   "explanation_ar": "مسار عزلها أقصر من مسار النقاط المجمّعة."
+  },
+  {
+   "id": "q6",
+   "concept_id": "d10_if_transaction_example",
+   "bloom_level": "Apply",
+   "question": "In the transaction example for isolation forest, which amount is isolated quickly?",
+   "question_ar": "في مثال المعاملات لغابة العزل، أي مبلغ يُعزل سريعاً؟",
+   "options": [
+    "Each ordinary amount equally in this case for prediction",
+    "The average of the ordinary amounts for the model output",
+    "The smallest ordinary amount in this case for prediction",
+    "The amount far larger than the ordinary ones in practice"
+   ],
+   "options_ar": [
+    "كل مبلغ عادي بالتساوي لهذه المهمة في النموذج",
+    "متوسط المبالغ العادية لهذه المهمة في النموذج",
+    "أصغر مبلغ عادي لهذه المهمة في النموذج للتنبؤ",
+    "المبلغ الأكبر بكثير من المبالغ العادية للفئة"
+   ],
+   "options_en": [
+    "Each ordinary amount equally in this case for prediction",
+    "The average of the ordinary amounts for the model output",
+    "The smallest ordinary amount in this case for prediction",
+    "The amount far larger than the ordinary ones in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "A single extreme value separates from the bulk after few splits.",
+   "explanation_ar": "القيمة المتطرفة تنفصل عن الكتلة بعد تقسيمات قليلة."
+  },
+  {
+   "id": "q7",
+   "concept_id": "d10_svm_boundary",
+   "bloom_level": "Understand",
+   "question": "In one-class support vector machine detection, what is learned?",
+   "question_ar": "في كشف آلة متجه الدعم أحادية الفئة، ما الذي يتعلَّمه النموذج؟",
+   "options": [
+    "A boundary surrounding normal observations for the class",
+    "A boundary separating two labelled classes for the class",
+    "A straight regression line for prediction for the method",
+    "A cluster count for the dataset for this particular task"
+   ],
+   "options_ar": [
+    "حدّاً يحيط بالملاحظات الطبيعية كقاعدة",
+    "حدّاً يفصل فئتين موسومتين لهذه المهمة",
+    "خط انحدار مستقيم للفئة في هذا الإعداد",
+    "عدد تجمعات للبيانات في النموذج للتنبؤ"
+   ],
+   "options_en": [
+    "A boundary surrounding normal observations for the class",
+    "A boundary separating two labelled classes for the class",
+    "A straight regression line for prediction for the method",
+    "A cluster count for the dataset for this particular task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Only the normal class is used to define the region.",
+   "explanation_ar": "الفئة الطبيعية وحدها تُستخدم لتحديد المنطقة."
+  },
+  {
+   "id": "q8",
+   "concept_id": "d10_svm_training",
+   "bloom_level": "Remember",
+   "question": "In one-class support vector machine detection, which observations train the model?",
+   "question_ar": "في كشف آلة متجه الدعم أحادية الفئة، أي ملاحظات تُدرّب النموذج؟",
+   "options": [
+    "Only anomalous observations for the prediction task",
+    "Every class label in the dataset in the given model",
+    "Normal observations in this setting for the learner",
+    "A balanced mix of anomalies and normals in practice"
+   ],
+   "options_ar": [
+    "الملاحظات الشاذة فقط عملياً لهذه الحالة",
+    "كل تسميات الفئات في البيانات في النموذج",
+    "الملاحظات الطبيعية للفئة في هذا الإعداد",
+    "مزيج متوازن من الشذوذات والطبيعية للفئة"
+   ],
+   "options_en": [
+    "Only anomalous observations for the prediction task",
+    "Every class label in the dataset in the given model",
+    "Normal observations in this setting for the learner",
+    "A balanced mix of anomalies and normals in practice"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The model then judges new cases against that normal region.",
+   "explanation_ar": "يحكم النموذج بعد ذلك على الحالات الجديدة مقابل تلك المنطقة."
+  },
+  {
+   "id": "q9",
+   "concept_id": "d10_svm_new_cases",
+   "bloom_level": "Apply",
+   "question": "In one-class support vector machine detection, how is a new observation classified?",
+   "question_ar": "في كشف آلة متجه الدعم أحادية الفئة، كيف تُصنَّف ملاحظة جديدة؟",
+   "options": [
+    "Classification depends only on the target mean for the prediction task",
+    "Inside the boundary means normal; outside suggests anomaly in practice",
+    "Inside the boundary always means anomaly for prediction for the method",
+    "Outside the boundary is always ignored in this setting for the learner"
+   ],
+   "options_ar": [
+    "التصنيف يعتمد على متوسط الهدف فقط في النموذج",
+    "داخل الحد تعني طبيعياً وخارجه يُشير إلى شذوذ",
+    "داخل الحد يعني شذوذاً دائماً للمقارنة كإجابة",
+    "خارج الحد يُتجاهل دائماً لهذه الطريقة كقاعدة"
+   ],
+   "options_en": [
+    "Classification depends only on the target mean for the prediction task",
+    "Inside the boundary means normal; outside suggests anomaly in practice",
+    "Inside the boundary always means anomaly for prediction for the method",
+    "Outside the boundary is always ignored in this setting for the learner"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Distance from the learned normal region drives the decision.",
+   "explanation_ar": "البُعد عن منطقة الطبيعية المتعلَّمة يحكم القرار."
+  },
+  {
+   "id": "q10",
+   "concept_id": "d10_svm_network_example",
+   "bloom_level": "Apply",
+   "question": "In the network security example, when does the one-class model raise a concern?",
+   "question_ar": "في مثال أمن الشبكة، متى يُثير النموذج أحادي الفئة قلقاً؟",
+   "options": [
+    "When traffic exactly repeats the learned pattern in the model for the task as an answer",
+    "When the boundary is removed in this case for prediction for the method in this setting",
+    "When no observations are available in the model for the task as an answer for the class",
+    "When new traffic differs significantly from learned normal traffic for the model output"
+   ],
+   "options_ar": [
+    "حين تُكرّر الحركة النمط المتعلَّم تماماً لهذه المهمة في النموذج للتنبؤ",
+    "حين يُزال الحد للمقارنة كإجابة في هذه الحالة لهذه الطريقة كقاعدة للفئة",
+    "حين لا توجد ملاحظات كقاعدة للفئة في هذا الإعداد لهذه المهمة في النموذج",
+    "حين تختلف الحركة الجديدة بشكل كبير عن الحركة الطبيعية المتعلَّمة للفئة"
+   ],
+   "options_en": [
+    "When traffic exactly repeats the learned pattern in the model for the task as an answer",
+    "When the boundary is removed in this case for prediction for the method in this setting",
+    "When no observations are available in the model for the task as an answer for the class",
+    "When new traffic differs significantly from learned normal traffic for the model output"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Significant deviation from learned traffic is treated as anomalous.",
+   "explanation_ar": "الانحراف الكبير عن الحركة المتعلَّمة يُعامل كشذوذ."
+  }
+ ]
+}

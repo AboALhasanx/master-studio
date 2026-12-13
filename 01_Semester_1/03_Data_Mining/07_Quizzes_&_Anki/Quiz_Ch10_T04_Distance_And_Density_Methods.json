@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "03_Data_Mining",
+ "subject_title": "تنقيب البيانات",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.م.د. أحمد شاكر عبد الرضا",
+ "instructor": "Asst. Prof. Dr. Ahmed Shakir Abd Al-Rida",
+ "subject": "03_Data_Mining",
+ "quiz_id": "Quiz_Ch10_T04_Distance_And_Density_Methods",
+ "topic": "Distance and density based anomaly detection",
+ "topic_ar": "كشف الشذوذ بالمسافة والكثافة",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "d10_distance_example",
+   "bloom_level": "Apply",
+   "question": "In the coordinate example, which point is flagged as an anomaly?",
+   "question_ar": "في مثال الإحداثيات، أي نقطة تُعلَّم كشذوذ؟",
+   "options": [
+    "The point with the smallest coordinate in practice",
+    "The point far away from the other clustered points",
+    "The point at the centre of the cluster in practice",
+    "Every point equally for the method in this setting"
+   ],
+   "options_ar": [
+    "النقطة ذات أصغر إحداثي للفئة في هذا الإعداد لهذه المهمة",
+    "النقطة البعيدة عن النقاط المجمّعة الأخرى في هذا الإعداد",
+    "النقطة في مركز التجمع كإجابة في هذه الحالة لهذه الطريقة",
+    "كل النقاط بالتساوي لهذه المهمة في النموذج للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "The point with the smallest coordinate in practice",
+    "The point far away from the other clustered points",
+    "The point at the centre of the cluster in practice",
+    "Every point equally for the method in this setting"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Its separation from the group is much larger than theirs.",
+   "explanation_ar": "فصلها عن المجموعة أكبر بكثير من فصل أفرادها."
+  },
+  {
+   "id": "q2",
+   "concept_id": "d10_density_idea",
+   "bloom_level": "Understand",
+   "question": "In density-based anomaly detection, where are anomalies expected?",
+   "question_ar": "في كشف الشذوذ القائم على الكثافة، أين تُتوقَّع الشذوذات؟",
+   "options": [
+    "At the centre of the densest region for the method",
+    "Only at the mean of all points for the stated task",
+    "Only in labelled datasets for this particular task",
+    "In regions with very few nearby points in practice"
+   ],
+   "options_ar": [
+    "في مركز المنطقة الأكثر كثافة كقاعدة",
+    "فقط عند متوسط كل النقاط لهذه المهمة",
+    "فقط في البيانات الموسومة في النموذج",
+    "في مناطق قليلة النقاط القريبة للفئة"
+   ],
+   "options_en": [
+    "At the centre of the densest region for the method",
+    "Only at the mean of all points for the stated task",
+    "Only in labelled datasets for this particular task",
+    "In regions with very few nearby points in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Normal points typically belong to dense neighbourhoods.",
+   "explanation_ar": "النقاط الطبيعية تنتمي عادةً إلى جوار كثيف."
+  },
+  {
+   "id": "q3",
+   "concept_id": "d10_lof_definition",
+   "bloom_level": "Understand",
+   "question": "In density-based detection, what does the local outlier factor compare?",
+   "question_ar": "في الكشف القائم على الكثافة، ماذا يقارن عامل الشذوذ المحلي؟",
+   "options": [
+    "A point local density with the densities of its neighbours as an answer",
+    "A point label with the class average for the learner in the given model",
+    "The mean with the median only for the class in this case for prediction",
+    "Cluster centres with each other for the task as an answer for the class"
+   ],
+   "options_ar": [
+    "كثافة النقطة المحلية بكثافات جيرانها لهذه المهمة في النموذج",
+    "تسمية النقطة بمتوسط الفئة كإجابة في هذه الحالة لهذه الطريقة",
+    "المتوسط بالوسيط فقط كقاعدة للفئة في هذا الإعداد لهذه المهمة",
+    "مراكز التجمعات ببعضها في هذا الإعداد لهذه المهمة في النموذج"
+   ],
+   "options_en": [
+    "A point local density with the densities of its neighbours as an answer",
+    "A point label with the class average for the learner in the given model",
+    "The mean with the median only for the class in this case for prediction",
+    "Cluster centres with each other for the task as an answer for the class"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "A relative comparison replaces a single global cut-off.",
+   "explanation_ar": "المقارنة النسبية تُغني عن حد عام واحد."
+  },
+  {
+   "id": "q4",
+   "concept_id": "d10_lof_near_one",
+   "bloom_level": "Understand",
+   "question": "In local outlier factor interpretation, what does a value near one indicate?",
+   "question_ar": "في تفسير عامل الشذوذ المحلي، ماذا يدل قيمة قريبة من واحد؟",
+   "options": [
+    "A value in a denser region than neighbours for the learner",
+    "A missing data value in practice in the model for the task",
+    "Density similar to the surrounding neighbours as an answer",
+    "A guaranteed anomaly in practice in the model for the task"
+   ],
+   "options_ar": [
+    "قيمة في منطقة أكثف من جيرانها",
+    "قيمة بيانات مفقودة في النموذج",
+    "كثافة مشابهة للجيران المحيطين",
+    "شذوذاً مؤكداً للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "A value in a denser region than neighbours for the learner",
+    "A missing data value in practice in the model for the task",
+    "Density similar to the surrounding neighbours as an answer",
+    "A guaranteed anomaly in practice in the model for the task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The point fits its local neighbourhood well.",
+   "explanation_ar": "النقطة تناسب جوارها المحلي جيداً، لذا لا تُعد مرشحة للشذوذ."
+  },
+  {
+   "id": "q5",
+   "concept_id": "d10_lof_above_one",
+   "bloom_level": "Analyze",
+   "question": "In local outlier factor interpretation, what does a value well above one suggest?",
+   "question_ar": "في تفسير عامل الشذوذ المحلي، ماذا تقترح قيمة أعلى بكثير من واحد؟",
+   "options": [
+    "The point is the densest in the data in practice",
+    "The point may be an anomaly for the model output",
+    "The point is certainly normal in the given model",
+    "The point has no neighbours for the model output"
+   ],
+   "options_ar": [
+    "النقطة الأكثر كثافة في البيانات",
+    "قد تكون النقطة شاذة لهذه المهمة",
+    "النقطة طبيعية مؤكداً في النموذج",
+    "النقطة بلا جيران في هذا الإعداد"
+   ],
+   "options_en": [
+    "The point is the densest in the data in practice",
+    "The point may be an anomaly for the model output",
+    "The point is certainly normal in the given model",
+    "The point has no neighbours for the model output"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Its local density is much lower than that of nearby points.",
+   "explanation_ar": "كثافتها المحلية أقل بكثير من كثافة النقاط القريبة."
+  },
+  {
+   "id": "q6",
+   "concept_id": "d10_lof_below_one",
+   "bloom_level": "Analyze",
+   "question": "In local outlier factor interpretation, what does a value below one imply?",
+   "question_ar": "في تفسير عامل الشذوذ المحلي، ما الذي تعنيه قيمة أقل من واحد؟",
+   "options": [
+    "The point is the most anomalous in the set for the prediction task",
+    "The dataset has no clusters in the model for the task as an answer",
+    "The point has been deleted for the task as an answer for the class",
+    "The point lies in a denser region than its neighbours as an answer"
+   ],
+   "options_ar": [
+    "النقطة الأكثر شذوذاً في المجموعة للفئة",
+    "البيانات بلا تجمعات عملياً لهذه الحالة",
+    "النقطة حُذفت للتنبؤ عملياً لهذه الحالة",
+    "النقطة في منطقة أكثف من جيرانها كقاعدة"
+   ],
+   "options_en": [
+    "The point is the most anomalous in the set for the prediction task",
+    "The dataset has no clusters in the model for the task as an answer",
+    "The point has been deleted for the task as an answer for the class",
+    "The point lies in a denser region than its neighbours as an answer"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "A low factor places the point in a locally crowded area.",
+   "explanation_ar": "العامل المنخفض يضع النقطة في منطقة محلية مزدحمة."
+  },
+  {
+   "id": "q7",
+   "concept_id": "d10_lof_parameters",
+   "bloom_level": "Analyze",
+   "question": "In local outlier factor use, why do dataset and parameters matter?",
+   "question_ar": "في استخدام عامل الشذوذ المحلي، لماذا تهم البيانات والمعاملات؟",
+   "options": [
+    "The exact interpretation depends on them in practice",
+    "They are ignored after training for the model output",
+    "They convert the target into a class for the learner",
+    "They always remove all anomalies for the stated task"
+   ],
+   "options_ar": [
+    "لأن التفسير الدقيق يعتمد عليها كقاعدة",
+    "لأنها تُتجاهل بعد التدريب لهذه المهمة",
+    "لأنها تُحوّل الهدف إلى فئة في النموذج",
+    "لأنها تُزيل كل الشذوذات دائماً كقاعدة"
+   ],
+   "options_en": [
+    "The exact interpretation depends on them in practice",
+    "They are ignored after training for the model output",
+    "They convert the target into a class for the learner",
+    "They always remove all anomalies for the stated task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Neighbour choice changes the density comparison.",
+   "explanation_ar": "اختيار الجيران يُغيّر مقارنة الكثافة."
+  },
+  {
+   "id": "q8",
+   "concept_id": "d10_clustering_idea",
+   "bloom_level": "Understand",
+   "question": "In clustering-based anomaly detection, how are anomalies found?",
+   "question_ar": "في كشف الشذوذ القائم على التجميع، كيف تُوجد الشذوذات؟",
+   "options": [
+    "By deleting the densest cluster for the method in this setting",
+    "By taking the global mean only in this setting for the learner",
+    "By grouping similar points and checking membership or distance",
+    "By assigning a class to every point first for the model output"
+   ],
+   "options_ar": [
+    "بحذف التجمع الأكثر كثافة للتنبؤ عملياً لهذه الحالة للمقارنة",
+    "بأخذ المتوسط العام فقط لهذه المهمة في النموذج للتنبؤ عملياً",
+    "بتجميع النقاط المتشابهة وفحص الانتماء أو المسافة في النموذج",
+    "بتعيين فئة لكل نقطة أولاً كإجابة في هذه الحالة لهذه الطريقة"
+   ],
+   "options_en": [
+    "By deleting the densest cluster for the method in this setting",
+    "By taking the global mean only in this setting for the learner",
+    "By grouping similar points and checking membership or distance",
+    "By assigning a class to every point first for the model output"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Points outside meaningful groups become candidates.",
+   "explanation_ar": "النقاط خارج المجموعات ذات المعنى تصبح مرشحة."
+  },
+  {
+   "id": "q9",
+   "concept_id": "d10_cluster_flag",
+   "bloom_level": "Apply",
+   "question": "In the customer clustering example, which customer is flagged?",
+   "question_ar": "في مثال تجميع العملاء، أي عميل يُعلَّم؟",
+   "options": [
+    "The customer with the lowest index in the given model",
+    "One located far from all spending groups as an answer",
+    "One at the centre of a spending group for the learner",
+    "Every customer in the same group for the model output"
+   ],
+   "options_ar": [
+    "العميل بأقل رقم تسلسلي في هذا الإعداد",
+    "عميل يقع بعيداً عن كل مجموعات الإنفاق",
+    "عميل في مركز مجموعة إنفاق لهذه المهمة",
+    "كل عميل في المجموعة نفسها لهذه المهمة"
+   ],
+   "options_en": [
+    "The customer with the lowest index in the given model",
+    "One located far from all spending groups as an answer",
+    "One at the centre of a spending group for the learner",
+    "Every customer in the same group for the model output"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Distance from every cluster makes the case unusual.",
+   "explanation_ar": "البُعد عن كل تجمع يجعل الحالة غير معتادة."
+  },
+  {
+   "id": "q10",
+   "concept_id": "d10_clustering_algorithms",
+   "bloom_level": "Remember",
+   "question": "In clustering-based anomaly detection, which algorithms are named?",
+   "question_ar": "في كشف الشذوذ القائم على التجميع، أي خوارزميات تُذكر؟",
+   "options": [
+    "Linear regression, lasso, and ridge for the prediction task",
+    "Naive Bayes, logistic regression, and trees for the learner",
+    "Apriori, FP-growth, and sequence growth for the stated task",
+    "K-means, DBSCAN, and hierarchical clustering for the method"
+   ],
+   "options_ar": [
+    "الانحدار الخطي ولاسو وريدج في النموذج للتنبؤ عملياً",
+    "بايز الساذج والانحدار اللوجستي والأشجار لهذه المهمة",
+    "أبريوري ونمو الأنماط المتكررة ونمو التسلسلات كقاعدة",
+    "ك-ميديات ودي بي سكان والتجميع الهرمي في هذا الإعداد"
+   ],
+   "options_en": [
+    "Linear regression, lasso, and ridge for the prediction task",
+    "Naive Bayes, logistic regression, and trees for the learner",
+    "Apriori, FP-growth, and sequence growth for the stated task",
+    "K-means, DBSCAN, and hierarchical clustering for the method"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Each grouping method can expose points outside its groups.",
+   "explanation_ar": "كل طريقة تجميع يمكنها كشف نقاط خارج مجموعاتها."
+  }
+ ]
+}

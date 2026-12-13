@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "03_Data_Mining",
+ "subject_title": "تنقيب البيانات",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.م.د. أحمد شاكر عبد الرضا",
+ "instructor": "Asst. Prof. Dr. Ahmed Shakir Abd Al-Rida",
+ "subject": "03_Data_Mining",
+ "quiz_id": "Quiz_Ch10_T08_Evaluation_Metrics",
+ "topic": "Anomaly detection evaluation metrics",
+ "topic_ar": "مقاييس تقييم كشف الشذوذ",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "d10_rarity_challenge",
+   "bloom_level": "Understand",
+   "question": "In anomaly detection evaluation, why is assessment difficult?",
+   "question_ar": "في تقييم كشف الشذوذ، لماذا يصعب التقييم؟",
+   "options": [
+    "The model never produces predictions for the method",
+    "Anomalous observations are usually rare in practice",
+    "Every observation has the same label for the method",
+    "There are too many anomalies to count for the class"
+   ],
+   "options_ar": [
+    "لأن النموذج لا يُنتج تنبؤات في النموذج",
+    "لأن الملاحظات الشاذة نادرة عادةً للفئة",
+    "لأن كل ملاحظة تحمل التسمية نفسها للفئة",
+    "لأن الشذوذات كثيرة جداً في هذا الإعداد"
+   ],
+   "options_en": [
+    "The model never produces predictions for the method",
+    "Anomalous observations are usually rare in practice",
+    "Every observation has the same label for the method",
+    "There are too many anomalies to count for the class"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Rarity makes balanced labelled test sets hard to obtain.",
+   "explanation_ar": "الندرة تجعل مجموعات الاختبار الموسومة المتوازنة صعبة."
+  },
+  {
+   "id": "q2",
+   "concept_id": "d10_true_positive",
+   "bloom_level": "Understand",
+   "question": "In anomaly evaluation, which confusion-matrix cell records a correct detection of the rare class?",
+   "question_ar": "في تقييم كشف الشذوذ، أي خلية في مصفوفة الالتباس تسجّل اكتشافاً صحيحاً للفئة النادرة؟",
+   "options": [
+    "A normal case correctly identified as normal in practice",
+    "A normal case flagged as anomalous in the training stage",
+    "An anomaly missed by the model in the model for the task",
+    "An anomaly correctly identified as anomalous in practice"
+   ],
+   "options_ar": [
+    "حالة طبيعية صُنِّفت بشكل صحيح كطبيعية للفئة",
+    "حالة طبيعية أُعلنت شذوذاً في النموذج للتنبؤ",
+    "شذوذ أفلت من النموذج لهذه المهمة في النموذج",
+    "شذوذ صُنِّف بشكل صحيح كشذوذ للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "A normal case correctly identified as normal in practice",
+    "A normal case flagged as anomalous in the training stage",
+    "An anomaly missed by the model in the model for the task",
+    "An anomaly correctly identified as anomalous in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "It counts correct detections of the rare class.",
+   "explanation_ar": "يُحصي الاكتشافات الصحيحة للفئة النادرة."
+  },
+  {
+   "id": "q3",
+   "concept_id": "d10_true_negative",
+   "bloom_level": "Understand",
+   "question": "In anomaly evaluation, which outcome is counted when the system leaves a normal case unflagged?",
+   "question_ar": "في تقييم كشف الشذوذ، أي نتيجة تُحصى حين يترك النظام حالة طبيعية بلا تنبيه؟",
+   "options": [
+    "A normal observation correctly identified as normal in practice",
+    "An anomaly correctly identified as anomalous in the given model",
+    "A normal observation flagged as anomalous in the training stage",
+    "An anomaly treated as normal for the learner in the given model"
+   ],
+   "options_ar": [
+    "ملاحظة طبيعية صُنِّفت بشكل صحيح كطبيعية للفئة",
+    "شذوذ صُنِّف بشكل صحيح كشذوذ في النموذج للتنبؤ",
+    "ملاحظة طبيعية أُعلنت شذوذاً في النموذج للتنبؤ",
+    "شذوذ عُومل كطبيعي لهذه الحالة للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "A normal observation correctly identified as normal in practice",
+    "An anomaly correctly identified as anomalous in the given model",
+    "A normal observation flagged as anomalous in the training stage",
+    "An anomaly treated as normal for the learner in the given model"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "It counts correct acceptance of ordinary behaviour.",
+   "explanation_ar": "يُحصي القبول الصحيح للسلوك العادي، فيُظهر كم حالة طبيعية لم تُعلَن شذوذاً."
+  },
+  {
+   "id": "q4",
+   "concept_id": "d10_false_positive",
+   "bloom_level": "Understand",
+   "question": "In anomaly evaluation, which cell counts an ordinary case incorrectly raised as an alert?",
+   "question_ar": "في تقييم كشف الشذوذ، أي خلية تُحصي حالة عادية رُفعت خطأً إلى تنبيه؟",
+   "options": [
+    "An anomaly correctly ignored for this particular task",
+    "A normal observation correctly ignored for the method",
+    "A normal observation incorrectly flagged as anomalous",
+    "An anomaly correctly detected for the prediction task"
+   ],
+   "options_ar": [
+    "شذوذ تُجوهل بشكل صحيح لهذه المهمة في النموذج",
+    "ملاحظة طبيعية تُجوهلت بشكل صحيح لهذه الطريقة",
+    "ملاحظة طبيعية أُعلنت شذوذاً خطأً لهذه المهمة",
+    "شذوذ كُشف بشكل صحيح في النموذج للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "An anomaly correctly ignored for this particular task",
+    "A normal observation correctly ignored for the method",
+    "A normal observation incorrectly flagged as anomalous",
+    "An anomaly correctly detected for the prediction task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Too many of these create alert fatigue for operators.",
+   "explanation_ar": "كثرة هذه الحالات تُنهك المشغّلين بكثرة التنبيهات."
+  },
+  {
+   "id": "q5",
+   "concept_id": "d10_false_negative",
+   "bloom_level": "Understand",
+   "question": "In anomaly evaluation, which cell counts a real anomaly that the system failed to raise?",
+   "question_ar": "في تقييم كشف الشذوذ، أي خلية تُحصي شذوذاً حقيقياً لم يُطلق النظام له تنبيهاً؟",
+   "options": [
+    "A normal case flagged as anomalous in the given model",
+    "An anomaly incorrectly treated as normal as an answer",
+    "A normal case correctly accepted for the model output",
+    "An anomaly correctly detected for the prediction task"
+   ],
+   "options_ar": [
+    "حالة طبيعية أُعلنت شذوذاً للمقارنة",
+    "شذوذ عُومل كطبيعي خطأً لهذه المهمة",
+    "حالة طبيعية قُبلت بشكل صحيح كقاعدة",
+    "شذوذ كُشف بشكل صحيح في هذا الإعداد"
+   ],
+   "options_en": [
+    "A normal case flagged as anomalous in the given model",
+    "An anomaly incorrectly treated as normal as an answer",
+    "A normal case correctly accepted for the model output",
+    "An anomaly correctly detected for the prediction task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "These are the missed events in a monitoring system.",
+   "explanation_ar": "هذه هي الأحداث التي أفلتت من نظام المراقبة."
+  },
+  {
+   "id": "q6",
+   "concept_id": "d10_accuracy_metric",
+   "bloom_level": "Understand",
+   "question": "In anomaly evaluation, what does accuracy measure?",
+   "question_ar": "في تقييم كشف الشذوذ، ماذا تقيس الدقة الكلية؟",
+   "options": [
+    "The share of detected anomalies that are real in the training stage",
+    "The share of real anomalies that are found for this particular task",
+    "The balance between precision and recall as an answer for the class",
+    "The proportion of all observations classified correctly in practice"
+   ],
+   "options_ar": [
+    "نسبة الشذوذات المكتشفة الحقيقية لهذه الطريقة",
+    "نسبة الشذوذات الحقيقية التي وُجدت في النموذج",
+    "التوازن بين الضبط والاستدعاء للمقارنة كإجابة",
+    "نسبة كل الملاحظات المُصنَّفة بشكل صحيح للفئة"
+   ],
+   "options_en": [
+    "The share of detected anomalies that are real in the training stage",
+    "The share of real anomalies that are found for this particular task",
+    "The balance between precision and recall as an answer for the class",
+    "The proportion of all observations classified correctly in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "All four confusion-matrix cells contribute to it.",
+   "explanation_ar": "كل خلايا مصفوفة الالتباس الأربع تُسهم فيها."
+  },
+  {
+   "id": "q7",
+   "concept_id": "d10_precision_metric",
+   "bloom_level": "Understand",
+   "question": "In anomaly metrics, what does the ratio of genuine alerts to all alerts describe?",
+   "question_ar": "في مقاييس كشف الشذوذ، ماذا تصف نسبة التنبيهات الحقيقية إلى كل التنبيهات؟",
+   "options": [
+    "How many flagged observations are genuinely anomalous",
+    "How many actual anomalies are detected for the method",
+    "How many normal cases are accepted in the given model",
+    "How often the model is correct overall for the method"
+   ],
+   "options_ar": [
+    "كم من الملاحظات المُعلَنة شاذة فعلاً كقاعدة",
+    "كم من الشذوذات الحقيقية كُشفت للتنبؤ عملياً",
+    "كم من الحالات الطبيعية قُبلت في هذا الإعداد",
+    "كم مرة يكون النموذج صحيحاً إجمالاً للمقارنة"
+   ],
+   "options_en": [
+    "How many flagged observations are genuinely anomalous",
+    "How many actual anomalies are detected for the method",
+    "How many normal cases are accepted in the given model",
+    "How often the model is correct overall for the method"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "It focuses on the quality of the alerts raised.",
+   "explanation_ar": "يركّز على جودة التنبيهات المُطلقة، أي كم منها يمثل شذوذاً حقيقياً."
+  },
+  {
+   "id": "q8",
+   "concept_id": "d10_recall_metric",
+   "bloom_level": "Understand",
+   "question": "In anomaly metrics, what does the share of discovered anomalies among all real anomalies describe?",
+   "question_ar": "في مقاييس كشف الشذوذ، ماذا تصف نسبة الشذوذات المكتشفة من كل الشذوذات الحقيقية؟",
+   "options": [
+    "How many normal cases are correctly accepted in the given model",
+    "How fast the model trains in practice in the model for the task",
+    "How many actual anomalies are correctly detected for the method",
+    "How many flagged cases are truly anomalous for the model output"
+   ],
+   "options_ar": [
+    "كم من الحالات الطبيعية قُبلت بشكل صحيح كقاعدة",
+    "سرعة تدريب النموذج في هذه الحالة لهذه الطريقة",
+    "كم من الشذوذات الحقيقية كُشفت بشكل صحيح للفئة",
+    "كم من الحالات المُعلَنة شاذة فعلاً في النموذج"
+   ],
+   "options_en": [
+    "How many normal cases are correctly accepted in the given model",
+    "How fast the model trains in practice in the model for the task",
+    "How many actual anomalies are correctly detected for the method",
+    "How many flagged cases are truly anomalous for the model output"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "It is also known as sensitivity in evaluation.",
+   "explanation_ar": "يُسمى أيضاً الحساسية، لأنه يركّز على اكتشاف أكبر عدد من الشذوذات الحقيقية."
+  },
+  {
+   "id": "q9",
+   "concept_id": "d10_f1_metric",
+   "bloom_level": "Understand",
+   "question": "In anomaly evaluation, what does the F-one score combine?",
+   "question_ar": "في تقييم كشف الشذوذ، ما الذي يدمجه مقياس إف ون؟",
+   "options": [
+    "The number of features and rows for prediction for the method",
+    "Precision and recall through their harmonic mean as an answer",
+    "Accuracy and specificity by addition for this particular task",
+    "Only true negatives for the class in this case for prediction"
+   ],
+   "options_ar": [
+    "عدد الخصائص والصفوف في النموذج للتنبؤ",
+    "الضبط والاستدعاء عبر المتوسط التوافقي",
+    "الدقة الكلية والنوعية بالجمع للمقارنة",
+    "السلبيات الحقيقية فقط للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "The number of features and rows for prediction for the method",
+    "Precision and recall through their harmonic mean as an answer",
+    "Accuracy and specificity by addition for this particular task",
+    "Only true negatives for the class in this case for prediction"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "It gives a single score when both alert quality and coverage matter.",
+   "explanation_ar": "يُعطي درجة واحدة حين تهم جودة التنبيه وتغطيته معاً."
+  },
+  {
+   "id": "q10",
+   "concept_id": "d10_specificity_metric",
+   "bloom_level": "Understand",
+   "question": "In anomaly metrics, what does the correct-normal share among all normal cases describe?",
+   "question_ar": "في مقاييس كشف الشذوذ، ماذا تصف نسبة الحالات الطبيعية المصنّفة صحيحاً من كل الحالات الطبيعية؟",
+   "options": [
+    "How many anomalies are correctly found for the method",
+    "How many alerts are genuine in the model for the task",
+    "How many records are missing for this particular task",
+    "How many normal observations are correctly identified"
+   ],
+   "options_ar": [
+    "كم من الشذوذات وُجدت بشكل صحيح في النموذج للتنبؤ",
+    "كم من التنبيهات حقيقية للتنبؤ عملياً لهذه الحالة",
+    "كم من السجلات مفقودة لهذه الحالة للمقارنة كإجابة",
+    "كم من الملاحظات الطبيعية صُنِّفت بشكل صحيح للفئة"
+   ],
+   "options_en": [
+    "How many anomalies are correctly found for the method",
+    "How many alerts are genuine in the model for the task",
+    "How many records are missing for this particular task",
+    "How many normal observations are correctly identified"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "It complements recall by focusing on the normal class.",
+   "explanation_ar": "تُكمّل الاستدعاء بالتركيز على الفئة الطبيعية."
+  }
+ ]
+}

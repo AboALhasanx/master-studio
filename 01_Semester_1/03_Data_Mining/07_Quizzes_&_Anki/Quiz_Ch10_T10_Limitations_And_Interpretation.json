@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "03_Data_Mining",
+ "subject_title": "تنقيب البيانات",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.م.د. أحمد شاكر عبد الرضا",
+ "instructor": "Asst. Prof. Dr. Ahmed Shakir Abd Al-Rida",
+ "subject": "03_Data_Mining",
+ "quiz_id": "Quiz_Ch10_T10_Limitations_And_Interpretation",
+ "topic": "Limitations and interpretation of anomaly detection",
+ "topic_ar": "حدود كشف الشذوذ وتفسيره",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "d10_limited_labels",
+   "bloom_level": "Analyze",
+   "question": "In anomaly detection practice, why are labelled test sets hard to build?",
+   "question_ar": "في تطبيق كشف الشذوذ، لماذا يصعب بناء مجموعات اختبار موسومة؟",
+   "options": [
+    "The model refuses to use labelled data as an answer for the class",
+    "Anomalies are rare and may be missing from the labels in practice",
+    "Every observation is already labelled as anomalous for the method",
+    "Labels are generated automatically for every point for the method"
+   ],
+   "options_ar": [
+    "لأن النموذج يرفض استخدام البيانات الموسومة للمقارنة",
+    "لأن الشذوذات نادرة وقد تكون غائبة عن التسميات للفئة",
+    "لأن كل ملاحظة موسومة كشذوذ في النموذج للتنبؤ عملياً",
+    "لأن التسميات تُولَّد تلقائياً لكل نقطة لهذه الطريقة"
+   ],
+   "options_en": [
+    "The model refuses to use labelled data as an answer for the class",
+    "Anomalies are rare and may be missing from the labels in practice",
+    "Every observation is already labelled as anomalous for the method",
+    "Labels are generated automatically for every point for the method"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Rarity limits both training and validation coverage.",
+   "explanation_ar": "الندرة تُقيّد التدريب والتحقق معاً."
+  },
+  {
+   "id": "q2",
+   "concept_id": "d10_false_alarm_limit",
+   "bloom_level": "Analyze",
+   "question": "In anomaly detection, which limitation describes normal cases being flagged?",
+   "question_ar": "في كشف الشذوذ، أي حدّ يصف إعلان حالات طبيعية كشذوذ؟",
+   "options": [
+    "No observation is ever flagged in this setting for the learner",
+    "Every anomaly is found perfectly for prediction for the method",
+    "The dataset becomes larger for the prediction task in practice",
+    "Some normal observations are incorrectly flagged for the class"
+   ],
+   "options_ar": [
+    "لا تُعلَن أي ملاحظة أبداً للمقارنة كإجابة",
+    "كُل شذوذ يُوجد تماماً لهذه الطريقة كقاعدة",
+    "تصبح البيانات أكبر لهذه المهمة في النموذج",
+    "بعض الملاحظات الطبيعية تُعلَن شذوذاً خطأً"
+   ],
+   "options_en": [
+    "No observation is ever flagged in this setting for the learner",
+    "Every anomaly is found perfectly for prediction for the method",
+    "The dataset becomes larger for the prediction task in practice",
+    "Some normal observations are incorrectly flagged for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "False positives reduce trust in the alert stream.",
+   "explanation_ar": "الإيجابيات الخاطئة تُقلّل الثقة في دفق التنبيهات."
+  },
+  {
+   "id": "q3",
+   "concept_id": "d10_threshold_limit",
+   "bloom_level": "Analyze",
+   "question": "In anomaly detection, why is choosing a suitable threshold difficult?",
+   "question_ar": "في كشف الشذوذ، لماذا يصعب اختيار حد مناسب؟",
+   "options": [
+    "The cut-off trades missed anomalies against false alarms for the class",
+    "There is never any choice involved for the prediction task in practice",
+    "Thresholds apply only to categorical features for this particular task",
+    "The threshold is fixed for every dataset for prediction for the method"
+   ],
+   "options_ar": [
+    "لأن الحد يوازن بين تفويت الشذوذ والإنذارات الخاطئة للفئة",
+    "لأنه لا يوجد أي اختيار كإجابة في هذه الحالة لهذه الطريقة",
+    "لأن الحدود تنطبق على الخصائص الفئوية فقط للمقارنة كإجابة",
+    "لأن الحد ثابت لكل البيانات لهذه المهمة في النموذج للتنبؤ"
+   ],
+   "options_en": [
+    "The cut-off trades missed anomalies against false alarms for the class",
+    "There is never any choice involved for the prediction task in practice",
+    "Thresholds apply only to categorical features for this particular task",
+    "The threshold is fixed for every dataset for prediction for the method"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Different applications tolerate different error balances.",
+   "explanation_ar": "التطبيقات المختلفة تحتمل توازنات أخطاء مختلفة."
+  },
+  {
+   "id": "q4",
+   "concept_id": "d10_compute_limit",
+   "bloom_level": "Understand",
+   "question": "In anomaly detection, which limitation concerns large datasets?",
+   "question_ar": "في كشف الشذوذ، أي حدّ يخص مجموعات البيانات الكبيرة؟",
+   "options": [
+    "They cannot contain any anomalies in practice in the model for the task",
+    "They remove the need for parameters for the prediction task in practice",
+    "They may require significant computational resources in the given model",
+    "They are always too small to analyse for the learner in the given model"
+   ],
+   "options_ar": [
+    "لا يمكن أن تحتوي شذوذات للمقارنة كإجابة",
+    "تُلغي الحاجة إلى المعاملات لهذه الطريقة",
+    "قد تتطلب موارد حسابية كبيرة لهذه المهمة",
+    "هي دائماً صغيرة جداً للتحليل في النموذج"
+   ],
+   "options_en": [
+    "They cannot contain any anomalies in practice in the model for the task",
+    "They remove the need for parameters for the prediction task in practice",
+    "They may require significant computational resources in the given model",
+    "They are always too small to analyse for the learner in the given model"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Distance and neighbourhood calculations can be costly at scale.",
+   "explanation_ar": "حسابات المسافة والجوار قد تكون مكلفة عند الكبر."
+  },
+  {
+   "id": "q5",
+   "concept_id": "d10_noise_limit",
+   "bloom_level": "Understand",
+   "question": "In anomaly detection, which limitation concerns noise sensitivity?",
+   "question_ar": "في كشف الشذوذ، أي حدّ يخص الحساسية للضجيج؟",
+   "options": [
+    "Noise converts the target to a class for the learner",
+    "Some algorithms are sensitive to noise for the class",
+    "No algorithm ever reacts to noise in the given model",
+    "Noise always improves the model for the model output"
+   ],
+   "options_ar": [
+    "الضجيج يحوّل الهدف إلى فئة للمقارنة",
+    "بعض الخوارزميات حساسة للضجيج كقاعدة",
+    "لا خوارزمية تتفاعل مع الضجيج كقاعدة",
+    "الضجيج يُحسّن النموذج دائماً كقاعدة"
+   ],
+   "options_en": [
+    "Noise converts the target to a class for the learner",
+    "Some algorithms are sensitive to noise for the class",
+    "No algorithm ever reacts to noise in the given model",
+    "Noise always improves the model for the model output"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Noise can be mistaken for a genuine anomaly.",
+   "explanation_ar": "قد يُؤخذ الضجيج على أنه شذوذ حقيقي."
+  },
+  {
+   "id": "q6",
+   "concept_id": "d10_scaling_limit",
+   "bloom_level": "Understand",
+   "question": "In anomaly detection, which limitation concerns feature scaling?",
+   "question_ar": "في كشف الشذوذ، أي حدّ يخص تحجيم الخصائص؟",
+   "options": [
+    "Scaling is forbidden in every method in practice",
+    "All algorithms ignore scales for the stated task",
+    "Scaling creates the anomaly labels for the class",
+    "Some algorithms are sensitive to feature scaling"
+   ],
+   "options_ar": [
+    "التحجيم ممنوع في كل طريقة في النموذج",
+    "كل الخوارزميات تتجاهل المقاييس للفئة",
+    "التحجيم يُنشئ تسميات الشذوذ للمقارنة",
+    "بعض الخوارزميات حساسة لتحجيم الخصائص"
+   ],
+   "options_en": [
+    "Scaling is forbidden in every method in practice",
+    "All algorithms ignore scales for the stated task",
+    "Scaling creates the anomaly labels for the class",
+    "Some algorithms are sensitive to feature scaling"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Distance-based methods especially depend on comparable scales.",
+   "explanation_ar": "الطرق القائمة على المسافة تعتمد خصوصاً على مقاييس متقاربة."
+  },
+  {
+   "id": "q7",
+   "concept_id": "d10_not_error",
+   "bloom_level": "Evaluate",
+   "question": "In anomaly detection, why is an anomaly not automatically an error?",
+   "question_ar": "في كشف الشذوذ، لماذا لا يكون الشذوذ خطأً تلقائياً؟",
+   "options": [
+    "It may be a genuine but rare legitimate observation for the class",
+    "Every anomaly is always fraudulent for the method in this setting",
+    "Anomalies never occur in real data for the method in this setting",
+    "The model cannot detect legitimate values for the prediction task"
+   ],
+   "options_ar": [
+    "قد يكون ملاحظة مشروعة لكنها نادرة في هذا الإعداد",
+    "كل شذوذ احتيالي دائماً للتنبؤ عملياً لهذه الحالة",
+    "الشذوذات لا تحدث في البيانات الواقعية في النموذج",
+    "النموذج لا يمكنه كشف القيم المشروعة لهذه الطريقة"
+   ],
+   "options_en": [
+    "It may be a genuine but rare legitimate observation for the class",
+    "Every anomaly is always fraudulent for the method in this setting",
+    "Anomalies never occur in real data for the method in this setting",
+    "The model cannot detect legitimate values for the prediction task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Interpretation requires context and investigation.",
+   "explanation_ar": "التفسير يحتاج إلى سياق وتحقيق قبل وصف الملاحظة بأنها خطأ أو احتيال."
+  },
+  {
+   "id": "q8",
+   "concept_id": "d10_investigation_needed",
+   "bloom_level": "Evaluate",
+   "question": "In anomaly detection, what should follow a flagged unusual record?",
+   "question_ar": "في كشف الشذوذ، ما الذي يجب أن يتبع السجل غير المعتاد المُعلَن؟",
+   "options": [
+    "Automatic deletion from the dataset for the class",
+    "Assuming the model is always wrong for the method",
+    "Further investigation before drawing a conclusion",
+    "Immediate punishment without review for the class"
+   ],
+   "options_ar": [
+    "حذف تلقائي من البيانات في النموذج للتنبؤ",
+    "افتراض أن النموذج مخطئ دائماً في النموذج",
+    "مزيد من التحقيق قبل استنتاج نهائي كقاعدة",
+    "عقاب فوري بلا مراجعة لهذه الطريقة كقاعدة"
+   ],
+   "options_en": [
+    "Automatic deletion from the dataset for the class",
+    "Assuming the model is always wrong for the method",
+    "Further investigation before drawing a conclusion",
+    "Immediate punishment without review for the class"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The flag is a prompt for review, not a verdict.",
+   "explanation_ar": "التنبيه حافز للمراجعة، لا حكم نهائي."
+  },
+  {
+   "id": "q9",
+   "concept_id": "d10_parameters_limit",
+   "bloom_level": "Analyze",
+   "question": "In local outlier factor use, why can parameter choices affect results?",
+   "question_ar": "في استخدام عامل الشذوذ المحلي، لماذا تؤثر اختيارات المعاملات في النتائج؟",
+   "options": [
+    "Parameters convert targets into classes in this case for prediction for the method",
+    "Neighbourhood definitions change the local density comparison for the model output",
+    "Parameters are never used after training for the class in this case for prediction",
+    "The algorithm has no parameters at all in this comparison for this particular task"
+   ],
+   "options_ar": [
+    "لأن المعاملات تُحوّل الأهداف إلى فئات في هذا الإعداد",
+    "لأن تعريف الجوار يُغيّر مقارنة الكثافة المحلية للفئة",
+    "لأن المعاملات لا تُستخدم بعد التدريب للمقارنة كإجابة",
+    "لأن الخوارزمية بلا معاملات إطلاقاً في النموذج للتنبؤ"
+   ],
+   "options_en": [
+    "Parameters convert targets into classes in this case for prediction for the method",
+    "Neighbourhood definitions change the local density comparison for the model output",
+    "Parameters are never used after training for the class in this case for prediction",
+    "The algorithm has no parameters at all in this comparison for this particular task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The exact interpretation depends on data and settings.",
+   "explanation_ar": "التفسير الدقيق يعتمد على البيانات والإعدادات."
+  },
+  {
+   "id": "q10",
+   "concept_id": "d10_balanced_view",
+   "bloom_level": "Evaluate",
+   "question": "In anomaly detection, how should the overall value of the task be judged?",
+   "question_ar": "في كشف الشذوذ، كيف يُحكم على القيمة الإجمالية للمهمة؟",
+   "options": [
+    "Useful only when every alert is correct in the model for the task",
+    "Useless because anomalies are rare for the method in this setting",
+    "Guaranteed to replace all human judgement for the prediction task",
+    "Useful for risk and insight, but requiring careful interpretation"
+   ],
+   "options_ar": [
+    "مفيدة فقط حين كل تنبيه صحيح لهذه الطريقة كقاعدة",
+    "عديمة الفائدة لأن الشذوذات نادرة في هذا الإعداد",
+    "مضمونة لتحل محل كل الحكم البشري للمقارنة كإجابة",
+    "مفيدة للمخاطر والرؤى، لكنها تحتاج تفسيراً حذراً"
+   ],
+   "options_en": [
+    "Useful only when every alert is correct in the model for the task",
+    "Useless because anomalies are rare for the method in this setting",
+    "Guaranteed to replace all human judgement for the prediction task",
+    "Useful for risk and insight, but requiring careful interpretation"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Benefits are real, yet false alarms and rarity limit certainty.",
+   "explanation_ar": "الفوائد حقيقية، لكن الإنذارات الخاطئة والندرة تُقيّد اليقين."
+  }
+ ]
+}

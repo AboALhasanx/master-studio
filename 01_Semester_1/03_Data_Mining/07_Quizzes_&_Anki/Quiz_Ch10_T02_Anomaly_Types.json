@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "03_Data_Mining",
+ "subject_title": "تنقيب البيانات",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.م.د. أحمد شاكر عبد الرضا",
+ "instructor": "Asst. Prof. Dr. Ahmed Shakir Abd Al-Rida",
+ "subject": "03_Data_Mining",
+ "quiz_id": "Quiz_Ch10_T02_Anomaly_Types",
+ "topic": "Point, contextual, and collective anomalies",
+ "topic_ar": "الشذوذات النقطية والسياقية والجماعية",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "d10_point_definition",
+   "bloom_level": "Understand",
+   "question": "In anomaly types, what is a point anomaly?",
+   "question_ar": "في أنواع الشذوذ، ما الشذوذ النقطي؟",
+   "options": [
+    "A record created by a clustering algorithm for the prediction task",
+    "One data record that differs strongly from the others as an answer",
+    "A group of records that is jointly unusual for the prediction task",
+    "A record that is unusual only in a given season in the given model"
+   ],
+   "options_ar": [
+    "سجل أنشأته خوارزمية تجميع في النموذج",
+    "سجل بيانات واحد يختلف بقوة عن الباقي",
+    "مجموعة سجلات غير معتادة مجتمعة للفئة",
+    "سجل غير معتاد في موسم معين فقط للفئة"
+   ],
+   "options_en": [
+    "A record created by a clustering algorithm for the prediction task",
+    "One data record that differs strongly from the others as an answer",
+    "A group of records that is jointly unusual for the prediction task",
+    "A record that is unusual only in a given season in the given model"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The comparison is made against the remaining individual records.",
+   "explanation_ar": "تُقارَن الملاحظة ببقية السجلات الفردية."
+  },
+  {
+   "id": "q2",
+   "concept_id": "d10_point_example",
+   "bloom_level": "Apply",
+   "question": "In the examination-score example, which score illustrates a point anomaly?",
+   "question_ar": "في مثال درجات الامتحان، أي درجة تمثل شذوذاً نقطياً؟",
+   "options": [
+    "Every score inside the tight cluster for the method",
+    "The average of the clustered scores for the learner",
+    "The number of students in the class for the learner",
+    "One score far below a tight cluster of other scores"
+   ],
+   "options_ar": [
+    "كل الدرجات داخل المجموعة المتقاربة في النموذج",
+    "متوسط الدرجات في المجموعة لهذه الطريقة كقاعدة",
+    "عدد الطلاب في الصف في هذه الحالة لهذه الطريقة",
+    "درجة واحدة أدنى بكثير من مجموعة درجات متقاربة"
+   ],
+   "options_en": [
+    "Every score inside the tight cluster for the method",
+    "The average of the clustered scores for the learner",
+    "The number of students in the class for the learner",
+    "One score far below a tight cluster of other scores"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "One isolated value is compared with many similar values.",
+   "explanation_ar": "تُقارَن قيمة معزولة بقيم كثيرة متشابهة."
+  },
+  {
+   "id": "q3",
+   "concept_id": "d10_point_applications",
+   "bloom_level": "Remember",
+   "question": "In anomaly detection, where are point anomalies applied?",
+   "question_ar": "في كشف الشذوذ، أين تُطبَّق الشذوذات النقطية؟",
+   "options": [
+    "Unusual transactions, incorrect scores, and abnormal medical readings",
+    "Only grouping customers into spending tiers in the model for the task",
+    "Only forecasting continuous sales for the prediction task in practice",
+    "Only counting network packets for the task as an answer for the class"
+   ],
+   "options_ar": [
+    "المعاملات غير المعتادة والدرجات الخاطئة والقراءات الطبية غير الطبيعية",
+    "تجميع العملاء في مستويات إنفاق فقط للتنبؤ عملياً لهذه الحالة للمقارنة",
+    "التنبؤ بالمبيعات المستمرة فقط كقاعدة للفئة في هذا الإعداد لهذه المهمة",
+    "عدّ حزم الشبكة فقط كقاعدة للفئة في هذا الإعداد لهذه المهمة في النموذج"
+   ],
+   "options_en": [
+    "Unusual transactions, incorrect scores, and abnormal medical readings",
+    "Only grouping customers into spending tiers in the model for the task",
+    "Only forecasting continuous sales for the prediction task in practice",
+    "Only counting network packets for the task as an answer for the class"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Each application looks for a single suspicious observation.",
+   "explanation_ar": "كل تطبيق يبحث عن ملاحظة واحدة مشبوهة."
+  },
+  {
+   "id": "q4",
+   "concept_id": "d10_contextual_definition",
+   "bloom_level": "Understand",
+   "question": "In anomaly taxonomy, when does a record count as context-dependent rather than globally odd?",
+   "question_ar": "في تصنيف الشذوذ، متى يُعد السجل مرتبطاً بالسياق بدل كونه غريباً بشكل عام؟",
+   "options": [
+    "A sequence of records that is jointly unusual for the prediction task",
+    "A record produced by a statistical formula as an answer for the class",
+    "A record unusual in one context but normal in another for the learner",
+    "A record different from every other record always for the stated task"
+   ],
+   "options_ar": [
+    "تسلسل سجلات غير معتاد مجتمعاً للتنبؤ عملياً لهذه الحالة للمقارنة",
+    "سجل نتج عن صيغة إحصائية كإجابة في هذه الحالة لهذه الطريقة كقاعدة",
+    "سجل غير معتاد في سياق لكنه طبيعي في آخر في النموذج للتنبؤ عملياً",
+    "سجل يختلف عن الباقي دائماً في هذا الإعداد لهذه المهمة في النموذج"
+   ],
+   "options_en": [
+    "A sequence of records that is jointly unusual for the prediction task",
+    "A record produced by a statistical formula as an answer for the class",
+    "A record unusual in one context but normal in another for the learner",
+    "A record different from every other record always for the stated task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The same value can be classified differently as context changes.",
+   "explanation_ar": "القيمة نفسها قد تُصنَّف بشكل مختلف بتغيّر السياق."
+  },
+  {
+   "id": "q5",
+   "concept_id": "d10_context_factors",
+   "bloom_level": "Remember",
+   "question": "In contextual anomaly detection, which factors define the context?",
+   "question_ar": "في كشف الشذوذ السياقي، أي عوامل تُعرّف السياق؟",
+   "options": [
+    "Only the model coefficients in this case for prediction",
+    "Time, location, season, and user behaviour as an answer",
+    "Only the number of attributes in the model for the task",
+    "Only the largest value observed for the prediction task"
+   ],
+   "options_ar": [
+    "معاملات النموذج فقط للتنبؤ عملياً لهذه الحالة",
+    "الزمن والمكان والموسم وسلوك المستخدم للمقارنة",
+    "عدد الخصائص فقط لهذه المهمة في النموذج للتنبؤ",
+    "أكبر قيمة ملاحظة فقط في النموذج للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "Only the model coefficients in this case for prediction",
+    "Time, location, season, and user behaviour as an answer",
+    "Only the number of attributes in the model for the task",
+    "Only the largest value observed for the prediction task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Contextual judgements depend on these surrounding conditions.",
+   "explanation_ar": "الأحكام السياقية تعتمد على هذه الظروف المحيطة."
+  },
+  {
+   "id": "q6",
+   "concept_id": "d10_contextual_example",
+   "bloom_level": "Apply",
+   "question": "In the temperature example, why is a high reading context-dependent?",
+   "question_ar": "في مثال درجة الحرارة، لماذا تعتمد القراءة المرتفعة على السياق؟",
+   "options": [
+    "It is always anomalous regardless of season in the given model",
+    "It is always normal regardless of season in the training stage",
+    "It depends only on the sensor colour in the model for the task",
+    "It may be normal in summer but unusual in winter for the class"
+   ],
+   "options_ar": [
+    "هي شاذة دائماً بغض النظر عن الموسم في النموذج",
+    "هي طبيعية دائماً بغض النظر عن الموسم للمقارنة",
+    "تعتمد على لون المستشعر فقط عملياً لهذه الحالة",
+    "قد تكون طبيعية صيفاً وغير معتادة شتاءً كقاعدة"
+   ],
+   "options_en": [
+    "It is always anomalous regardless of season in the given model",
+    "It is always normal regardless of season in the training stage",
+    "It depends only on the sensor colour in the model for the task",
+    "It may be normal in summer but unusual in winter for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Season supplies the context that changes the interpretation.",
+   "explanation_ar": "الموسم هو السياق الذي يغيّر التفسير."
+  },
+  {
+   "id": "q7",
+   "concept_id": "d10_collective_definition",
+   "bloom_level": "Understand",
+   "question": "In anomaly types, what is a collective anomaly?",
+   "question_ar": "في أنواع الشذوذ، ما الشذوذ الجماعي؟",
+   "options": [
+    "A group or sequence that is abnormal although single records may look normal as an answer",
+    "One isolated extreme record for prediction for the method in this setting for the learner",
+    "A value unusual only in winter in this case for prediction for the method in this setting",
+    "A record with the smallest value in the set for the model output in this learning setting"
+   ],
+   "options_ar": [
+    "مجموعة أو تسلسل غير طبيعي رغم أن السجلات المفردة قد تبدو طبيعية",
+    "سجل متطرف معزول واحد للمقارنة كإجابة في هذه الحالة لهذه الطريقة",
+    "قيمة غير معتادة شتاءً فقط في هذا الإعداد لهذه المهمة في النموذج",
+    "سجل بأصغر قيمة في المجموعة لهذه المهمة في النموذج للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "A group or sequence that is abnormal although single records may look normal as an answer",
+    "One isolated extreme record for prediction for the method in this setting for the learner",
+    "A value unusual only in winter in this case for prediction for the method in this setting",
+    "A record with the smallest value in the set for the model output in this learning setting"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The abnormality belongs to the collection rather than to one point.",
+   "explanation_ar": "الشذوذ في المجموعة لا في نقطة واحدة."
+  },
+  {
+   "id": "q8",
+   "concept_id": "d10_collective_example",
+   "bloom_level": "Apply",
+   "question": "In the network-request example, what makes the sequence suspicious?",
+   "question_ar": "في مثال طلبات الشبكة، ما الذي يجعل التسلسل مشبوهاً؟",
+   "options": [
+    "The average number of users for the method",
+    "The screen size of the machine in practice",
+    "A steady unusual pattern lasting for hours",
+    "A single request at one moment in practice"
+   ],
+   "options_ar": [
+    "متوسط عدد المستخدمين للفئة",
+    "حجم شاشة الجهاز في النموذج",
+    "نمط غير معتاد مستمر لساعات",
+    "طلب واحد في لحظة ما كقاعدة"
+   ],
+   "options_en": [
+    "The average number of users for the method",
+    "The screen size of the machine in practice",
+    "A steady unusual pattern lasting for hours",
+    "A single request at one moment in practice"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Each request may look normal, but the sustained pattern is not.",
+   "explanation_ar": "كل طلب قد يبدو طبيعياً، لكن النمط المستمر ليس كذلك."
+  },
+  {
+   "id": "q9",
+   "concept_id": "d10_point_vs_collective",
+   "bloom_level": "Analyze",
+   "question": "In anomaly detection, how does a collective anomaly differ from a point anomaly?",
+   "question_ar": "في كشف الشذوذ، كيف يختلف الشذوذ الجماعي عن النقطي؟",
+   "options": [
+    "The point always occurs over many hours for prediction for the method",
+    "The abnormal unit is a group rather than a single record as an answer",
+    "The abnormal unit is always a single record in the model for the task",
+    "The group is always measured in degrees for prediction for the method"
+   ],
+   "options_ar": [
+    "النقطة تحدث على مدى ساعات دائماً كقاعدة",
+    "وحدة الشذوذ مجموعة لا سجل واحد للمقارنة",
+    "وحدة الشذوذ سجل واحد دائماً لهذه المهمة",
+    "تُقاس المجموعة بالدرجات دائماً للمقارنة"
+   ],
+   "options_en": [
+    "The point always occurs over many hours for prediction for the method",
+    "The abnormal unit is a group rather than a single record as an answer",
+    "The abnormal unit is always a single record in the model for the task",
+    "The group is always measured in degrees for prediction for the method"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The level of analysis changes from one object to a sequence.",
+   "explanation_ar": "يتغيّر مستوى التحليل من كائن واحد إلى تسلسل."
+  },
+  {
+   "id": "q10",
+   "concept_id": "d10_type_by_case",
+   "bloom_level": "Apply",
+   "question": "In the anomaly type comparison, which type matches unusual network traffic over time?",
+   "question_ar": "في مقارنة أنواع الشذوذ، أي نوع يناسب حركة شبكة غير معتادة عبر الزمن؟",
+   "options": [
+    "Point anomaly in the model for the task",
+    "Contextual anomaly only for the learner",
+    "Distance-based anomaly only in practice",
+    "Collective anomaly for the model output"
+   ],
+   "options_ar": [
+    "شذوذ نقطي للمقارنة كإجابة",
+    "شذوذ سياقي فقط في النموذج",
+    "شذوذ قائم على المسافة فقط",
+    "شذوذ جماعي في هذا الإعداد"
+   ],
+   "options_en": [
+    "Point anomaly in the model for the task",
+    "Contextual anomaly only for the learner",
+    "Distance-based anomaly only in practice",
+    "Collective anomaly for the model output"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Traffic over an interval is judged as a sequence of records.",
+   "explanation_ar": "حركة الشبكة عبر فترة تُحكم كتسلسل من السجلات."
+  }
+ ]
+}
