@@ -10,31 +10,31 @@
 > `QUIZ_PUBLISH_RUNBOOK.md` must point here, never copy numbers out of it.
 > A table keyed only by `ChNN` is forbidden — every row carries its subject id.
 
-> Generated at: 2026-12-12T14:12:48+03:00
+> Generated at: 2026-12-13T21:06:57+03:00
 
 ## Current versions
 
 | Thing | Value |
 |---|---|
-| Live content version | **130** |
-| Portal shell `VERSION` | **1.13.3** |
+| Live content version | **132** |
+| Portal shell `VERSION` | **1.13.4** |
 | Live manifest source | Supabase content_manifest (live) |
 
 > No git hash is recorded here on purpose: a commit would change it and make
 > `--check` report a false drift. Hashes belong in commit messages and session
 > logs, and must never be cited before they are on `origin/master`.
 
-**Totals:** vault 303 banks / 3268 questions · live 303 banks / 3268 questions · MATCH
+**Totals:** vault 382 banks / 4086 questions · live 363 banks / 3896 questions · **MISMATCH — investigate before publishing**
 
 ## By subject (vault = live)
 
 | Subject | Chapters | Banks | Questions | Live banks | Live questions | Drift |
 |---|---:|---:|---:|---:|---:|---|
-| `01_Cyber_Security` | 6 | 59 | 711 | 59 | 711 | — |
+| `01_Cyber_Security` | 10 | 99 | 1139 | 99 | 1139 | — |
 | `02_English_Language` | 3 | 18 | 200 | 18 | 200 | — |
-| `03_Data_Mining` | 8 | 55 | 531 | 55 | 531 | — |
+| `03_Data_Mining` | 10 | 75 | 731 | 75 | 731 | — |
 | `04_Advanced_Software_Eng` | 9 | 93 | 913 | 93 | 913 | — |
-| `05_Soft_Computing` | 5 | 17 | 158 | 17 | 158 | — |
+| `05_Soft_Computing` | 7 | 36 | 348 | 17 | 158 | **DIFF** |
 | `06_Artificial_Intelligence` | 7 | 61 | 755 | 61 | 755 | — |
 
 ## By subject and chapter — measured quality gates
@@ -56,6 +56,10 @@ formula or backslash (must be 0). `spr` = option-length spread violations
 | `01_Cyber_Security` | 04 | 9 | 118 | 0 | 18/15 | 17/15 | 0 | 0 | clean |
 | `01_Cyber_Security` | 05 | 17 | 221 | 0 | 36/30 | 32/24 | 0 | 0 | clean |
 | `01_Cyber_Security` | 06 | 10 | 106 | 0 | 18/17 | 12/12 | 0 | 0 | clean |
+| `01_Cyber_Security` | 07 | 10 | 107 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
+| `01_Cyber_Security` | 08 | 10 | 101 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
+| `01_Cyber_Security` | 09 | 10 | 113 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
+| `01_Cyber_Security` | 10 | 10 | 107 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
 | `02_English_Language` | 01 | 6 | 64 | 0 | 6/0 | 8/0 | 0 | 0 | clean |
 | `02_English_Language` | 02 | 6 | 64 | 0 | 9/0 | 2/0 | 0 | 0 | clean |
 | `02_English_Language` | 03 | 6 | 72 | 0 | 7/0 | 4/0 | 0 | 0 | clean |
@@ -67,6 +71,8 @@ formula or backslash (must be 0). `spr` = option-length spread violations
 | `03_Data_Mining` | 06 | 7 | 86 | 1 | 9/6 | 8/10 | 0 | 0 | needs work |
 | `03_Data_Mining` | 07 | 7 | 86 | 0 | 11/9 | 11/6 | 0 | 0 | clean |
 | `03_Data_Mining` | 08 | 8 | 64 | 0 | 7/6 | 4/3 | 0 | 0 | clean |
+| `03_Data_Mining` | 09 | 10 | 100 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
+| `03_Data_Mining` | 10 | 10 | 100 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
 | `04_Advanced_Software_Eng` | 01 | 7 | 56 | 0 | 8/6 | 4/6 | 0 | 0 | clean |
 | `04_Advanced_Software_Eng` | 02 | 8 | 82 | 0 | 16/15 | 7/6 | 0 | 0 | clean |
 | `04_Advanced_Software_Eng` | 03 | 8 | 68 | 1 | 19/17 | 4/8 | 0 | 0 | needs work |
@@ -81,6 +87,8 @@ formula or backslash (must be 0). `spr` = option-length spread violations
 | `05_Soft_Computing` | 03 | 4 | 39 | 0 | 2/3 | 1/0 | 0 | 0 | clean |
 | `05_Soft_Computing` | 04 | 4 | 33 | 0 | 5/2 | 3/5 | 0 | 0 | clean |
 | `05_Soft_Computing` | 05 | 6 | 53 | 0 | 3/9 | 1/5 | 0 | 0 | clean |
+| `05_Soft_Computing` | 06 | 10 | 100 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
+| `05_Soft_Computing` | 07 | 9 | 90 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
 | `06_Artificial_Intelligence` | 01 | 6 | 61 | 0 | 0/1 | 0/0 | 0 | 0 | clean |
 | `06_Artificial_Intelligence` | 02 | 7 | 83 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
 | `06_Artificial_Intelligence` | 03 | 9 | 108 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
