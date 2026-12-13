@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "03_Data_Mining",
+ "subject_title": "تنقيب البيانات",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.م.د. أحمد شاكر عبد الرضا",
+ "instructor": "Asst. Prof. Dr. Ahmed Shakir Abd Al-Rida",
+ "subject": "03_Data_Mining",
+ "quiz_id": "Quiz_Ch09_T03_Polynomial_Regression",
+ "topic": "Polynomial regression and curved relationships",
+ "topic_ar": "الانحدار متعدد الحدود والعلاقات المنحنية",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "d9_polynomial_purpose",
+   "bloom_level": "Understand",
+   "question": "In regression, why is polynomial regression used?",
+   "question_ar": "في الانحدار، لماذا يُستخدم الانحدار متعدد الحدود؟",
+   "options": [
+    "To guarantee a perfect fit on new data in practice in the model",
+    "To represent a curved relationship between predictor and target",
+    "To convert a numerical target into a class for the model output",
+    "To remove all predictors from the model for the prediction task"
+   ],
+   "options_ar": [
+    "لضمان تطابق تام مع بيانات جديدة للتنبؤ عملياً",
+    "لتمثيل علاقة منحنية بين المتنبئ والهدف كإجابة",
+    "لتحويل الهدف العددي إلى فئة في النموذج للتنبؤ",
+    "لإزالة كل المتنبئات من النموذج في هذا الإعداد"
+   ],
+   "options_en": [
+    "To guarantee a perfect fit on new data in practice in the model",
+    "To represent a curved relationship between predictor and target",
+    "To convert a numerical target into a class for the model output",
+    "To remove all predictors from the model for the prediction task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Powers of the predictor let the fitted curve bend.",
+   "explanation_ar": "أسس المتنبئ تسمح للمنحنى المُعدّل بالانحناء."
+  },
+  {
+   "id": "q2",
+   "concept_id": "d9_polynomial_terms",
+   "bloom_level": "Remember",
+   "question": "In polynomial regression, which terms are added to the model?",
+   "question_ar": "في الانحدار متعدد الحدود، أي حدود تُضاف إلى النموذج؟",
+   "options": [
+    "Only additional class labels for the stated task",
+    "Only random noise values for the prediction task",
+    "Only the target mean repeated in the given model",
+    "Powers of a predictor such as its square or cube"
+   ],
+   "options_ar": [
+    "تسميات فئات إضافية فقط للتنبؤ عملياً",
+    "قيم ضجيج عشوائية فقط للمقارنة كإجابة",
+    "متوسط الهدف مكرراً فقط للتنبؤ عملياً",
+    "أسس للمتنبئ مثل مربعه أو مكعبه للفئة"
+   ],
+   "options_en": [
+    "Only additional class labels for the stated task",
+    "Only random noise values for the prediction task",
+    "Only the target mean repeated in the given model",
+    "Powers of a predictor such as its square or cube"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Higher powers create the curved shape while coefficients stay linear.",
+   "explanation_ar": "الأسس الأعلى تُشكّل الانحناء بينما تبقى المعاملات خطية."
+  },
+  {
+   "id": "q3",
+   "concept_id": "d9_linear_in_coefficients",
+   "bloom_level": "Analyze",
+   "question": "In polynomial regression, why can linear regression still fit the model?",
+   "question_ar": "في الانحدار متعدد الحدود، لماذا يمكن للانحدار الخطي ملاءمة النموذج؟",
+   "options": [
+    "Because the model is nonlinear in inputs but linear in coefficients as an answer",
+    "Because the target becomes categorical for the class in this case for prediction",
+    "Because the powers are erased before fitting for the prediction task in practice",
+    "Because no estimation is required for the method in this setting for the learner"
+   ],
+   "options_ar": [
+    "لأن النموذج غير خطي بالمدخلات لكنه خطي بالمعاملات للفئة",
+    "لأن الهدف يصبح فئوياً في هذه الحالة لهذه الطريقة كقاعدة",
+    "لأن الأسس تُمحى قبل الملاءمة في هذا الإعداد لهذه المهمة",
+    "لأنه لا حاجة للتقدير عملياً لهذه الحالة للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "Because the model is nonlinear in inputs but linear in coefficients as an answer",
+    "Because the target becomes categorical for the class in this case for prediction",
+    "Because the powers are erased before fitting for the prediction task in practice",
+    "Because no estimation is required for the method in this setting for the learner"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Transformed predictor values are treated as ordinary input columns.",
+   "explanation_ar": "قيم المتنبئ المُحوَّلة تُعامل كأعمدة إدخال عادية."
+  },
+  {
+   "id": "q4",
+   "concept_id": "d9_squared_term_effect",
+   "bloom_level": "Apply",
+   "question": "In the worked salary example, what does the squared experience term change?",
+   "question_ar": "في مثال الراتب المحسوب، ماذا يغيّر حد الخبرة المُربَّع؟",
+   "options": [
+    "The model turns into a classifier for the learner in the given model",
+    "The intercept becomes irrelevant for the prediction task in practice",
+    "The rate of salary increase changes as experience grows as an answer",
+    "The salary becomes constant for all experience levels for prediction"
+   ],
+   "options_ar": [
+    "يتحول النموذج إلى مصنّف في هذا الإعداد لهذه المهمة",
+    "يصبح الحد الثابت غير ذي أثر لهذه المهمة في النموذج",
+    "معدل زيادة الراتب يتغيّر مع نمو الخبرة لهذه المهمة",
+    "يصبح الراتب ثابتاً لكل مستويات الخبرة كقاعدة للفئة"
+   ],
+   "options_en": [
+    "The model turns into a classifier for the learner in the given model",
+    "The intercept becomes irrelevant for the prediction task in practice",
+    "The rate of salary increase changes as experience grows as an answer",
+    "The salary becomes constant for all experience levels for prediction"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A quadratic term lets the slope of the fitted curve vary.",
+   "explanation_ar": "الحد التربيعي يسمح بتغيّر ميل المنحنى المُعدّل."
+  },
+  {
+   "id": "q5",
+   "concept_id": "d9_polynomial_overfit",
+   "bloom_level": "Analyze",
+   "question": "In polynomial regression, what is the risk of using very high degrees?",
+   "question_ar": "في الانحدار متعدد الحدود، ما خطر استخدام أسس عالية جداً؟",
+   "options": [
+    "The coefficients become exactly zero in the given model for the stated task in this comparison",
+    "The model can overfit and behave unrealistically outside observed data for the prediction task",
+    "The model always becomes too simple in this case for prediction for the method in this setting",
+    "The target stops being numerical for the prediction task in practice in the model for the task"
+   ],
+   "options_ar": [
+    "تصبح المعاملات صفراً بالضبط للفئة في هذا الإعداد لهذه المهمة في النموذج",
+    "قد يُفرط النموذج في الملاءمة ويتصرّف بغير واقعية خارج البيانات الملاحظة",
+    "يصبح النموذج بسيطاً جداً دائماً كقاعدة للفئة في هذا الإعداد لهذه المهمة",
+    "يتوقف الهدف عن كونه عددياً في هذا الإعداد لهذه المهمة في النموذج للتنبؤ"
+   ],
+   "options_en": [
+    "The coefficients become exactly zero in the given model for the stated task in this comparison",
+    "The model can overfit and behave unrealistically outside observed data for the prediction task",
+    "The model always becomes too simple in this case for prediction for the method in this setting",
+    "The target stops being numerical for the prediction task in practice in the model for the task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Flexibility must be balanced against generalisation to new cases.",
+   "explanation_ar": "يجب موازنة المرونة مع التعميم على حالات جديدة."
+  },
+  {
+   "id": "q6",
+   "concept_id": "d9_polynomial_extrapolation",
+   "bloom_level": "Analyze",
+   "question": "In polynomial regression, why can predictions far beyond the observed range be unreliable?",
+   "question_ar": "في الانحدار متعدد الحدود، لماذا قد تكون التنبؤات بعيدة عن المدى الملاحظ غير موثوقة؟",
+   "options": [
+    "The model has no coefficients as a plausible answer in the training stage",
+    "The target values are always negative there for prediction for the method",
+    "The training data become larger for the class in this case for prediction",
+    "The fitted curve is only supported by the observed data range in practice"
+   ],
+   "options_ar": [
+    "النموذج بلا معاملات للتنبؤ عملياً لهذه الحالة للمقارنة كإجابة",
+    "قيم الهدف هناك سالبة دائماً في هذه الحالة لهذه الطريقة كقاعدة",
+    "تصبح بيانات التدريب أكبر لهذه المهمة في النموذج للتنبؤ عملياً",
+    "المنحنى المُعدّل مدعوم فقط بمدى البيانات الملاحظة لهذه المهمة"
+   ],
+   "options_en": [
+    "The model has no coefficients as a plausible answer in the training stage",
+    "The target values are always negative there for prediction for the method",
+    "The training data become larger for the class in this case for prediction",
+    "The fitted curve is only supported by the observed data range in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "High-degree curves can turn sharply where no training examples exist.",
+   "explanation_ar": "المنحنيات عالية الأسس قد تنحرف بشدة حيث لا توجد أمثلة تدريب."
+  },
+  {
+   "id": "q7",
+   "concept_id": "d9_polynomial_interpretation",
+   "bloom_level": "Understand",
+   "question": "In polynomial regression, what happens to direct interpretation of coefficients?",
+   "question_ar": "في الانحدار متعدد الحدود، ماذا يحدث للتفسير المباشر للمعاملات؟",
+   "options": [
+    "It becomes less direct than in a simple straight-line model as an answer",
+    "It becomes perfectly straightforward for the prediction task in practice",
+    "It is replaced by class probabilities for the learner in the given model",
+    "It requires removing the predictor in practice in the model for the task"
+   ],
+   "options_ar": [
+    "يصبح أقل مباشرة من نموذج الخط المستقيم البسيط",
+    "يصبح مباشراً تماماً لهذه الطريقة كقاعدة للفئة",
+    "يُستبدل باحتمالات فئات لهذه المهمة في النموذج",
+    "يحتاج إزالة المتنبئ لهذه الطريقة كقاعدة للفئة"
+   ],
+   "options_en": [
+    "It becomes less direct than in a simple straight-line model as an answer",
+    "It becomes perfectly straightforward for the prediction task in practice",
+    "It is replaced by class probabilities for the learner in the given model",
+    "It requires removing the predictor in practice in the model for the task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "A coefficient now describes a term, not a constant slope over the whole range.",
+   "explanation_ar": "المعامل يصف حداً، لا ميلاً ثابتاً على المدى كله."
+  },
+  {
+   "id": "q8",
+   "concept_id": "d9_transformed_features",
+   "bloom_level": "Apply",
+   "question": "In linear regression, how can a curved pattern still be modelled?",
+   "question_ar": "في الانحدار الخطي، كيف يمكن تمثيل نمط منحني؟",
+   "options": [
+    "By converting the target into a label for the class in this case",
+    "By increasing only the sample size for prediction for the method",
+    "By adding transformed terms built from the predictor in practice",
+    "By deleting the predictor entirely for prediction for the method"
+   ],
+   "options_ar": [
+    "بتحويل الهدف إلى تسمية في هذا الإعداد",
+    "بزيادة حجم العيّنة فقط في هذا الإعداد",
+    "بإضافة حدود مُحوَّلة مبنية من المتنبئ",
+    "بحذف المتنبئ تماماً في النموذج للتنبؤ"
+   ],
+   "options_en": [
+    "By converting the target into a label for the class in this case",
+    "By increasing only the sample size for prediction for the method",
+    "By adding transformed terms built from the predictor in practice",
+    "By deleting the predictor entirely for prediction for the method"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Linearity is required in coefficients, not in every raw predictor.",
+   "explanation_ar": "الخطية مطلوبة في المعاملات، لا في كل متنبئ خام."
+  },
+  {
+   "id": "q9",
+   "concept_id": "d9_curved_evidence",
+   "bloom_level": "Evaluate",
+   "question": "In regression model selection, what evidence suggests polynomial features?",
+   "question_ar": "في اختيار نموذج الانحدار، أي دليل يُقترح إضافات متعددة الحدود؟",
+   "options": [
+    "A single observation only for the learner in the given model",
+    "A smooth curved relationship visible in the data in practice",
+    "A perfectly flat target with no variation in the given model",
+    "A target that is a class label for prediction for the method"
+   ],
+   "options_ar": [
+    "ملاحظة واحدة فقط لهذه الطريقة كقاعدة",
+    "علاقة منحنية ناعمة ظاهرة في البيانات",
+    "هدف تام الثبات بلا تباين لهذه المهمة",
+    "هدف عبارة عن تسمية فئة للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "A single observation only for the learner in the given model",
+    "A smooth curved relationship visible in the data in practice",
+    "A perfectly flat target with no variation in the given model",
+    "A target that is a class label for prediction for the method"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Polynomial terms are considered when the pattern bends smoothly.",
+   "explanation_ar": "تُؤخذ الحدود المتعددة في الاعتبار حين ينحني النمط بسلاسة."
+  },
+  {
+   "id": "q10",
+   "concept_id": "d9_polynomial_workflow",
+   "bloom_level": "Apply",
+   "question": "In building a polynomial regression model, what should be compared before choosing the degree?",
+   "question_ar": "في بناء نموذج انحدار متعدد الحدود، ماذا يُقارن قبل اختيار الأسس؟",
+   "options": [
+    "Only the training error of the most complex model for the stated task",
+    "The number of features in the raw data for the method in this setting",
+    "The colour of the plotted curve in practice in the model for the task",
+    "Candidate models on the same split with suitable metrics as an answer"
+   ],
+   "options_ar": [
+    "خطأ التدريب للنموذج الأعقد فقط لهذه الطريقة كقاعدة للفئة",
+    "عدد الخصائص في البيانات الخام في هذا الإعداد لهذه المهمة",
+    "لون المنحنى المرسوم لهذه المهمة في النموذج للتنبؤ عملياً",
+    "النماذج المرشحة على التقسيم نفسه بمقاييس مناسبة للمقارنة"
+   ],
+   "options_en": [
+    "Only the training error of the most complex model for the stated task",
+    "The number of features in the raw data for the method in this setting",
+    "The colour of the plotted curve in practice in the model for the task",
+    "Candidate models on the same split with suitable metrics as an answer"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "A common split makes the comparison fair across degrees.",
+   "explanation_ar": "التقسيم المشترك يجعل المقارنة عادلة بين الأسس."
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "03_Data_Mining",
+ "subject_title": "تنقيب البيانات",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.م.د. أحمد شاكر عبد الرضا",
+ "instructor": "Asst. Prof. Dr. Ahmed Shakir Abd Al-Rida",
+ "subject": "03_Data_Mining",
+ "quiz_id": "Quiz_Ch09_T06_SVR_And_Algorithm_Selection",
+ "topic": "Support vector regression and algorithm choice",
+ "topic_ar": "انحدار متجهات الدعم واختيار الخوارزمية",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "d9_svr_core",
+   "bloom_level": "Understand",
+   "question": "In support vector regression, what kind of function does the model seek?",
+   "question_ar": "في انحدار متجهات الدعم، أي نوع من الدوال يسعى النموذج إليها؟",
+   "options": [
+    "A tree with random splits as a plausible answer in the training stage",
+    "A flat function allowing errors within a tolerance in the given model",
+    "A function passing through every training point exactly for the class",
+    "A class boundary with maximum margin only in this case for prediction"
+   ],
+   "options_ar": [
+    "شجرة بتقسيمات عشوائية لهذه الطريقة كقاعدة",
+    "دالة مسطّحة تسمح بأخطاء داخل تسامح كإجابة",
+    "دالة تمر بكل نقطة تدريب بالضبط في النموذج",
+    "حد فئة بأقصى هامش فقط لهذه الطريقة كقاعدة"
+   ],
+   "options_en": [
+    "A tree with random splits as a plausible answer in the training stage",
+    "A flat function allowing errors within a tolerance in the given model",
+    "A function passing through every training point exactly for the class",
+    "A class boundary with maximum margin only in this case for prediction"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The flatness objective distinguishes SVR from exact interpolation.",
+   "explanation_ar": "هدف التسطيح يميّز انحدار متجهات الدعم عن التطابق التام."
+  },
+  {
+   "id": "q2",
+   "concept_id": "d9_svr_tube",
+   "bloom_level": "Understand",
+   "question": "In support vector regression, what does the error-insensitive tube control?",
+   "question_ar": "في انحدار متجهات الدعم، ماذا تتحكم به المنطقة غير الحسّاسة للخطأ؟",
+   "options": [
+    "How many classes the model can output in this setting for the learner",
+    "The number of trees in an ensemble for the learner in the given model",
+    "Whether the target is categorical for the prediction task in practice",
+    "How far a prediction may differ before it is penalised for prediction"
+   ],
+   "options_ar": [
+    "عدد الفئات التي يُخرجها النموذج في النموذج",
+    "عدد الأشجار في التجميع لهذه الطريقة كقاعدة",
+    "ما إذا كان الهدف فئوياً عملياً لهذه الحالة",
+    "كم يمكن أن يختلف التنبؤ قبل معاقبته كإجابة"
+   ],
+   "options_en": [
+    "How many classes the model can output in this setting for the learner",
+    "The number of trees in an ensemble for the learner in the given model",
+    "Whether the target is categorical for the prediction task in practice",
+    "How far a prediction may differ before it is penalised for prediction"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Errors inside the tube incur no loss for that observation.",
+   "explanation_ar": "الأخطاء داخل المنطقة لا تُنتج خسارة لتلك الملاحظة."
+  },
+  {
+   "id": "q3",
+   "concept_id": "d9_svr_outside_loss",
+   "bloom_level": "Apply",
+   "question": "In support vector regression, what happens to a prediction outside the tolerance region?",
+   "question_ar": "في انحدار متجهات الدعم، ماذا يحدث لتنبؤ خارج منطقة التسامح؟",
+   "options": [
+    "Only the amount beyond the tolerance is penalised",
+    "The entire prediction is discarded for prediction",
+    "The observation becomes a class label in practice",
+    "The model stops training immediately as an answer"
+   ],
+   "options_ar": [
+    "تُعاقَب الزيادة عن التسامح فقط",
+    "يُستبعد التنبؤ كاملاً للمقارنة",
+    "تصبح الملاحظة تسمية فئة كإجابة",
+    "يتوقف التدريب فوراً في النموذج"
+   ],
+   "options_en": [
+    "Only the amount beyond the tolerance is penalised",
+    "The entire prediction is discarded for prediction",
+    "The observation becomes a class label in practice",
+    "The model stops training immediately as an answer"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The loss grows with the part of the error that exceeds the tube.",
+   "explanation_ar": "الخسارة تنمو مع جزء الخطأ الخارج عن المنطقة."
+  },
+  {
+   "id": "q4",
+   "concept_id": "d9_svr_C",
+   "bloom_level": "Understand",
+   "question": "In support vector regression, what does the parameter controlling the error trade-off do?",
+   "question_ar": "في انحدار متجهات الدعم، ماذا يفعل المعامل الذي يوازن الخطأ؟",
+   "options": [
+    "Chooses the target variable in the given model for the stated task in this comparison",
+    "Removes all kernels from the model in practice in the model for the task as an answer",
+    "Balances model flatness against penalties for errors outside the tube in this setting",
+    "Sets the number of predictors to use in this learning setting for the prediction task"
+   ],
+   "options_ar": [
+    "يختار متغيّر الهدف لهذه الطريقة كقاعدة للفئة في هذا الإعداد",
+    "يُزيل كل النوى من النموذج في هذه الحالة لهذه الطريقة كقاعدة",
+    "يوازن تسطيح النموذج مع عقوبات الأخطاء خارج المنطقة للمقارنة",
+    "يحدّد عدد المتنبئات المستخدمة للمقارنة كإجابة في هذه الحالة"
+   ],
+   "options_en": [
+    "Chooses the target variable in the given model for the stated task in this comparison",
+    "Removes all kernels from the model in practice in the model for the task as an answer",
+    "Balances model flatness against penalties for errors outside the tube in this setting",
+    "Sets the number of predictors to use in this learning setting for the prediction task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A larger value imposes heavier penalties on out-of-tube errors.",
+   "explanation_ar": "القيمة الأكبر تفرض عقوبات أثقل على الأخطاء الخارجية."
+  },
+  {
+   "id": "q5",
+   "concept_id": "d9_svr_kernels",
+   "bloom_level": "Understand",
+   "question": "In support vector regression, how are nonlinear relationships represented?",
+   "question_ar": "في انحدار متجهات الدعم، كيف تُمثَّل العلاقات غير الخطية؟",
+   "options": [
+    "By using only linear trees for the prediction task",
+    "Through kernel functions for the task as an answer",
+    "By removing the tolerance parameter for prediction",
+    "By converting the target into a class as an answer"
+   ],
+   "options_ar": [
+    "باستخدام أشجار خطية فقط للفئة",
+    "عبر دوال النواة للتنبؤ عملياً",
+    "بحذف معامل التسامح في النموذج",
+    "بتحويل الهدف إلى فئة للمقارنة"
+   ],
+   "options_en": [
+    "By using only linear trees for the prediction task",
+    "Through kernel functions for the task as an answer",
+    "By removing the tolerance parameter for prediction",
+    "By converting the target into a class as an answer"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Kernels let a linear method fit curved patterns in the original space.",
+   "explanation_ar": "النوى تسمح لطريقة خطية بملاءمة أنماط منحنية."
+  },
+  {
+   "id": "q6",
+   "concept_id": "d9_svr_scaling",
+   "bloom_level": "Apply",
+   "question": "In support vector regression, why is feature scaling important?",
+   "question_ar": "في انحدار متجهات الدعم، لماذا يُعدّ تحجيم الخصائص مهماً؟",
+   "options": [
+    "Scaling converts the target to a label in this case for prediction",
+    "Scaling removes the kernel entirely for the method in this setting",
+    "Scaling only affects categorical inputs for the class in this case",
+    "Distance-based geometry and penalties depend on feature magnitudes"
+   ],
+   "options_ar": [
+    "التحجيم يحوّل الهدف إلى تسمية لهذه الطريقة كقاعدة للفئة في هذا الإعداد",
+    "التحجيم يُزيل النواة تماماً للمقارنة كإجابة في هذه الحالة لهذه الطريقة",
+    "التحجيم يؤثر في المدخلات الفئوية فقط في هذه الحالة لهذه الطريقة كقاعدة",
+    "الهندسة القائمة على المسافة والعقوبات تعتمد على أحجام الخصائص للمقارنة"
+   ],
+   "options_en": [
+    "Scaling converts the target to a label in this case for prediction",
+    "Scaling removes the kernel entirely for the method in this setting",
+    "Scaling only affects categorical inputs for the class in this case",
+    "Distance-based geometry and penalties depend on feature magnitudes"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Unequal scales can distort distances and the fitted margin.",
+   "explanation_ar": "المقاييس غير المتساوية تُشوّه المسافات والهامش المُعدّل."
+  },
+  {
+   "id": "q7",
+   "concept_id": "d9_svr_cost",
+   "bloom_level": "Analyze",
+   "question": "In support vector regression, what is a limitation on large datasets?",
+   "question_ar": "في انحدار متجهات الدعم، ما حدّ العمل على مجموعات بيانات كبيرة؟",
+   "options": [
+    "Training can become computationally expensive for the class",
+    "The target must be a class label for the class in this case",
+    "It cannot use any kernel for the learner in the given model",
+    "It produces only constant predictions as a plausible answer"
+   ],
+   "options_ar": [
+    "قد يصبح التدريب مكلفاً حسابياً للفئة",
+    "يجب أن يكون الهدف تسمية فئة للمقارنة",
+    "لا يمكنه استخدام أي نواة لهذه المهمة",
+    "يُنتج تنبؤات ثابتة فقط للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "Training can become computationally expensive for the class",
+    "The target must be a class label for the class in this case",
+    "It cannot use any kernel for the learner in the given model",
+    "It produces only constant predictions as a plausible answer"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Kernel computations grow with the number of training observations.",
+   "explanation_ar": "حسابات النواة تنمو مع عدد ملاحظات التدريب."
+  },
+  {
+   "id": "q8",
+   "concept_id": "d9_start_baseline",
+   "bloom_level": "Apply",
+   "question": "In regression algorithm selection, what is a sensible first step?",
+   "question_ar": "في اختيار خوارزمية الانحدار، ما الخطوة الأولى المعقولة؟",
+   "options": [
+    "Start by deleting the test set for the class in this case for prediction for the method",
+    "Start with a classification metric for the task as an answer for the class in this case",
+    "Start with a simple baseline such as the training mean or linear regression in practice",
+    "Start with the most complex kernel available in the training stage for the model output"
+   ],
+   "options_ar": [
+    "البدء بحذف مجموعة الاختبار في هذا الإعداد لهذه المهمة في النموذج",
+    "البدء بمقياس تصنيف في النموذج للتنبؤ عملياً لهذه الحالة للمقارنة",
+    "البدء بخط أساس بسيط مثل متوسط التدريب أو الانحدار الخطي للمقارنة",
+    "البدء بأعقد نواة متاحة للتنبؤ عملياً لهذه الحالة للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "Start by deleting the test set for the class in this case for prediction for the method",
+    "Start with a classification metric for the task as an answer for the class in this case",
+    "Start with a simple baseline such as the training mean or linear regression in practice",
+    "Start with the most complex kernel available in the training stage for the model output"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A baseline shows how much each later model actually improves.",
+   "explanation_ar": "خط الأساس يُظهر مقدار تحسّن كل نموذج لاحق."
+  },
+  {
+   "id": "q9",
+   "concept_id": "d9_select_by_interpretability",
+   "bloom_level": "Analyze",
+   "question": "In regression selection, when are linear models preferred?",
+   "question_ar": "في اختيار الانحدار، متى تُفضَّل النماذج الخطية؟",
+   "options": [
+    "When the target is categorical in the given model for the stated task",
+    "When interpretability and an approximately linear relationship matter",
+    "When interactions dominate and explanation is irrelevant as an answer",
+    "Only when there is a single observation for prediction for the method"
+   ],
+   "options_ar": [
+    "عندما يكون الهدف فئوياً لهذه الحالة للمقارنة كإجابة",
+    "عند أهمية التفسير ووجود علاقة خطية تقريبية للمقارنة",
+    "عند سيادة التفاعلات وعدم أهمية التفسير كقاعدة للفئة",
+    "فقط حين توجد ملاحظة واحدة لهذه الطريقة كقاعدة للفئة"
+   ],
+   "options_en": [
+    "When the target is categorical in the given model for the stated task",
+    "When interpretability and an approximately linear relationship matter",
+    "When interactions dominate and explanation is irrelevant as an answer",
+    "Only when there is a single observation for prediction for the method"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Simpler coefficients are easier to explain to decision makers.",
+   "explanation_ar": "المعاملات البسيطة أسهل في الشرح لصانعي القرار."
+  },
+  {
+   "id": "q10",
+   "concept_id": "d9_same_split_compare",
+   "bloom_level": "Evaluate",
+   "question": "In regression model comparison, why must candidates use the same split?",
+   "question_ar": "في مقارنة نماذج الانحدار، لماذا يجب استخدام التقسيم نفسه؟",
+   "options": [
+    "So every model gets a different target variable in this setting for the learner",
+    "So the test set can be removed in this learning setting for the prediction task",
+    "So the intercept becomes unnecessary in the training stage for the model output",
+    "So performance differences reflect the models, not different data for the class"
+   ],
+   "options_ar": [
+    "كي يحصل كل نموذج على متغيّر هدف مختلف كإجابة",
+    "كي تُحذف مجموعة الاختبار لهذه الطريقة كقاعدة",
+    "كي يصبح الحد الثابت غير ضروري في هذا الإعداد",
+    "كي تعكس فروق الأداء النماذج لا بيانات مختلفة"
+   ],
+   "options_en": [
+    "So every model gets a different target variable in this setting for the learner",
+    "So the test set can be removed in this learning setting for the prediction task",
+    "So the intercept becomes unnecessary in the training stage for the model output",
+    "So performance differences reflect the models, not different data for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Fair comparison requires identical evaluation conditions.",
+   "explanation_ar": "المقارنة العادلة تتطلب شروط تقييم متطابقة."
+  }
+ ]
+}

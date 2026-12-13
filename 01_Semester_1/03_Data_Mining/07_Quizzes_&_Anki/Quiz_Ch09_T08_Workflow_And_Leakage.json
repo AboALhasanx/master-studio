@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "03_Data_Mining",
+ "subject_title": "تنقيب البيانات",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.م.د. أحمد شاكر عبد الرضا",
+ "instructor": "Asst. Prof. Dr. Ahmed Shakir Abd Al-Rida",
+ "subject": "03_Data_Mining",
+ "quiz_id": "Quiz_Ch09_T08_Workflow_And_Leakage",
+ "topic": "Regression workflow and prevention of data leakage",
+ "topic_ar": "سير عمل الانحدار ومنع تسريب البيانات",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "d9_define_target",
+   "bloom_level": "Remember",
+   "question": "In the regression workflow, what is defined first?",
+   "question_ar": "في سير عمل الانحدار، ما الذي يُعرَّف أولاً؟",
+   "options": [
+    "The class labels of the target for the model output",
+    "The problem and the numerical target for prediction",
+    "The final deployment server for the prediction task",
+    "The number of test records only for the stated task"
+   ],
+   "options_ar": [
+    "تسميات فئات الهدف للمقارنة كإجابة",
+    "المشكلة والهدف العددي لهذه المهمة",
+    "خادم النشر النهائي في هذا الإعداد",
+    "عدد سجلات الاختبار فقط في النموذج"
+   ],
+   "options_en": [
+    "The class labels of the target for the model output",
+    "The problem and the numerical target for prediction",
+    "The final deployment server for the prediction task",
+    "The number of test records only for the stated task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "A numerical target is what makes the task regression.",
+   "explanation_ar": "الهدف العددي هو ما يجعل المهمة انحداراً."
+  },
+  {
+   "id": "q2",
+   "concept_id": "d9_inspect_quality",
+   "bloom_level": "Remember",
+   "question": "In the regression workflow, what happens after collecting historical data?",
+   "question_ar": "في سير عمل الانحدار، ماذا يحدث بعد جمع البيانات التاريخية؟",
+   "options": [
+    "The model is deployed immediately for the model output",
+    "The test set is deleted for the method in this setting",
+    "Predictions are reported without fitting for the class",
+    "Data quality is inspected before modelling in practice"
+   ],
+   "options_ar": [
+    "يُنشر النموذج فوراً للفئة في هذا الإعداد",
+    "تُحذف مجموعة الاختبار عملياً لهذه الحالة",
+    "تُبلَّغ التنبؤات بلا ملاءمة كقاعدة للفئة",
+    "تُفحص جودة البيانات قبل النمذجة للمقارنة"
+   ],
+   "options_en": [
+    "The model is deployed immediately for the model output",
+    "The test set is deleted for the method in this setting",
+    "Predictions are reported without fitting for the class",
+    "Data quality is inspected before modelling in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Poor-quality inputs weaken any fitted relationship.",
+   "explanation_ar": "المدخلات ضعيفة الجودة تُضعف أي علاقة مُعدّلة."
+  },
+  {
+   "id": "q3",
+   "concept_id": "d9_explore_data",
+   "bloom_level": "Understand",
+   "question": "In the regression workflow, how is the data explored?",
+   "question_ar": "في سير عمل الانحدار، كيف تُستكشف البيانات؟",
+   "options": [
+    "With summary statistics, plots, and correlations",
+    "Only by reading the final metric in this setting",
+    "By removing every plot for the task as an answer",
+    "By assigning random class labels in this setting"
+   ],
+   "options_ar": [
+    "بإحصاءات وصفية ورسوم وارتباطات كإجابة",
+    "بقراءة المقياس النهائي فقط في النموذج",
+    "بحذف كل الرسوم لهذه المهمة في النموذج",
+    "بتعيين تسميات فئات عشوائية في النموذج"
+   ],
+   "options_en": [
+    "With summary statistics, plots, and correlations",
+    "Only by reading the final metric in this setting",
+    "By removing every plot for the task as an answer",
+    "By assigning random class labels in this setting"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Exploration reveals patterns and problem relationships before fitting.",
+   "explanation_ar": "الاستكشاف يكشف الأنماط والعلاقات الإشكالية قبل الملاءمة."
+  },
+  {
+   "id": "q4",
+   "concept_id": "d9_preprocessing",
+   "bloom_level": "Understand",
+   "question": "In regression preprocessing, which actions are listed?",
+   "question_ar": "في معالجة بيانات الانحدار، أي إجراءات تُذكر؟",
+   "options": [
+    "Convert the target into class labels as an answer for the class in this case",
+    "Duplicate the test set into training as an answer for the class in this case",
+    "Handle missing values, encode categories, and scale when needed as an answer",
+    "Delete all predictors and keep only the target for prediction for the method"
+   ],
+   "options_ar": [
+    "تحويل الهدف إلى تسميات فئات لهذه الحالة للمقارنة كإجابة",
+    "تكرار مجموعة الاختبار في التدريب لهذه المهمة في النموذج",
+    "معالجة القيم المفقودة وترميز الفئات والتحجيم عند الحاجة",
+    "حذف كل المتنبئات والإبقاء على الهدف لهذه الطريقة كقاعدة"
+   ],
+   "options_en": [
+    "Convert the target into class labels as an answer for the class in this case",
+    "Duplicate the test set into training as an answer for the class in this case",
+    "Handle missing values, encode categories, and scale when needed as an answer",
+    "Delete all predictors and keep only the target for prediction for the method"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Preprocessing makes the inputs usable for the chosen algorithm.",
+   "explanation_ar": "المعالجة تجعل المدخلات صالحة للخوارزمية المختارة."
+  },
+  {
+   "id": "q5",
+   "concept_id": "d9_train_test_split",
+   "bloom_level": "Remember",
+   "question": "In the regression workflow, why is data split into training and test sets?",
+   "question_ar": "في سير عمل الانحدار، لماذا تُقسَّم البيانات إلى تدريب واختبار؟",
+   "options": [
+    "To make the target categorical in practice in the model",
+    "To evaluate on data not used during fitting in practice",
+    "To give the model more coefficients for the stated task",
+    "To remove the need for metrics in practice in the model"
+   ],
+   "options_ar": [
+    "لجعل الهدف فئوياً للتنبؤ عملياً لهذه الحالة للمقارنة كإجابة",
+    "لتقييم النموذج على بيانات لم تُستخدم في الملاءمة في النموذج",
+    "لمنح النموذج معاملات أكثر في هذه الحالة لهذه الطريقة كقاعدة",
+    "لإلغاء الحاجة إلى المقاييس للفئة في هذا الإعداد لهذه المهمة"
+   ],
+   "options_en": [
+    "To make the target categorical in practice in the model",
+    "To evaluate on data not used during fitting in practice",
+    "To give the model more coefficients for the stated task",
+    "To remove the need for metrics in practice in the model"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "An untouched test set measures generalisation.",
+   "explanation_ar": "مجموعة الاختبار غير المماسّة تقيس التعميم."
+  },
+  {
+   "id": "q6",
+   "concept_id": "d9_time_ordered_split",
+   "bloom_level": "Apply",
+   "question": "In a time-dependent regression problem, how should the data be split?",
+   "question_ar": "في مسألة انحدار تعتمد على الزمن، كيف تُقسَّم البيانات؟",
+   "options": [
+    "With a fully random shuffled split for the task as an answer",
+    "By putting all recent records in training only for the class",
+    "By deleting the oldest records only in practice in the model",
+    "With a time-ordered split for the learner in the given model"
+   ],
+   "options_ar": [
+    "بتقسيم عشوائي كامل لهذه الطريقة كقاعدة",
+    "بجعل كل السجلات الحديثة في التدريب فقط",
+    "بحذف الأقدم فقط لهذه المهمة في النموذج",
+    "بتقسيم مرتّب زمنياً عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "With a fully random shuffled split for the task as an answer",
+    "By putting all recent records in training only for the class",
+    "By deleting the oldest records only in practice in the model",
+    "With a time-ordered split for the learner in the given model"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Random shuffling would let future information leak into training.",
+   "explanation_ar": "الخلط العشوائي يُسرّب معلومات المستقبل إلى التدريب."
+  },
+  {
+   "id": "q7",
+   "concept_id": "d9_validation_tuning",
+   "bloom_level": "Understand",
+   "question": "In the regression workflow, what is validation or cross-validation used for?",
+   "question_ar": "في سير عمل الانحدار، ماذا تُستخدم مجموعة التحقق أو التحقق المتبادل؟",
+   "options": [
+    "Selecting models and tuning parameters in this setting",
+    "Replacing the numerical target for the prediction task",
+    "Removing all missing values automatically as an answer",
+    "Reporting the final answer to students in this setting"
+   ],
+   "options_ar": [
+    "اختيار النماذج وضبط المعاملات في النموذج",
+    "استبدال الهدف العددي لهذه الطريقة كقاعدة",
+    "إزالة القيم المفقودة تلقائياً في النموذج",
+    "الإبلاغ عن الإجابة النهائية للطلاب للفئة"
+   ],
+   "options_en": [
+    "Selecting models and tuning parameters in this setting",
+    "Replacing the numerical target for the prediction task",
+    "Removing all missing values automatically as an answer",
+    "Reporting the final answer to students in this setting"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Tuning should not consume the untouched test set.",
+   "explanation_ar": "الضبط يجب ألا يستهلك مجموعة الاختبار غير المماسّة."
+  },
+  {
+   "id": "q8",
+   "concept_id": "d9_residual_diagnosis",
+   "bloom_level": "Understand",
+   "question": "In the regression workflow, why are residuals inspected before final evaluation?",
+   "question_ar": "في سير عمل الانحدار، لماذا تُفحص البواقي قبل التقييم النهائي؟",
+   "options": [
+    "To convert the target into a category in the given model for the stated task in this comparison",
+    "To remove the intercept from the model for the class in this case for prediction for the method",
+    "To diagnose modelling problems such as curvature or changing variance for the task as an answer",
+    "To increase the size of the test set in this case for prediction for the method in this setting"
+   ],
+   "options_ar": [
+    "لتحويل الهدف إلى فئة في هذه الحالة لهذه الطريقة كقاعدة",
+    "لإزالة الحد الثابت من النموذج في النموذج للتنبؤ عملياً",
+    "لتشخيص مشاكل مثل الانحناء أو تغيّر التباين لهذه المهمة",
+    "لتكبير حجم مجموعة الاختبار لهذه الحالة للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "To convert the target into a category in the given model for the stated task in this comparison",
+    "To remove the intercept from the model for the class in this case for prediction for the method",
+    "To diagnose modelling problems such as curvature or changing variance for the task as an answer",
+    "To increase the size of the test set in this case for prediction for the method in this setting"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Diagnostics explain why a model fails, beyond its score.",
+   "explanation_ar": "التشخيص يفسّر سبب فشل النموذج خارج درجته."
+  },
+  {
+   "id": "q9",
+   "concept_id": "d9_untouched_test",
+   "bloom_level": "Remember",
+   "question": "In the regression workflow, when is the selected model evaluated on the test set?",
+   "question_ar": "في سير عمل الانحدار، متى يُقيَّم النموذج المختار على مجموعة الاختبار؟",
+   "options": [
+    "Instead of diagnosing residuals for the task as an answer",
+    "After model selection and tuning are complete in practice",
+    "Before the training data are collected in the given model",
+    "Immediately after each split is made for the model output"
+   ],
+   "options_ar": [
+    "بدل تشخيص البواقي للتنبؤ عملياً",
+    "بعد اكتمال اختيار النموذج وضبطه",
+    "قبل جمع بيانات التدريب للمقارنة",
+    "مباشرة بعد كل تقسيم لهذه المهمة"
+   ],
+   "options_en": [
+    "Instead of diagnosing residuals for the task as an answer",
+    "After model selection and tuning are complete in practice",
+    "Before the training data are collected in the given model",
+    "Immediately after each split is made for the model output"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Using the test set during selection would leak information.",
+   "explanation_ar": "استخدام الاختبار أثناء الاختيار يُسرّب معلومات."
+  },
+  {
+   "id": "q10",
+   "concept_id": "d9_leakage_prevention",
+   "bloom_level": "Analyze",
+   "question": "In regression preprocessing, how is data leakage prevented?",
+   "question_ar": "في معالجة بيانات الانحدار، كيف يُمنع تسريب البيانات؟",
+   "options": [
+    "Fit preprocessing on the test data only for the model output",
+    "Use validation data to fit every transformation as an answer",
+    "Repeat the test set inside training in practice in the model",
+    "Fit imputation, scaling, and selection on training data only"
+   ],
+   "options_ar": [
+    "ملاءمة المعالجة على بيانات الاختبار فقط للمقارنة كإجابة في هذه الحالة",
+    "استخدام بيانات التحقق لكل تحويل في هذا الإعداد لهذه المهمة في النموذج",
+    "تكرار مجموعة الاختبار داخل التدريب عملياً لهذه الحالة للمقارنة كإجابة",
+    "ملاءمة التعويض والتحجيم والاختيار على بيانات التدريب فقط كقاعدة للفئة"
+   ],
+   "options_en": [
+    "Fit preprocessing on the test data only for the model output",
+    "Use validation data to fit every transformation as an answer",
+    "Repeat the test set inside training in practice in the model",
+    "Fit imputation, scaling, and selection on training data only"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Transformations learned from held-out data contaminate evaluation.",
+   "explanation_ar": "التحويلات المتعلَّمة من البيانات المحجوزة تُلوّث التقييم."
+  }
+ ]
+}

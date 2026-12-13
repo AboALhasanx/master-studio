@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "03_Data_Mining",
+ "subject_title": "تنقيب البيانات",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.م.د. أحمد شاكر عبد الرضا",
+ "instructor": "Asst. Prof. Dr. Ahmed Shakir Abd Al-Rida",
+ "subject": "03_Data_Mining",
+ "quiz_id": "Quiz_Ch09_T02_Simple_And_Multiple_Linear",
+ "topic": "Simple and multiple linear regression",
+ "topic_ar": "الانحدار الخطي البسيط والمتعدد",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "d9_simple_linear_shape",
+   "bloom_level": "Understand",
+   "question": "In simple linear regression, what relationship does the model use?",
+   "question_ar": "في الانحدار الخطي البسيط، أي علاقة يستخدم النموذج؟",
+   "options": [
+    "A classification boundary between two classes as a plausible answer",
+    "A straight line between one predictor and the target for prediction",
+    "A curved surface with many predictors for prediction for the method",
+    "A group of rules with no numerical coefficients for the stated task"
+   ],
+   "options_ar": [
+    "حدّ تصنيف بين فئتين لهذه المهمة في النموذج",
+    "خطاً مستقيماً بين متنبئ واحد والهدف كإجابة",
+    "سطحاً منحنياً بعدة متنبئات للمقارنة كإجابة",
+    "مجموعة قواعد بلا معاملات عددية لهذه المهمة"
+   ],
+   "options_en": [
+    "A classification boundary between two classes as a plausible answer",
+    "A straight line between one predictor and the target for prediction",
+    "A curved surface with many predictors for prediction for the method",
+    "A group of rules with no numerical coefficients for the stated task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "One predictor and a straight-line approximation define simple linear regression.",
+   "explanation_ar": "متنبئ واحد وتقريب خطي يعرّفان الانحدار الخطي البسيط."
+  },
+  {
+   "id": "q2",
+   "concept_id": "d9_intercept_meaning",
+   "bloom_level": "Understand",
+   "question": "In a fitted linear regression equation, what does the intercept represent?",
+   "question_ar": "في معادلة انحدار خطي مُعدّلة، ماذا يمثل الحد الثابت؟",
+   "options": [
+    "The average of all observed targets for the prediction task",
+    "The largest value in the dataset for the class in this case",
+    "The change for one unit of the predictor in the given model",
+    "The predicted target when the predictor is zero in practice"
+   ],
+   "options_ar": [
+    "متوسط كل الأهداف الملاحظة للفئة في هذا الإعداد",
+    "أكبر قيمة في البيانات في النموذج للتنبؤ عملياً",
+    "التغيّر لكل وحدة من المتنبئ عملياً لهذه الحالة",
+    "الهدف المتوقّع حين يكون المتنبئ صفراً للمقارنة"
+   ],
+   "options_en": [
+    "The average of all observed targets for the prediction task",
+    "The largest value in the dataset for the class in this case",
+    "The change for one unit of the predictor in the given model",
+    "The predicted target when the predictor is zero in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The intercept is the predicted target at a zero predictor value.",
+   "explanation_ar": "الحد الثابت هو الهدف المتوقّع عند صفر المتنبئ."
+  },
+  {
+   "id": "q3",
+   "concept_id": "d9_slope_meaning",
+   "bloom_level": "Understand",
+   "question": "In linear regression, what does the slope coefficient describe?",
+   "question_ar": "في الانحدار الخطي، ماذا يصف معامل الميل؟",
+   "options": [
+    "The expected change in prediction for one unit increase in the predictor",
+    "The number of predictors in the model for the learner in the given model",
+    "The total error on the training data for the prediction task in practice",
+    "The maximum achievable prediction in the given model for the stated task"
+   ],
+   "options_ar": [
+    "التغيّر المتوقّع في التنبؤ لكل زيادة بمقدار وحدة في المتنبئ للفئة",
+    "عدد المتنبئات في النموذج لهذه الطريقة كقاعدة للفئة في هذا الإعداد",
+    "إجمالي الخطأ في بيانات التدريب عملياً لهذه الحالة للمقارنة كإجابة",
+    "أقصى تنبؤ ممكن كقاعدة للفئة في هذا الإعداد لهذه المهمة في النموذج"
+   ],
+   "options_en": [
+    "The expected change in prediction for one unit increase in the predictor",
+    "The number of predictors in the model for the learner in the given model",
+    "The total error on the training data for the prediction task in practice",
+    "The maximum achievable prediction in the given model for the stated task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The slope measures association, not causation.",
+   "explanation_ar": "الميل يقيس الارتباط بين المتنبئ والهدف، ولا يُثبت أن التغيّر سببي."
+  },
+  {
+   "id": "q4",
+   "concept_id": "d9_multiple_linear",
+   "bloom_level": "Understand",
+   "question": "In multiple linear regression, how many predictors are used?",
+   "question_ar": "في الانحدار الخطي المتعدد، كم متنبئاً يُستخدم؟",
+   "options": [
+    "Only categorical predictors with no target in the given model",
+    "No predictors, only a constant for the method in this setting",
+    "Two or more predictors for one numerical target for the class",
+    "Exactly one predictor for several targets for the stated task"
+   ],
+   "options_ar": [
+    "متنبئات فئوية فقط بلا هدف لهذه المهمة",
+    "بلا متنبئات، ثابت فقط للمقارنة كإجابة",
+    "متنبئان أو أكثر لهدف عددي واحد كإجابة",
+    "متنبئ واحد بالضبط لعدة أهداف للمقارنة"
+   ],
+   "options_en": [
+    "Only categorical predictors with no target in the given model",
+    "No predictors, only a constant for the method in this setting",
+    "Two or more predictors for one numerical target for the class",
+    "Exactly one predictor for several targets for the stated task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Each coefficient adjusts for the other measured predictors.",
+   "explanation_ar": "كل معامل يُعدّل بقية المتنبئات المقاسة."
+  },
+  {
+   "id": "q5",
+   "concept_id": "d9_holding_others",
+   "bloom_level": "Analyze",
+   "question": "In multiple linear regression, how is a single coefficient interpreted?",
+   "question_ar": "في الانحدار الخطي المتعدد، كيف يُفسَّر معامل واحد؟",
+   "options": [
+    "As the count of observations in the sample in this setting for the learner",
+    "As the change in prediction for one unit of that feature with others fixed",
+    "As the total change from all features together in this case for prediction",
+    "As the error rate of the whole model in practice in the model for the task"
+   ],
+   "options_ar": [
+    "كعدد الملاحظات في العيّنة لهذه الطريقة كقاعدة للفئة في هذا الإعداد",
+    "كالتغيّر في التنبؤ لوحدة من تلك الخاصية مع ثبات الباقي لهذه المهمة",
+    "كالتغيّر الكلي من كل الخصائص معاً للفئة في هذا الإعداد لهذه المهمة",
+    "كمعدل خطأ النموذج كاملاً للتنبؤ عملياً لهذه الحالة للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "As the count of observations in the sample in this setting for the learner",
+    "As the change in prediction for one unit of that feature with others fixed",
+    "As the total change from all features together in this case for prediction",
+    "As the error rate of the whole model in practice in the model for the task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Holding other predictors constant isolates the contribution of one feature.",
+   "explanation_ar": "تثبيت بقية المتنبئات يعزل أثر خاصية واحدة."
+  },
+  {
+   "id": "q6",
+   "concept_id": "d9_house_slope_example",
+   "bloom_level": "Apply",
+   "question": "In the worked house-price example, what does the fitted slope mean?",
+   "question_ar": "في مثال سعر المنزل المحسوب، ماذا يعني الميل المُعدّل؟",
+   "options": [
+    "Each extra square foot removes one hundred dollars from predicted price in this setting",
+    "Each extra bedroom adds one hundred dollars to predicted price in practice in the model",
+    "Each extra square foot changes the intercept only in practice in the model for the task",
+    "Each extra square foot adds one hundred dollars to predicted price for the model output"
+   ],
+   "options_ar": [
+    "كل قدم مربعة إضافية تُنقص مئة دولار من السعر المتوقّع لهذه المهمة",
+    "كل غرفة نوم إضافية تضيف مئة دولار إلى السعر المتوقّع كقاعدة للفئة",
+    "كل قدم مربعة تُغيّر الحد الثابت فقط للمقارنة كإجابة في هذه الحالة",
+    "كل قدم مربعة إضافية تضيف مئة دولار إلى السعر المتوقّع لهذه المهمة"
+   ],
+   "options_en": [
+    "Each extra square foot removes one hundred dollars from predicted price in this setting",
+    "Each extra bedroom adds one hundred dollars to predicted price in practice in the model",
+    "Each extra square foot changes the intercept only in practice in the model for the task",
+    "Each extra square foot adds one hundred dollars to predicted price for the model output"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The coefficient on area is expressed in thousands of dollars per square foot.",
+   "explanation_ar": "معامل المساحة مُعبَّر عنه بالآلاف دولار لكل قدم مربعة."
+  },
+  {
+   "id": "q7",
+   "concept_id": "d9_association_not_causation",
+   "bloom_level": "Evaluate",
+   "question": "In linear regression, what does a strong fitted relationship establish?",
+   "question_ar": "في الانحدار الخطي، ماذا يُثبت الارتباط القوي المُعدّل؟",
+   "options": [
+    "An association between predictors and target, not proof of causation in practice",
+    "A guaranteed causal effect of every predictor for the learner in the given model",
+    "That no other variable can affect the target for the prediction task in practice",
+    "That the model will extrapolate perfectly in the given model for the stated task"
+   ],
+   "options_ar": [
+    "ارتباطاً بين المتنبئات والهدف، لا إثباتاً للسببية",
+    "أثراً سببياً مضموناً لكل متنبئ عملياً لهذه الحالة",
+    "أن لا متغيّر آخر يؤثر في الهدف عملياً لهذه الحالة",
+    "أن النموذج سيتنبأ خارج المدى بكفاءة تامة للمقارنة"
+   ],
+   "options_en": [
+    "An association between predictors and target, not proof of causation in practice",
+    "A guaranteed causal effect of every predictor for the learner in the given model",
+    "That no other variable can affect the target for the prediction task in practice",
+    "That the model will extrapolate perfectly in the given model for the stated task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Observational associations can be driven by omitted or related variables.",
+   "explanation_ar": "قد تنشأ الارتباطات الملاحظة من متغيّرات محذوفة أو مرتبطة."
+  },
+  {
+   "id": "q8",
+   "concept_id": "d9_linear_advantages",
+   "bloom_level": "Remember",
+   "question": "In regression algorithm comparison, what are the advantages of simple linear regression?",
+   "question_ar": "في مقارنة خوارزميات الانحدار، ما مزايا الانحدار الخطي البسيط؟",
+   "options": [
+    "Always outperforms every nonlinear method for the model output",
+    "Requires no assumptions at all in this setting for the learner",
+    "Simple, fast, and relatively easy to interpret in this setting",
+    "Handles curvature and interactions without changes in practice"
+   ],
+   "options_ar": [
+    "يتفوّق دائماً على كل طريقة غير خطية في النموذج",
+    "لا يحتاج أي افتراضات إطلاقاً في النموذج للتنبؤ",
+    "بسيط وسريع وسهل التفسير نسبياً للمقارنة كإجابة",
+    "يتعامل مع الانحناء والتفاعلات بلا تعديل كإجابة"
+   ],
+   "options_en": [
+    "Always outperforms every nonlinear method for the model output",
+    "Requires no assumptions at all in this setting for the learner",
+    "Simple, fast, and relatively easy to interpret in this setting",
+    "Handles curvature and interactions without changes in practice"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Its transparent coefficients make it a common first baseline.",
+   "explanation_ar": "معاملاته الشفافة تجعله خط أساس شائعاً."
+  },
+  {
+   "id": "q9",
+   "concept_id": "d9_linear_limitations",
+   "bloom_level": "Analyze",
+   "question": "In regression, what is a limitation of a plain linear model?",
+   "question_ar": "في الانحدار، ما حدّ النموذج الخطي الصريح؟",
+   "options": [
+    "It requires a classification label for the class in this case",
+    "It cannot represent curvature unless features are transformed",
+    "It always produces negative predictions as a plausible answer",
+    "It cannot use numerical predictors for the class in this case"
+   ],
+   "options_ar": [
+    "يتطلب تسمية تصنيفية لهذه الطريقة كقاعدة للفئة",
+    "لا يمكنه تمثيل الانحناء ما لم تُحوَّل الخصائص",
+    "يُنتج دائماً تنبؤات سالبة لهذه الطريقة كقاعدة",
+    "لا يمكنه استخدام متنبئات عددية في هذا الإعداد"
+   ],
+   "options_en": [
+    "It requires a classification label for the class in this case",
+    "It cannot represent curvature unless features are transformed",
+    "It always produces negative predictions as a plausible answer",
+    "It cannot use numerical predictors for the class in this case"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "A straight-line form is restrictive for genuinely curved relationships.",
+   "explanation_ar": "الشكل الخطي مقيد حين تكون العلاقة منحنية فعلاً."
+  },
+  {
+   "id": "q10",
+   "concept_id": "d9_additive_assumption",
+   "bloom_level": "Understand",
+   "question": "In multiple linear regression, what does the additive linear form assume?",
+   "question_ar": "في الانحدار الخطي المتعدد، ما الذي يفترضه الشكل الخطي التجميعي؟",
+   "options": [
+    "Every predictor must be categorical for the model output",
+    "The intercept must equal zero for the class in this case",
+    "Each predictor must be perfectly correlated as an answer",
+    "Effects combine by addition unless extra terms are added"
+   ],
+   "options_ar": [
+    "يجب أن يكون كل متنبئ فئوياً عملياً لهذه الحالة",
+    "يجب أن يساوي الحد الثابت صفراً للمقارنة كإجابة",
+    "يجب أن يكون كل متنبئ مرتبطاً تماماً في النموذج",
+    "تتجمع الآثار بالجمع ما لم تُضف حدود أخرى للفئة"
+   ],
+   "options_en": [
+    "Every predictor must be categorical for the model output",
+    "The intercept must equal zero for the class in this case",
+    "Each predictor must be perfectly correlated as an answer",
+    "Effects combine by addition unless extra terms are added"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Interactions and nonlinear terms require explicit additions to the model.",
+   "explanation_ar": "التفاعلات والحدود غير الخطية تحتاج إضافات صريحة للنموذج."
+  }
+ ]
+}

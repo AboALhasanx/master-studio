@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "03_Data_Mining",
+ "subject_title": "تنقيب البيانات",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.م.د. أحمد شاكر عبد الرضا",
+ "instructor": "Asst. Prof. Dr. Ahmed Shakir Abd Al-Rida",
+ "subject": "03_Data_Mining",
+ "quiz_id": "Quiz_Ch09_T01_Regression_Foundations",
+ "topic": "Regression foundations in data mining",
+ "topic_ar": "أساسيات الانحدار في تنقيب البيانات",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "d9_task_definition",
+   "bloom_level": "Understand",
+   "question": "In regression within data mining, what kind of target does the model estimate?",
+   "question_ar": "في الانحدار ضمن تنقيب البيانات، أي نوع من الأهداف يُقدّر النموذج؟",
+   "options": [
+    "A text document class for the stated task",
+    "A continuous numerical value as an answer",
+    "A discrete class label in the given model",
+    "A fixed category order in the given model"
+   ],
+   "options_ar": [
+    "فئة مستند نصي في هذا الإعداد",
+    "قيمة عددية مستمرة في النموذج",
+    "تسمية فئة منفصلة لهذه المهمة",
+    "ترتيب فئات ثابت كقاعدة للفئة"
+   ],
+   "options_en": [
+    "A text document class for the stated task",
+    "A continuous numerical value as an answer",
+    "A discrete class label in the given model",
+    "A fixed category order in the given model"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Regression learns a mapping from inputs to a known numerical outcome.",
+   "explanation_ar": "يتعلم الانحدار علاقة من المدخلات إلى نتيجة عددية معروفة."
+  },
+  {
+   "id": "q2",
+   "concept_id": "d9_labelled_training",
+   "bloom_level": "Understand",
+   "question": "In regression, what does a labelled training dataset provide?",
+   "question_ar": "في الانحدار، ماذا يوفّر مجموعة التدريب الموسومة؟",
+   "options": [
+    "Only input features without outcomes in practice in the model",
+    "Only target values without predictors for the prediction task",
+    "Random guesses about future outcomes in practice in the model",
+    "Input predictors paired with known target values as an answer"
+   ],
+   "options_ar": [
+    "خصائص مدخلة بلا نتائج في النموذج للتنبؤ",
+    "قيم أهداف بلا متنبئات في النموذج للتنبؤ",
+    "تخمينات عشوائية عن نتائج مستقبلية للفئة",
+    "متنبئات مدخلات مقترنة بقيم أهداف معروفة"
+   ],
+   "options_en": [
+    "Only input features without outcomes in practice in the model",
+    "Only target values without predictors for the prediction task",
+    "Random guesses about future outcomes in practice in the model",
+    "Input predictors paired with known target values as an answer"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The algorithm estimates the input-to-target function from these historical examples.",
+   "explanation_ar": "تُقدّر الخوارزمية دالة المدخلات إلى الهدف من هذه الأمثلة التاريخية."
+  },
+  {
+   "id": "q3",
+   "concept_id": "d9_prediction_meaning",
+   "bloom_level": "Understand",
+   "question": "In a regression task, what does the predicted value stand for?",
+   "question_ar": "في مهمة انحدار، ماذا تمثل القيمة المتوقّعة؟",
+   "options": [
+    "The model's estimate of the numerical target in practice",
+    "The true value already stored in the data for prediction",
+    "The number of training examples used for the stated task",
+    "The count of input predictors for the class in this case"
+   ],
+   "options_ar": [
+    "تقدير النموذج للهدف العددي للمقارنة كإجابة",
+    "القيمة الحقيقية المخزّنة في البيانات للفئة",
+    "عدد أمثلة التدريب المستخدمة في هذا الإعداد",
+    "عدد المتنبئات المدخلة للفئة في هذا الإعداد"
+   ],
+   "options_en": [
+    "The model's estimate of the numerical target in practice",
+    "The true value already stored in the data for prediction",
+    "The number of training examples used for the stated task",
+    "The count of input predictors for the class in this case"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The prediction is produced by the fitted function for a new case.",
+   "explanation_ar": "التنبؤ ناتج الدالة المُعدّلة لحالة جديدة."
+  },
+  {
+   "id": "q4",
+   "concept_id": "d9_task_question",
+   "bloom_level": "Understand",
+   "question": "In data mining, which question distinguishes regression from classification?",
+   "question_ar": "في تنقيب البيانات، أي سؤال يفرّق بين الانحدار والتصنيف؟",
+   "options": [
+    "How many records, rather than which value in the given model",
+    "Which algorithm, rather than which target in the given model",
+    "How much or what value, rather than which class as an answer",
+    "Which class, rather than how much for the class in this case"
+   ],
+   "options_ar": [
+    "كم سجلاً، بدل أي قيمة كقاعدة للفئة",
+    "أي خوارزمية، بدل أي هدف في النموذج",
+    "كم أو ما القيمة، بدل أي فئة كإجابة",
+    "أي فئة، بدل كم لهذه الطريقة كقاعدة"
+   ],
+   "options_en": [
+    "How many records, rather than which value in the given model",
+    "Which algorithm, rather than which target in the given model",
+    "How much or what value, rather than which class as an answer",
+    "Which class, rather than how much for the class in this case"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The type of the target variable determines which task applies.",
+   "explanation_ar": "نوع المتغيّر الهدف يحدّد المهمة: القيمة العددية انحدار، والفئة المنفصلة تصنيف."
+  },
+  {
+   "id": "q5",
+   "concept_id": "d9_task_examples",
+   "bloom_level": "Understand",
+   "question": "Which pair correctly compares a regression example with a classification example?",
+   "question_ar": "أي زوج يقارن بشكل صحيح مثال انحدار بمثال تصنيف؟",
+   "options": [
+    "Predicting a class versus predicting a category for prediction",
+    "Predicting a mark versus predicting pass or fail for the class",
+    "Predicting pass or fail versus predicting a mark for the class",
+    "Predicting a label versus predicting another label in practice"
+   ],
+   "options_ar": [
+    "التنبؤ بفئة مقابل التنبؤ بفئة في النموذج للتنبؤ",
+    "التنبؤ بعلامة مقابل التنبؤ بنجاح أو رسوب كإجابة",
+    "التنبؤ بنجاح أو رسوب مقابل التنبؤ بعلامة كإجابة",
+    "التنبؤ بتسمية مقابل التنبؤ بتسمية أخرى للمقارنة"
+   ],
+   "options_en": [
+    "Predicting a class versus predicting a category for prediction",
+    "Predicting a mark versus predicting pass or fail for the class",
+    "Predicting pass or fail versus predicting a mark for the class",
+    "Predicting a label versus predicting another label in practice"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "A mark is numerical; pass or fail is a discrete category.",
+   "explanation_ar": "العلامة عددية، أما النجاح أو الرسوب ففئة منفصلة."
+  },
+  {
+   "id": "q6",
+   "concept_id": "d9_regression_algorithms",
+   "bloom_level": "Remember",
+   "question": "Which algorithms are named for regression rather than classification tasks?",
+   "question_ar": "أي خوارزميات تُذكر للانحدار بدل مهام التصنيف؟",
+   "options": [
+    "Logistic regression, naive Bayes, and classification trees as a plausible answer",
+    "Decision trees, random forests, and neural networks only for the prediction task",
+    "K-means, DBSCAN, and hierarchical clustering for the prediction task in practice",
+    "Linear regression, support vector regression, and regression trees for the class"
+   ],
+   "options_ar": [
+    "الانحدار اللوجستي وبايز الساذج وأشجار التصنيف كقاعدة للفئة",
+    "أشجار القرار والغابات العشوائية والشبكات العصبية فقط للفئة",
+    "التجميع بالمتوسطات والكثافة والتجميع الهرمي في هذا الإعداد",
+    "الانحدار الخطي وانحدار متجهات الدعم وأشجار الانحدار كإجابة"
+   ],
+   "options_en": [
+    "Logistic regression, naive Bayes, and classification trees as a plausible answer",
+    "Decision trees, random forests, and neural networks only for the prediction task",
+    "K-means, DBSCAN, and hierarchical clustering for the prediction task in practice",
+    "Linear regression, support vector regression, and regression trees for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "These methods are used for numerical target prediction.",
+   "explanation_ar": "تُذكر هذه الطرق للتنبؤ بالهدف العددي."
+  },
+  {
+   "id": "q7",
+   "concept_id": "d9_regression_metrics",
+   "bloom_level": "Remember",
+   "question": "Which metrics are listed for regression rather than classification?",
+   "question_ar": "أي مقاييس تُذكر للانحدار بدل التصنيف؟",
+   "options": [
+    "Mean absolute error, mean squared error, and R squared for the class",
+    "Accuracy, precision, recall, and F one for prediction for the method",
+    "Precision, specificity, and the confusion matrix for the stated task",
+    "Support, confidence, and lift in the given model for the stated task"
+   ],
+   "options_ar": [
+    "متوسط الخطأ المطلق ومتوسط الخطأ التربيعي ومعامل التحديد للفئة",
+    "الدقة والضبط والاستدعاء ومقياس التوازن لهذه المهمة في النموذج",
+    "الضبط والنوعية ومصفوفة الالتباس للمقارنة كإجابة في هذه الحالة",
+    "الدعم والثقة والرفع للتنبؤ عملياً لهذه الحالة للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "Mean absolute error, mean squared error, and R squared for the class",
+    "Accuracy, precision, recall, and F one for prediction for the method",
+    "Precision, specificity, and the confusion matrix for the stated task",
+    "Support, confidence, and lift in the given model for the stated task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Regression metrics compare predicted numbers with observed numbers.",
+   "explanation_ar": "مقاييس الانحدار تقارن الأرقام المتوقّعة بالأرقام الملاحظة."
+  },
+  {
+   "id": "q8",
+   "concept_id": "d9_categorical_inputs",
+   "bloom_level": "Analyze",
+   "question": "In regression, can categorical input features be used when the target is numerical?",
+   "question_ar": "في الانحدار، هل يمكن استخدام خصائص إدخال فئوية حين يكون الهدف عددياً؟",
+   "options": [
+    "Only if the target is also categorical in the given model",
+    "Only if the predictors are all removed in the given model",
+    "Yes, after the inputs are encoded suitably for prediction",
+    "No, because regression accepts numbers only for the class"
+   ],
+   "options_ar": [
+    "فقط إذا كان الهدف فئوياً أيضاً في هذا الإعداد",
+    "فقط إذا أُزيلت كل المتنبئات في النموذج للتنبؤ",
+    "نعم، بعد ترميز المدخلات بشكل مناسب في النموذج",
+    "لا، لأن الانحدار يقبل الأرقام فقط لهذه المهمة"
+   ],
+   "options_en": [
+    "Only if the target is also categorical in the given model",
+    "Only if the predictors are all removed in the given model",
+    "Yes, after the inputs are encoded suitably for prediction",
+    "No, because regression accepts numbers only for the class"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The target type defines the task; predictors may be encoded first.",
+   "explanation_ar": "نوع الهدف يحدّد المهمة، ويمكن ترميز المتنبئات أولاً."
+  },
+  {
+   "id": "q9",
+   "concept_id": "d9_logistic_distinction",
+   "bloom_level": "Understand",
+   "question": "Despite its name, what is standard logistic regression used for?",
+   "question_ar": "رغم اسمها، ماذا تُستخدم الانحدارات اللوجستية القياسية؟",
+   "options": [
+    "Forecasting next month electricity use for the learner in the given model",
+    "Estimating class membership probability for classification for prediction",
+    "Predicting an exact continuous examination mark for the task as an answer",
+    "Estimating a house price from its area for the learner in the given model"
+   ],
+   "options_ar": [
+    "التنبؤ باستهلاك الكهرباء الشهري لهذه المهمة",
+    "تقدير احتمال الانتماء إلى فئة للتصنيف للفئة",
+    "التنبؤ بعلامة امتحان مستمرة بدقة في النموذج",
+    "تقدير سعر منزل من مساحته عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "Forecasting next month electricity use for the learner in the given model",
+    "Estimating class membership probability for classification for prediction",
+    "Predicting an exact continuous examination mark for the task as an answer",
+    "Estimating a house price from its area for the learner in the given model"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "It estimates the probability of a binary class, so it is a classifier.",
+   "explanation_ar": "تُقدّر احتمال فئة ثنائية، لذا هي مصنّف."
+  },
+  {
+   "id": "q10",
+   "concept_id": "d9_estimate_not_guarantee",
+   "bloom_level": "Evaluate",
+   "question": "In a regression prediction, how should the predicted value be interpreted?",
+   "question_ar": "في التنبؤ بالانحدار، كيف يُفسَّر معنى القيمة المتوقّعة؟",
+   "options": [
+    "As a guaranteed exact future outcome for the prediction task",
+    "As the observed value copied from training data as an answer",
+    "As the average of all input features for the prediction task",
+    "As an estimate based on the learned pattern, not a guarantee"
+   ],
+   "options_ar": [
+    "كنتيجة مستقبلية مؤكدة بدقة عملياً لهذه الحالة",
+    "كالقيمة الملاحظة المنسوخة من التدريب للمقارنة",
+    "كمتوسط كل الخصائص المدخلة لهذه الطريقة كقاعدة",
+    "تقدير مبني على النمط المتعلّم، لا ضمان كإجابة"
+   ],
+   "options_en": [
+    "As a guaranteed exact future outcome for the prediction task",
+    "As the observed value copied from training data as an answer",
+    "As the average of all input features for the prediction task",
+    "As an estimate based on the learned pattern, not a guarantee"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Other factors may influence the outcome beyond the fitted relationship.",
+   "explanation_ar": "قد تؤثر عوامل أخرى في النتيجة خارج العلاقة المُعدّلة."
+  }
+ ]
+}

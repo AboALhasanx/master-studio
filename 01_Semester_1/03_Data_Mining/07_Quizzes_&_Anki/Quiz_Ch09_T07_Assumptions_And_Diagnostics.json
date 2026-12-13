@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "03_Data_Mining",
+ "subject_title": "تنقيب البيانات",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.م.د. أحمد شاكر عبد الرضا",
+ "instructor": "Asst. Prof. Dr. Ahmed Shakir Abd Al-Rida",
+ "subject": "03_Data_Mining",
+ "quiz_id": "Quiz_Ch09_T07_Assumptions_And_Diagnostics",
+ "topic": "Linear regression assumptions and residual diagnostics",
+ "topic_ar": "افتراضات الانحدار الخطي وتشخيص البواقي",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "d9_linearity_in_parameters",
+   "bloom_level": "Understand",
+   "question": "In linear regression assumptions, what does linearity in parameters require?",
+   "question_ar": "في افتراضات الانحدار الخطي، ما الذي يتطلبه الخطي في المعاملات؟",
+   "options": [
+    "The intercept must be zero as a plausible answer in the training stage",
+    "The target is a linear combination of the coefficients in this setting",
+    "Every raw predictor must be linearly related to the target in practice",
+    "All errors must be identical to each other in this case for prediction"
+   ],
+   "options_ar": [
+    "أن يساوي الحد الثابت صفراً للتنبؤ عملياً",
+    "أن يكون الهدف تركيباً خطياً من المعاملات",
+    "أن ترتبط كل خاصية خام خطياً بالهدف للفئة",
+    "أن تكون كل الأخطاء متطابقة للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "The intercept must be zero as a plausible answer in the training stage",
+    "The target is a linear combination of the coefficients in this setting",
+    "Every raw predictor must be linearly related to the target in practice",
+    "All errors must be identical to each other in this case for prediction"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Transformed terms are allowed while coefficients stay linear.",
+   "explanation_ar": "الحدود المُحوَّلة مسموحة ما دامت المعاملات خطية."
+  },
+  {
+   "id": "q2",
+   "concept_id": "d9_independent_errors",
+   "bloom_level": "Understand",
+   "question": "In regression assumptions, what does independence of errors mean?",
+   "question_ar": "في افتراضات الانحدار، ماذا يعني استقلال الأخطاء؟",
+   "options": [
+    "All residuals are positive for the learner in the given model",
+    "Errors are proportional to the target for the prediction task",
+    "Errors increase with every predictor in practice in the model",
+    "One observation error does not depend on another as an answer"
+   ],
+   "options_ar": [
+    "كل البواقي موجبة لهذه المهمة في النموذج",
+    "الأخطاء متناسبة مع الهدف في هذا الإعداد",
+    "الأخطاء تزداد مع كل متنبئ للتنبؤ عملياً",
+    "خطأ ملاحظة لا يعتمد على خطأ أخرى كإجابة"
+   ],
+   "options_en": [
+    "All residuals are positive for the learner in the given model",
+    "Errors are proportional to the target for the prediction task",
+    "Errors increase with every predictor in practice in the model",
+    "One observation error does not depend on another as an answer"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Dependence is especially common in time-ordered or grouped data.",
+   "explanation_ar": "الاعتماد شائع خصوصاً في البيانات المرتبة زمنياً أو المجمّعة."
+  },
+  {
+   "id": "q3",
+   "concept_id": "d9_zero_conditional_mean",
+   "bloom_level": "Understand",
+   "question": "In regression assumptions, what does a zero conditional mean imply?",
+   "question_ar": "في افتراضات الانحدار، ماذا يعني متوسط الشرط الصفري؟",
+   "options": [
+    "Expected error is zero at every combination of predictor values for the class",
+    "The model has no intercept in practice in the model for the task as an answer",
+    "All predictors are categorical for the method in this setting for the learner",
+    "Every residual equals the mean target as an answer for the class in this case"
+   ],
+   "options_ar": [
+    "الخطأ المتوقع صفر عند كل مزيج من قيم المتنبئات",
+    "النموذج بلا حد ثابت في هذا الإعداد لهذه المهمة",
+    "كل المتنبئات فئوية لهذه الحالة للمقارنة كإجابة",
+    "كل باقٍ يساوي متوسط الهدف للفئة في هذا الإعداد"
+   ],
+   "options_en": [
+    "Expected error is zero at every combination of predictor values for the class",
+    "The model has no intercept in practice in the model for the task as an answer",
+    "All predictors are categorical for the method in this setting for the learner",
+    "Every residual equals the mean target as an answer for the class in this case"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Omitted relevant variables can violate this assumption and bias coefficients.",
+   "explanation_ar": "حذف متغيّرات مهمة قد يخرق هذا الافتراض ويُتحيز المعاملات."
+  },
+  {
+   "id": "q4",
+   "concept_id": "d9_homoscedasticity",
+   "bloom_level": "Understand",
+   "question": "In regression diagnostics, what does homoscedasticity describe?",
+   "question_ar": "في تشخيص الانحدار، ماذا يصف تجانس التباين؟",
+   "options": [
+    "Errors are all larger than the target for the model output",
+    "Predictors are uncorrelated with each other for prediction",
+    "Errors have roughly constant variance across fitted values",
+    "Every error is exactly zero for the method in this setting"
+   ],
+   "options_ar": [
+    "كل الأخطاء أكبر من الهدف للفئة في هذا الإعداد",
+    "المتنبئات غير مرتبطة ببعضها في النموذج للتنبؤ",
+    "للأخطاء تباين تقريبي ثابت عبر القيم المُعدّلة",
+    "كل خطأ يساوي صفراً بالضبط لهذه الطريقة كقاعدة"
+   ],
+   "options_en": [
+    "Errors are all larger than the target for the model output",
+    "Predictors are uncorrelated with each other for prediction",
+    "Errors have roughly constant variance across fitted values",
+    "Every error is exactly zero for the method in this setting"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Changing error spread is called heteroscedasticity.",
+   "explanation_ar": "تغيّر انتشار الأخطاء يُسمى عدم تجانس التباين."
+  },
+  {
+   "id": "q5",
+   "concept_id": "d9_heteroscedasticity_effect",
+   "bloom_level": "Analyze",
+   "question": "In linear regression, why does heteroscedasticity matter?",
+   "question_ar": "في الانحدار الخطي، لماذا يهم عدم تجانس التباين؟",
+   "options": [
+    "It removes all residuals in practice in the model for the task as an answer",
+    "It can make conventional standard errors and tests unreliable for the class",
+    "It always makes coefficients biased as an answer for the class in this case",
+    "It turns regression into classification for the prediction task in practice"
+   ],
+   "options_ar": [
+    "يُزيل كل البواقي للتنبؤ عملياً لهذه الحالة للمقارنة كإجابة",
+    "قد يجعل الأخطاء المعيارية والاختبارات التقليدية غير موثوقة",
+    "يُتحيز المعاملات دائماً عملياً لهذه الحالة للمقارنة كإجابة",
+    "يُحوّل الانحدار إلى تصنيف للفئة في هذا الإعداد لهذه المهمة"
+   ],
+   "options_en": [
+    "It removes all residuals in practice in the model for the task as an answer",
+    "It can make conventional standard errors and tests unreliable for the class",
+    "It always makes coefficients biased as an answer for the class in this case",
+    "It turns regression into classification for the prediction task in practice"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The coefficient estimates are not the only part affected by error variance.",
+   "explanation_ar": "تقديرات المعاملات ليست الجزء الوحيد المتأثر بتباين الخطأ."
+  },
+  {
+   "id": "q6",
+   "concept_id": "d9_no_perfect_multicollinearity",
+   "bloom_level": "Understand",
+   "question": "In multiple regression, what does no perfect multicollinearity require?",
+   "question_ar": "في الانحدار المتعدد، ما الذي يتطلبه غياب التعدد الخطي التام؟",
+   "options": [
+    "Every predictor must be categorical as a plausible answer",
+    "The target must have only two values for the model output",
+    "The sample must contain only one predictor for prediction",
+    "No predictor is an exact linear combination of the others"
+   ],
+   "options_ar": [
+    "يجب أن يكون كل متنبئ فئوياً لهذه الطريقة كقاعدة",
+    "يجب أن يكون للهدف قيمتان فقط عملياً لهذه الحالة",
+    "يجب أن تحتوي العيّنة على متنبئ واحد لهذه المهمة",
+    "ألا يكون أي متنبئ تركيباً خطياً تاماً من الباقي"
+   ],
+   "options_en": [
+    "Every predictor must be categorical as a plausible answer",
+    "The target must have only two values for the model output",
+    "The sample must contain only one predictor for prediction",
+    "No predictor is an exact linear combination of the others"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Strong but imperfect correlation is possible and can still destabilise estimates.",
+   "explanation_ar": "الارتباط القوي غير التام ممكن وقد يُزعزع التقديرات."
+  },
+  {
+   "id": "q7",
+   "concept_id": "d9_normality_scope",
+   "bloom_level": "Analyze",
+   "question": "In classical linear regression, when is normality of errors mainly needed?",
+   "question_ar": "في الانحدار الخطي الكلاسيكي، متى تُحتاج طبيعية الأخطاء أساساً؟",
+   "options": [
+    "For exact small-sample tests and confidence intervals in practice",
+    "For computing ordinary least squares coefficients in this setting",
+    "For unbiased prediction in every dataset in practice in the model",
+    "For encoding categorical predictors for prediction for the method"
+   ],
+   "options_ar": [
+    "للاختبارات وفترات الثقة الدقيقة في العيّنات الصغيرة",
+    "لحساب معاملات المربعات الصغرى العادية للتنبؤ عملياً",
+    "لتنبؤ غير متحيز في كل بيانات لهذه المهمة في النموذج",
+    "لترميز المتنبئات الفئوية في هذا الإعداد لهذه المهمة"
+   ],
+   "options_en": [
+    "For exact small-sample tests and confidence intervals in practice",
+    "For computing ordinary least squares coefficients in this setting",
+    "For unbiased prediction in every dataset in practice in the model",
+    "For encoding categorical predictors for prediction for the method"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Normality is not required for the usual coefficient calculation.",
+   "explanation_ar": "الطبيعية غير مطلوبة لحساب المعاملات المعتادة."
+  },
+  {
+   "id": "q8",
+   "concept_id": "d9_residual_definition",
+   "bloom_level": "Remember",
+   "question": "In regression diagnostics, what is a residual?",
+   "question_ar": "في تشخيص الانحدار، ما الباقي؟",
+   "options": [
+    "The average of all predictors for the method in this setting",
+    "The number of training records for prediction for the method",
+    "The difference between an observed target and its prediction",
+    "The difference between two predictions as a plausible answer"
+   ],
+   "options_ar": [
+    "متوسط كل المتنبئات لهذه المهمة",
+    "عدد سجلات التدريب كقاعدة للفئة",
+    "الفرق بين الهدف الملاحظ وتنبؤه",
+    "الفرق بين تنبؤين للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "The average of all predictors for the method in this setting",
+    "The number of training records for prediction for the method",
+    "The difference between an observed target and its prediction",
+    "The difference between two predictions as a plausible answer"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Residuals are the basic input to diagnostic plots.",
+   "explanation_ar": "الباقي هو المدخل الأساسي للرسوم التشخيصية."
+  },
+  {
+   "id": "q9",
+   "concept_id": "d9_residual_fitted_plot",
+   "bloom_level": "Analyze",
+   "question": "In regression diagnostics, what can a residuals-versus-fitted plot reveal?",
+   "question_ar": "في تشخيص الانحدار، ما الذي تكشفه رسوم البواقي مقابل القيم المُعدّلة؟",
+   "options": [
+    "The alphabetical order of features in the given model",
+    "Curvature or a funnel shape in the errors in practice",
+    "The exact number of classes for the task as an answer",
+    "The number of missing values in practice in the model"
+   ],
+   "options_ar": [
+    "الترتيب الأبجدي للخصائص للفئة",
+    "انحناءً أو شكل قمع في الأخطاء",
+    "عدد الفئات بالضبط لهذه المهمة",
+    "عدد القيم المفقودة في النموذج"
+   ],
+   "options_en": [
+    "The alphabetical order of features in the given model",
+    "Curvature or a funnel shape in the errors in practice",
+    "The exact number of classes for the task as an answer",
+    "The number of missing values in practice in the model"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Curvature suggests nonlinearity; a funnel suggests changing variance.",
+   "explanation_ar": "الانحناء يُشير إلى لاخطية، والقمع إلى تغيّر التباين."
+  },
+  {
+   "id": "q10",
+   "concept_id": "d9_qq_and_order",
+   "bloom_level": "Analyze",
+   "question": "In regression diagnostics, what do Q-Q plots and time-ordered residuals check?",
+   "question_ar": "في تشخيص الانحدار، ماذا يفحص رسم توزيع البواقي والبواقي المرتبة زمنياً؟",
+   "options": [
+    "The number of predictors and the intercept for the prediction task",
+    "Class balance and precision in the given model for the stated task",
+    "Feature scaling and encoding in practice in the model for the task",
+    "Residual normality and possible dependence over time for the class"
+   ],
+   "options_ar": [
+    "عدد المتنبئات والحد الثابت للفئة في هذا الإعداد",
+    "توازن الفئات والضبط لهذه الحالة للمقارنة كإجابة",
+    "تحجيم الخصائص وترميزها في النموذج للتنبؤ عملياً",
+    "طبيعة البواقي والاعتماد المحتمل عبر الزمن للفئة"
+   ],
+   "options_en": [
+    "The number of predictors and the intercept for the prediction task",
+    "Class balance and precision in the given model for the stated task",
+    "Feature scaling and encoding in practice in the model for the task",
+    "Residual normality and possible dependence over time for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Each plot targets a different assumption rather than overall fit only.",
+   "explanation_ar": "كل رسم يستهدف افتراضاً مختلفاً لا ملاءمة النموذج وحدها."
+  }
+ ]
+}
