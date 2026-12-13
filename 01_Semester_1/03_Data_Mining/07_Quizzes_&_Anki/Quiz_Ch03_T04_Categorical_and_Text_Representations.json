@@ -17,22 +17,22 @@
    "question": "What does one-hot encoding create for each category?",
    "question_ar": "ماذا ينشئ الترميز One-hot لكل فئة؟",
    "options": [
-    "One interval for the entire value range.",
-    "One binary column for each category.",
-    "One graph edge for each data record.",
-    "One ordinal code for all categories."
+    "One interval for the entire value range. in practice",
+    "One binary column for each category. for the learner",
+    "One graph edge for each data record. for the learner",
+    "One ordinal code for all categories. for the learner"
    ],
    "options_en": [
-    "One interval for the entire value range.",
-    "One binary column for each category.",
-    "One graph edge for each data record.",
-    "One ordinal code for all categories."
+    "One interval for the entire value range. in practice",
+    "One binary column for each category. for the learner",
+    "One graph edge for each data record. for the learner",
+    "One ordinal code for all categories. for the learner"
    ],
    "options_ar": [
-    "فترة رقمية واحدة للقيم كلها.",
-    "عموداً ثنائياً لكل فئة.",
-    "حافة بيانية لكل السجلات.",
-    "رمزاً ترتيبياً للفئات."
+    "فترة رقمية واحدة للقيم كلها. للتنبؤ",
+    "عموداً ثنائياً لكل فئة. لهذه الحالة",
+    "حافة بيانية لكل السجلات. في النموذج",
+    "رمزاً ترتيبياً للفئات. كقاعدة للفئة"
    ],
    "answer": "B",
    "correct": 1,
@@ -46,22 +46,22 @@
    "question": "In the one-hot example, what do 1 and 0 indicate?",
    "question_ar": "في مثال One-hot، إلى ماذا تشير 1 و0؟",
    "options": [
-    "1 marks an ordinal rank; 0 marks a continuous value.",
-    "1 means the value is missing; 0 means it is noisy.",
-    "1 represents a graph edge; 0 represents a node.",
-    "1 means the category is present; 0 means it is absent."
+    "1 marks an ordinal rank; 0 marks a continuous value. for the class",
+    "1 means the value is missing; 0 means it is noisy. for the learner",
+    "1 represents a graph edge; 0 represents a node. in the given model",
+    "1 means the category is present; 0 means it is absent. in practice"
    ],
    "options_en": [
-    "1 marks an ordinal rank; 0 marks a continuous value.",
-    "1 means the value is missing; 0 means it is noisy.",
-    "1 represents a graph edge; 0 represents a node.",
-    "1 means the category is present; 0 means it is absent."
+    "1 marks an ordinal rank; 0 marks a continuous value. for the class",
+    "1 means the value is missing; 0 means it is noisy. for the learner",
+    "1 represents a graph edge; 0 represents a node. in the given model",
+    "1 means the category is present; 0 means it is absent. in practice"
    ],
    "options_ar": [
-    "تمثل 1 رتبة ترتيبية، وتمثل 0 قيمة رقمية.",
-    "تعني 1 أن القيمة مفقودة، وتعني 0 أنها غير متاحة.",
-    "تمثل 1 حافة بيانية، ويمثل 0 عقدة في الرسم.",
-    "تعني 1 أن الفئة موجودة، وتعني 0 أنها غير موجودة."
+    "تمثل 1 رتبة ترتيبية، وتمثل 0 قيمة رقمية. للتنبؤ عملياً",
+    "تعني 1 أن القيمة مفقودة، وتعني 0 أنها غير متاحة. للفئة",
+    "تمثل 1 حافة بيانية، ويمثل 0 عقدة في الرسم. لهذه الحالة",
+    "تعني 1 أن الفئة موجودة، وتعني 0 أنها غير موجودة. للفئة"
    ],
    "answer": "D",
    "correct": 3,
@@ -104,22 +104,22 @@
    "question": "Why may A = 1, B = 2, O = 3 be inappropriate for blood type?",
    "question_ar": "لماذا قد لا يناسب ترميز فصائل الدم A = 1 وB = 2 وO = 3؟",
    "options": [
-    "It converts each category into a time-series observation for analysis.",
-    "It prevents numerical algorithms from accepting categorical input values.",
-    "It may incorrectly suggest a numerical order among nominal categories.",
-    "It guarantees identical frequencies across all nominal categories in the dataset."
+    "It converts each category into a time-series observation for analysis. for the prediction task",
+    "It prevents numerical algorithms from accepting categorical input values. for the model output",
+    "It may incorrectly suggest a numerical order among nominal categories. for the prediction task",
+    "It guarantees identical frequencies across all nominal categories in the dataset. in the model"
    ],
    "options_en": [
-    "It converts each category into a time-series observation for analysis.",
-    "It prevents numerical algorithms from accepting categorical input values.",
-    "It may incorrectly suggest a numerical order among nominal categories.",
-    "It guarantees identical frequencies across all nominal categories in the dataset."
+    "It converts each category into a time-series observation for analysis. for the prediction task",
+    "It prevents numerical algorithms from accepting categorical input values. for the model output",
+    "It may incorrectly suggest a numerical order among nominal categories. for the prediction task",
+    "It guarantees identical frequencies across all nominal categories in the dataset. in the model"
    ],
    "options_ar": [
-    "يحول كل فئة إلى مشاهدة زمنية مستقلة لأغراض التحليل.",
-    "يمنع الخوارزميات الرقمية من قبول أي مدخل فئوي.",
-    "قد يوحي خطأً بوجود ترتيب رقمي بين الفئات الاسمية.",
-    "يضمن تساوي التكرارات بين الفئات الاسمية كلها في البيانات."
+    "يحول كل فئة إلى مشاهدة زمنية مستقلة لأغراض التحليل. كقاعدة للفئة",
+    "يمنع الخوارزميات الرقمية من قبول أي مدخل فئوي. في النموذج للتنبؤ",
+    "قد يوحي خطأً بوجود ترتيب رقمي بين الفئات الاسمية. في هذا الإعداد",
+    "يضمن تساوي التكرارات بين الفئات الاسمية كلها في البيانات. للتنبؤ"
    ],
    "answer": "C",
    "correct": 2,
@@ -162,22 +162,22 @@
    "question": "Which group lists common text-vectorization approaches?",
    "question_ar": "أي مجموعة تسرد طرائق شائعة لتمثيل النص متجهياً؟",
    "options": [
-    "Bag of Words, TF-IDF, word embeddings, and document embeddings",
-    "Degree, centrality, connectivity, graph paths, and graph embeddings",
-    "Mean, standard deviation, DFT, DWT, trends, and seasonal features",
-    "Min–Max, z-score, PCA, and both equal-width and equal-frequency discretization"
+    "Bag of Words, TF-IDF, word embeddings, and document embeddings for prediction for the method",
+    "Degree, centrality, connectivity, graph paths, and graph embeddings in practice in the model",
+    "Mean, standard deviation, DFT, DWT, trends, and seasonal features for the class in this case",
+    "Min–Max, z-score, PCA, and both equal-width and equal-frequency discretization for the class"
    ],
    "options_en": [
-    "Bag of Words, TF-IDF, word embeddings, and document embeddings",
-    "Degree, centrality, connectivity, graph paths, and graph embeddings",
-    "Mean, standard deviation, DFT, DWT, trends, and seasonal features",
-    "Min–Max, z-score, PCA, and both equal-width and equal-frequency discretization"
+    "Bag of Words, TF-IDF, word embeddings, and document embeddings for prediction for the method",
+    "Degree, centrality, connectivity, graph paths, and graph embeddings in practice in the model",
+    "Mean, standard deviation, DFT, DWT, trends, and seasonal features for the class in this case",
+    "Min–Max, z-score, PCA, and both equal-width and equal-frequency discretization for the class"
    ],
    "options_ar": [
-    "حقيبة الكلمات وTF-IDF وتضمينات الكلمات وتضمينات الوثائق",
-    "الدرجة والمركزية والاتصال والمسارات والتضمينات البيانية",
-    "المتوسط والانحراف وDFT وDWT وخصائص الاتجاه والموسمية",
-    "Min–Max وZ-score وPCA والتقطيع متساوي العرض ومتساوي التكرار"
+    "حقيبة الكلمات وTF-IDF وتضمينات الكلمات وتضمينات الوثائق في النموذج",
+    "الدرجة والمركزية والاتصال والمسارات والتضمينات البيانية في النموذج",
+    "المتوسط والانحراف وDFT وDWT وخصائص الاتجاه والموسمية للتنبؤ عملياً",
+    "Min–Max وZ-score وPCA والتقطيع متساوي العرض ومتساوي التكرار للتنبؤ"
    ],
    "answer": "A",
    "correct": 0,
@@ -191,22 +191,22 @@
    "question": "What form may result from text vectorization?",
    "question_ar": "ما الشكل الذي قد ينتج عن تمثيل النص متجهياً؟",
    "options": [
-    "A single graph edge without any node representation",
-    "A numerical vector such as [0.12, 0.45, 0.08, 0.71, …]",
-    "A sequence of category labels with no numerical representation",
-    "A raw paragraph that numerical algorithms process unchanged"
+    "A single graph edge without any node representation for the prediction task",
+    "A numerical vector such as [0.12, 0.45, 0.08, 0.71, …] for the model output",
+    "A sequence of category labels with no numerical representation in the model",
+    "A raw paragraph that numerical algorithms process unchanged for the learner"
    ],
    "options_en": [
-    "A single graph edge without any node representation",
-    "A numerical vector such as [0.12, 0.45, 0.08, 0.71, …]",
-    "A sequence of category labels with no numerical representation",
-    "A raw paragraph that numerical algorithms process unchanged"
+    "A single graph edge without any node representation for the prediction task",
+    "A numerical vector such as [0.12, 0.45, 0.08, 0.71, …] for the model output",
+    "A sequence of category labels with no numerical representation in the model",
+    "A raw paragraph that numerical algorithms process unchanged for the learner"
    ],
    "options_ar": [
-    "حافة بيانية واحدة بلا تمثيل رقمي لعقدها",
-    "متجه رقمي مثل [0.12, 0.45, 0.08, 0.71, …]",
-    "تسلسل من التسميات الفئوية دون قيم رقمية",
-    "فقرة نصية خام تعالجها الخوارزمية مباشرة"
+    "حافة بيانية واحدة بلا تمثيل رقمي لعقدها للمقارنة",
+    "متجه رقمي مثل [0.12, 0.45, 0.08, 0.71, …] للتنبؤ",
+    "تسلسل من التسميات الفئوية دون قيم رقمية للمقارنة",
+    "فقرة نصية خام تعالجها الخوارزمية مباشرة للمقارنة"
    ],
    "answer": "B",
    "correct": 1,
@@ -221,22 +221,22 @@
    "question": "What does one-hot encoding produce for a categorical attribute?",
    "question_ar": "ماذا ينتج الترميز الأحادي لصفة فئوية؟",
    "options": [
-    "a binary column per category",
-    "one column for all the categories",
-    "a single numeric average value",
-    "a sorted list of the text here"
+    "a binary column per category for the prediction task",
+    "one column for all the categories in the given model",
+    "a single numeric average value as a plausible answer",
+    "a sorted list of the words for the task as an answer"
    ],
    "options_en": [
-    "a binary column per category",
-    "one column for all the categories",
-    "a single numeric average value",
-    "a sorted list of the text here"
+    "a binary column per category for the prediction task",
+    "one column for all the categories in the given model",
+    "a single numeric average value as a plausible answer",
+    "a sorted list of the words for the task as an answer"
    ],
    "options_ar": [
-    "عمود ثنائي لكل فئة",
-    "عمود واحد لكل الفئات",
-    "قيمة متوسطة واحدة",
-    "قائمة نصية مرتبة"
+    "عمود ثنائي لكل فئة في النموذج",
+    "عمود واحد لكل الفئات للمقارنة",
+    "قيمة متوسطة واحدة لهذه الحالة",
+    "قائمة نصية مرتبة كقاعدة للفئة"
    ],
    "answer": "A",
    "correct": 0,

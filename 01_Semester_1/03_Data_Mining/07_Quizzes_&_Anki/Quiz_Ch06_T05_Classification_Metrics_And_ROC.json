@@ -17,27 +17,27 @@
    "question": "What does accuracy measure?",
    "question_ar": "ماذا تقيس الدقة؟",
    "options": [
-    "Continue splitting until every record is isolated.",
-    "when the classes have identical names",
-    "the percentage of all predictions that are correct",
-    "patterns that distinguish one class from another"
+    "Continue splitting until every record is isolated. in practice",
+    "when the classes have identical names in practice in the model",
+    "the percentage of all predictions that are correct in practice",
+    "patterns that distinguish one class from another for the class"
    ],
    "options_en": [
-    "Continue splitting until every record is isolated.",
-    "when the classes have identical names",
-    "the percentage of all predictions that are correct",
-    "patterns that distinguish one class from another"
+    "Continue splitting until every record is isolated. in practice",
+    "when the classes have identical names in practice in the model",
+    "the percentage of all predictions that are correct in practice",
+    "patterns that distinguish one class from another for the class"
    ],
    "options_ar": [
-    "يواصل التقسيم حتى عزل كل سجل.",
-    "عندما تكون أسماء الفئات متطابقة",
-    "نسبة جميع التنبؤات الصحيحة",
-    "أنماطاً تميّز فئة عن أخرى"
+    "يواصل التقسيم حتى عزل كل سجل. للمقارنة",
+    "عندما تكون أسماء الفئات متطابقة للتنبؤ",
+    "نسبة جميع التنبؤات الصحيحة لهذه الحالة",
+    "أنماطاً تميّز فئة عن أخرى كقاعدة للفئة"
    ],
    "answer": "C",
    "correct": 2,
    "explanation": "Accuracy measures the percentage of all predictions that are correct.",
-   "explanation_ar": "نسبة جميع التنبؤات الصحيحة",
+   "explanation_ar": "تقيس الدقة نسبة جميع التنبؤات الصحيحة إلى مجموع التنبؤات، أي نسبة الإصابات الصحيحة.",
    "id": "q1"
   },
   {
@@ -46,22 +46,22 @@
    "question": "Which metric counts every correct prediction?",
    "question_ar": "أي مقياس يحسب كل توقع صحيح؟",
    "options": [
-    "precision over positives",
-    "recall over positives",
-    "specificity over negatives",
-    "accuracy over all records"
+    "precision over positives for the learner",
+    "recall over positives in the given model",
+    "specificity over negatives for the class",
+    "accuracy over all records for prediction"
    ],
    "options_en": [
-    "precision over positives",
-    "recall over positives",
-    "specificity over negatives",
-    "accuracy over all records"
+    "precision over positives for the learner",
+    "recall over positives in the given model",
+    "specificity over negatives for the class",
+    "accuracy over all records for prediction"
    ],
    "options_ar": [
-    "الدقة الموجبة فقط",
-    "الاستدعاء على الموجبة",
-    "النوعية على السالبة",
-    "الدقة على كل السجلات"
+    "الدقة الموجبة فقط في هذا الإعداد",
+    "الاستدعاء على الموجبة في النموذج",
+    "النوعية على السالبة كقاعدة للفئة",
+    "الدقة على كل السجلات لهذه الحالة"
    ],
    "answer": "D",
    "correct": 3,
@@ -75,22 +75,22 @@
    "question": "Which question does precision answer?",
    "question_ar": "عن أي سؤال تجيب قيمة Precision؟",
    "options": [
-    "High accuracy guarantees that every minority case is found.",
-    "The model should not use the test data during training.",
-    "Of all actual positives, how many did the model identify?",
-    "When the model predicts positive, how often is it correct?"
+    "High accuracy guarantees that every minority case is found. in practice",
+    "The model should not use the test data during training. for the learner",
+    "Of all actual positives, how many did the model identify? for the class",
+    "When the model predicts positive, how often is it correct? in the model"
    ],
    "options_en": [
-    "High accuracy guarantees that every minority case is found.",
-    "The model should not use the test data during training.",
-    "Of all actual positives, how many did the model identify?",
-    "When the model predicts positive, how often is it correct?"
+    "High accuracy guarantees that every minority case is found. in practice",
+    "The model should not use the test data during training. for the learner",
+    "Of all actual positives, how many did the model identify? for the class",
+    "When the model predicts positive, how often is it correct? in the model"
    ],
    "options_ar": [
-    "تضمن الدقة العالية العثور على كل حالة من الفئة الأقلية.",
-    "ينبغي ألا يستخدم النموذج بيانات الاختبار أثناء التدريب.",
-    "من كل الإيجابيات الفعلية، كم حالة حددها النموذج؟",
-    "عندما يتنبأ النموذج بالإيجابية، كم مرة يكون تنبؤه صحيحاً؟"
+    "تضمن الدقة العالية العثور على كل حالة من الفئة الأقلية. للمقارنة",
+    "ينبغي ألا يستخدم النموذج بيانات الاختبار أثناء التدريب. للمقارنة",
+    "من كل الإيجابيات الفعلية، كم حالة حددها النموذج؟ للمقارنة كإجابة",
+    "عندما يتنبأ النموذج بالإيجابية، كم مرة يكون تنبؤه صحيحاً؟ للتنبؤ"
    ],
    "answer": "D",
    "correct": 3,
@@ -101,25 +101,25 @@
   {
    "concept_id": "c6_precision_example",
    "bloom_level": "Apply",
-   "question": "What question does precision answer?",
-   "question_ar": "عن أي سؤال تجيب الدقة الموجبة؟",
+   "question": "A model flags 40 items, 30 of them truly relevant. Which metric describes this hit rate?",
+   "question_ar": "يصنّف نموذج 40 عنصراً، 30 منها ذات صلة فعلاً. أي مقياس يصف نسبة الإصابات هذه؟",
    "options": [
-    "how fast the model runs on average",
-    "how many predicted positives are right",
-    "how many actual positives are found",
-    "how many records were actually tested"
+    "how fast the model runs on average for the learner",
+    "how many predicted positives are right in practice",
+    "how many actual positives are found for prediction",
+    "how many records were actually tested in the model"
    ],
    "options_en": [
-    "how fast the model runs on average",
-    "how many predicted positives are right",
-    "how many actual positives are found",
-    "how many records were actually tested"
+    "how fast the model runs on average for the learner",
+    "how many predicted positives are right in practice",
+    "how many actual positives are found for prediction",
+    "how many records were actually tested in the model"
    ],
    "options_ar": [
-    "ما متوسط سرعة النموذج",
-    "كم من الموجبة المتوقعة صحيح",
-    "كم من الموجبة الفعلية وُجد",
-    "كم سجلاً جرى اختباره فعلاً"
+    "ما متوسط سرعة النموذج لهذه الحالة",
+    "كم من الموجبة المتوقعة صحيح للفئة",
+    "كم من الموجبة الفعلية وُجد للتنبؤ",
+    "كم سجلاً جرى اختباره فعلاً للتنبؤ"
    ],
    "answer": "B",
    "correct": 1,
@@ -133,22 +133,22 @@
    "question": "When should precision be prioritized?",
    "question_ar": "متى ينبغي إعطاء الأولوية لـPrecision؟",
    "options": [
-    "when missing a positive case is the only concern",
-    "when false positive predictions are costly",
-    "when every class has equal frequency",
-    "What percentage of all predictions is correct?"
+    "when missing a positive case is the only concern in the model",
+    "when false positive predictions are costly in the given model",
+    "when every class has equal frequency in practice in the model",
+    "What percentage of all predictions is correct? for prediction"
    ],
    "options_en": [
-    "when missing a positive case is the only concern",
-    "when false positive predictions are costly",
-    "when every class has equal frequency",
-    "What percentage of all predictions is correct?"
+    "when missing a positive case is the only concern in the model",
+    "when false positive predictions are costly in the given model",
+    "when every class has equal frequency in practice in the model",
+    "What percentage of all predictions is correct? for prediction"
    ],
    "options_ar": [
-    "عندما يكون تفويت حالة موجبة هو مصدر القلق الوحيد",
-    "عندما تكون التنبؤات الإيجابية الكاذبة مكلفة",
-    "عندما تكون جميع الفئات متساوية التكرار",
-    "ما نسبة التنبؤات الصحيحة من جميع التنبؤات؟"
+    "عندما يكون تفويت حالة موجبة هو مصدر القلق الوحيد للفئة",
+    "عندما تكون التنبؤات الإيجابية الكاذبة مكلفة في النموذج",
+    "عندما تكون جميع الفئات متساوية التكرار للمقارنة كإجابة",
+    "ما نسبة التنبؤات الصحيحة من جميع التنبؤات؟ لهذه الحالة"
    ],
    "answer": "B",
    "correct": 1,
@@ -162,27 +162,27 @@
    "question": "Recall asks about cases of which kind?",
    "question_ar": "عن أي نوع من الحالات يسأل Recall؟",
    "options": [
-    "validation scores",
-    "Acceptable performance",
-    "actually negative",
-    "actually positive"
+    "validation scores in the given model",
+    "Acceptable performance for the class",
+    "actually negative in the given model",
+    "actually positive in the given model"
    ],
    "options_en": [
-    "validation scores",
-    "Acceptable performance",
-    "actually negative",
-    "actually positive"
+    "validation scores in the given model",
+    "Acceptable performance for the class",
+    "actually negative in the given model",
+    "actually positive in the given model"
    ],
    "options_ar": [
-    "درجات التحقق",
-    "أداء مقبول",
-    "سلبية فعلياً",
-    "موجبة فعلياً"
+    "درجات التحقق للتنبؤ",
+    "أداء مقبول للمقارنة",
+    "سلبية فعلياً للتنبؤ",
+    "موجبة فعلياً للتنبؤ"
    ],
    "answer": "D",
    "correct": 3,
    "explanation": "Of all the cases that are actually positive, how many did the model correctly identify?",
-   "explanation_ar": "موجبة فعلياً",
+   "explanation_ar": "الاستدعاء يجيب عن سؤال: من بين كل الحالات الموجبة فعلياً، كم حالة حددها النموذج بشكل صحيح؟",
    "id": "q6"
   },
   {
@@ -191,22 +191,22 @@
    "question": "What question does recall answer?",
    "question_ar": "عن أي سؤال تجيب الاستدعاء؟",
    "options": [
-    "how many actual positives are found",
-    "how many predicted positives are right",
-    "how many records exist in the data",
-    "how many features the model uses"
+    "how many actual positives are found in the given model",
+    "how many predicted positives are right for the learner",
+    "how many records exist in the data for the stated task",
+    "how many features the model uses as a plausible answer"
    ],
    "options_en": [
-    "how many actual positives are found",
-    "how many predicted positives are right",
-    "how many records exist in the data",
-    "how many features the model uses"
+    "how many actual positives are found in the given model",
+    "how many predicted positives are right for the learner",
+    "how many records exist in the data for the stated task",
+    "how many features the model uses as a plausible answer"
    ],
    "options_ar": [
-    "كم من الموجبة الفعلية وُجد",
-    "كم من الموجبة المتوقعة صحيح",
-    "كم سجلاً موجوداً في البيانات",
-    "كم سمة يستخدم النموذج هنا"
+    "كم من الموجبة الفعلية وُجد كقاعدة للفئة",
+    "كم من الموجبة المتوقعة صحيح لهذه الحالة",
+    "كم سجلاً موجوداً في البيانات في النموذج",
+    "كم سمة يستخدم النموذج في النموذج للتنبؤ"
    ],
    "answer": "A",
    "correct": 0,
@@ -220,27 +220,27 @@
    "question": "When is recall especially important?",
    "question_ar": "متى يكون Recall مهماً بصورة خاصة؟",
    "options": [
-    "different rule orders",
-    "statistical imputation",
-    "missing a positive case",
-    "precision and recall"
+    "different rule orders for the class",
+    "statistical imputation in the model",
+    "missing a positive case in practice",
+    "precision and recall for prediction"
    ],
    "options_en": [
-    "different rule orders",
-    "statistical imputation",
-    "missing a positive case",
-    "precision and recall"
+    "different rule orders for the class",
+    "statistical imputation in the model",
+    "missing a positive case in practice",
+    "precision and recall for prediction"
    ],
    "options_ar": [
-    "ترتيبات قواعد مختلفة",
-    "التعويض الإحصائي",
-    "تفويت حالة موجبة",
-    "Precision وRecall"
+    "ترتيبات قواعد مختلفة للمقارنة",
+    "التعويض الإحصائي كقاعدة للفئة",
+    "تفويت حالة موجبة كقاعدة للفئة",
+    "Precision وRecall لهذه الحالة"
    ],
    "answer": "C",
    "correct": 2,
    "explanation": "Recall is especially important when missing a positive case can have serious consequences.",
-   "explanation_ar": "تفويت حالة موجبة",
+   "explanation_ar": "الاستدعاء مهم بشكل خاص عندما يكون تفويت حالة موجبة ذا عواقب خطيرة، كتفويت مريض مصاب.",
    "id": "q8"
   },
   {
@@ -249,27 +249,27 @@
    "question": "Specificity asks about cases of which kind?",
    "question_ar": "عن أي نوع من الحالات تسأل Specificity؟",
    "options": [
-    "actually positive",
-    "actually negative",
-    "validation scores",
-    "Acceptable performance"
+    "actually positive in the given model",
+    "actually negative in the given model",
+    "validation scores in the given model",
+    "Acceptable performance for the class"
    ],
    "options_en": [
-    "actually positive",
-    "actually negative",
-    "validation scores",
-    "Acceptable performance"
+    "actually positive in the given model",
+    "actually negative in the given model",
+    "validation scores in the given model",
+    "Acceptable performance for the class"
    ],
    "options_ar": [
-    "موجبة فعلياً",
-    "سلبية فعلياً",
-    "درجات التحقق",
-    "أداء مقبول"
+    "موجبة فعلياً للتنبؤ",
+    "سلبية فعلياً للتنبؤ",
+    "درجات التحقق للتنبؤ",
+    "أداء مقبول للمقارنة"
    ],
    "answer": "B",
    "correct": 1,
    "explanation": "Of all the cases that are actually negative, how many did the model correctly identify?",
-   "explanation_ar": "سلبية فعلياً",
+   "explanation_ar": "النوعية تجيب عن سؤال: من بين كل الحالات السلبية فعلياً، كم حالة حددها النموذج بشكل صحيح؟",
    "id": "q9"
   },
   {
@@ -278,21 +278,21 @@
    "question": "What question does specificity answer?",
    "question_ar": "عن أي سؤال تجيب النوعية؟",
    "options": [
-    "how many actual negatives are found",
-    "how many actual positives are found",
-    "how many records were dropped here",
-    "how many classes exist in total"
+    "how many actual negatives are found for prediction",
+    "how many actual positives are found for prediction",
+    "how many records were dropped for the model output",
+    "how many classes exist in total in the given model"
    ],
    "options_en": [
-    "how many actual negatives are found",
-    "how many actual positives are found",
-    "how many records were dropped here",
-    "how many classes exist in total"
+    "how many actual negatives are found for prediction",
+    "how many actual positives are found for prediction",
+    "how many records were dropped for the model output",
+    "how many classes exist in total in the given model"
    ],
    "options_ar": [
     "كم من السالبة الفعلية وُجد",
     "كم من الموجبة الفعلية وُجد",
-    "كم سجلاً جرى حذفه هنا",
+    "كم سجلاً جرى حذفه للمقارنة",
     "كم صنفاً موجود في البيانات"
    ],
    "answer": "A",
@@ -307,27 +307,27 @@
    "question": "Which two measures does F1-score combine?",
    "question_ar": "أي مقياسين تجمعهما F1-score؟",
    "options": [
-    "precision and recall",
-    "statistical imputation",
-    "missing a positive case",
-    "Attribute Use Count"
+    "precision and recall for prediction",
+    "statistical imputation in the model",
+    "missing a positive case in practice",
+    "Attribute Use Count for the learner"
    ],
    "options_en": [
-    "precision and recall",
-    "statistical imputation",
-    "missing a positive case",
-    "Attribute Use Count"
+    "precision and recall for prediction",
+    "statistical imputation in the model",
+    "missing a positive case in practice",
+    "Attribute Use Count for the learner"
    ],
    "options_ar": [
-    "Precision وRecall",
-    "التعويض الإحصائي",
-    "تفويت حالة موجبة",
-    "عدد استخدام السمات"
+    "Precision وRecall لهذه الحالة",
+    "التعويض الإحصائي كقاعدة للفئة",
+    "تفويت حالة موجبة كقاعدة للفئة",
+    "عدد استخدام السمات في النموذج"
    ],
    "answer": "A",
    "correct": 0,
    "explanation": "F1-score combines precision and recall into one measure.",
-   "explanation_ar": "Precision وRecall",
+   "explanation_ar": "يجمع مقياس F1 بين الدقة والاستدعاء في مقياس واحد يوازن بينهما.",
    "id": "q11"
   },
   {
@@ -336,27 +336,27 @@
    "question": "What does the ROC curve evaluate across?",
    "question_ar": "على ماذا يقيّم منحنى ROC النموذج؟",
    "options": [
-    "different decision thresholds",
-    "classification and regression",
-    "different training-set sizes",
-    "Average Utility of Classification"
+    "different decision thresholds in the given model",
+    "classification and regression in the given model",
+    "different training-set sizes for the stated task",
+    "Average Utility of Classification for prediction"
    ],
    "options_en": [
-    "different decision thresholds",
-    "classification and regression",
-    "different training-set sizes",
-    "Average Utility of Classification"
+    "different decision thresholds in the given model",
+    "classification and regression in the given model",
+    "different training-set sizes for the stated task",
+    "Average Utility of Classification for prediction"
    ],
    "options_ar": [
-    "عتبات قرار مختلفة",
-    "التصنيف والانحدار",
-    "أحجام تدريب مختلفة",
-    "متوسط منفعة التصنيف"
+    "عتبات قرار مختلفة كقاعدة للفئة",
+    "التصنيف والانحدار كقاعدة للفئة",
+    "أحجام تدريب مختلفة لهذه الحالة",
+    "متوسط منفعة التصنيف في النموذج"
    ],
    "answer": "A",
    "correct": 0,
    "explanation": "It evaluates the model at different decision thresholds.",
-   "explanation_ar": "عتبات قرار مختلفة",
+   "explanation_ar": "يقيّم منحنى ROC النموذج عند عتبات قرار مختلفة، لا عند عتبة واحدة ثابتة.",
    "id": "q12"
   },
   {
@@ -365,27 +365,27 @@
    "question": "What does AUC stand for?",
    "question_ar": "إلى ماذا يشير الاختصار AUC؟",
    "options": [
-    "accuracy and specificity",
-    "Area Under the ROC Curve",
-    "groups of similar emails",
-    "Accuracy Under Cross-validation"
+    "accuracy and specificity in the given model",
+    "Area Under the ROC Curve in the given model",
+    "groups of similar emails in the given model",
+    "Accuracy Under Cross-validation in practice"
    ],
    "options_en": [
-    "accuracy and specificity",
-    "Area Under the ROC Curve",
-    "groups of similar emails",
-    "Accuracy Under Cross-validation"
+    "accuracy and specificity in the given model",
+    "Area Under the ROC Curve in the given model",
+    "groups of similar emails in the given model",
+    "Accuracy Under Cross-validation in practice"
    ],
    "options_ar": [
-    "Accuracy وSpecificity",
-    "المساحة تحت منحنى ROC",
-    "مجموعات رسائل متشابهة",
-    "الدقة في التحقق المتقاطع"
+    "Accuracy وSpecificity للمقارنة",
+    "المساحة تحت منحنى ROC للمقارنة",
+    "مجموعات رسائل متشابهة للمقارنة",
+    "الدقة في التحقق المتقاطع للفئة"
    ],
    "answer": "B",
    "correct": 1,
    "explanation": "AUC stands for Area Under the ROC Curve, a single number summarising that curve.",
-   "explanation_ar": "المساحة تحت منحنى ROC",
+   "explanation_ar": "AUC تعني المساحة تحت منحنى ROC، وهي رقم واحد يلخّص أداء المنحنى كله.",
    "id": "q13"
   },
   {
@@ -394,27 +394,27 @@
    "question": "What does an AUC of 0.50 indicate?",
    "question_ar": "إلى ماذا تشير قيمة AUC البالغة 0.50؟",
    "options": [
-    "validation scores",
-    "actually negative",
-    "Random performance",
-    "actually positive"
+    "validation scores in the model",
+    "actually negative in the model",
+    "Random performance in practice",
+    "actually positive in the model"
    ],
    "options_en": [
-    "validation scores",
-    "actually negative",
-    "Random performance",
-    "actually positive"
+    "validation scores in the model",
+    "actually negative in the model",
+    "Random performance in practice",
+    "actually positive in the model"
    ],
    "options_ar": [
-    "درجات التحقق",
-    "سلبية فعلياً",
-    "أداء عشوائي",
-    "موجبة فعلياً"
+    "درجات التحقق للفئة",
+    "سلبية فعلياً للفئة",
+    "أداء عشوائي للتنبؤ",
+    "موجبة فعلياً للفئة"
    ],
    "answer": "C",
    "correct": 2,
    "explanation": "An AUC of 0.50 is the diagonal, which means the model ranks positives no better than chance.",
-   "explanation_ar": "أداء عشوائي",
+   "explanation_ar": "قيمة AUC تساوي 0.50 تقع على القطر، أي أن النموذج يرتب الموجبات بلا أفضل من الصدفة، وهذا أداء عشوائي.",
    "id": "q14"
   }
  ]

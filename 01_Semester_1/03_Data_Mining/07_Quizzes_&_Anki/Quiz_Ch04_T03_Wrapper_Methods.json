@@ -17,27 +17,27 @@
    "question": "What evaluates feature subsets in Wrapper Methods?",
    "question_ar": "ما الذي يقيّم مجموعات الخصائص في الطرائق الغلافية؟",
    "options": [
-    "the target's entropy before knowing any feature",
-    "a data mining or machine learning algorithm",
-    "a variance threshold without model training",
-    "only a feature's statistical characteristics"
+    "the target's entropy before knowing any feature in practice",
+    "a data mining or machine learning algorithm for the learner",
+    "a variance threshold without model training for the learner",
+    "only a feature's statistical characteristics for prediction"
    ],
    "options_en": [
-    "the target's entropy before knowing any feature",
-    "a data mining or machine learning algorithm",
-    "a variance threshold without model training",
-    "only a feature's statistical characteristics"
+    "the target's entropy before knowing any feature in practice",
+    "a data mining or machine learning algorithm for the learner",
+    "a variance threshold without model training for the learner",
+    "only a feature's statistical characteristics for prediction"
    ],
    "options_ar": [
-    "إنتروبيا الهدف قبل معرفة أي خاصية",
-    "خوارزمية تنقيب بيانات أو تعلم آلي",
-    "عتبة تباين دون تدريب نموذج",
-    "الخصائص الإحصائية للخاصية وحدها"
+    "إنتروبيا الهدف قبل معرفة أي خاصية للتنبؤ",
+    "خوارزمية تنقيب بيانات أو تعلم آلي للتنبؤ",
+    "عتبة تباين دون تدريب نموذج للتنبؤ عملياً",
+    "الخصائص الإحصائية للخاصية وحدها للمقارنة"
    ],
    "answer": "B",
    "correct": 1,
    "explanation": "Wrapper methods use a data mining or machine learning algorithm to evaluate different subsets of features.",
-   "explanation_ar": "خوارزمية تنقيب بيانات أو تعلم آلي",
+   "explanation_ar": "تستخدم طرق التغليف خوارزمية تنقيب بيانات أو تعلّم آلي لتقييم كل مجموعة فرعية من الخصائص ومقارنة أدائها.",
    "id": "q1"
   },
   {
@@ -46,22 +46,22 @@
    "question": "Which question guides a Wrapper Method?",
    "question_ar": "أي سؤال يوجه الطريقة الغلافية؟",
    "options": [
-    "Add every remaining feature before testing performance.",
-    "Which feature has the lowest variance in the dataset?",
-    "what we would expect if Smoking Status and Heart Disease were independent",
-    "Which combination of features produces the best model performance?"
+    "Add every remaining feature before testing performance. for prediction for the method",
+    "Which feature has the lowest variance in the dataset? in this setting for the learner",
+    "what we would expect if Smoking Status and Heart Disease were independent in practice",
+    "Which combination of features produces the best model performance? in the given model"
    ],
    "options_en": [
-    "Add every remaining feature before testing performance.",
-    "Which feature has the lowest variance in the dataset?",
-    "what we would expect if Smoking Status and Heart Disease were independent",
-    "Which combination of features produces the best model performance?"
+    "Add every remaining feature before testing performance. for prediction for the method",
+    "Which feature has the lowest variance in the dataset? in this setting for the learner",
+    "what we would expect if Smoking Status and Heart Disease were independent in practice",
+    "Which combination of features produces the best model performance? in the given model"
    ],
    "options_ar": [
-    "إضافة كل الخصائص المتبقية قبل اختبار الأداء.",
-    "أي خاصية تملك أقل تباين في مجموعة البيانات؟",
-    "ما نتوقعه لو كان التدخين ومرض القلب مستقلين",
-    "أي مجموعة من الخصائص تحقق أفضل أداء للنموذج؟"
+    "إضافة كل الخصائص المتبقية قبل اختبار الأداء. للفئة",
+    "أي خاصية تملك أقل تباين في مجموعة البيانات؟ للتنبؤ",
+    "ما نتوقعه لو كان التدخين ومرض القلب مستقلين للتنبؤ",
+    "أي مجموعة من الخصائص تحقق أفضل أداء للنموذج؟ للفئة"
    ],
    "answer": "D",
    "correct": 3,
@@ -75,27 +75,27 @@
    "question": "How does Forward Selection begin?",
    "question_ar": "بماذا يبدأ الاختيار الأمامي؟",
    "options": [
-    "Starts with all features.",
-    "when constructing the tree",
-    "as part of model training",
-    "Starts with no features."
+    "Starts with all features. in the model",
+    "when constructing the tree in practice",
+    "as part of model training in the model",
+    "Starts with no features. for the class"
    ],
    "options_en": [
-    "Starts with all features.",
-    "when constructing the tree",
-    "as part of model training",
-    "Starts with no features."
+    "Starts with all features. in the model",
+    "when constructing the tree in practice",
+    "as part of model training in the model",
+    "Starts with no features. for the class"
    ],
    "options_ar": [
-    "يبدأ بكل الخصائص.",
-    "عند إنشاء الشجرة",
-    "ضمن تدريب النموذج",
-    "يبدأ دون خصائص."
+    "يبدأ بكل الخصائص. في النموذج",
+    "عند إنشاء الشجرة لهذه الحالة",
+    "ضمن تدريب النموذج في النموذج",
+    "يبدأ دون خصائص. كقاعدة للفئة"
    ],
    "answer": "D",
    "correct": 3,
    "explanation": "Forward selection is greedy from below: it begins with the empty set and adds one feature at a time.",
-   "explanation_ar": "يبدأ دون خصائص.",
+   "explanation_ar": "الاختيار الأمامي جشعي من الأسفل: يبدأ دون خصائص ويضيف خاصية واحدة في كل خطوة حتى يتحسن الأداء.",
    "id": "q3"
   },
   {
@@ -104,22 +104,22 @@
    "question": "Which feature is added first during Forward Selection?",
    "question_ar": "أي خاصية تضاف أولاً في الاختيار الأمامي؟",
    "options": [
-    "Add every remaining feature before testing performance.",
-    "Which feature has the lowest variance in the dataset?",
-    "Add the feature that improves performance the most.",
-    "Remove the feature that improves performance the most."
+    "Add every remaining feature before testing performance. in practice",
+    "Which feature has the lowest variance in the dataset? for the class",
+    "Add the feature that improves performance the most. for the learner",
+    "Remove the feature that improves performance the most. in the model"
    ],
    "options_en": [
-    "Add every remaining feature before testing performance.",
-    "Which feature has the lowest variance in the dataset?",
-    "Add the feature that improves performance the most.",
-    "Remove the feature that improves performance the most."
+    "Add every remaining feature before testing performance. in practice",
+    "Which feature has the lowest variance in the dataset? for the class",
+    "Add the feature that improves performance the most. for the learner",
+    "Remove the feature that improves performance the most. in the model"
    ],
    "options_ar": [
-    "إضافة كل الخصائص المتبقية قبل اختبار الأداء.",
-    "أي خاصية تملك أقل تباين في مجموعة البيانات؟",
-    "إضافة الخاصية التي تحسن الأداء أكثر من غيرها.",
-    "إزالة الخاصية التي تحسن الأداء أكثر من غيرها."
+    "إضافة كل الخصائص المتبقية قبل اختبار الأداء. لهذه الحالة",
+    "أي خاصية تملك أقل تباين في مجموعة البيانات؟ كقاعدة للفئة",
+    "إضافة الخاصية التي تحسن الأداء أكثر من غيرها. في النموذج",
+    "إزالة الخاصية التي تحسن الأداء أكثر من غيرها. في النموذج"
    ],
    "answer": "C",
    "correct": 2,
@@ -133,27 +133,27 @@
    "question": "How does Backward Elimination begin?",
    "question_ar": "بماذا يبدأ الحذف الخلفي؟",
    "options": [
-    "as part of model training",
-    "when constructing the tree",
-    "Starts with all features.",
-    "Starts with no features."
+    "as part of model training in the model",
+    "when constructing the tree in practice",
+    "Starts with all features. in the model",
+    "Starts with no features. for the class"
    ],
    "options_en": [
-    "as part of model training",
-    "when constructing the tree",
-    "Starts with all features.",
-    "Starts with no features."
+    "as part of model training in the model",
+    "when constructing the tree in practice",
+    "Starts with all features. in the model",
+    "Starts with no features. for the class"
    ],
    "options_ar": [
-    "ضمن تدريب النموذج",
-    "عند إنشاء الشجرة",
-    "يبدأ بكل الخصائص.",
-    "يبدأ دون خصائص."
+    "ضمن تدريب النموذج في النموذج",
+    "عند إنشاء الشجرة لهذه الحالة",
+    "يبدأ بكل الخصائص. في النموذج",
+    "يبدأ دون خصائص. كقاعدة للفئة"
    ],
    "answer": "C",
    "correct": 2,
    "explanation": "Backward elimination is greedy from above: it begins with every feature and removes one at a time.",
-   "explanation_ar": "يبدأ بكل الخصائص.",
+   "explanation_ar": "الحذف الخلفي جشعي من الأعلى: يبدأ بكل الخصائص ويحذف خاصية واحدة في كل خطوة حتى يتوقف التحسن.",
    "id": "q5"
   },
   {
@@ -162,27 +162,27 @@
    "question": "What does Backward Elimination remove during its iterations?",
    "question_ar": "ماذا يزيل الحذف الخلفي أثناء تكراراته؟",
    "options": [
-    "Remove the least useful feature.",
-    "Reduce the risk of overfitting.",
-    "especially linear relationships",
-    "a variance threshold without model training"
+    "Remove the least useful feature. for the prediction task",
+    "Reduce the risk of overfitting. in practice in the model",
+    "especially linear relationships in practice in the model",
+    "a variance threshold without model training in the model"
    ],
    "options_en": [
-    "Remove the least useful feature.",
-    "Reduce the risk of overfitting.",
-    "especially linear relationships",
-    "a variance threshold without model training"
+    "Remove the least useful feature. for the prediction task",
+    "Reduce the risk of overfitting. in practice in the model",
+    "especially linear relationships in practice in the model",
+    "a variance threshold without model training in the model"
    ],
    "options_ar": [
-    "إزالة أقل خاصية فائدة.",
-    "تقليل خطر فرط التكيّف.",
-    "ولا سيما العلاقات الخطية",
-    "عتبة تباين دون تدريب نموذج"
+    "إزالة أقل خاصية فائدة. في النموذج",
+    "تقليل خطر فرط التكيّف. في النموذج",
+    "ولا سيما العلاقات الخطية للمقارنة",
+    "عتبة تباين دون تدريب نموذج للتنبؤ"
    ],
    "answer": "A",
    "correct": 0,
    "explanation": "Each step removes the feature whose absence hurts the model least.",
-   "explanation_ar": "إزالة أقل خاصية فائدة.",
+   "explanation_ar": "في كل خطوة يُحذف الخاصية التي يؤدي غيابها إلى أقل ضرر في أداء النموذج، أي إزالة أقل خاصية فائدة.",
    "id": "q6"
   },
   {
@@ -191,22 +191,22 @@
    "question": "What does Recursive Feature Elimination repeatedly do?",
    "question_ar": "ماذا تفعل الإزالة التكرارية للخصائص على نحو متكرر؟",
    "options": [
-    "adds features starting from an empty set only",
-    "trains a model and removes the least important features",
-    "calculates statistical scores without evaluating subsets",
-    "selects features only when computing Chi-square"
+    "adds features starting from an empty set only for the prediction task",
+    "trains a model and removes the least important features for the class",
+    "calculates statistical scores without evaluating subsets in the model",
+    "selects features only when computing Chi-square as a plausible answer"
    ],
    "options_en": [
-    "adds features starting from an empty set only",
-    "trains a model and removes the least important features",
-    "calculates statistical scores without evaluating subsets",
-    "selects features only when computing Chi-square"
+    "adds features starting from an empty set only for the prediction task",
+    "trains a model and removes the least important features for the class",
+    "calculates statistical scores without evaluating subsets in the model",
+    "selects features only when computing Chi-square as a plausible answer"
    ],
    "options_ar": [
-    "تضيف الخصائص بدءاً من مجموعة فارغة فقط",
-    "تدرب نموذجاً وتزيل الخصائص الأقل أهمية",
-    "تحسب درجات إحصائية دون تقييم مجموعات فرعية",
-    "تختار الخصائص فقط عند حساب كاي-تربيع"
+    "تضيف الخصائص بدءاً من مجموعة فارغة فقط في النموذج",
+    "تدرب نموذجاً وتزيل الخصائص الأقل أهمية في النموذج",
+    "تحسب درجات إحصائية دون تقييم مجموعات فرعية للتنبؤ",
+    "تختار الخصائص فقط عند حساب كاي-تربيع كقاعدة للفئة"
    ],
    "answer": "B",
    "correct": 1,
@@ -221,22 +221,22 @@
    "question": "What does a wrapper method use to score a subset?",
    "question_ar": "بماذا يقيس أسلوب التغليف جودة مجموعة فرعية؟",
    "options": [
-    "the accuracy of the model itself",
-    "the file size of the whole data",
-    "the number of the table columns",
-    "the order of the data rows"
+    "the accuracy of the model itself in the model",
+    "the disk size of the whole data for the class",
+    "the number of the table columns for the class",
+    "the order of the data rows in the given model"
    ],
    "options_en": [
-    "the accuracy of the model itself",
-    "the file size of the whole data",
-    "the number of the table columns",
-    "the order of the data rows"
+    "the accuracy of the model itself in the model",
+    "the disk size of the whole data for the class",
+    "the number of the table columns for the class",
+    "the order of the data rows in the given model"
    ],
    "options_ar": [
-    "دقة النموذج نفسه هنا",
-    "حجم ملف البيانات هنا",
-    "عدد أعمدة الجدول",
-    "ترتيب صفوف البيانات"
+    "دقة النموذج نفسه للمقارنة",
+    "حجم ملف البيانات للمقارنة",
+    "عدد أعمدة الجدول للمقارنة",
+    "ترتيب صفوف البيانات للفئة"
    ],
    "answer": "A",
    "correct": 0,

@@ -17,22 +17,22 @@
    "question": "How does FP-Growth handle candidate itemsets?",
    "question_ar": "كيف تتعامل FP-Growth مع مجموعات العناصر المرشحة؟",
    "options": [
-    "by evaluating feature subsets with a model",
-    "without explicitly generating candidate itemsets",
-    "by explicitly generating every possible candidate",
-    "by preserving the full event order in transactions"
+    "by evaluating feature subsets with a model for the stated task",
+    "without explicitly generating candidate itemsets for the class",
+    "by explicitly generating every possible candidate in the model",
+    "by preserving the full event order in transactions in practice"
    ],
    "options_en": [
-    "by evaluating feature subsets with a model",
-    "without explicitly generating candidate itemsets",
-    "by explicitly generating every possible candidate",
-    "by preserving the full event order in transactions"
+    "by evaluating feature subsets with a model for the stated task",
+    "without explicitly generating candidate itemsets for the class",
+    "by explicitly generating every possible candidate in the model",
+    "by preserving the full event order in transactions in practice"
    ],
    "options_ar": [
-    "بتقييم مجموعات الخصائص الفرعية باستخدام نموذج",
-    "من دون توليد مجموعات العناصر المرشحة صراحةً",
-    "بتوليد كل مجموعة مرشحة ممكنة صراحةً",
-    "بالحفاظ على ترتيب الأحداث كاملاً في المعاملات"
+    "بتقييم مجموعات الخصائص الفرعية باستخدام نموذج للمقارنة",
+    "من دون توليد مجموعات العناصر المرشحة صراحةً في النموذج",
+    "بتوليد كل مجموعة مرشحة ممكنة صراحةً عملياً لهذه الحالة",
+    "بالحفاظ على ترتيب الأحداث كاملاً في المعاملات للمقارنة"
    ],
    "answer": "B",
    "correct": 1,
@@ -46,22 +46,22 @@
    "question": "What compact structure does FP-Growth use to represent transaction data?",
    "question_ar": "ما البنية المضغوطة التي تستخدمها FP-Growth لتمثيل بيانات المعاملات؟",
    "options": [
-    "removing a transaction from the database",
-    "a compact data structure called an enumeration matrix",
-    "Each node represents a partial itemset",
-    "a compact data structure called an FP-tree"
+    "removing a transaction from the database for the task as an answer",
+    "a compact data structure called an enumeration matrix in the model",
+    "Each node represents a partial itemset in this case for prediction",
+    "a compact data structure called an FP-tree for the prediction task"
    ],
    "options_en": [
-    "removing a transaction from the database",
-    "a compact data structure called an enumeration matrix",
-    "Each node represents a partial itemset",
-    "a compact data structure called an FP-tree"
+    "removing a transaction from the database for the task as an answer",
+    "a compact data structure called an enumeration matrix in the model",
+    "Each node represents a partial itemset in this case for prediction",
+    "a compact data structure called an FP-tree for the prediction task"
    ],
    "options_ar": [
-    "إزالة معاملة من قاعدة البيانات",
-    "بنية بيانات مضغوطة تسمى مصفوفة تعداد",
-    "تمثل كل عقدة مجموعة عناصر جزئية",
-    "بنية بيانات مضغوطة تسمى شجرة FP"
+    "إزالة معاملة من قاعدة البيانات لهذه الحالة",
+    "بنية بيانات مضغوطة تسمى مصفوفة تعداد للفئة",
+    "تمثل كل عقدة مجموعة عناصر جزئية في النموذج",
+    "بنية بيانات مضغوطة تسمى شجرة FP في النموذج"
    ],
    "answer": "D",
    "correct": 3,
@@ -75,22 +75,22 @@
    "question": "How are remaining frequent items ordered before the FP-tree is built?",
    "question_ar": "كيف ترتب العناصر المتكررة المتبقية قبل بناء شجرة FP؟",
    "options": [
-    "in ascending order of their confidence",
-    "in the order of model feature importance",
-    "according to the sequence suffix length only",
-    "in descending order of their frequency"
+    "in ascending order of their confidence for the model output",
+    "in the order of model feature importance in the given model",
+    "in line with the sequence suffix length only for prediction",
+    "in descending order of their frequency for the model output"
    ],
    "options_en": [
-    "in ascending order of their confidence",
-    "in the order of model feature importance",
-    "according to the sequence suffix length only",
-    "in descending order of their frequency"
+    "in ascending order of their confidence for the model output",
+    "in the order of model feature importance in the given model",
+    "in line with the sequence suffix length only for prediction",
+    "in descending order of their frequency for the model output"
    ],
    "options_ar": [
-    "بترتيب تصاعدي حسب ثقتها",
-    "وفق أهمية خصائص النموذج",
-    "بحسب طول لاحقة التسلسل فقط",
-    "بترتيب تنازلي حسب تكرارها"
+    "بترتيب تصاعدي حسب ثقتها للمقارنة",
+    "وفق أهمية خصائص النموذج للمقارنة",
+    "بحسب طول لاحقة التسلسل فقط للفئة",
+    "بترتيب تنازلي حسب تكرارها للتنبؤ"
    ],
    "answer": "D",
    "correct": 3,
@@ -104,22 +104,22 @@
    "question": "What does the FP-Growth header table connect?",
    "question_ar": "ماذا يربط جدول الترويسة في FP-Growth؟",
    "options": [
-    "in descending order of their frequency",
-    "Each node represents a partial itemset",
-    "nodes representing the same item",
-    "branches that contain no items"
+    "in descending order of their frequency in the model",
+    "Each node represents a partial itemset in the model",
+    "nodes representing the same item in the given model",
+    "branches that contain no items for the model output"
    ],
    "options_en": [
-    "in descending order of their frequency",
-    "Each node represents a partial itemset",
-    "nodes representing the same item",
-    "branches that contain no items"
+    "in descending order of their frequency in the model",
+    "Each node represents a partial itemset in the model",
+    "nodes representing the same item in the given model",
+    "branches that contain no items for the model output"
    ],
    "options_ar": [
-    "بترتيب تنازلي حسب تكرارها",
-    "تمثل كل عقدة مجموعة عناصر جزئية",
-    "العقد التي تمثل العنصر نفسه",
-    "الفروع التي لا تحتوي عناصر"
+    "بترتيب تنازلي حسب تكرارها كقاعدة للفئة",
+    "تمثل كل عقدة مجموعة عناصر جزئية للتنبؤ",
+    "العقد التي تمثل العنصر نفسه في النموذج",
+    "الفروع التي لا تحتوي عناصر لهذه الحالة"
    ],
    "answer": "C",
    "correct": 2,
@@ -133,22 +133,22 @@
    "question": "What may FP-Growth construct during mining?",
    "question_ar": "ماذا قد تنشئ FP-Growth أثناء التنقيب؟",
    "options": [
-    "ordered rules without a transaction database",
-    "by explicitly generating every possible candidate",
-    "conditional pattern bases and conditional FP-trees",
-    "conditional confidence scores and Pearson trees"
+    "ordered rules without a transaction database in the given model",
+    "by explicitly generating every possible candidate for the class",
+    "conditional pattern bases and conditional FP-trees in the model",
+    "conditional confidence scores and Pearson trees for the learner"
    ],
    "options_en": [
-    "ordered rules without a transaction database",
-    "by explicitly generating every possible candidate",
-    "conditional pattern bases and conditional FP-trees",
-    "conditional confidence scores and Pearson trees"
+    "ordered rules without a transaction database in the given model",
+    "by explicitly generating every possible candidate for the class",
+    "conditional pattern bases and conditional FP-trees in the model",
+    "conditional confidence scores and Pearson trees for the learner"
    ],
    "options_ar": [
-    "قواعد مرتبة دون قاعدة معاملات",
-    "بتوليد كل مجموعة مرشحة ممكنة صراحةً",
-    "قواعد أنماط شرطية وأشجار FP شرطية",
-    "درجات ثقة شرطية وأشجار بيرسون"
+    "قواعد مرتبة دون قاعدة معاملات كقاعدة للفئة",
+    "بتوليد كل مجموعة مرشحة ممكنة صراحةً للتنبؤ",
+    "قواعد أنماط شرطية وأشجار FP شرطية للمقارنة",
+    "درجات ثقة شرطية وأشجار بيرسون كقاعدة للفئة"
    ],
    "answer": "C",
    "correct": 2,
@@ -162,22 +162,22 @@
    "question": "What does each enumeration-tree node represent?",
    "question_ar": "ماذا تمثل كل عقدة في شجرة التعداد؟",
    "options": [
-    "Each node represents a partial itemset",
-    "removing a transaction from the database",
-    "feature subsets and LASSO coefficients",
-    "Each node represents a complete confidence measure"
+    "Each node represents a partial itemset for the prediction task",
+    "removing a transaction from the database as a plausible answer",
+    "feature subsets and LASSO coefficients for the prediction task",
+    "Each node represents a complete confidence measure in practice"
    ],
    "options_en": [
-    "Each node represents a partial itemset",
-    "removing a transaction from the database",
-    "feature subsets and LASSO coefficients",
-    "Each node represents a complete confidence measure"
+    "Each node represents a partial itemset for the prediction task",
+    "removing a transaction from the database as a plausible answer",
+    "feature subsets and LASSO coefficients for the prediction task",
+    "Each node represents a complete confidence measure in practice"
    ],
    "options_ar": [
-    "تمثل كل عقدة مجموعة عناصر جزئية",
-    "إزالة معاملة من قاعدة البيانات",
-    "مجموعات خصائص فرعية ومعاملات LASSO",
-    "تمثل كل عقدة مقياس ثقة كاملاً"
+    "تمثل كل عقدة مجموعة عناصر جزئية لهذه الحالة",
+    "إزالة معاملة من قاعدة البيانات كقاعدة للفئة",
+    "مجموعات خصائص فرعية ومعاملات LASSO للمقارنة",
+    "تمثل كل عقدة مقياس ثقة كاملاً للتنبؤ عملياً"
    ],
    "answer": "A",
    "correct": 0,
@@ -191,22 +191,22 @@
    "question": "What does each branch represent in an enumeration tree?",
    "question_ar": "ماذا يمثل كل فرع في شجرة التعداد؟",
    "options": [
-    "feature subsets and LASSO coefficients",
-    "adding an item to the current itemset",
-    "removing a transaction from the database",
-    "none of its supersets can be frequent"
+    "feature subsets and LASSO coefficients for the class",
+    "adding an item to the current itemset for prediction",
+    "removing a transaction from the database in practice",
+    "none of its supersets can be frequent for prediction"
    ],
    "options_en": [
-    "feature subsets and LASSO coefficients",
-    "adding an item to the current itemset",
-    "removing a transaction from the database",
-    "none of its supersets can be frequent"
+    "feature subsets and LASSO coefficients for the class",
+    "adding an item to the current itemset for prediction",
+    "removing a transaction from the database in practice",
+    "none of its supersets can be frequent for prediction"
    ],
    "options_ar": [
-    "مجموعات خصائص فرعية ومعاملات LASSO",
-    "إضافة عنصر إلى مجموعة العناصر الحالية",
-    "إزالة معاملة من قاعدة البيانات",
-    "لا تكون أي مجموعة أعلى احتواءً متكررة"
+    "مجموعات خصائص فرعية ومعاملات LASSO للمقارنة",
+    "إضافة عنصر إلى مجموعة العناصر الحالية للفئة",
+    "إزالة معاملة من قاعدة البيانات كقاعدة للفئة",
+    "لا تكون أي مجموعة أعلى احتواءً متكررة للفئة"
    ],
    "answer": "B",
    "correct": 1,
@@ -221,22 +221,22 @@
    "question": "What does FP-Growth avoid that Apriori repeats?",
    "question_ar": "ماذا يتجنب FP-Growth مما يكرره Apriori؟",
    "options": [
-    "repeated candidate generation",
-    "storing any kind of tree here",
-    "counting every single item",
-    "reading all the data at once"
+    "repeated candidate generation in the given model",
+    "storing any kind of tree for the prediction task",
+    "counting every single item as a plausible answer",
+    "reading all the data at once for the stated task"
    ],
    "options_en": [
-    "repeated candidate generation",
-    "storing any kind of tree here",
-    "counting every single item",
-    "reading all the data at once"
+    "repeated candidate generation in the given model",
+    "storing any kind of tree for the prediction task",
+    "counting every single item as a plausible answer",
+    "reading all the data at once for the stated task"
    ],
    "options_ar": [
-    "توليد المرشحات المتكرر",
-    "تخزين أي نوع من الشجرة",
-    "عدّ كل عنصر على حدة",
-    "قراءة البيانات كلها دفعة"
+    "توليد المرشحات المتكرر للمقارنة",
+    "تخزين أي نوع من الشجرة للمقارنة",
+    "عدّ كل عنصر على حدة لهذه الحالة",
+    "قراءة البيانات كلها دفعة للتنبؤ"
    ],
    "answer": "A",
    "correct": 0,

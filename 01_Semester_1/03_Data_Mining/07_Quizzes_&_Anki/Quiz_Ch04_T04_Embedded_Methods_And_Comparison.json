@@ -17,27 +17,27 @@
    "question": "Which regularization does LASSO use?",
    "question_ar": "أي تنظيم يستخدمه LASSO؟",
    "options": [
-    "Pearson correlation",
-    "L1 regularization",
-    "four main categories",
-    "a Chi-square test"
+    "Pearson correlation in the model",
+    "L1 regularization for prediction",
+    "four main categories in practice",
+    "a Chi-square test for prediction"
    ],
    "options_en": [
-    "Pearson correlation",
-    "L1 regularization",
-    "four main categories",
-    "a Chi-square test"
+    "Pearson correlation in the model",
+    "L1 regularization for prediction",
+    "four main categories in practice",
+    "a Chi-square test for prediction"
    ],
    "options_ar": [
-    "ارتباط بيرسون",
-    "استخدام تنظيم L1",
-    "أربع فئات رئيسية",
-    "اختبار كاي-تربيع"
+    "ارتباط بيرسون للمقارنة",
+    "استخدام تنظيم L1 للفئة",
+    "أربع فئات رئيسية للفئة",
+    "اختبار كاي-تربيع للفئة"
    ],
    "answer": "B",
    "correct": 1,
    "explanation": "LASSO adds an L1 penalty, the sum of the absolute weights, to the loss.",
-   "explanation_ar": "استخدام تنظيم L1",
+   "explanation_ar": "تضيف LASSO عقوبة L1، وهي مجموع القيم المطلقة للأوزان، إلى دالة الخسارة فتضغط بعض الأوزان إلى الصفر.",
    "id": "q1"
   },
   {
@@ -46,22 +46,22 @@
    "question": "What can the L1 penalty do to some coefficients?",
    "question_ar": "ماذا يمكن لعقوبة L1 أن تفعل ببعض المعاملات؟",
    "options": [
-    "how much features contribute to reducing impurity",
-    "only after removing every feature with variance",
-    "before model training using statistical measures",
-    "force some coefficients to become exactly zero"
+    "how much features contribute to reducing impurity in practice",
+    "only after removing every feature with variance for the class",
+    "before model training using statistical measures in the model",
+    "force some coefficients to become exactly zero for prediction"
    ],
    "options_en": [
-    "how much features contribute to reducing impurity",
-    "only after removing every feature with variance",
-    "before model training using statistical measures",
-    "force some coefficients to become exactly zero"
+    "how much features contribute to reducing impurity in practice",
+    "only after removing every feature with variance for the class",
+    "before model training using statistical measures in the model",
+    "force some coefficients to become exactly zero for prediction"
    ],
    "options_ar": [
-    "مقدار مساهمة الخصائص في تقليل عدم النقاء",
-    "بعد إزالة كل خاصية ذات تباين فقط",
-    "قبل تدريب النموذج باستخدام مقاييس إحصائية",
-    "جعل بعض المعاملات تساوي صفراً تماماً"
+    "مقدار مساهمة الخصائص في تقليل عدم النقاء للتنبؤ",
+    "بعد إزالة كل خاصية ذات تباين فقط في هذا الإعداد",
+    "قبل تدريب النموذج باستخدام مقاييس إحصائية للفئة",
+    "جعل بعض المعاملات تساوي صفراً تماماً في النموذج"
    ],
    "answer": "D",
    "correct": 3,
@@ -75,27 +75,27 @@
    "question": "When do Decision Trees select features?",
    "question_ar": "متى تختار أشجار القرار الخصائص؟",
    "options": [
-    "before collecting any observations",
-    "Starts with all features.",
-    "as part of model training",
-    "when constructing the tree"
+    "before collecting any observations in practice",
+    "Starts with all features. for the model output",
+    "as part of model training for the model output",
+    "when constructing the tree for the stated task"
    ],
    "options_en": [
-    "before collecting any observations",
-    "Starts with all features.",
-    "as part of model training",
-    "when constructing the tree"
+    "before collecting any observations in practice",
+    "Starts with all features. for the model output",
+    "as part of model training for the model output",
+    "when constructing the tree for the stated task"
    ],
    "options_ar": [
-    "قبل جمع أي مشاهدات",
-    "يبدأ بكل الخصائص.",
-    "ضمن تدريب النموذج",
-    "عند إنشاء الشجرة"
+    "قبل جمع أي مشاهدات في النموذج",
+    "يبدأ بكل الخصائص. لهذه الحالة",
+    "ضمن تدريب النموذج لهذه الحالة",
+    "عند إنشاء الشجرة كقاعدة للفئة"
    ],
    "answer": "D",
    "correct": 3,
    "explanation": "Decision trees select features when constructing the tree.",
-   "explanation_ar": "عند إنشاء الشجرة",
+   "explanation_ar": "تختار أشجار القرار الخصائص عند إنشاء الشجرة، إذ يحدد الانقسام الخاصية الأفضل في كل عقدة.",
    "id": "q3"
   },
   {
@@ -104,22 +104,22 @@
    "question": "What can Random Forest feature importance measure?",
    "question_ar": "ماذا يمكن أن يقيس تقدير أهمية الخصائص في الغابة العشوائية؟",
    "options": [
-    "how many branches exist in a search tree",
-    "only after a dataset is converted into an FP-tree",
-    "how much features contribute to reducing impurity",
-    "how frequently items occur together in transactions"
+    "how many branches exist in a search tree for the prediction task",
+    "only after a dataset is converted into an FP-tree for prediction",
+    "how much features contribute to reducing impurity for prediction",
+    "how frequently items occur together in transactions in the model"
    ],
    "options_en": [
-    "how many branches exist in a search tree",
-    "only after a dataset is converted into an FP-tree",
-    "how much features contribute to reducing impurity",
-    "how frequently items occur together in transactions"
+    "how many branches exist in a search tree for the prediction task",
+    "only after a dataset is converted into an FP-tree for prediction",
+    "how much features contribute to reducing impurity for prediction",
+    "how frequently items occur together in transactions in the model"
    ],
    "options_ar": [
-    "عدد الفروع الموجودة في شجرة البحث",
-    "بعد تحويل مجموعة البيانات إلى شجرة FP فقط",
-    "مقدار مساهمة الخصائص في تقليل عدم النقاء",
-    "مدى تكرار ظهور العناصر معاً في المعاملات"
+    "عدد الفروع الموجودة في شجرة البحث للتنبؤ عملياً",
+    "بعد تحويل مجموعة البيانات إلى شجرة FP فقط للفئة",
+    "مقدار مساهمة الخصائص في تقليل عدم النقاء للتنبؤ",
+    "مدى تكرار ظهور العناصر معاً في المعاملات للتنبؤ"
    ],
    "answer": "C",
    "correct": 2,
@@ -133,22 +133,22 @@
    "question": "What may be done with features of very low importance?",
    "question_ar": "ماذا يمكن فعله بالخصائص ذات الأهمية المنخفضة جداً؟",
    "options": [
-    "only after recursively mining a projected database",
-    "only after a dataset is converted into an FP-tree",
-    "Features with very low importance may be removed.",
-    "Features with very low importance become the target variable."
+    "only after recursively mining a projected database for the prediction task",
+    "only after a dataset is converted into an FP-tree in practice in the model",
+    "Features with very low importance may be removed. in practice in the model",
+    "Features with very low importance become the target variable. in the model"
    ],
    "options_en": [
-    "only after recursively mining a projected database",
-    "only after a dataset is converted into an FP-tree",
-    "Features with very low importance may be removed.",
-    "Features with very low importance become the target variable."
+    "only after recursively mining a projected database for the prediction task",
+    "only after a dataset is converted into an FP-tree in practice in the model",
+    "Features with very low importance may be removed. in practice in the model",
+    "Features with very low importance become the target variable. in the model"
    ],
    "options_ar": [
-    "بعد التنقيب التكراري في قاعدة بيانات مسقطة فقط",
-    "بعد تحويل مجموعة البيانات إلى شجرة FP فقط",
-    "يمكن إزالة الخصائص ذات الأهمية المنخفضة جداً.",
-    "تصبح الخصائص ذات الأهمية المنخفضة جداً متغير الهدف."
+    "بعد التنقيب التكراري في قاعدة بيانات مسقطة فقط في النموذج",
+    "بعد تحويل مجموعة البيانات إلى شجرة FP فقط للمقارنة كإجابة",
+    "يمكن إزالة الخصائص ذات الأهمية المنخفضة جداً. لهذه الحالة",
+    "تصبح الخصائص ذات الأهمية المنخفضة جداً متغير الهدف. للفئة"
    ],
    "answer": "C",
    "correct": 2,
@@ -162,27 +162,27 @@
    "question": "When do Filter Methods select features relative to model training?",
    "question_ar": "متى تختار طرائق الترشيح الخصائص مقارنة بتدريب النموذج؟",
    "options": [
-    "before model training",
-    "a Chi-square test",
-    "nonlinear relationships",
-    "L1 regularization"
+    "before model training for prediction",
+    "a Chi-square test in the given model",
+    "nonlinear relationships in the model",
+    "L1 regularization in the given model"
    ],
    "options_en": [
-    "before model training",
-    "a Chi-square test",
-    "nonlinear relationships",
-    "L1 regularization"
+    "before model training for prediction",
+    "a Chi-square test in the given model",
+    "nonlinear relationships in the model",
+    "L1 regularization in the given model"
    ],
    "options_ar": [
-    "قبل تدريب النموذج",
-    "اختبار كاي-تربيع",
-    "العلاقات غير الخطية",
-    "استخدام تنظيم L1"
+    "قبل تدريب النموذج في النموذج",
+    "اختبار كاي-تربيع لهذه الحالة",
+    "العلاقات غير الخطية للمقارنة",
+    "استخدام تنظيم L1 لهذه الحالة"
    ],
    "answer": "A",
    "correct": 0,
    "explanation": "Filter methods select features before model training. Wrapper methods select features by repeatedly evaluating a model. Embedded methods select features as part of model training.",
-   "explanation_ar": "قبل تدريب النموذج",
+   "explanation_ar": "تختار طرق الترشيح الخصائص قبل تدريب النموذج، وتختار طرق التغليف بتقييم النموذج مراراً، وتختار طرق التضمين الخصائص كجزء من التدريب.",
    "id": "q6"
   },
   {
@@ -191,27 +191,27 @@
    "question": "When do Embedded Methods select features?",
    "question_ar": "متى تختار الطرائق المدمجة الخصائص؟",
    "options": [
-    "Reduce computational cost.",
-    "as part of model training",
-    "before model training",
-    "every nonlinear relationship"
+    "Reduce computational cost. for the class",
+    "as part of model training for prediction",
+    "before model training in the given model",
+    "every nonlinear relationship in practice"
    ],
    "options_en": [
-    "Reduce computational cost.",
-    "as part of model training",
-    "before model training",
-    "every nonlinear relationship"
+    "Reduce computational cost. for the class",
+    "as part of model training for prediction",
+    "before model training in the given model",
+    "every nonlinear relationship in practice"
    ],
    "options_ar": [
-    "تقليل الكلفة الحسابية.",
-    "جزءاً من تدريب النموذج",
-    "قبل تدريب النموذج",
-    "كل العلاقات غير الخطية"
+    "تقليل الكلفة الحسابية. للفئة",
+    "جزءاً من تدريب النموذج للفئة",
+    "قبل تدريب النموذج في النموذج",
+    "كل العلاقات غير الخطية للفئة"
    ],
    "answer": "B",
    "correct": 1,
    "explanation": "Filter methods select features before model training. Wrapper methods select features by repeatedly evaluating a model. Embedded methods select features as part of model training.",
-   "explanation_ar": "جزءاً من تدريب النموذج",
+   "explanation_ar": "في طرق التضمين يكون اختيار الخصائص جزءاً من تدريب النموذج نفسه، لا خطوة منفصلة قبله أو بعده.",
    "id": "q7"
   },
   {
@@ -221,22 +221,22 @@
    "question": "What makes an embedded method different?",
    "question_ar": "ما الذي يميّز الأسلوب المضمّن؟",
    "options": [
-    "it selects during training",
-    "it selects before training",
-    "it never selects features",
-    "it selects after testing"
+    "it selects during training in practice",
+    "it selects before training in practice",
+    "it never selects features in the model",
+    "it selects after testing for the class"
    ],
    "options_en": [
-    "it selects during training",
-    "it selects before training",
-    "it never selects features",
-    "it selects after testing"
+    "it selects during training in practice",
+    "it selects before training in practice",
+    "it never selects features in the model",
+    "it selects after testing for the class"
    ],
    "options_ar": [
-    "تختار أثناء التدريب",
-    "تختار قبل التدريب",
-    "لا تختار أي سمة هنا",
-    "تختار بعد الاختبار"
+    "تختار أثناء التدريب في النموذج",
+    "تختار قبل التدريب كقاعدة للفئة",
+    "لا تختار أي سمة في هذا الإعداد",
+    "تختار بعد الاختبار لهذه الحالة"
    ],
    "answer": "A",
    "correct": 0,

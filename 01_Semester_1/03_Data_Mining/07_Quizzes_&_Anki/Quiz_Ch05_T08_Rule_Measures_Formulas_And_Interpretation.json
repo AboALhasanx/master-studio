@@ -18,22 +18,22 @@
    "question": "How is the Support of a rule computed?",
    "question_ar": "كيف يُحسب دعم القاعدة؟",
    "options": [
-    "union count over total",
-    "antecedent over total",
-    "consequent over total",
-    "single item over total"
+    "union count over total in practice",
+    "antecedent over total in the model",
+    "consequent over total in the model",
+    "single item over total in practice"
    ],
    "options_ar": [
-    "عدّ الاتحاد على الكل",
-    "عدّ السابق على الكل",
-    "عدّ اللاحق على الكل",
-    "عدّ عنصر واحد على الكل"
+    "عدّ الاتحاد على الكل في النموذج",
+    "عدّ السابق على الكل لهذه الحالة",
+    "عدّ اللاحق على الكل لهذه الحالة",
+    "عدّ عنصر واحد على الكل للمقارنة"
    ],
    "options_en": [
-    "union count over total",
-    "antecedent over total",
-    "consequent over total",
-    "single item over total"
+    "union count over total in practice",
+    "antecedent over total in the model",
+    "consequent over total in the model",
+    "single item over total in practice"
    ],
    "answer": "A",
    "correct": 0,
@@ -47,22 +47,22 @@
    "question": "How is the Confidence of a rule computed?",
    "question_ar": "كيف تُحسب ثقة القاعدة؟",
    "options": [
-    "antecedent over consequent",
-    "union count over antecedent",
-    "union count over total",
-    "consequent over antecedent"
+    "antecedent over consequent for prediction",
+    "union count over antecedent for the class",
+    "union count over total in the given model",
+    "consequent over antecedent for prediction"
    ],
    "options_ar": [
-    "عدّ السابق على اللاحق",
-    "عدّ الاتحاد على السابق",
-    "عدّ الاتحاد على الكل هنا",
-    "عدّ اللاحق على السابق"
+    "عدّ السابق على اللاحق لهذه الحالة",
+    "عدّ الاتحاد على السابق في النموذج",
+    "عدّ الاتحاد على الكل كقاعدة للفئة",
+    "عدّ اللاحق على السابق لهذه الحالة"
    ],
    "options_en": [
-    "antecedent over consequent",
-    "union count over antecedent",
-    "union count over total",
-    "consequent over antecedent"
+    "antecedent over consequent for prediction",
+    "union count over antecedent for the class",
+    "union count over total in the given model",
+    "consequent over antecedent for prediction"
    ],
    "answer": "B",
    "correct": 1,
@@ -76,22 +76,22 @@
    "question": "What does the Lift formula divide joint support by?",
    "question_ar": "على ماذا يقسم الرفع الدعم المشترك؟",
    "options": [
-    "count of all transactions",
-    "confidence of the rule here",
-    "product of single supports",
-    "sum of the single supports"
+    "count of all transactions in the model",
+    "confidence of the rule for the learner",
+    "product of single supports in practice",
+    "sum of the single supports in practice"
    ],
    "options_ar": [
-    "عدد المعاملات كلها",
-    "ثقة القاعدة نفسها",
-    "حاصل ضرب الدعمين",
-    "مجموع الدعمين معاً"
+    "عدد المعاملات كلها في النموذج",
+    "ثقة القاعدة نفسها لهذه الحالة",
+    "حاصل ضرب الدعمين كقاعدة للفئة",
+    "مجموع الدعمين معاً في النموذج"
    ],
    "options_en": [
-    "count of all transactions",
-    "confidence of the rule here",
-    "product of single supports",
-    "sum of the single supports"
+    "count of all transactions in the model",
+    "confidence of the rule for the learner",
+    "product of single supports in practice",
+    "sum of the single supports in practice"
    ],
    "answer": "C",
    "correct": 2,
@@ -105,22 +105,22 @@
    "question": "If Lift of Bread to Milk equals 1.5, what follows?",
    "question_ar": "إذا كان رفع الخبز إلى الحليب يساوي 1.5، ماذا ينتج؟",
    "options": [
-    "exactly as often as random",
-    "less often than independence",
-    "never occurring together at all",
-    "more often than independence"
+    "exactly as often as random for the model output",
+    "less often than independence in the given model",
+    "never occurring together at all for the learner",
+    "more often than independence in the given model"
    ],
    "options_ar": [
-    "تماماً كالعشوائية",
-    "أقل من الاستقلال",
-    "لا تحدث معاً أبداً",
-    "أكثر من الاستقلال"
+    "تماماً كالعشوائية لهذه الحالة",
+    "أقل من الاستقلال كقاعدة للفئة",
+    "لا تحدث معاً أبداً في النموذج",
+    "أكثر من الاستقلال لهذه الحالة"
    ],
    "options_en": [
-    "exactly as often as random",
-    "less often than independence",
-    "never occurring together at all",
-    "more often than independence"
+    "exactly as often as random for the model output",
+    "less often than independence in the given model",
+    "never occurring together at all for the learner",
+    "more often than independence in the given model"
    ],
    "answer": "D",
    "correct": 3,
@@ -134,22 +134,22 @@
    "question": "What does a high Support value show?",
    "question_ar": "ماذا تُظهر قيمة الدعم العالية؟",
    "options": [
-    "the combination occurs often",
-    "the rule proves causation",
-    "the items are independent",
-    "the rule is always redundant"
+    "the combination occurs often in practice",
+    "the rule proves causation for prediction",
+    "the items are independent for prediction",
+    "the rule is always redundant in practice"
    ],
    "options_ar": [
-    "المزيج يحدث كثيراً",
-    "القاعدة تثبت السببية",
-    "العنصران مستقلان",
-    "القاعدة زائدة دائماً"
+    "المزيج يحدث كثيراً للمقارنة",
+    "القاعدة تثبت السببية للتنبؤ",
+    "العنصران مستقلان في النموذج",
+    "القاعدة زائدة دائماً للتنبؤ"
    ],
    "options_en": [
-    "the combination occurs often",
-    "the rule proves causation",
-    "the items are independent",
-    "the rule is always redundant"
+    "the combination occurs often in practice",
+    "the rule proves causation for prediction",
+    "the items are independent for prediction",
+    "the rule is always redundant in practice"
    ],
    "answer": "A",
    "correct": 0,
@@ -163,22 +163,22 @@
    "question": "A Confidence of 75% means what?",
    "question_ar": "ثقة 75% تعني ماذا؟",
    "options": [
-    "X and Y never co-occur",
-    "75% of X also have Y",
-    "75% of all rows have Y",
-    "Y always follows X"
+    "X and Y never co-occur in practice",
+    "75% of X also have Y for the class",
+    "75% of all rows have Y in practice",
+    "Y always follows X for the learner"
    ],
    "options_ar": [
-    "X وY لا تجتمعان أبداً",
-    "75% من X تحوي Y أيضاً",
-    "75% من الصفوف فيها Y",
-    "Y يتبع X دائماً هنا"
+    "X وY لا تجتمعان أبداً للفئة",
+    "75% من X تحوي Y لهذه الحالة",
+    "75% من الصفوف فيها Y للتنبؤ",
+    "Y يتبع X دائماً لهذه الحالة"
    ],
    "options_en": [
-    "X and Y never co-occur",
-    "75% of X also have Y",
-    "75% of all rows have Y",
-    "Y always follows X"
+    "X and Y never co-occur in practice",
+    "75% of X also have Y for the class",
+    "75% of all rows have Y in practice",
+    "Y always follows X for the learner"
    ],
    "answer": "B",
    "correct": 1,
@@ -192,22 +192,22 @@
    "question": "What does Support compare the joint count against?",
    "question_ar": "بماذا يقارن الدعم عدّ الاتحاد؟",
    "options": [
-    "the consequent count",
-    "the item frequency now",
-    "the total transactions",
-    "the antecedent count"
+    "the consequent count for the class",
+    "the item frequency for the learner",
+    "the total transactions in practice",
+    "the antecedent count for the class"
    ],
    "options_ar": [
-    "عدّ اللاحق وحده",
-    "تكرار عنصر واحد",
-    "إجمالي المعاملات",
-    "عدّ السابق وحده هنا"
+    "عدّ اللاحق وحده للتنبؤ",
+    "تكرار عنصر واحد للتنبؤ",
+    "إجمالي المعاملات للفئة",
+    "عدّ السابق وحده للتنبؤ"
    ],
    "options_en": [
-    "the consequent count",
-    "the item frequency now",
-    "the total transactions",
-    "the antecedent count"
+    "the consequent count for the class",
+    "the item frequency for the learner",
+    "the total transactions in practice",
+    "the antecedent count for the class"
    ],
    "answer": "C",
    "correct": 2,
@@ -221,22 +221,22 @@
    "question": "Which measure answers how often Y occurs when X occurs?",
    "question_ar": "أي مقياس يجيب كم مرة يحدث Y عند حدوث X؟",
    "options": [
-    "the support measure",
-    "the lift measure now",
-    "the coverage measure",
-    "the confidence measure"
+    "the support measure for the learner",
+    "the lift measure in the given model",
+    "the coverage measure for prediction",
+    "the confidence measure in the model"
    ],
    "options_ar": [
-    "مقياس الدعم",
-    "مقياس الرفع",
-    "مقياس التغطية",
-    "مقياس الثقة"
+    "مقياس الدعم للمقارنة",
+    "مقياس الرفع للمقارنة",
+    "مقياس التغطية للتنبؤ",
+    "مقياس الثقة للمقارنة"
    ],
    "options_en": [
-    "the support measure",
-    "the lift measure now",
-    "the coverage measure",
-    "the confidence measure"
+    "the support measure for the learner",
+    "the lift measure in the given model",
+    "the coverage measure for prediction",
+    "the confidence measure in the model"
    ],
    "answer": "D",
    "correct": 3,

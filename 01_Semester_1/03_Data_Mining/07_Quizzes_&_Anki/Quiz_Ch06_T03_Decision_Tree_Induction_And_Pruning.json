@@ -17,27 +17,27 @@
    "question": "Which two task types can a decision tree support?",
    "question_ar": "أي نوعين من المهام يمكن أن تدعمهما شجرة القرار؟",
    "options": [
-    "an additional split condition",
-    "the first decision or condition",
-    "the first decision condition",
-    "classification and regression"
+    "an additional split condition for the class",
+    "the first decision or condition in practice",
+    "the first decision condition for prediction",
+    "classification and regression for the class"
    ],
    "options_en": [
-    "an additional split condition",
-    "the first decision or condition",
-    "the first decision condition",
-    "classification and regression"
+    "an additional split condition for the class",
+    "the first decision or condition in practice",
+    "the first decision condition for prediction",
+    "classification and regression for the class"
    ],
    "options_ar": [
-    "شرط تقسيم إضافي",
-    "قرار أو شرط أول",
-    "شرط القرار الأول",
-    "التصنيف والانحدار"
+    "شرط تقسيم إضافي كقاعدة للفئة",
+    "قرار أو شرط أول كقاعدة للفئة",
+    "شرط القرار الأول لهذه الحالة",
+    "التصنيف والانحدار في النموذج"
    ],
    "answer": "D",
    "correct": 3,
    "explanation": "Classification and regression are both supervised learning techniques, but they predict different types of outputs.",
-   "explanation_ar": "التصنيف والانحدار",
+   "explanation_ar": "التصنيف والانحدار كلاهما من تقنيات التعلّم الخاضع للإشراف، لكنهما يتنبآن بنوعين مختلفين من المخرجات.",
    "id": "q1"
   },
   {
@@ -46,16 +46,16 @@
    "question": "What does an internal node represent in a decision tree?",
    "question_ar": "ماذا تمثل العقدة الداخلية في شجرة القرار؟",
    "options": [
-    "an outcome",
-    "two classes",
-    "a condition",
-    "two parts"
+    "an outcome in the model",
+    "two classes in practice",
+    "a condition in practice",
+    "two parts for the class"
    ],
    "options_en": [
-    "an outcome",
-    "two classes",
-    "a condition",
-    "two parts"
+    "an outcome in the model",
+    "two classes in practice",
+    "a condition in practice",
+    "two parts for the class"
    ],
    "options_ar": [
     "نتيجة",
@@ -66,7 +66,7 @@
    "answer": "C",
    "correct": 2,
    "explanation": "A Decision Tree is a supervised machine learning algorithm used for classification and regression. It represents decisions as a tree structure, where each internal node represents a condition, each branch represents an outcome, and each leaf node represents a predicted class or value.",
-   "explanation_ar": "شرطاً",
+   "explanation_ar": "في شجرة القرار يمثل كل عقدة داخلية شرطاً يُختبر على خاصية، فيوجّه السجل إلى فرع معيّن.",
    "id": "q2"
   },
   {
@@ -75,16 +75,16 @@
    "question": "What does a branch represent in a decision tree?",
    "question_ar": "ماذا يمثل الفرع في شجرة القرار؟",
    "options": [
-    "two classes",
-    "an outcome",
-    "a condition",
-    "two parts"
+    "two classes in practice",
+    "an outcome in the model",
+    "a condition in practice",
+    "two parts for the class"
    ],
    "options_en": [
-    "two classes",
-    "an outcome",
-    "a condition",
-    "two parts"
+    "two classes in practice",
+    "an outcome in the model",
+    "a condition in practice",
+    "two parts for the class"
    ],
    "options_ar": [
     "فئتين",
@@ -95,7 +95,7 @@
    "answer": "B",
    "correct": 1,
    "explanation": "A Decision Tree is a supervised machine learning algorithm used for classification and regression. It represents decisions as a tree structure, where each internal node represents a condition, each branch represents an outcome, and each leaf node represents a predicted class or value.",
-   "explanation_ar": "نتيجة",
+   "explanation_ar": "يمثل كل فرع في شجرة القرار نتيجة اختبار الشرط، أي أحد المسارات الممكنة بعد العقدة.",
    "id": "q3"
   },
   {
@@ -104,27 +104,27 @@
    "question": "What does a leaf node represent?",
    "question_ar": "ماذا تمثل العقدة الورقية؟",
    "options": [
-    "a branch outcome after the leaf",
-    "a record removed during pruning",
-    "a predicted class or value",
-    "the input feature scale"
+    "a branch outcome after the leaf for the class",
+    "a record removed during pruning for the class",
+    "a predicted class or value in the given model",
+    "the input feature scale as a plausible answer"
    ],
    "options_en": [
-    "a branch outcome after the leaf",
-    "a record removed during pruning",
-    "a predicted class or value",
-    "the input feature scale"
+    "a branch outcome after the leaf for the class",
+    "a record removed during pruning for the class",
+    "a predicted class or value in the given model",
+    "the input feature scale as a plausible answer"
    ],
    "options_ar": [
-    "نتيجة فرع بعد الورقة",
-    "سجل أزيل أثناء التقليم",
-    "فئة أو قيمة متنبأ بها",
-    "مقياس خاصية الإدخال"
+    "نتيجة فرع بعد الورقة كقاعدة للفئة",
+    "سجل أزيل أثناء التقليم في النموذج",
+    "فئة أو قيمة متنبأ بها لهذه الحالة",
+    "مقياس خاصية الإدخال للتنبؤ عملياً"
    ],
    "answer": "C",
    "correct": 2,
    "explanation": "A Decision Tree is a supervised machine learning algorithm used for classification and regression. It represents decisions as a tree structure, where each internal node represents a condition, each branch represents an outcome, and each leaf node represents a predicted class or value.",
-   "explanation_ar": "فئة أو قيمة متنبأ بها",
+   "explanation_ar": "تمثل كل عقدة ورقية في شجرة القرار فئة أو قيمة متنبأ بها تُسند إلى السجل الذي يصل إليها.",
    "id": "q4"
   },
   {
@@ -133,27 +133,27 @@
    "question": "What is the root node?",
    "question_ar": "ما العقدة الجذرية؟",
    "options": [
-    "an additional split condition",
-    "the first decision condition",
-    "classification and regression",
-    "the first decision or condition"
+    "an additional split condition for the class",
+    "the first decision condition for prediction",
+    "classification and regression for the class",
+    "the first decision or condition in practice"
    ],
    "options_en": [
-    "an additional split condition",
-    "the first decision condition",
-    "classification and regression",
-    "the first decision or condition"
+    "an additional split condition for the class",
+    "the first decision condition for prediction",
+    "classification and regression for the class",
+    "the first decision or condition in practice"
    ],
    "options_ar": [
-    "شرط تقسيم إضافي",
-    "شرط القرار الأول",
-    "التصنيف والانحدار",
-    "قرار أو شرط أول"
+    "شرط تقسيم إضافي كقاعدة للفئة",
+    "شرط القرار الأول لهذه الحالة",
+    "التصنيف والانحدار في النموذج",
+    "قرار أو شرط أول كقاعدة للفئة"
    ],
    "answer": "D",
    "correct": 3,
    "explanation": "The root is the first split, the node where every record starts its path down the tree.",
-   "explanation_ar": "قرار أو شرط أول",
+   "explanation_ar": "الجذر هو أول انقسام في الشجرة، وهو العقدة التي يبدأ منها كل سجل مساره نحو الأسفل.",
    "id": "q5"
   },
   {
@@ -162,27 +162,27 @@
    "question": "What is the first step when inducing a decision tree?",
    "question_ar": "ما الخطوة الأولى عند استحداث شجرة قرار؟",
    "options": [
-    "the feature with the largest numeric scale",
-    "the attribute with the most missing values",
-    "Start with the complete training dataset.",
-    "Calculate the test accuracy before splitting."
+    "the feature with the largest numeric scale for prediction",
+    "the attribute with the most missing values for prediction",
+    "Start with the complete training dataset. for the learner",
+    "Calculate the test accuracy before splitting. in practice"
    ],
    "options_en": [
-    "the feature with the largest numeric scale",
-    "the attribute with the most missing values",
-    "Start with the complete training dataset.",
-    "Calculate the test accuracy before splitting."
+    "the feature with the largest numeric scale for prediction",
+    "the attribute with the most missing values for prediction",
+    "Start with the complete training dataset. for the learner",
+    "Calculate the test accuracy before splitting. in practice"
    ],
    "options_ar": [
-    "الخاصية ذات المقياس العددي الأكبر",
-    "الخاصية ذات القيم المفقودة الأكثر",
-    "ابدأ بمجموعة بيانات التدريب كاملة.",
-    "احسب دقة الاختبار قبل التقسيم."
+    "الخاصية ذات المقياس العددي الأكبر لهذه الحالة",
+    "الخاصية ذات القيم المفقودة الأكثر لهذه الحالة",
+    "ابدأ بمجموعة بيانات التدريب كاملة. في النموذج",
+    "احسب دقة الاختبار قبل التقسيم. في هذا الإعداد"
    ],
    "answer": "C",
    "correct": 2,
    "explanation": "Start with the complete training dataset.",
-   "explanation_ar": "ابدأ بمجموعة بيانات التدريب كاملة.",
+   "explanation_ar": "تبدأ خوارزمية بناء الشجرة بمجموعة بيانات التدريب كاملة، ثم تقسمها تدريجياً عند كل عقدة.",
    "id": "q6"
   },
   {
@@ -191,22 +191,22 @@
    "question": "What is selected at each decision-tree split?",
    "question_ar": "ماذا يُختار عند كل تقسيم في شجرة القرار؟",
    "options": [
-    "the test record with the most missing values",
-    "the feature that best separates the classes",
-    "the class with the smallest validation set",
-    "Stop growing when improvement is small."
+    "the test record with the most missing values for the class",
+    "the feature that best separates the classes for prediction",
+    "the class with the smallest validation set for the learner",
+    "Stop growing when improvement is small. in the given model"
    ],
    "options_en": [
-    "the test record with the most missing values",
-    "the feature that best separates the classes",
-    "the class with the smallest validation set",
-    "Stop growing when improvement is small."
+    "the test record with the most missing values for the class",
+    "the feature that best separates the classes for prediction",
+    "the class with the smallest validation set for the learner",
+    "Stop growing when improvement is small. in the given model"
    ],
    "options_ar": [
-    "سجل الاختبار ذي القيم المفقودة الأكثر",
-    "الخاصية التي تفصل الفئات على أفضل وجه",
-    "الفئة ذات مجموعة التحقق الأصغر",
-    "يوقف النمو عندما يكون التحسن قليلاً."
+    "سجل الاختبار ذي القيم المفقودة الأكثر للفئة",
+    "الخاصية التي تفصل الفئات على أفضل وجه للفئة",
+    "الفئة ذات مجموعة التحقق الأصغر كقاعدة للفئة",
+    "يوقف النمو عندما يكون التحسن قليلاً. للتنبؤ"
    ],
    "answer": "B",
    "correct": 1,
@@ -220,27 +220,27 @@
    "question": "Which decision-tree algorithms use Information Gain?",
    "question_ar": "أي خوارزميات شجرة القرار تستخدم كسب المعلومات؟",
    "options": [
-    "OneR, PART",
-    "ID3, C4.5",
-    "Error Rate",
-    "Gain Ratio"
+    "OneR, PART in practice",
+    "ID3, C4.5 in the model",
+    "Error Rate in practice",
+    "Gain Ratio in practice"
    ],
    "options_en": [
-    "OneR, PART",
-    "ID3, C4.5",
-    "Error Rate",
-    "Gain Ratio"
+    "OneR, PART in practice",
+    "ID3, C4.5 in the model",
+    "Error Rate in practice",
+    "Gain Ratio in practice"
    ],
    "options_ar": [
-    "خوارزميتا OneR وPART",
-    "خوارزميتا ID3 وC4.5",
-    "اختبار معدل الخطأ",
-    "اختبار معدل الكسب"
+    "خوارزميتا OneR وPART للفئة",
+    "خوارزميتا ID3 وC4.5 للتنبؤ",
+    "اختبار معدل الخطأ للمقارنة",
+    "اختبار معدل الكسب للمقارنة"
    ],
    "answer": "B",
    "correct": 1,
    "explanation": "|Information Gain|ID3, C4.5|Based on reduction in entropy (purity of node).|",
-   "explanation_ar": "خوارزميتا ID3 وC4.5",
+   "explanation_ar": "يعتمد مقياس كسب المعلومات في خوارزميتي ID3 وC4.5 على مقدار انخفاض الإنتروبيا، أي زيادة نقاء العقدة.",
    "id": "q8"
   },
   {
@@ -249,27 +249,27 @@
    "question": "What bias does Gain Ratio adjust for?",
    "question_ar": "أي انحياز يعالجه معدل الكسب؟",
    "options": [
-    "bias toward many-valued attributes",
-    "bias toward the positive class only",
-    "minimum number of classes in the root",
-    "bias toward small validation folds"
+    "bias toward many-valued attributes for prediction",
+    "bias toward the positive class only for the class",
+    "minimum number of classes in the root in practice",
+    "bias toward small validation folds for prediction"
    ],
    "options_en": [
-    "bias toward many-valued attributes",
-    "bias toward the positive class only",
-    "minimum number of classes in the root",
-    "bias toward small validation folds"
+    "bias toward many-valued attributes for prediction",
+    "bias toward the positive class only for the class",
+    "minimum number of classes in the root in practice",
+    "bias toward small validation folds for prediction"
    ],
    "options_ar": [
-    "الانحياز نحو السمات متعددة القيم",
-    "الانحياز نحو الفئة الموجبة فقط",
-    "الحد الأدنى لعدد الفئات في الجذر",
-    "الانحياز نحو طيات التحقق الصغيرة"
+    "الانحياز نحو السمات متعددة القيم للتنبؤ",
+    "الانحياز نحو الفئة الموجبة فقط للمقارنة",
+    "الحد الأدنى لعدد الفئات في الجذر للتنبؤ",
+    "الانحياز نحو طيات التحقق الصغيرة للتنبؤ"
    ],
    "answer": "A",
    "correct": 0,
    "explanation": "|Gain Ratio|C4.5|Adjusts information gain to avoid bias toward many-valued attributes.|",
-   "explanation_ar": "الانحياز نحو السمات متعددة القيم",
+   "explanation_ar": "تعدّل نسبة الكسب في C4.5 كسب المعلومات لتجنّب الانحياز نحو السمات متعددة القيم.",
    "id": "q9"
   },
   {
@@ -278,27 +278,27 @@
    "question": "What does the Gini Index measure?",
    "question_ar": "ماذا يقيس مؤشر Gini؟",
    "options": [
-    "entropy",
-    "impurity",
-    "coverage",
-    "accuracy"
+    "entropy in the model",
+    "impurity in practice",
+    "coverage in practice",
+    "accuracy in practice"
    ],
    "options_en": [
-    "entropy",
-    "impurity",
-    "coverage",
-    "accuracy"
+    "entropy in the model",
+    "impurity in practice",
+    "coverage in practice",
+    "accuracy in practice"
    ],
    "options_ar": [
-    "نسبة تغطية",
-    "عدم نقاء",
-    "حالة خطأ",
-    "معدل دقة"
+    "نسبة تغطية للتنبؤ",
+    "عدم نقاء للمقارنة",
+    "حالة خطأ للمقارنة",
+    "معدل دقة للمقارنة"
    ],
    "answer": "B",
    "correct": 1,
    "explanation": "|Gini Index|CART|Measures impurity; smaller Gini → purer node.|",
-   "explanation_ar": "عدم النقاء",
+   "explanation_ar": "يقيس مؤشر جيني في CART عدم النقاء، فكلما صغرت قيمته كان العقدة أنقى.",
    "id": "q10"
   },
   {
@@ -319,15 +319,15 @@
     "Gini Index"
    ],
    "options_ar": [
-    "اختبار معدل الخطأ",
-    "اختبار معدل الكسب",
-    "اختبار مربع كاي",
-    "اختبار مؤشر جيني"
+    "اختبار معدل الخطأ في النموذج",
+    "اختبار معدل الكسب في النموذج",
+    "اختبار مربع كاي كقاعدة للفئة",
+    "اختبار مؤشر جيني لهذه الحالة"
    ],
    "answer": "C",
    "correct": 2,
    "explanation": "|Chi-Square|CHAID|Statistical test for independence between attribute and class.|",
-   "explanation_ar": "مربع كاي",
+   "explanation_ar": "يستخدم اختبار مربع كاي في CHAID اختباراً إحصائياً للاستقلال بين الخاصية والفئة.",
    "id": "q11"
   },
   {
@@ -336,27 +336,27 @@
    "question": "Which feature does the tree choose when using Information Gain?",
    "question_ar": "أي خاصية تختارها الشجرة عند استخدام كسب المعلومات؟",
    "options": [
-    "the attribute with the highest information gain",
-    "to convert a numerical output into a class label",
-    "the attribute with the widest numeric range",
-    "the attribute with the lowest information gain"
+    "the attribute with the highest information gain for prediction",
+    "to convert a numerical output into a class label for the class",
+    "the attribute with the widest numeric range in the given model",
+    "the attribute with the lowest information gain for the learner"
    ],
    "options_en": [
-    "the attribute with the highest information gain",
-    "to convert a numerical output into a class label",
-    "the attribute with the widest numeric range",
-    "the attribute with the lowest information gain"
+    "the attribute with the highest information gain for prediction",
+    "to convert a numerical output into a class label for the class",
+    "the attribute with the widest numeric range in the given model",
+    "the attribute with the lowest information gain for the learner"
    ],
    "options_ar": [
-    "الخاصية ذات كسب المعلومات الأعلى",
-    "لتحويل المخرج العددي إلى تسمية فئة",
-    "الخاصية ذات المجال العددي الأوسع",
-    "الخاصية ذات كسب المعلومات الأدنى"
+    "الخاصية ذات كسب المعلومات الأعلى للمقارنة",
+    "لتحويل المخرج العددي إلى تسمية فئة للتنبؤ",
+    "الخاصية ذات المجال العددي الأوسع للمقارنة",
+    "الخاصية ذات كسب المعلومات الأدنى للمقارنة"
    ],
    "answer": "A",
    "correct": 0,
    "explanation": "The attribute with the highest information gain is chosen for the split.",
-   "explanation_ar": "الخاصية ذات كسب المعلومات الأعلى",
+   "explanation_ar": "تُختار للانقسام الخاصية ذات كسب المعلومات الأعلى، لأنها تفصل الفئات بأفضل صورة.",
    "id": "q12"
   },
   {
@@ -365,22 +365,22 @@
    "question": "Which condition can stop a decision tree from growing?",
    "question_ar": "أي شرط يمكن أن يوقف نمو شجرة القرار؟",
    "options": [
-    "All records in a node belong to one class.",
-    "The test dataset contains unseen records.",
-    "Convert each root-to-leaf path into a rule.",
-    "remove weak branches using validation data"
+    "All records in a node belong to one class. in the model",
+    "The test dataset contains unseen records. for the class",
+    "Convert each root-to-leaf path into a rule. in practice",
+    "remove weak branches using validation data in the model"
    ],
    "options_en": [
-    "All records in a node belong to one class.",
-    "The test dataset contains unseen records.",
-    "Convert each root-to-leaf path into a rule.",
-    "remove weak branches using validation data"
+    "All records in a node belong to one class. in the model",
+    "The test dataset contains unseen records. for the class",
+    "Convert each root-to-leaf path into a rule. in practice",
+    "remove weak branches using validation data in the model"
    ],
    "options_ar": [
-    "تنتمي كل السجلات في العقدة إلى فئة واحدة.",
-    "تحتوي مجموعة الاختبار على سجلات غير مرئية.",
-    "يحوّل كل مسار من الجذر إلى الورقة إلى قاعدة.",
-    "إزالة الفروع الضعيفة باستخدام بيانات التحقق"
+    "تنتمي كل السجلات في العقدة إلى فئة واحدة. للتنبؤ عملياً",
+    "تحتوي مجموعة الاختبار على سجلات غير مرئية. كقاعدة للفئة",
+    "يحوّل كل مسار من الجذر إلى الورقة إلى قاعدة. في النموذج",
+    "إزالة الفروع الضعيفة باستخدام بيانات التحقق لهذه الحالة"
    ],
    "answer": "A",
    "correct": 0,
@@ -394,27 +394,27 @@
    "question": "Which preset limit can stop a decision tree from growing?",
    "question_ar": "أي حد محدد مسبقاً يمكن أن يوقف نمو شجرة القرار؟",
    "options": [
-    "maximum depth",
-    "tree branching",
-    "True Positive",
-    "Chi-Square"
+    "maximum depth in the model",
+    "tree branching in practice",
+    "True Positive in the model",
+    "Chi-Square for the learner"
    ],
    "options_en": [
-    "maximum depth",
-    "tree branching",
-    "True Positive",
-    "Chi-Square"
+    "maximum depth in the model",
+    "tree branching in practice",
+    "True Positive in the model",
+    "Chi-Square for the learner"
    ],
    "options_ar": [
-    "العمق الأقصى",
-    "تفريع الشجرة",
-    "إيجابي حقيقي",
-    "اختبار مربع كاي"
+    "العمق الأقصى للمقارنة",
+    "تفريع الشجرة للمقارنة",
+    "إيجابي حقيقي للمقارنة",
+    "اختبار مربع كاي للفئة"
    ],
    "answer": "A",
    "correct": 0,
    "explanation": "5. Stop when a stopping condition is reached, such as maximum depth or insufficient samples.",
-   "explanation_ar": "العمق الأقصى",
+   "explanation_ar": "يتوقف البناء عند بلوغ شرط توقف، مثل الوصول إلى العمق الأقصى أو نقص العينات الكافي.",
    "id": "q14"
   },
   {
@@ -423,27 +423,27 @@
    "question": "What does pruning help avoid?",
    "question_ar": "ما الذي يساعد التقليم على تجنبه؟",
    "options": [
-    "True Positive",
-    "maximum depth",
-    "Naive Bayes",
-    "overfitting"
+    "True Positive in practice",
+    "maximum depth in practice",
+    "Naive Bayes for the class",
+    "overfitting for the class"
    ],
    "options_en": [
-    "True Positive",
-    "maximum depth",
-    "Naive Bayes",
-    "overfitting"
+    "True Positive in practice",
+    "maximum depth in practice",
+    "Naive Bayes for the class",
+    "overfitting for the class"
    ],
    "options_ar": [
-    "إيجابي حقيقي",
-    "العمق الأقصى",
-    "Naive Bayes",
-    "فرط التكيّف"
+    "إيجابي حقيقي للفئة",
+    "العمق الأقصى للفئة",
+    "Naive Bayes للتنبؤ",
+    "فرط التكيّف للتنبؤ"
    ],
    "answer": "D",
    "correct": 3,
    "explanation": "Pruning helps avoid overfitting by removing unnecessary branches.",
-   "explanation_ar": "فرط التكيّف",
+   "explanation_ar": "يساعد التقليم على تجنّب فرط التكيّف بإزالة الأفرع التي لا تحسّن القدرة على التعميم.",
    "id": "q15"
   },
   {
@@ -452,22 +452,22 @@
    "question": "What does pre-pruning do?",
    "question_ar": "ماذا يفعل التقليم المسبق؟",
    "options": [
-    "Stop growing when improvement is small.",
-    "minimum number of classes in the root",
-    "Continue splitting until every record is isolated.",
-    "the feature that best separates the classes"
+    "Stop growing when improvement is small. for the prediction task",
+    "minimum number of classes in the root for the task as an answer",
+    "Continue splitting until every record is isolated. in the model",
+    "the feature that best separates the classes for the stated task"
    ],
    "options_en": [
-    "Stop growing when improvement is small.",
-    "minimum number of classes in the root",
-    "Continue splitting until every record is isolated.",
-    "the feature that best separates the classes"
+    "Stop growing when improvement is small. for the prediction task",
+    "minimum number of classes in the root for the task as an answer",
+    "Continue splitting until every record is isolated. in the model",
+    "the feature that best separates the classes for the stated task"
    ],
    "options_ar": [
-    "يوقف النمو عندما يكون التحسن قليلاً.",
-    "الحد الأدنى لعدد الفئات في الجذر",
-    "يواصل التقسيم حتى عزل كل سجل.",
-    "الخاصية التي تفصل الفئات على أفضل وجه"
+    "يوقف النمو عندما يكون التحسن قليلاً. للتنبؤ",
+    "الحد الأدنى لعدد الفئات في الجذر في النموذج",
+    "يواصل التقسيم حتى عزل كل سجل. للتنبؤ عملياً",
+    "الخاصية التي تفصل الفئات على أفضل وجه للفئة"
    ],
    "answer": "A",
    "correct": 0,
@@ -481,22 +481,22 @@
    "question": "What are weak branches removed with during post-pruning?",
    "question_ar": "بماذا تُزال الفروع الضعيفة أثناء التقليم اللاحق؟",
    "options": [
-    "Use test data during training to create branches.",
-    "Convert each root-to-leaf path into a rule.",
-    "All records in a node belong to one class.",
-    "remove weak branches using validation data"
+    "Use test data during training to create branches. in the model",
+    "Convert each root-to-leaf path into a rule. in the given model",
+    "All records in a node belong to one class. for the stated task",
+    "remove weak branches using validation data for the stated task"
    ],
    "options_en": [
-    "Use test data during training to create branches.",
-    "Convert each root-to-leaf path into a rule.",
-    "All records in a node belong to one class.",
-    "remove weak branches using validation data"
+    "Use test data during training to create branches. in the model",
+    "Convert each root-to-leaf path into a rule. in the given model",
+    "All records in a node belong to one class. for the stated task",
+    "remove weak branches using validation data for the stated task"
    ],
    "options_ar": [
-    "يستخدم بيانات الاختبار أثناء التدريب لإنشاء الفروع.",
-    "يحوّل كل مسار من الجذر إلى الورقة إلى قاعدة.",
-    "تنتمي كل السجلات في العقدة إلى فئة واحدة.",
-    "إزالة الفروع الضعيفة باستخدام بيانات التحقق"
+    "يستخدم بيانات الاختبار أثناء التدريب لإنشاء الفروع. للفئة",
+    "يحوّل كل مسار من الجذر إلى الورقة إلى قاعدة. كقاعدة للفئة",
+    "تنتمي كل السجلات في العقدة إلى فئة واحدة. للمقارنة كإجابة",
+    "إزالة الفروع الضعيفة باستخدام بيانات التحقق للتنبؤ عملياً"
    ],
    "answer": "D",
    "correct": 3,
