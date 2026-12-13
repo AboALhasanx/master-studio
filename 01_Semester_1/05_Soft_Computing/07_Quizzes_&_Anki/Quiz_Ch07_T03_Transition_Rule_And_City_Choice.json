@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "05_Soft_Computing",
+ "subject_title": "الحوسبة المرنة",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.د. عبد الهادي محمد ادخيل",
+ "instructor": "Prof. Dr. Abdul Hadi Mohammed Adkhil",
+ "subject": "05_Soft_Computing",
+ "quiz_id": "Quiz_Ch07_T03_Transition_Rule_And_City_Choice",
+ "topic": "The ACO transition rule and city choice",
+ "topic_ar": "قاعدة الانتقال واختيار المدينة في مستعمرة النمل",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "s7_transition_probability",
+   "bloom_level": "Understand",
+   "question": "In the ACO transition rule, what does the probability of a move depend on?",
+   "question_ar": "في قاعدة انتقال تحسين مستعمرة النمل، على ما يعتمد احتمال الانتقال؟",
+   "options": [
+    "The rank of the current city in the tour for the prediction task",
+    "Pheromone and heuristic desirability, weighted by alpha and beta",
+    "Only the distance to the next city for prediction for the method",
+    "Only the number of ants in the colony for the class in this case"
+   ],
+   "options_ar": [
+    "رتبة المدينة الحالية في الجولة للمقارنة كإجابة",
+    "الفيرومون والمرغوبية الحدسية بوزنين ألفا وبيتا",
+    "المسافة إلى المدينة التالية فقط في هذا الإعداد",
+    "عدد النمل في المستعمرة فقط لهذه الطريقة كقاعدة"
+   ],
+   "options_en": [
+    "The rank of the current city in the tour for the prediction task",
+    "Pheromone and heuristic desirability, weighted by alpha and beta",
+    "Only the distance to the next city for prediction for the method",
+    "Only the number of ants in the colony for the class in this case"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The probability grows with pheromone to the power alpha and heuristic to the power beta, normalised over feasible neighbours.",
+   "explanation_ar": "ينمو الاحتمال مع الفيرومون مرفوعاً لألفا والمرغوبية مرفوعة لبيتا، ويُطبَّع على الجيران الممكنين."
+  },
+  {
+   "id": "q2",
+   "concept_id": "s7_alpha_zero",
+   "bloom_level": "Understand",
+   "question": "If the pheromone weight is switched off in the transition rule, how does an ant choose?",
+   "question_ar": "إذا عُطّل وزن الفيرومون في قاعدة الانتقال، كيف تختار النملة؟",
+   "options": [
+    "Distance is ignored and only pheromone matters in the model for the task as an answer for the class",
+    "The ant stops moving altogether in the training stage for the model output in this learning setting",
+    "Evaporation becomes zero automatically in this learning setting for the prediction task in practice",
+    "Pheromone is ignored and the choice becomes a greedy nearest-city rule with randomness in this case"
+   ],
+   "options_ar": [
+    "تُتجاهل المسافة ويهم الفيرومون فقط في هذا الإعداد لهذه المهمة في النموذج",
+    "تتوقف النملة عن الحركة تماماً للمقارنة كإجابة في هذه الحالة لهذه الطريقة",
+    "يصبح التبخر صفراً تلقائياً في النموذج للتنبؤ عملياً لهذه الحالة للمقارنة",
+    "يُتجاهل الفيرومون ويصبح الاختيار قاعدة أقرب مدينة جشعية مع عشوائية للفئة"
+   ],
+   "options_en": [
+    "Distance is ignored and only pheromone matters in the model for the task as an answer for the class",
+    "The ant stops moving altogether in the training stage for the model output in this learning setting",
+    "Evaporation becomes zero automatically in this learning setting for the prediction task in practice",
+    "Pheromone is ignored and the choice becomes a greedy nearest-city rule with randomness in this case"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Setting alpha to zero removes the learned colony memory, leaving only the heuristic view of distance.",
+   "explanation_ar": "جعل ألفا صفراً يزيل ذاكرة المستعمرة المتعلّمة ويترك رؤية المسافة فقط."
+  },
+  {
+   "id": "q3",
+   "concept_id": "s7_beta_zero",
+   "bloom_level": "Understand",
+   "question": "If the distance heuristic is switched off in the transition rule, what risk does the colony face?",
+   "question_ar": "إذا عُطّلت مرغوبية المسافة في قاعدة الانتقال، أي خطر تواجهه المستعمرة؟",
+   "options": [
+    "Only pheromone guides the choice, which can cause stagnation on a poor tour for the model output",
+    "Only the heuristic distance guides the choice in this setting for the learner in the given model",
+    "The ant always picks the farthest city in the given model for the stated task in this comparison",
+    "Pheromone is set to one on every edge in this case for prediction for the method in this setting"
+   ],
+   "options_ar": [
+    "الفيرومون وحده يوجّه الاختيار، وقد يسبب ركوداً على جولة ضعيفة لهذه الطريقة",
+    "المسافة الحدسية وحدها توجّه الاختيار في هذا الإعداد لهذه المهمة في النموذج",
+    "تختار النملة أبعد مدينة دائماً للفئة في هذا الإعداد لهذه المهمة في النموذج",
+    "يُجعل الفيرومون واحداً على كل حافة في هذه الحالة لهذه الطريقة كقاعدة للفئة"
+   ],
+   "options_en": [
+    "Only pheromone guides the choice, which can cause stagnation on a poor tour for the model output",
+    "Only the heuristic distance guides the choice in this setting for the learner in the given model",
+    "The ant always picks the farthest city in the given model for the stated task in this comparison",
+    "Pheromone is set to one on every edge in this case for prediction for the method in this setting"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Without the heuristic, the colony can quickly settle on a single tour that may not be good.",
+   "explanation_ar": "بدون المرغوبية الحدسية قد تستقر المستعمرة سريعاً على جولة واحدة ليست جيدة."
+  },
+  {
+   "id": "q4",
+   "concept_id": "s7_three_ways",
+   "bloom_level": "Remember",
+   "question": "Which three ways of choosing the next city are listed for an ant?",
+   "question_ar": "ما الطرق الثلاث لاختيار المدينة التالية المذكورة للنملة؟",
+   "options": [
+    "Roulette, rank, and tournament for the class in this case for prediction",
+    "Swap, insert, and reverse for this particular task as a plausible answer",
+    "Random choice, nearest city, and a combination of pheromone and distance",
+    "Mutation, crossover, and inversion in practice in the model for the task"
+   ],
+   "options_ar": [
+    "الروليت والرتبة والبطولة في هذه الحالة لهذه الطريقة كقاعدة للفئة",
+    "التبديل والإدراج والعكس كإجابة في هذه الحالة لهذه الطريقة كقاعدة",
+    "الاختيار العشوائي وأقرب مدينة ومزيج من الفيرومون والمسافة كإجابة",
+    "الطفرة والعبور والعكس للمقارنة كإجابة في هذه الحالة لهذه الطريقة"
+   ],
+   "options_en": [
+    "Roulette, rank, and tournament for the class in this case for prediction",
+    "Swap, insert, and reverse for this particular task as a plausible answer",
+    "Random choice, nearest city, and a combination of pheromone and distance",
+    "Mutation, crossover, and inversion in practice in the model for the task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Pure random explores, nearest city is greedy, and ACO combines learned pheromone with visible distance.",
+   "explanation_ar": "العشوائي يستكشف، والأقرب جشعي، وتحسين مستعمرة النمل يمزج الفيرومون المتعلم مع المسافة المرئية."
+  },
+  {
+   "id": "q5",
+   "concept_id": "s7_feasible_neighbours",
+   "bloom_level": "Understand",
+   "question": "In the transition rule, what does the set of feasible neighbours contain?",
+   "question_ar": "في قاعدة الانتقال، ماذا يحتوي مجموعة الجيران الممكنين؟",
+   "options": [
+    "The cities with pheromone above a fixed threshold for prediction",
+    "The cities the ant has not visited yet in the model for the task",
+    "All cities including the ones already visited in this comparison",
+    "Only the city closest to the nest for the method in this setting"
+   ],
+   "options_ar": [
+    "المدن ذات الفيرومون فوق عتبة ثابتة كإجابة",
+    "المدن التي لم تزرها النملة بعد في النموذج",
+    "كل المدن بما فيها المزار منها لهذه الحالة",
+    "المدينة الأقرب إلى العش فقط في هذه الحالة"
+   ],
+   "options_en": [
+    "The cities with pheromone above a fixed threshold for prediction",
+    "The cities the ant has not visited yet in the model for the task",
+    "All cities including the ones already visited in this comparison",
+    "Only the city closest to the nest for the method in this setting"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Feasible neighbours are the unvisited cities, which guarantees the ant builds a valid tour.",
+   "explanation_ar": "الجيران الممكنون هم المدن غير المزار، وهذا يضمن بناء جولة صحيحة."
+  },
+  {
+   "id": "q6",
+   "concept_id": "s7_normalization",
+   "bloom_level": "Understand",
+   "question": "Why is the transition probability divided by a sum over feasible neighbours?",
+   "question_ar": "لماذا تُقسَّم احتمالية الانتقال على مجموع الجيران الممكنين؟",
+   "options": [
+    "To make the pheromone values integers in the model for the task as an answer",
+    "To remove the effect of distance entirely for the learner in the given model",
+    "To force the ant to choose the same city every time in practice in the model",
+    "So the probabilities of all possible next cities add up to one for the class"
+   ],
+   "options_ar": [
+    "لجعل قيم الفيرومون أعداداً صحيحة عملياً لهذه الحالة",
+    "لإزالة أثر المسافة تماماً للتنبؤ عملياً لهذه الحالة",
+    "لإجبار النملة على اختيار المدينة نفسها دائماً للفئة",
+    "كي تجمع احتمالات كل المدن الممكنة إلى واحد للمقارنة"
+   ],
+   "options_en": [
+    "To make the pheromone values integers in the model for the task as an answer",
+    "To remove the effect of distance entirely for the learner in the given model",
+    "To force the ant to choose the same city every time in practice in the model",
+    "So the probabilities of all possible next cities add up to one for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The denominator normalises the weights into a proper probability distribution over the available moves.",
+   "explanation_ar": "المقام يُطبّع الأوزان إلى توزيع احتمالي صحيح على الانتقالات المتاحة."
+  },
+  {
+   "id": "q7",
+   "concept_id": "s7_cumulative_selection",
+   "bloom_level": "Apply",
+   "question": "In roulette selection of the next city, how is the chosen city determined from the random draw?",
+   "question_ar": "في انتقال المدينة التالية بالروليت، كيف تُحدد المدينة المختارة من السحبة العشوائية؟",
+   "options": [
+    "The first city whose cumulative probability reaches or exceeds the draw",
+    "Always the city with the largest probability for the class in this case",
+    "The city whose cumulative probability is smallest in the training stage",
+    "The last city in the sorted list in the model for the task as an answer"
+   ],
+   "options_ar": [
+    "أول مدينة يصل احتمالها التراكمي إلى السحبة أو يتجاوزها",
+    "المدينة ذات الاحتمال الأكبر دائماً لهذه الطريقة كقاعدة",
+    "المدينة ذات الاحتمال التراكمي الأصغر في النموذج للتنبؤ",
+    "آخر مدينة في القائمة المرتبة للتنبؤ عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "The first city whose cumulative probability reaches or exceeds the draw",
+    "Always the city with the largest probability for the class in this case",
+    "The city whose cumulative probability is smallest in the training stage",
+    "The last city in the sorted list in the model for the task as an answer"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Cities are ordered, cumulative probabilities computed, and the draw selects the matching interval.",
+   "explanation_ar": "تُرتَّب المدن وتُحسب الاحتمالات التراكمية وتختار السحبة الفترة المناسبة."
+  },
+  {
+   "id": "q8",
+   "concept_id": "s7_probability_higher_beta",
+   "bloom_level": "Apply",
+   "question": "With all pheromone equal, how does increasing beta change the next-city probabilities?",
+   "question_ar": "مع تساوي كل الفيرومون، كيف يغيّر رفع بيتا احتمالات المدينة التالية؟",
+   "options": [
+    "It reverses the order of preference for prediction for the method",
+    "It sets every probability to zero in this setting for the learner",
+    "It makes the nearest city dominate even more strongly in practice",
+    "It makes all cities equally likely for the method in this setting"
+   ],
+   "options_ar": [
+    "يعكس ترتيب التفضيل للتنبؤ عملياً لهذه الحالة",
+    "يجعل كل الاحتمالات صفراً لهذه الطريقة كقاعدة",
+    "يجعل المدينة الأقرب تهيمن بقوة أكبر للمقارنة",
+    "يجعل كل المدن متساوية الاحتمال في هذه الحالة"
+   ],
+   "options_en": [
+    "It reverses the order of preference for prediction for the method",
+    "It sets every probability to zero in this setting for the learner",
+    "It makes the nearest city dominate even more strongly in practice",
+    "It makes all cities equally likely for the method in this setting"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A larger beta amplifies the inverse-distance heuristic, so near cities gain probability and distant ones lose it.",
+   "explanation_ar": "بيتا الأكبر يُضخّم مرغوبية مقلوب المسافة، فتزداد حصة المدن القريبة وتنقص البعيدة."
+  },
+  {
+   "id": "q9",
+   "concept_id": "s7_exploration_randomness",
+   "bloom_level": "Understand",
+   "question": "Why is randomness retained in the city-choice rule even after probabilities are computed?",
+   "question_ar": "لماذا تُبقى العشوائية في قاعدة اختيار المدينة حتى بعد حساب الاحتمالات؟",
+   "options": [
+    "It removes the need for evaporation for this particular task as a plausible answer in the training stage",
+    "It lets the colony explore alternatives, so not every ant follows the same current best edge in practice",
+    "It makes the probabilities unnecessary in the model for the task as an answer for the class in this case",
+    "It guarantees each ant takes a different number of cities for this particular task as a plausible answer"
+   ],
+   "options_ar": [
+    "تلغي الحاجة إلى التبخر لهذه الحالة للمقارنة كإجابة في هذه الحالة لهذه الطريقة",
+    "تسمح للمستعمرة باستكشاف بدائل، فلا تسلك كل النمل الحافة الأفضل الحالية كإجابة",
+    "تجعل الاحتمالات غير ضرورية كقاعدة للفئة في هذا الإعداد لهذه المهمة في النموذج",
+    "تضمن أن تأخذ كل نملة عدداً مختلفاً من المدن في هذه الحالة لهذه الطريقة كقاعدة"
+   ],
+   "options_en": [
+    "It removes the need for evaporation for this particular task as a plausible answer in the training stage",
+    "It lets the colony explore alternatives, so not every ant follows the same current best edge in practice",
+    "It makes the probabilities unnecessary in the model for the task as an answer for the class in this case",
+    "It guarantees each ant takes a different number of cities for this particular task as a plausible answer"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Most draws may pick the near city, but rarer choices keep alternative edges alive.",
+   "explanation_ar": "معظم السحوبات قد تختار المدينة القريبة، لكن الخيارات الأندر تُبقي الحواف البديلة حية."
+  },
+  {
+   "id": "q10",
+   "concept_id": "s7_four_city_deposit",
+   "bloom_level": "Apply",
+   "question": "In the four-city example, an ant tours a route of length fourteen with deposit constant one. What does it deposit on each edge?",
+   "question_ar": "في مثال المدن الأربع، سارت نملة بطول أربعة عشر وثابت إيداع واحد. كم تضع على كل حافة؟",
+   "options": [
+    "Fourteen for the model output",
+    "One over four in this setting",
+    "One half for the model output",
+    "One over fourteen in practice"
+   ],
+   "options_ar": [
+    "أربعة عشر لهذه الحالة للمقارنة كإجابة",
+    "واحد مقسوماً على أربعة في هذا الإعداد",
+    "نصف في هذه الحالة لهذه الطريقة كقاعدة",
+    "واحد مقسوماً على أربعة عشر في النموذج"
+   ],
+   "options_en": [
+    "Fourteen for the model output",
+    "One over four in this setting",
+    "One half for the model output",
+    "One over fourteen in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The deposit is the constant divided by the tour length, so a shorter tour deposits more per edge.",
+   "explanation_ar": "الإيداع هو الثابت مقسوماً على طول الجولة، فالجولة الأقصر تضع أكثر على كل حافة."
+  }
+ ]
+}

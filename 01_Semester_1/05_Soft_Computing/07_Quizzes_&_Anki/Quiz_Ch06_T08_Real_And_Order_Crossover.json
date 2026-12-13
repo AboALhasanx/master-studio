@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "05_Soft_Computing",
+ "subject_title": "الحوسبة المرنة",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.د. عبد الهادي محمد ادخيل",
+ "instructor": "Prof. Dr. Abdul Hadi Mohammed Adkhil",
+ "subject": "05_Soft_Computing",
+ "quiz_id": "Quiz_Ch06_T08_Real_And_Order_Crossover",
+ "topic": "Real-coded and order crossover",
+ "topic_ar": "العبور ذو الترميز الحقيقي والترتيبي",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "s6_linear_crossover",
+   "bloom_level": "Understand",
+   "question": "In linear crossover, what condition keeps a child on the line through its two parents?",
+   "question_ar": "في العبور الخطي، أي شرط يُبقي الفرخ على الخط الواصل بين والديه؟",
+   "options": [
+    "The two parents must be equal for this particular task",
+    "The coefficients alpha and beta sum to one in practice",
+    "Both coefficients are integers for the prediction task",
+    "The child is always the midpoint in the training stage"
+   ],
+   "options_ar": [
+    "الوالدان يجب أن يكونا متساويين في النموذج للتنبؤ",
+    "مجموع المعاملين ألفا وبيتا يساوي واحداً للمقارنة",
+    "المعاملان عددان صحيحان للتنبؤ عملياً لهذه الحالة",
+    "الفرخ هو نقطة المنتصف دائماً لهذه الطريقة كقاعدة"
+   ],
+   "options_en": [
+    "The two parents must be equal for this particular task",
+    "The coefficients alpha and beta sum to one in practice",
+    "Both coefficients are integers for the prediction task",
+    "The child is always the midpoint in the training stage"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "A linear combination with alpha plus beta equal to one lies on the line; alpha equal beta equal one half is the midpoint.",
+   "explanation_ar": "التركيب الخطي بمجموع ألفا وبيتا واحد يقع على الخط، وتساويهما نصفاً يعطي نقطة المنتصف."
+  },
+  {
+   "id": "q2",
+   "concept_id": "s6_blx_range",
+   "bloom_level": "Understand",
+   "question": "In blend crossover, what does the parameter alpha control?",
+   "question_ar": "في عبور المزج، ما الذي يتحكم به المعامل ألفا؟",
+   "options": [
+    "The number of parents required for the class",
+    "The mutation probability per bit in practice",
+    "The number of generations to run in practice",
+    "How far outside the parents a child may land"
+   ],
+   "options_ar": [
+    "عدد الوالدين المطلوب للفئة في هذا الإعداد لهذه المهمة",
+    "احتمال الطفرة لكل بت للفئة في هذا الإعداد لهذه المهمة",
+    "عدد الأجيال التي ستُشغَّل عملياً لهذه الحالة للمقارنة",
+    "إلى أي مدى خارج نطاق الوالدين يمكن أن يقع الفرخ للفئة"
+   ],
+   "options_en": [
+    "The number of parents required for the class",
+    "The mutation probability per bit in practice",
+    "The number of generations to run in practice",
+    "How far outside the parents a child may land"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Children are drawn from an interval extended beyond the parents by a fraction alpha of their separation.",
+   "explanation_ar": "تُسحب الأفراخ من فترة ممتدة إلى ما وراء الوالدين بنسبة ألفا من المسافة بينهما."
+  },
+  {
+   "id": "q3",
+   "concept_id": "s6_sbx_beta",
+   "bloom_level": "Understand",
+   "question": "In simulated binary crossover, what does a spread factor beta greater than one mean?",
+   "question_ar": "في العبور الثنائي المحاكى، ماذا يعني معامل انتشار بيتا أكبر من واحد؟",
+   "options": [
+    "An expanding crossover, with children outside the parents for the class",
+    "A contracting crossover, with children between the parents in this case",
+    "No change from the parents at all in practice in the model for the task",
+    "The parents are swapped without modification for the class in this case"
+   ],
+   "options_ar": [
+    "عبور موسّع، والأفراخ خارج نطاق الوالدين",
+    "عبور منكمش، والأفراخ بين الوالدين للفئة",
+    "لا تغيير عن الوالدين إطلاقاً في النموذج",
+    "يُتبادل الوالدان دون تعديل كقاعدة للفئة"
+   ],
+   "options_en": [
+    "An expanding crossover, with children outside the parents for the class",
+    "A contracting crossover, with children between the parents in this case",
+    "No change from the parents at all in practice in the model for the task",
+    "The parents are swapped without modification for the class in this case"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Beta below one contracts, beta above one expands, and beta equal one leaves the parents unchanged.",
+   "explanation_ar": "بيتا الأقل من واحد ينكمش، والأكبر من واحد يتوسع، والمساوي واحد يترك الوالدين بلا تغيير."
+  },
+  {
+   "id": "q4",
+   "concept_id": "s6_sbx_q",
+   "bloom_level": "Understand",
+   "question": "In SBX, what is the effect of increasing the distribution index q?",
+   "question_ar": "في العبور الثنائي المحاكى، ما أثر زيادة مؤشر التوزيع q؟",
+   "options": [
+    "The population size must increase for the task as an answer",
+    "The evaporation rate becomes larger for the prediction task",
+    "Children stay closer to their parents in the training stage",
+    "Children spread further away from their parents in practice"
+   ],
+   "options_ar": [
+    "يجب زيادة حجم المجتمع للتنبؤ عملياً",
+    "يصبح معدل التبخر أكبر للتنبؤ عملياً",
+    "تبقى الأفراخ أقرب إلى والديها للفئة",
+    "تنتشر الأفراخ أبعد عن والديها للفئة"
+   ],
+   "options_en": [
+    "The population size must increase for the task as an answer",
+    "The evaporation rate becomes larger for the prediction task",
+    "Children stay closer to their parents in the training stage",
+    "Children spread further away from their parents in practice"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A larger distribution index produces smaller spread factors, so offspring resemble their parents more closely.",
+   "explanation_ar": "مؤشر التوزيع الأكبر ينتج عوامل انتشار أصغر، فتشبه الأفراخ والديها أكثر."
+  },
+  {
+   "id": "q5",
+   "concept_id": "s6_order_binary_fails",
+   "bloom_level": "Understand",
+   "question": "Why does applying binary single-point crossover to a TSP tour fail?",
+   "question_ar": "لماذا يفشل تطبيق العبور الثنائي أحادي النقطة على جولة بائع متجول؟",
+   "options": [
+    "All cities are visited twice for prediction for the method in this setting for the learner",
+    "Some cities repeat and others disappear, so the offspring is not a valid tour in this case",
+    "The tour becomes shorter than the chromosome for the model output in this learning setting",
+    "The fitness can no longer be computed at all for the model output in this learning setting"
+   ],
+   "options_ar": [
+    "تُزار كل المدينة مرتين في هذه الحالة لهذه الطريقة كقاعدة",
+    "تتكرر بعض المدن وتختفي أخرى، فالفرخ ليس جولة صحيحة للفئة",
+    "تصبح الجولة أقصر من الكروموسوم للتنبؤ عملياً لهذه الحالة",
+    "لا يمكن حساب اللياقة إطلاقاً عملياً لهذه الحالة للمقارنة"
+   ],
+   "options_en": [
+    "All cities are visited twice for prediction for the method in this setting for the learner",
+    "Some cities repeat and others disappear, so the offspring is not a valid tour in this case",
+    "The tour becomes shorter than the chromosome for the model output in this learning setting",
+    "The fitness can no longer be computed at all for the model output in this learning setting"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "A permutation must keep every city exactly once; a plain string cut duplicates some symbols and loses others.",
+   "explanation_ar": "التبديل يجب أن يحافظ على كل مدينة مرة واحدة، والقطع البسيط يكرر رموزاً ويفقد أخرى."
+  },
+  {
+   "id": "q6",
+   "concept_id": "s6_order_single_point",
+   "bloom_level": "Apply",
+   "question": "In single-point order crossover, how is the rest of the offspring filled after copying the first parent prefix?",
+   "question_ar": "في العبور الترتيبي أحادي النقطة، كيف يُملأ باقي الفرخ بعد نسخ بادئة الوالد الأول؟",
+   "options": [
+    "With random new cities not in either parent in practice in the model for the task",
+    "With the first parent genes repeated from the start for prediction for the method",
+    "With the cities sorted by distance for this particular task as a plausible answer",
+    "With the second parent genes in order, skipping ones already present in this case"
+   ],
+   "options_ar": [
+    "بمدن جديدة عشوائية ليست في أي والد لهذه المهمة في النموذج",
+    "بجينات الوالد الأول مكررة من البداية لهذه الحالة للمقارنة",
+    "بالمدن مرتبة حسب المسافة للفئة في هذا الإعداد لهذه المهمة",
+    "بجينات الوالد الثاني بالترتيب، مع تخطي الموجود منها للفئة"
+   ],
+   "options_en": [
+    "With random new cities not in either parent in practice in the model for the task",
+    "With the first parent genes repeated from the start for prediction for the method",
+    "With the cities sorted by distance for this particular task as a plausible answer",
+    "With the second parent genes in order, skipping ones already present in this case"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Copy the prefix from parent one, then scan parent two in order adding each gene not already in the child.",
+   "explanation_ar": "انسخ البادئة من الوالد الأول، ثم امسح الوالد الثاني بالترتيب وأضف كل جين غير موجود في الفرخ."
+  },
+  {
+   "id": "q7",
+   "concept_id": "s6_ppx",
+   "bloom_level": "Understand",
+   "question": "How does precedence-preservation crossover build a child?",
+   "question_ar": "كيف يبني عبور الحفاظ على الأسبقية فرخاً؟",
+   "options": [
+    "A binary vector chooses at each step the leftmost unused gene from parent one or two",
+    "It always copies the first half of parent one in the model for the task as an answer",
+    "It intersects the two parent permutations in this case for prediction for the method",
+    "It reverses the segment between two random points for the learner in the given model"
+   ],
+   "options_ar": [
+    "متجه ثنائي يختار في كل خطوة الجين الأيسر غير المستخدم من الوالد الأول أو الثاني في النموذج",
+    "ينسخ دائماً النصف الأول من الوالد الأول كقاعدة للفئة في هذا الإعداد لهذه المهمة في النموذج",
+    "يُقاطع تبديلي الوالدين لهذه الحالة للمقارنة كإجابة في هذه الحالة لهذه الطريقة كقاعدة للفئة",
+    "يعكس المقطع بين نقطتين عشوائيتين لهذه المهمة في النموذج للتنبؤ عملياً لهذه الحالة للمقارنة"
+   ],
+   "options_en": [
+    "A binary vector chooses at each step the leftmost unused gene from parent one or two",
+    "It always copies the first half of parent one in the model for the task as an answer",
+    "It intersects the two parent permutations in this case for prediction for the method",
+    "It reverses the segment between two random points for the learner in the given model"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Scanning a mask left to right, a one takes the next unused gene of parent one and a two that of parent two, deleting it from both.",
+   "explanation_ar": "مع مسح القناع من اليسار، يأخذ الرمز واحد الجين التالي غير المستخدم من الوالد الأول والرمز اثنان من الثاني، ويُحذف من الاثنين."
+  },
+  {
+   "id": "q8",
+   "concept_id": "s6_edge_recombination",
+   "bloom_level": "Understand",
+   "question": "In edge recombination, how is the next city chosen?",
+   "question_ar": "في إعادة التركيب الحافّي، كيف تُختار المدينة التالية؟",
+   "options": [
+    "Always pick the lowest numbered unvisited city as an answer for the class in this case",
+    "Pick a city uniformly at random as an answer for the class in this case for prediction",
+    "Among the current city neighbours, pick the one with the fewest links left in practice",
+    "Always pick the nearest city by distance for the model output in this learning setting"
+   ],
+   "options_ar": [
+    "اختر دائماً أقل مدينة غير زيارة رقماً لهذه الحالة",
+    "اختر مدينة عشوائياً بالتساوي لهذه الحالة للمقارنة",
+    "من جيران المدينة الحالية، اختر الأقل روابط متبقية",
+    "اختر دائماً أقرب مدينة بالمسافة في النموذج للتنبؤ"
+   ],
+   "options_en": [
+    "Always pick the lowest numbered unvisited city as an answer for the class in this case",
+    "Pick a city uniformly at random as an answer for the class in this case for prediction",
+    "Among the current city neighbours, pick the one with the fewest links left in practice",
+    "Always pick the nearest city by distance for the model output in this learning setting"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "An edge table records the neighbours of each city in either parent; the next city is the neighbour with the fewest remaining links, with ties broken by the lowest number.",
+   "explanation_ar": "جدول الحواف يسجل جيران كل مدينة في أي والد، والمدينة التالية هي الأقل روابط متبقية مع كسر التعادل بالرقم الأصغر."
+  },
+  {
+   "id": "q9",
+   "concept_id": "s6_order_operators_list",
+   "bloom_level": "Remember",
+   "question": "Which set of operators is valid for order-encoded chromosomes?",
+   "question_ar": "أي مجموعة معاملات صالحة للكروموسومات ذات الترميز الترتيبي؟",
+   "options": [
+    "Canonical, roulette, and rank selection in the model for the task as an answer for the class",
+    "Single and two-point order, PMX, position-based, PPX, and edge recombination for the learner",
+    "Flipping, interchanging, and reversing bits for the prediction task in practice in the model",
+    "Linear, blend, and simulated binary crossover for this particular task as a plausible answer"
+   ],
+   "options_ar": [
+    "الانتقاء القياسي والروليت والرتبة للمقارنة كإجابة في هذه الحالة لهذه الطريقة كقاعدة للفئة في هذا الإعداد لهذه المهمة",
+    "العبور الترتيبي أحادي النقطة وثنائيها و التبديل الجزئي المُقاطع والموضعي والحفاظ على الأسبقية وإعادة التركيب الحافّي",
+    "قلب وتبديل وعكس البتات في هذا الإعداد لهذه المهمة في النموذج للتنبؤ عملياً لهذه الحالة للمقارنة كإجابة في هذه الحالة",
+    "العبور الخطي والمزج والثنائي المحاكى في النموذج للتنبؤ عملياً لهذه الحالة للمقارنة كإجابة في هذه الحالة لهذه الطريقة"
+   ],
+   "options_en": [
+    "Canonical, roulette, and rank selection in the model for the task as an answer for the class",
+    "Single and two-point order, PMX, position-based, PPX, and edge recombination for the learner",
+    "Flipping, interchanging, and reversing bits for the prediction task in practice in the model",
+    "Linear, blend, and simulated binary crossover for this particular task as a plausible answer"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Order chromosomes need operators that always return a valid permutation, unlike bit or arithmetic crossover.",
+   "explanation_ar": "تحتاج الكروموسومات الترتيبية معاملات تُعيد دائماً تبديلاً صحيحاً، بخلاف عبور البتات أو الحسابي."
+  },
+  {
+   "id": "q10",
+   "concept_id": "s6_position_based",
+   "bloom_level": "Understand",
+   "question": "In position-based crossover, what is kept from the first parent?",
+   "question_ar": "في العبور الموضعي، ما الذي يُحتفظ به من الوالد الأول؟",
+   "options": [
+    "Its entire chromosome unchanged for the prediction task",
+    "Only its first and last genes for the task as an answer",
+    "The genes it shares with the second parent in this case",
+    "Its genes at a few chosen positions for the stated task"
+   ],
+   "options_ar": [
+    "كروموسومه كاملاً دون تغيير في النموذج للتنبؤ",
+    "جيناه الأول والأخير فقط لهذه الحالة للمقارنة",
+    "الجينات التي يشاركها مع الوالد الثاني كقاعدة",
+    "جيناته في مواضع قليلة مختارة مختارة للمقارنة"
+   ],
+   "options_en": [
+    "Its entire chromosome unchanged for the prediction task",
+    "Only its first and last genes for the task as an answer",
+    "The genes it shares with the second parent in this case",
+    "Its genes at a few chosen positions for the stated task"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Genes at selected positions stay in place, and the remaining positions are filled from the second parent in order, skipping duplicates.",
+   "explanation_ar": "تبقى جينات المواضع المختارة في أماكنها، وتُملأ المواضع الأخرى من الوالد الثاني بالترتيب مع تخطي التكرار."
+  }
+ ]
+}

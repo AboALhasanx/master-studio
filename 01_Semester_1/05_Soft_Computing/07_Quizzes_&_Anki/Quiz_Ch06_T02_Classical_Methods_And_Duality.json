@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "05_Soft_Computing",
+ "subject_title": "الحوسبة المرنة",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.د. عبد الهادي محمد ادخيل",
+ "instructor": "Prof. Dr. Abdul Hadi Mohammed Adkhil",
+ "subject": "05_Soft_Computing",
+ "quiz_id": "Quiz_Ch06_T02_Classical_Methods_And_Duality",
+ "topic": "Classical optimization methods and duality",
+ "topic_ar": "طرق التحسين الكلاسيكية والثنائية",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "s6_classical_lp",
+   "bloom_level": "Remember",
+   "question": "Which two classical methods belong to linear programming?",
+   "question_ar": "أي طريقتين كلاسيتكيتين تنتميان إلى البرمجة الخطية؟",
+   "options": [
+    "The Lagrangian and Newton methods for prediction for the method",
+    "The graphical method and the simplex method for the stated task",
+    "The steepest descent and conjugate gradient methods in practice",
+    "The Fibonacci and golden section searches in the training stage"
+   ],
+   "options_ar": [
+    "طريقتا لاغرانج ونيوتن لهذه المهمة في النموذج",
+    "الطريقة البيانية وطريقة السيمبلكس في النموذج",
+    "طريقة الانحدار الأشد والतدرج المترافق كقاعدة",
+    "بحث فيبوناتشي والقطاع الذهبي للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "The Lagrangian and Newton methods for prediction for the method",
+    "The graphical method and the simplex method for the stated task",
+    "The steepest descent and conjugate gradient methods in practice",
+    "The Fibonacci and golden section searches in the training stage"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Linear programming is solved graphically in two variables and by the simplex method in general.",
+   "explanation_ar": "البرمجة الخطية تُحل بيانياً بمتغيرين وبطريقة السيمبلكس بشكل عام."
+  },
+  {
+   "id": "q2",
+   "concept_id": "s6_classical_single_var",
+   "bloom_level": "Remember",
+   "question": "Which family of classical methods searches a single-variable objective by eliminating intervals?",
+   "question_ar": "أي عائلة من الطرق الكلاسيكية تبحث في هدف أحادي المتغير بإلغاء الفترات؟",
+   "options": [
+    "The simplex method and dynamic programming for the task as an answer",
+    "Lagrangian multipliers and branch and bound for this particular task",
+    "Conjugate gradient and variable metric methods in the training stage",
+    "Elimination methods such as Fibonacci and golden section in practice"
+   ],
+   "options_ar": [
+    "طريقة السيمبلكس والبرمجة الديناميكية كقاعدة للفئة",
+    "مضربات لاغرانج والفصل والتقييد عملياً لهذه الحالة",
+    "التدرج المترافق وطرق المقاييس المتغيرة في النموذج",
+    "طرق الإلغاء مثل فيبوناتشي والقطاع الذهبي للمقارنة"
+   ],
+   "options_en": [
+    "The simplex method and dynamic programming for the task as an answer",
+    "Lagrangian multipliers and branch and bound for this particular task",
+    "Conjugate gradient and variable metric methods in the training stage",
+    "Elimination methods such as Fibonacci and golden section in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Elimination methods shrink the search interval; interpolation methods instead fit a curve to locate the optimum.",
+   "explanation_ar": "طرق الإلغاء تضيّق فترة البحث، أما طرق الاستيفاء فتُركّب منحنى لتحديد الأمثل."
+  },
+  {
+   "id": "q3",
+   "concept_id": "s6_analytical_condition",
+   "bloom_level": "Understand",
+   "question": "In the analytical method, what does setting the first derivative to zero give?",
+   "question_ar": "في الطريقة التحليلية، ماذا يعطي جعل المشتقة الأولى صفراً؟",
+   "options": [
+    "A candidate point that must then be classified in this case",
+    "The guaranteed global optimum for prediction for the method",
+    "A point where the function is undefined for the stated task",
+    "The average value of the function for the task as an answer"
+   ],
+   "options_ar": [
+    "نقطة مرشحة يجب تصنيفها بعد ذلك في النموذج",
+    "الأمثل العالمي المضمون عملياً لهذه الحالة",
+    "نقطة تكون الدالة عندها غير معرفة للمقارنة",
+    "القيمة المتوسطة للدالة عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "A candidate point that must then be classified in this case",
+    "The guaranteed global optimum for prediction for the method",
+    "A point where the function is undefined for the stated task",
+    "The average value of the function for the task as an answer"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "A zero derivative identifies a candidate point; higher derivatives decide whether it is a minimum, maximum, or inflection.",
+   "explanation_ar": "الصفر في المشتقة يحدد نقطة مرشحة، والمشتقات الأعلى تقرر أدنى أم أعظم أم نقطة انعطاف."
+  },
+  {
+   "id": "q4",
+   "concept_id": "s6_analytical_even_odd",
+   "bloom_level": "Understand",
+   "question": "In the derivative test, what does an odd order for the first non-zero derivative indicate?",
+   "question_ar": "في اختبار المشتقات، ماذا يعني أن تكون رتبة أول مشتقة غير صفرية فردية؟",
+   "options": [
+    "A guaranteed local maximum for the model output",
+    "A discontinuity in the function for the learner",
+    "An inflection point, not an optimum in practice",
+    "A guaranteed local minimum for the model output"
+   ],
+   "options_ar": [
+    "أعظم محلي مضمون للتنبؤ عملياً",
+    "انقطاعاً في الدالة في النموذج",
+    "نقطة انعطاف وليست أمثلة للفئة",
+    "أدنى محلي مضمون للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "A guaranteed local maximum for the model output",
+    "A discontinuity in the function for the learner",
+    "An inflection point, not an optimum in practice",
+    "A guaranteed local minimum for the model output"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "An odd-order first non-zero derivative gives a saddle or inflection; an even order gives a minimum or maximum.",
+   "explanation_ar": "أول مشتقة غير صفرية ذات رتبة فردية تعطي نقطة سرج أو انعطاف، والرتبة الزوجية تعطي أدنى أو أعظم."
+  },
+  {
+   "id": "q5",
+   "concept_id": "s6_duality_negation",
+   "bloom_level": "Understand",
+   "question": "How does the duality principle convert a maximization into a minimization?",
+   "question_ar": "كيف تحوّل مبدأ الثنائية مسألة تعظيم إلى تصغير؟",
+   "options": [
+    "By setting all derivatives to zero for this particular task",
+    "By minimizing the negative of the objective for the learner",
+    "By replacing every variable with its reciprocal in practice",
+    "By swapping the constraints with the objective in this case"
+   ],
+   "options_ar": [
+    "بجعل كل المشتقات صفراً في هذا الإعداد",
+    "بتصغير نقيض الدالة الهدف كقاعدة للفئة",
+    "باستبدال كل متغير بمقلوبه لهذه الحالة",
+    "بمبادلة القيود مع دالة الهدف للمقارنة"
+   ],
+   "options_en": [
+    "By setting all derivatives to zero for this particular task",
+    "By minimizing the negative of the objective for the learner",
+    "By replacing every variable with its reciprocal in practice",
+    "By swapping the constraints with the objective in this case"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Maximizing f is equivalent to minimizing minus f; a single minimization solver handles both kinds.",
+   "explanation_ar": "تعظيم f يكافئ تصغير نقيض f، فيكفي حلّ تصغير واحد للتعامل مع النوعين."
+  },
+  {
+   "id": "q6",
+   "concept_id": "s6_duality_reciprocal",
+   "bloom_level": "Understand",
+   "question": "What condition does the reciprocal form of duality require?",
+   "question_ar": "ما الشرط الذي يتطلبه الشكل المقلوب من الثنائية؟",
+   "options": [
+    "The objective must be an integer in the training stage",
+    "There must be no constraints for the task as an answer",
+    "The variables must all be real for the prediction task",
+    "The objective must be positive everywhere in this case"
+   ],
+   "options_ar": [
+    "يجب أن تكون الدالة الهدف عدداً صحيحاً في النموذج",
+    "ألا توجد قيود عملياً لهذه الحالة للمقارنة كإجابة",
+    "أن تكون كل المتغيرات حقيقية لهذه الحالة للمقارنة",
+    "يجب أن تكون الدالة الهدف موجبة في كل موضع كقاعدة"
+   ],
+   "options_en": [
+    "The objective must be an integer in the training stage",
+    "There must be no constraints for the task as an answer",
+    "The variables must all be real for the prediction task",
+    "The objective must be positive everywhere in this case"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Converting a maximum to the minimum of one over f requires f to be positive, otherwise the transformation is invalid.",
+   "explanation_ar": "تحويل الأعظم إلى تصغير مقلوب f يتطلب أن تكون f موجبة، وإلا كان التحويل باطلاً."
+  },
+  {
+   "id": "q7",
+   "concept_id": "s6_limits_large",
+   "bloom_level": "Remember",
+   "question": "Which is a stated limitation of classical optimization methods?",
+   "question_ar": "أي منها قيد مُصرَّح به على الطرق الكلاسيكية في التحسين؟",
+   "options": [
+    "They become computationally expensive on large problems",
+    "They always require an integer objective for prediction",
+    "They cannot handle a single design variable in practice",
+    "They always find the global optimum for the stated task"
+   ],
+   "options_ar": [
+    "تصبح مكلفة حسابياً في المسائل الكبيرة",
+    "تتطلب دائماً هدفاً صحيحاً لهذه الحالة",
+    "لا تستطيع التعامل مع متغير تصميم واحد",
+    "تجد الأمثل العالمي دائماً لهذه الحالة"
+   ],
+   "options_en": [
+    "They become computationally expensive on large problems",
+    "They always require an integer objective for prediction",
+    "They cannot handle a single design variable in practice",
+    "They always find the global optimum for the stated task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Classical methods are costly on large problems, fail on discontinuous objectives, parallelise poorly, struggle with discrete variables, and suit one problem type only.",
+   "explanation_ar": "الطرق الكلاسيكية مكلفة في المسائل الكبيرة، وتفشل مع الأهداف غير المتصلة، وضعف التوازي، والمتغيرات المتقطعة، وقلة قابليتها للتكيف."
+  },
+  {
+   "id": "q8",
+   "concept_id": "s6_limits_discontinuity",
+   "bloom_level": "Understand",
+   "question": "Why does a discontinuous objective defeat the analytical method?",
+   "question_ar": "لماذا يهزم الهدف غير المتصل الطريقة التحليلية؟",
+   "options": [
+    "Integer variables are automatically satisfied for the prediction task in practice",
+    "The search space becomes empty in this setting for the learner in the given model",
+    "Derivatives do not exist at the break, so the derivative test fails for the class",
+    "The objective becomes an equation with no freedom in this setting for the learner"
+   ],
+   "options_ar": [
+    "المتغيرات الصحيحة تتحقق تلقائياً في هذه الحالة لهذه الطريقة",
+    "يصبح فضاء البحث فارغاً لهذه المهمة في النموذج للتنبؤ عملياً",
+    "المشتقات غير موجودة عند القطع فيفشل اختبار المشتقة للمقارنة",
+    "يصبح الهدف معادلة بلا حرية للفئة في هذا الإعداد لهذه المهمة"
+   ],
+   "options_en": [
+    "Integer variables are automatically satisfied for the prediction task in practice",
+    "The search space becomes empty in this setting for the learner in the given model",
+    "Derivatives do not exist at the break, so the derivative test fails for the class",
+    "The objective becomes an equation with no freedom in this setting for the learner"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Analytical methods assume smoothness; a discontinuity removes the derivative information they depend on.",
+   "explanation_ar": "تفترض الطرق التحليلية النعومة، والانقطاع يزيل معلومة المشتقة التي تعتمد عليها."
+  },
+  {
+   "id": "q9",
+   "concept_id": "s6_evolutionary_reason",
+   "bloom_level": "Understand",
+   "question": "Why were evolutionary algorithms such as the GA developed?",
+   "question_ar": "لماذا طُورت الخوارزميات التطورية مثل الخوارزمية الجينية؟",
+   "options": [
+    "To eliminate the use of randomness in search in this comparison for this particular task",
+    "To address the limits of classical methods on hard, discrete, and discontinuous problems",
+    "To replace the need for any objective function for the class in this case for prediction",
+    "To guarantee the global optimum for every problem in the model for the task as an answer"
+   ],
+   "options_ar": [
+    "لإلغاء استخدام العشوائية في البحث في النموذج للتنبؤ عملياً لهذه الحالة للمقارنة",
+    " لمعالجة قيود الطرق الكلاسيكية على المسائل الصعبة والمتقطعة وغير المتصلة كقاعدة",
+    "لإلغاء الحاجة إلى دالة هدف إطلاقاً في هذا الإعداد لهذه المهمة في النموذج للتنبؤ",
+    "لضمان الأمثل العالمي لكل مسألة لهذه المهمة في النموذج للتنبؤ عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "To eliminate the use of randomness in search in this comparison for this particular task",
+    "To address the limits of classical methods on hard, discrete, and discontinuous problems",
+    "To replace the need for any objective function for the class in this case for prediction",
+    "To guarantee the global optimum for every problem in the model for the task as an answer"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Evolutionary algorithms trade guarantees for robustness on problems where derivatives and smoothness are unavailable.",
+   "explanation_ar": "تقايض الخوارزميات التطورية الضمان بالمتانة على مسائل لا تتوفر فيها المشتقات أو النعومة."
+  },
+  {
+   "id": "q10",
+   "concept_id": "s6_ga_no_derivative",
+   "bloom_level": "Understand",
+   "question": "What does a genetic algorithm need in place of derivative information?",
+   "question_ar": "ما الذي تحتاجه الخوارزمية الجينية بدلاً من معلومة المشتقة؟",
+   "options": [
+    "A closed-form solution to the objective for the stated task",
+    "A differentiable constraint set in this case for prediction",
+    "A fixed number of design variables equal to two in practice",
+    "Only an encoding and a fitness function for the stated task"
+   ],
+   "options_ar": [
+    "حلاً مغلق الصيغة للدالة الهدف لهذه الطريقة كقاعدة",
+    "مجموعة قيود قابلة للاشتقاق لهذه المهمة في النموذج",
+    "عدداً ثابتاً من متغيرات التصميم يساوي اثنين للفئة",
+    "فقط ترميزاً ودالة لياقة للتنبؤ عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "A closed-form solution to the objective for the stated task",
+    "A differentiable constraint set in this case for prediction",
+    "A fixed number of design variables equal to two in practice",
+    "Only an encoding and a fitness function for the stated task"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "A GA evaluates candidate solutions through fitness, so it needs neither derivatives nor continuity.",
+   "explanation_ar": "تقيّم الخوارزمية الجينية الحلول عبر اللياقة، فلا تحتاج مشتقات ولا اتصالاً."
+  }
+ ]
+}

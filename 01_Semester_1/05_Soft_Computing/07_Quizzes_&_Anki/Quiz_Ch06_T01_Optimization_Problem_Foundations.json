@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "05_Soft_Computing",
+ "subject_title": "الحوسبة المرنة",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.د. عبد الهادي محمد ادخيل",
+ "instructor": "Prof. Dr. Abdul Hadi Mohammed Adkhil",
+ "subject": "05_Soft_Computing",
+ "quiz_id": "Quiz_Ch06_T01_Optimization_Problem_Foundations",
+ "topic": "Foundations of optimization problems",
+ "topic_ar": "أساسيات مسائل التحسين",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "s6_opt_definition",
+   "bloom_level": "Understand",
+   "question": "What makes a mathematical statement an optimization problem?",
+   "question_ar": "ما الذي يجعل العبارة الرياضية مسألة تحسين؟",
+   "options": [
+    "It assigns a fixed label to each member of a set for the class in this case for prediction",
+    "It asks for the minimum or maximum value of a function over allowed choices for prediction",
+    "It states one equation that fixes one variable once another is chosen for the model output",
+    "It lists a condition that many pairs satisfy without ranking them for this particular task"
+   ],
+   "options_ar": [
+    "تسند تسمية ثابتة لكل عنصر في مجموعة عملياً لهذه الحالة",
+    "تطلب القيمة الصغرى أو الكبرى لدالة ضمن اختيارات مسموحة",
+    "تذكر معادلة واحدة تحدد متغيراً بعد اختيار آخر للمقارنة",
+    "تسرد شرطاً يحققاه أزواج كثيرة دون ترتيبها كقاعدة للفئة"
+   ],
+   "options_en": [
+    "It assigns a fixed label to each member of a set for the class in this case for prediction",
+    "It asks for the minimum or maximum value of a function over allowed choices for prediction",
+    "It states one equation that fixes one variable once another is chosen for the model output",
+    "It lists a condition that many pairs satisfy without ranking them for this particular task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "An optimization problem seeks the best value of an objective; an equation or a lone constraint does not rank candidate solutions.",
+   "explanation_ar": "مسألة التحسين تطلب أفضل قيمة للدالة الهدف؛ أما المعادلة أو القيد المنفرد فلا يرتبح الحلول المقترحة."
+  },
+  {
+   "id": "q2",
+   "concept_id": "s6_opt_not_example",
+   "bloom_level": "Understand",
+   "question": "Why is the equation two x minus six y equals eleven not an optimization problem?",
+   "question_ar": "لماذا لا تكون المعادلة س س ناقص ست ص يساوي أحد عشر مسألة تحسين؟",
+   "options": [
+    "It has two variables and therefore many candidate values for the task as an answer",
+    "Its coefficients are integers rather than real numbers in this case for prediction",
+    "It can be rewritten as an inequality for the model output in this learning setting",
+    "Choosing one variable fixes the other, so nothing is left to make best in practice"
+   ],
+   "options_ar": [
+    "لها متغيران وبالتالي قيم مقترحة كثيرة في هذا الإعداد",
+    "معاملاتها أعداد صحيحة وليست حقيقية في النموذج للتنبؤ",
+    "يمكن إعادة كتابتها كمتباينة في النموذج للتنبؤ عملياً",
+    "اختيار متغير يحدد الآخر، فلا يبقى شيء لتحسينه كقاعدة"
+   ],
+   "options_en": [
+    "It has two variables and therefore many candidate values for the task as an answer",
+    "Its coefficients are integers rather than real numbers in this case for prediction",
+    "It can be rewritten as an inequality for the model output in this learning setting",
+    "Choosing one variable fixes the other, so nothing is left to make best in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "An equation removes freedom rather than ranking the free choices that remain.",
+   "explanation_ar": "المعادلة تلغي الحرية بدل أن ترتب الخيارات المتبقية."
+  },
+  {
+   "id": "q3",
+   "concept_id": "s6_opt_three_parts",
+   "bloom_level": "Remember",
+   "question": "Which three components does every optimization problem contain?",
+   "question_ar": "أي ثلاثة مكونات تحتويها كل مسألة تحسين؟",
+   "options": [
+    "An objective, constraints, and design variables in practice",
+    "A target, a sample, and an error measure in the given model",
+    "A population, a fitness, and a mutation rate for prediction",
+    "A training set, a test set, and a label for the stated task"
+   ],
+   "options_ar": [
+    "دالة هدف وقيود ومتغيرات تصميم في النموذج",
+    "هدفاً وعينة ومقياس خطأ في النموذج للتنبؤ",
+    "مجتمعاً ولياقة ومعدل طفرات للتنبؤ عملياً",
+    "مجموعة تدريب ومجموعة اختبار وتسمية للفئة"
+   ],
+   "options_en": [
+    "An objective, constraints, and design variables in practice",
+    "A target, a sample, and an error measure in the given model",
+    "A population, a fitness, and a mutation rate for prediction",
+    "A training set, a test set, and a label for the stated task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The objective says what to optimize, constraints bound acceptable solutions, and design variables are what we may choose.",
+   "explanation_ar": "الدالة الهدف تحدد ما يُحسَّن، والقيود تحدد الحلول المقبولة، ومتغيرات التصميم هي ما نستطيع اختياره."
+  },
+  {
+   "id": "q4",
+   "concept_id": "s6_opt_search_space",
+   "bloom_level": "Understand",
+   "question": "In an optimization problem, what is the search space?",
+   "question_ar": "في مسألة التحسين، ما فضاء البحث؟",
+   "options": [
+    "The set of constraints written in the formulation for the stated task",
+    "The interval between two successive fitness values in the given model",
+    "Every combination of values the design variables can take in practice",
+    "Only the single best combination found so far for the prediction task"
+   ],
+   "options_ar": [
+    "مجموعة القيود المكتوبة في الصياغة عملياً لهذه الحالة",
+    "الفاصل بين قيمتي لياقة متتاليتين لهذه الطريقة كقاعدة",
+    "كل تركيبات القيم التي يمكن أن تأخذها متغيرات التصميم",
+    "التركيب الأفضل الوحيد الذي وُجد حتى الآن لهذه الحالة"
+   ],
+   "options_en": [
+    "The set of constraints written in the formulation for the stated task",
+    "The interval between two successive fitness values in the given model",
+    "Every combination of values the design variables can take in practice",
+    "Only the single best combination found so far for the prediction task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The search space is formed by all admissible combinations of the design variables.",
+   "explanation_ar": "فضاء البحث يتكون من كل التركيبات المسموحة لمتغيرات التصميم."
+  },
+  {
+   "id": "q5",
+   "concept_id": "s6_opt_general_form_k",
+   "bloom_level": "Understand",
+   "question": "In the general form of an optimization problem, what does k greater than one indicate?",
+   "question_ar": "في الصيغة العامة لمسألة التحسين، ماذا يعني أن يكون k أكبر من واحد؟",
+   "options": [
+    "Every design variable must be an integer for the prediction task",
+    "The problem has more than one objective to optimize in this case",
+    "The problem has more than one design variable in the given model",
+    "There are no functional constraints at all in the training stage"
+   ],
+   "options_ar": [
+    "كل متغير تصميم يجب أن يكون عدداً صحيحاً للفئة",
+    "المسألة لها أكثر من هدف لتحسينه للتنبؤ عملياً",
+    "المسألة لها أكثر من متغير تصميم للتنبؤ عملياً",
+    "لا توجد قيود وظيفية إطلاقاً في النموذج للتنبؤ"
+   ],
+   "options_en": [
+    "Every design variable must be an integer for the prediction task",
+    "The problem has more than one objective to optimize in this case",
+    "The problem has more than one design variable in the given model",
+    "There are no functional constraints at all in the training stage"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The index k counts objectives; k equal to one is single-objective, and k above one is multi-objective.",
+   "explanation_ar": "المؤشر k يعد الأهداف؛ إذا كان واحداً فالمسألة بأهداف متعددة، وإذا زاد عن واحد فهي متعددة الأهداف."
+  },
+  {
+   "id": "q6",
+   "concept_id": "s6_opt_general_form_j",
+   "bloom_level": "Understand",
+   "question": "In the general form of an optimization problem, what does j equal to zero mean?",
+   "question_ar": "في الصيغة العامة لمسألة التحسين، ماذا يعني أن يكون j صفراً؟",
+   "options": [
+    "There are no design variables to choose for the class in this case",
+    "The objective must be minimized rather than maximized in this case",
+    "Every variable is restricted to integer values for the stated task",
+    "There is no functional constraint, so the problem is unconstrained"
+   ],
+   "options_ar": [
+    "لا توجد متغيرات تصميم للاختيار للتنبؤ عملياً",
+    "يجب تصغير الهدف بدل تكبيره في النموذج للتنبؤ",
+    "كل متغير محصور بالقيم الصحيحة في هذا الإعداد",
+    "لا يوجد قيد وظيفي، فالمسألة غير مقيدة كقاعدة"
+   ],
+   "options_en": [
+    "There are no design variables to choose for the class in this case",
+    "The objective must be minimized rather than maximized in this case",
+    "Every variable is restricted to integer values for the stated task",
+    "There is no functional constraint, so the problem is unconstrained"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The index j counts functional constraints; j equal to zero leaves only the bounds on design variables.",
+   "explanation_ar": "المؤشر j يعد القيود الوظيفية؛ إذا كان صفراً لم يبقَ إلا حدود متغيرات التصميم."
+  },
+  {
+   "id": "q7",
+   "concept_id": "s6_opt_types",
+   "bloom_level": "Remember",
+   "question": "Which statement correctly distinguishes constrained from unconstrained optimization?",
+   "question_ar": "أي عبارة تميز بشكل صحيح التحسين المقيد من غير المقيد؟",
+   "options": [
+    "A constrained problem has at least one functional constraint besides bounds",
+    "An unconstrained problem has no design variables for the class in this case",
+    "A constrained problem always uses integer variables for the prediction task",
+    "An unconstrained problem has exactly one constraint for the prediction task"
+   ],
+   "options_ar": [
+    "المسألة المقيدة لها قيد وظيفي واحد على الأقل غير الحدود",
+    "المسألة غير المقيدة ليس لها متغيرات تصميم للتنبؤ عملياً",
+    "المسألة المقيدة تستخدم دائماً متغيرات صحيحة لهذه الحالة",
+    "المسألة غير المقيدة لها قيد واحد بالضبط للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "A constrained problem has at least one functional constraint besides bounds",
+    "An unconstrained problem has no design variables for the class in this case",
+    "A constrained problem always uses integer variables for the prediction task",
+    "An unconstrained problem has exactly one constraint for the prediction task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Functional constraints are inequalities or equations the solution must satisfy; bounds alone make the problem unconstrained.",
+   "explanation_ar": "القيود الوظيفية متباينات أو معادلات يجب أن يحققها الحل؛ أما الحدود وحدها فتجعل المسألة غير مقيدة."
+  },
+  {
+   "id": "q8",
+   "concept_id": "s6_opt_linear_nonlinear",
+   "bloom_level": "Understand",
+   "question": "How are linear and non-linear optimization problems distinguished?",
+   "question_ar": "كيف يُفرَّق بين مسائل التحسين الخطية وغير الخطية؟",
+   "options": [
+    "By whether a maximum or a minimum is sought for this particular task",
+    "By the number of design variables present for the class in this case",
+    "By whether the objective and all constraints are linear in this case",
+    "By whether the variables are real or integer for the prediction task"
+   ],
+   "options_ar": [
+    "بما إذا كان المطلوب حداً أعلى أو أدنى كقاعدة",
+    "بعدد متغيرات التصميم الموجودة في هذا الإعداد",
+    "بما إذا كان الهدف وكل القيود خطية في النموذج",
+    "بما إذا كانت المتغيرات حقيقية أو صحيحة للفئة"
+   ],
+   "options_en": [
+    "By whether a maximum or a minimum is sought for this particular task",
+    "By the number of design variables present for the class in this case",
+    "By whether the objective and all constraints are linear in this case",
+    "By whether the variables are real or integer for the prediction task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A problem is linear when both the objective and every constraint are linear; otherwise it is non-linear.",
+   "explanation_ar": "تكون المسألة خطية عندما يكون الهدف وكل قيد خطيين، وإلا فهي غير خطية."
+  },
+  {
+   "id": "q9",
+   "concept_id": "s6_opt_pointer",
+   "bloom_level": "Apply",
+   "question": "For the pointer design problem, what is the objective to be minimized?",
+   "question_ar": "في مسألة تصميم المؤشر، ما الهدف الذي يجب تصغيره؟",
+   "options": [
+    "The diameter of the round bases in practice",
+    "The total mass of the cone body in practice",
+    "The deflection at the sharp tip in practice",
+    "The density of the solid used for the class"
+   ],
+   "options_ar": [
+    "قطر القاعدة الدائرية كقاعدة للفئة",
+    "الكتلة الكلية لجسم المخروط كقاعدة",
+    "الانحراف عند الطرف الحاد للمقارنة",
+    "كثافة المادة المستخدمة في النموذج"
+   ],
+   "options_en": [
+    "The diameter of the round bases in practice",
+    "The total mass of the cone body in practice",
+    "The deflection at the sharp tip in practice",
+    "The density of the solid used for the class"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The design seeks the lightest pointer, so mass is the objective while deflection and strength are constraints.",
+   "explanation_ar": "التصميم يهدف إلى أخف مؤشر، فالكتلة هي الهدف أما الانحراف والمتانة فقيود."
+  },
+  {
+   "id": "q10",
+   "concept_id": "s6_opt_pointer_constraints",
+   "bloom_level": "Apply",
+   "question": "Which quantities are the functional constraints in the pointer design problem?",
+   "question_ar": "أي كميات هي القيود الوظيفية في مسألة تصميم المؤشر؟",
+   "options": [
+    "Mass and material density for the prediction task",
+    "Diameter and length only for this particular task",
+    "The number of design variables in the given model",
+    "Tip deflection and material strength in this case"
+   ],
+   "options_ar": [
+    "الكتلة وكثافة المادة لهذه الحالة",
+    "القطر والطول فقط للمقارنة كإجابة",
+    "عدد متغيرات التصميم كقاعدة للفئة",
+    "انحراف الطرف ومتانة المادة للفئة"
+   ],
+   "options_en": [
+    "Mass and material density for the prediction task",
+    "Diameter and length only for this particular task",
+    "The number of design variables in the given model",
+    "Tip deflection and material strength in this case"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Deflection must stay below a limit and strength above a limit; diameter and length are bounded design variables.",
+   "explanation_ar": "يجب أن يبقى الانحراف دون حد وأن تكون المتانة فوق حد، أما القطر والطول فمتغيرات تصميم محددة بحدود."
+  }
+ ]
+}

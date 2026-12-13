@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "05_Soft_Computing",
+ "subject_title": "الحوسبة المرنة",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.د. عبد الهادي محمد ادخيل",
+ "instructor": "Prof. Dr. Abdul Hadi Mohammed Adkhil",
+ "subject": "05_Soft_Computing",
+ "quiz_id": "Quiz_Ch06_T10_Fitness_Scaling_And_Synthesis",
+ "topic": "Fitness scaling and the GA toolbox",
+ "topic_ar": "تحجيم اللياقة وصندوق أدوات الخوارزمية الجينية",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "s6_scaling_too_far",
+   "bloom_level": "Understand",
+   "question": "What goes wrong when fitness values are too far apart?",
+   "question_ar": "ما الذي يفسد حين تكون قيم اللياقة متباعدة جداً؟",
+   "options": [
+    "Mutation stops producing new genes for the model output in this learning setting",
+    "A few super individuals get many copies and the population converges prematurely",
+    "Every individual gets exactly one copy for the class in this case for prediction",
+    "The roulette probabilities become negative in practice in the model for the task"
+   ],
+   "options_ar": [
+    "تتوقف الطفرة عن إنتاج جينات جديدة في هذه الحالة لهذه الطريقة كقاعدة",
+    "يأخذ عدد قليل من المتفوقين نسخاً كثيرة ويتقارب المجتمع مبكراً للفئة",
+    "يأخذ كل فرد نسخة واحدة بالضبط في هذا الإعداد لهذه المهمة في النموذج",
+    "تصبح احتمالات الروليت سالبة في هذه الحالة لهذه الطريقة كقاعدة للفئة"
+   ],
+   "options_en": [
+    "Mutation stops producing new genes for the model output in this learning setting",
+    "A few super individuals get many copies and the population converges prematurely",
+    "Every individual gets exactly one copy for the class in this case for prediction",
+    "The roulette probabilities become negative in practice in the model for the task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Wide gaps let dominant individuals fill the pool, destroying diversity and causing premature convergence.",
+   "explanation_ar": "الفجوات الواسعة تسمح للمهيمنين بملء الحوض فتنهارالتنوع ويحصل تقارب مبكر."
+  },
+  {
+   "id": "q2",
+   "concept_id": "s6_scaling_too_close",
+   "bloom_level": "Understand",
+   "question": "What goes wrong when fitness values are too close together?",
+   "question_ar": "ما الذي يفسد حين تكون قيم اللياقة متقاربة جداً؟",
+   "options": [
+    "The best individual is always discarded as an answer for the class in this case",
+    "The population shrinks to one individual in the model for the task as an answer",
+    "Crossover becomes impossible in this setting for the learner in the given model",
+    "Small differences cannot guide selection, causing stagnation and slow finishing"
+   ],
+   "options_ar": [
+    "يُزال أفضل فرد دائماً لهذه الحالة للمقارنة كإجابة في هذه الحالة",
+    "ينكمش المجتمع إلى فرد واحد لهذه المهمة في النموذج للتنبؤ عملياً",
+    "يصبح العبور مستحيلاً للمقارنة كإجابة في هذه الحالة لهذه الطريقة",
+    "لا تستطيع الفروق الصغيرة توجيه الانتقاء فيركد البحث ويبطئ للفئة"
+   ],
+   "options_en": [
+    "The best individual is always discarded as an answer for the class in this case",
+    "The population shrinks to one individual in the model for the task as an answer",
+    "Crossover becomes impossible in this setting for the learner in the given model",
+    "Small differences cannot guide selection, causing stagnation and slow finishing"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Near-equal fitness makes selection effectively uniform, so the search has no gradient to follow.",
+   "explanation_ar": "تقارب اللياقة يجعل الانتقاء شبه موحد فلا يبقى تدرّج يتبعه البحث."
+  },
+  {
+   "id": "q3",
+   "concept_id": "s6_linear_scaling",
+   "bloom_level": "Understand",
+   "question": "What does linear fitness scaling preserve?",
+   "question_ar": "ما الذي يحفظه تحجيم اللياقة الخطي؟",
+   "options": [
+    "The population average, while setting the maximum to a chosen multiple of it",
+    "The exact rank order of every individual for the prediction task in practice",
+    "The number of bits in each chromosome in the model for the task as an answer",
+    "The mutation probability per gene in this case for prediction for the method"
+   ],
+   "options_ar": [
+    "متوسط المجتمع، مع جعل الأعلى مضاعفاً مختاراً منه",
+    "الترتيب الدقيق لكل فرد للتنبؤ عملياً لهذه الحالة",
+    "عدد البتات في كل كروموسوم لهذه المهمة في النموذج",
+    "احتمال الطفرة لكل جين في هذه الحالة لهذه الطريقة"
+   ],
+   "options_en": [
+    "The population average, while setting the maximum to a chosen multiple of it",
+    "The exact rank order of every individual for the prediction task in practice",
+    "The number of bits in each chromosome in the model for the task as an answer",
+    "The mutation probability per gene in this case for prediction for the method"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Linear scaling chooses a and b so the mean stays the same and the scaled maximum equals C times the mean, with C around one point two to two.",
+   "explanation_ar": "يختار التحجيم الخطي a و b كي يبقى المتوسط ويساوي الأعلى المُحجَّم C أضعاف المتوسط، و C بين 1.2 و 2."
+  },
+  {
+   "id": "q4",
+   "concept_id": "s6_sigma_scaling",
+   "bloom_level": "Understand",
+   "question": "In sigma scaling, what happens to an individual below the mean minus c times the standard deviation?",
+   "question_ar": "في تحجيم السيغما، ماذا يحدث لفرد دون المتوسط ناقص c في الانحراف المعياري؟",
+   "options": [
+    "It becomes the new elite individual in practice",
+    "Its fitness is doubled for this particular task",
+    "Its scaled fitness is set to zero for the class",
+    "It is automatically given rank one in this case"
+   ],
+   "options_ar": [
+    "يصبح الفرد النخبة الجديد للمقارنة كإجابة",
+    "تُضاعف لياقته في هذه الحالة لهذه الطريقة",
+    "تُجعل لياقته المُحجَّمة صفراً في النموذج",
+    "يُعطى الرتبة الأولى تلقائياً لهذه الحالة"
+   ],
+   "options_en": [
+    "It becomes the new elite individual in practice",
+    "Its fitness is doubled for this particular task",
+    "Its scaled fitness is set to zero for the class",
+    "It is automatically given rank one in this case"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Sigma scaling uses max of zero and the deviations, so poorly performing individuals get no copies.",
+   "explanation_ar": "يستخدم تحجيم السيغما القيمة القصوى بين صفر والانحراف، فيحصل الضعاف على لا نسخ."
+  },
+  {
+   "id": "q5",
+   "concept_id": "s6_power_scaling",
+   "bloom_level": "Remember",
+   "question": "How is power-law fitness scaling written?",
+   "question_ar": "كيف يُكتب تحجيم اللياقة بقانون القوة؟",
+   "options": [
+    "Scaled fitness equals the sum of all fitness values for the prediction task",
+    "Scaled fitness equals raw fitness raised to a constant k in the given model",
+    "Scaled fitness equals raw fitness times the standard deviation in this case",
+    "Scaled fitness equals one minus the rank for the learner in the given model"
+   ],
+   "options_ar": [
+    "اللياقة المُحجَّمة تساوي مجموع كل قيم اللياقة في النموذج للتنبؤ عملياً",
+    "اللياقة المُحجَّمة تساوي اللياقة الخام مرفوعة إلى ثابت k للتنبؤ عملياً",
+    "اللياقة المُحجَّمة تساوي الخام مضروبة في الانحراف المعياري لهذه الحالة",
+    "اللياقة المُحجَّمة تساوي واحداً ناقص الرتبة في هذه الحالة لهذه الطريقة"
+   ],
+   "options_en": [
+    "Scaled fitness equals the sum of all fitness values for the prediction task",
+    "Scaled fitness equals raw fitness raised to a constant k in the given model",
+    "Scaled fitness equals raw fitness times the standard deviation in this case",
+    "Scaled fitness equals one minus the rank for the learner in the given model"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Power-law scaling raises fitness to a problem-dependent exponent k.",
+   "explanation_ar": "تحجيم قانون القوة يرفع اللياقة إلى أس k يعتمد على المسألة."
+  },
+  {
+   "id": "q6",
+   "concept_id": "s6_scaling_effect",
+   "bloom_level": "Apply",
+   "question": "In the linear scaling example, how does the best individual probability change?",
+   "question_ar": "في مثال التحجيم الخطي، كيف تتغير احتمالية الفرد الأفضل؟",
+   "options": [
+    "It rises from fifty percent to eighty percent in the given model",
+    "It stays at exactly twenty five percent for this particular task",
+    "It becomes zero for the prediction task in practice in the model",
+    "It drops from about eighty percent to fifty percent in this case"
+   ],
+   "options_ar": [
+    "ترتفع من خمسين إلى ثمانين بالمئة في النموذج",
+    "تبقى عند خمسة وعشرين بالمئة بالضبط للمقارنة",
+    "تصبح صفراً للفئة في هذا الإعداد لهذه المهمة",
+    "تنخفض من نحو ثمانين بالمئة إلى خمسين بالمئة"
+   ],
+   "options_en": [
+    "It rises from fifty percent to eighty percent in the given model",
+    "It stays at exactly twenty five percent for this particular task",
+    "It becomes zero for the prediction task in practice in the model",
+    "It drops from about eighty percent to fifty percent in this case"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Scaling keeps the mean and sets the best to twice the mean, so its roulette share falls from eighty to fifty percent.",
+   "explanation_ar": "يحفظ التحجيم المتوسط ويجعل الأفضل ضعفيه، فتنخفض حصته من ثمانين إلى خمسين بالمئة."
+  },
+  {
+   "id": "q7",
+   "concept_id": "s6_toolbox_encoding",
+   "bloom_level": "Remember",
+   "question": "In the GA toolbox summary, what does binary encoding store and how is precision set?",
+   "question_ar": "في ملخص صندوق أدوات الخوارزمية الجينية، ماذا يخزن الترميز الثنائي وكيف تُحدد الدقة؟",
+   "options": [
+    "Bit strings, with precision set by the range over two to the power n minus one",
+    "Real numbers with floating-point precision for the prediction task in practice",
+    "A permutation of cities as an answer for the class in this case for prediction",
+    "A tree in Polish notation in the model for the task as an answer for the class"
+   ],
+   "options_ar": [
+    "سلاسل بتات، والدقة هي المدى مقسوماً على اثنان أس n ناقص واحد",
+    "أعداد حقيقية بدقة الفاصلة العائمة في هذه الحالة لهذه الطريقة",
+    "تبديل للمدن لهذه المهمة في النموذج للتنبؤ عملياً لهذه الحالة",
+    "شجرة بتدوين بولندي لهذه الحالة للمقارنة كإجابة في هذه الحالة"
+   ],
+   "options_en": [
+    "Bit strings, with precision set by the range over two to the power n minus one",
+    "Real numbers with floating-point precision for the prediction task in practice",
+    "A permutation of cities as an answer for the class in this case for prediction",
+    "A tree in Polish notation in the model for the task as an answer for the class"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Binary-coded GAs use bit strings and precision equals the interval range divided by two to the power n minus one.",
+   "explanation_ar": "تستخدم الخوارزميات الثنائية سلاسل البتات، والدقة هي عرض الفترة مقسوماً على اثنان أس n ناقص واحد."
+  },
+  {
+   "id": "q8",
+   "concept_id": "s6_toolbox_selection",
+   "bloom_level": "Understand",
+   "question": "Which selection schemes apply to every encoding in the GA toolbox?",
+   "question_ar": "أي خطط انتقاء تنطبق على كل ترميز في صندوق أدوات الخوارزمية الجينية؟",
+   "options": [
+    "Only linear and blend crossover in this case for prediction for the method in this setting for the learner",
+    "Only swap and inversion for the task as an answer for the class in this case for prediction for the method",
+    "Canonical, roulette wheel, rank, tournament, steady-state, and Boltzmann, plus elitism for the stated task",
+    "Only binary flipping and interchanging in the training stage for the model output in this learning setting"
+   ],
+   "options_ar": [
+    "العبور الخطي والمزج فقط لهذه الطريقة كقاعدة للفئة في هذا الإعداد لهذه المهمة",
+    "التبديل والعكس فقط لهذه المهمة في النموذج للتنبؤ عملياً لهذه الحالة للمقارنة",
+    "القياسي والروليت والرتبة والبطولة والمستقر وبولتزمان، مع النخبوية في النموذج",
+    "القلب والتبديل الثنائي فقط للمقارنة كإجابة في هذه الحالة لهذه الطريقة كقاعدة"
+   ],
+   "options_en": [
+    "Only linear and blend crossover in this case for prediction for the method in this setting for the learner",
+    "Only swap and inversion for the task as an answer for the class in this case for prediction for the method",
+    "Canonical, roulette wheel, rank, tournament, steady-state, and Boltzmann, plus elitism for the stated task",
+    "Only binary flipping and interchanging in the training stage for the model output in this learning setting"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Selection is encoding-independent; crossover and mutation are the operators that depend on the encoding.",
+   "explanation_ar": "الانتقاء مستقل عن الترميز، أما العبور والطفرة فالمعاملات التي تعتمد على الترميز."
+  },
+  {
+   "id": "q9",
+   "concept_id": "s6_exploit_explore",
+   "bloom_level": "Understand",
+   "question": "In the GA summary, which operators exploit and which explore?",
+   "question_ar": "في ملخص الخوارزمية الجينية، أي معاملات تستغل وأيها تستكشف؟",
+   "options": [
+    "Elitism explores; roulette exploits for prediction for the method",
+    "Selection exploits good solutions; crossover and mutation explore",
+    "Mutation exploits; selection explores in this case for prediction",
+    "Encoding exploits; fitness explores for prediction for the method"
+   ],
+   "options_ar": [
+    "النخبوية تستكشف والروليت يستغل في هذه الحالة لهذه الطريقة كقاعدة",
+    "الانتقاء يستغل الحلول الجيدة والعبور والطفرة يستكشفان في النموذج",
+    "الطفرة تستغل والانتقاء يستكشف عملياً لهذه الحالة للمقارنة كإجابة",
+    "الترميز يستغل واللياقة تستكشف عملياً لهذه الحالة للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "Elitism explores; roulette exploits for prediction for the method",
+    "Selection exploits good solutions; crossover and mutation explore",
+    "Mutation exploits; selection explores in this case for prediction",
+    "Encoding exploits; fitness explores for prediction for the method"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Balancing selection pressure against diversity is the central art of GA design.",
+   "explanation_ar": "الموازنة بين ضغط الانتقاء والتنوع هي جوهر تصميم الخوارزمية الجينية."
+  },
+  {
+   "id": "q10",
+   "concept_id": "s6_ga_review_two_things",
+   "bloom_level": "Understand",
+   "question": "Which two things must be defined before a genetic algorithm can run?",
+   "question_ar": "وفق أسئلة المراجعة، ما الشيئان اللذان يجب تعريفهما قبل تشغيل الخوارزمية الجينية؟",
+   "options": [
+    "A population size and a mutation rate for the model output",
+    "A crossover point and a tournament size in the given model",
+    "A pheromone matrix and an evaporation rate for the learner",
+    "An encoding and a fitness function for the prediction task"
+   ],
+   "options_ar": [
+    "حجم مجتمع ومعدل طفرة في النموذج",
+    "نقطة عبور وحجم بطولة في النموذج",
+    "مصفوفة فيرومون ومعدل تبخر للفئة",
+    "ترميزاً ودالة لياقة لهذه الحالة"
+   ],
+   "options_en": [
+    "A population size and a mutation rate for the model output",
+    "A crossover point and a tournament size in the given model",
+    "A pheromone matrix and an evaporation rate for the learner",
+    "An encoding and a fitness function for the prediction task"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "A GA needs only an encoding and a fitness function, and needs neither derivatives nor continuity.",
+   "explanation_ar": "تحتاج الخوارزمية الجينية ترميزاً ودالة لياقة فقط، ولا تحتاج مشتقات ولا اتصالاً."
+  }
+ ]
+}

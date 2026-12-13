@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "05_Soft_Computing",
+ "subject_title": "الحوسبة المرنة",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.د. عبد الهادي محمد ادخيل",
+ "instructor": "Prof. Dr. Abdul Hadi Mohammed Adkhil",
+ "subject": "05_Soft_Computing",
+ "quiz_id": "Quiz_Ch06_T05_Selection_I_Roulette",
+ "topic": "Selection I: fitness, canonical, and roulette wheel",
+ "topic_ar": "الانتقاء الأول: اللياقة والقياسي وعجلة الروليت",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "s6_selection_purpose",
+   "bloom_level": "Understand",
+   "question": "What does selection do in a genetic algorithm?",
+   "question_ar": "ماذا يفعل الانتقاء في الخوارزمية الجينية؟",
+   "options": [
+    "It decides how many generations to run for the task as an answer",
+    "It copies fitter individuals into the mating pool for prediction",
+    "It changes the bits of a chromosome at random in the given model",
+    "It decodes the genotype into a phenotype for the prediction task"
+   ],
+   "options_ar": [
+    "يقرر عدد الأجيال التي ستُشغَّل في النموذج",
+    "ينسخ الأفراد الأكثر لياقة إلى حوض التزاوج",
+    "يغيّر بتات الكروموسوم عشوائياً في النموذج",
+    "يفكّك النمط الوراثي إلى مظهر كقاعدة للفئة"
+   ],
+   "options_en": [
+    "It decides how many generations to run for the task as an answer",
+    "It copies fitter individuals into the mating pool for prediction",
+    "It changes the bits of a chromosome at random in the given model",
+    "It decodes the genotype into a phenotype for the prediction task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Selection builds the mating pool by favouring fit parents; random choice would ignore fitness.",
+   "explanation_ar": "يبني الانتقاء حوض التزاوج بتفضيل الوالدين الأليق، فالاختيار العشوائي يتجاهل اللياقة."
+  },
+  {
+   "id": "q2",
+   "concept_id": "s6_fitness_minimization",
+   "bloom_level": "Understand",
+   "question": "For a minimization objective, how is fitness commonly derived?",
+   "question_ar": "لهدف يُراد تصغيره، كيف تُشتق اللياقة عادةً؟",
+   "options": [
+    "As the cost itself for the learner in the given model",
+    "As the number of bits in the chromosome for the class",
+    "As the negative of the population size for prediction",
+    "As the reciprocal of the cost for the prediction task"
+   ],
+   "options_ar": [
+    "كالكلفة نفسها في النموذج للتنبؤ",
+    "كعدد البتات في الكروموسوم للفئة",
+    "كنقيض حجم المجتمع للتنبؤ عملياً",
+    "كمقلوب الكلفة في النموذج للتنبؤ"
+   ],
+   "options_en": [
+    "As the cost itself for the learner in the given model",
+    "As the number of bits in the chromosome for the class",
+    "As the negative of the population size for prediction",
+    "As the reciprocal of the cost for the prediction task"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "A smaller cost should give higher fitness, so one over cost is used for minimization.",
+   "explanation_ar": "الكلفة الأصغر يجب أن تعطي لياقة أعلى، لذلك يُستخدم مقلوب الكلفة عند التصغير."
+  },
+  {
+   "id": "q3",
+   "concept_id": "s6_canonical_selection",
+   "bloom_level": "Understand",
+   "question": "In canonical selection, how many copies of an individual are expected?",
+   "question_ar": "في الانتقاء القياسي، كم نسخة من الفرد يُتوقع أن تُنتج؟",
+   "options": [
+    "A number proportional to its fitness divided by the population average in this case",
+    "Exactly one copy for every individual for the model output in this learning setting",
+    "Only one copy for the single best individual in the model for the task as an answer",
+    "A number set by the evaporation rate for this particular task as a plausible answer"
+   ],
+   "options_ar": [
+    "عدد يتناسب مع لياقته مقسومة على متوسط المجتمع لهذه الطريقة كقاعدة",
+    "نسخة واحدة بالضبط لكل فرد في هذه الحالة لهذه الطريقة كقاعدة للفئة",
+    "نسخة واحدة للفرد الأفضل فقط في هذا الإعداد لهذه المهمة في النموذج",
+    "عدد يحدده معدل التبخر للفئة في هذا الإعداد لهذه المهمة في النموذج"
+   ],
+   "options_en": [
+    "A number proportional to its fitness divided by the population average in this case",
+    "Exactly one copy for every individual for the model output in this learning setting",
+    "Only one copy for the single best individual in the model for the task as an answer",
+    "A number set by the evaporation rate for this particular task as a plausible answer"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The expected count is the ratio of individual fitness to average fitness, so a ratio of one point six means about one point six copies.",
+   "explanation_ar": "العدد المتوقع هو نسبة لياقة الفرد إلى متوسط اللياقة، فنسبة 1.6 تعني نحو 1.6 نسخة."
+  },
+  {
+   "id": "q4",
+   "concept_id": "s6_roulette_probability",
+   "bloom_level": "Understand",
+   "question": "In roulette-wheel selection, what is the selection probability of an individual?",
+   "question_ar": "في انتقاء عجلة الروليت، ما احتمال اختيار الفرد؟",
+   "options": [
+    "One divided by the population size for the prediction task in practice",
+    "The cumulative sum of all fitness values for prediction for the method",
+    "Its fitness divided by the total fitness of the population in practice",
+    "Its rank divided by the number of individuals for this particular task"
+   ],
+   "options_ar": [
+    "واحد مقسوماً على حجم المجتمع للمقارنة كإجابة",
+    "المجموع التراكمي لكل قيم اللياقة لهذه الحالة",
+    "لياقته مقسومة على مجموع لياقات المجتمع للفئة",
+    "رتبته مقسومة على عدد الأفراد للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "One divided by the population size for the prediction task in practice",
+    "The cumulative sum of all fitness values for prediction for the method",
+    "Its fitness divided by the total fitness of the population in practice",
+    "Its rank divided by the number of individuals for this particular task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Each slice of the wheel is proportional to fitness, and the slices together sum to one.",
+   "explanation_ar": "كل قطعة من العجلة تتناسب مع اللياقة، ومجموع القطع يساوي واحداً."
+  },
+  {
+   "id": "q5",
+   "concept_id": "s6_roulette_cumulative",
+   "bloom_level": "Apply",
+   "question": "In roulette-wheel selection, how is an individual chosen from a random number r?",
+   "question_ar": "في انتقاء عجلة الروليت، كيف يُختار الفرد من عدد عشوائي r؟",
+   "options": [
+    "The individual closest to the average fitness for this particular task",
+    "The first individual whose cumulative probability reaches or exceeds r",
+    "The individual with the largest fitness regardless of r for prediction",
+    "Always the first individual in the list for the method in this setting"
+   ],
+   "options_ar": [
+    "الفرد الأقرب إلى متوسط اللياقة في هذا الإعداد",
+    "أول فرد يصل احتماله التراكمي إلى r أو يتجاوزه",
+    "الفرد الأعلى لياقة بغض النظر عن r لهذه الحالة",
+    "الفرد الأول في القائمة دائماً للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "The individual closest to the average fitness for this particular task",
+    "The first individual whose cumulative probability reaches or exceeds r",
+    "The individual with the largest fitness regardless of r for prediction",
+    "Always the first individual in the list for the method in this setting"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Cumulative probabilities are built in order, then r selects the interval it falls into.",
+   "explanation_ar": "تُبنى الاحتمالات التراكمية بالترتيب، ثم يحدد r الفترة التي يقع فيها."
+  },
+  {
+   "id": "q6",
+   "concept_id": "s6_roulette_repeat",
+   "bloom_level": "Understand",
+   "question": "Can an individual be selected more than once in roulette-wheel selection?",
+   "question_ar": "هل يمكن اختيار الفرد أكثر من مرة في انتقاء عجلة الروليت؟",
+   "options": [
+    "No, each individual may enter the pool only once for this particular task",
+    "Only if its fitness equals the average for the learner in the given model",
+    "Only when the population has fewer than ten members in the training stage",
+    "Yes, the wheel is spun once for each place in the mating pool in practice"
+   ],
+   "options_ar": [
+    "لا، لكل فرد مقعد واحد في الحوض لهذه الحالة للمقارنة",
+    "فقط إذا كانت لياقته تساوي المتوسط في النموذج للتنبؤ",
+    "فقط إذا كان المجتمع أقل من عشرة أفراد للتنبؤ عملياً",
+    "نعم، تُدار العجلة مرة لكل مقعد في حوض التزاوج للفئة"
+   ],
+   "options_en": [
+    "No, each individual may enter the pool only once for this particular task",
+    "Only if its fitness equals the average for the learner in the given model",
+    "Only when the population has fewer than ten members in the training stage",
+    "Yes, the wheel is spun once for each place in the mating pool in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Repeated spins allow a fit individual to win several times, which speeds convergence.",
+   "explanation_ar": "تسمح الدورات المتكررة للفرد الأليق بالفوز عدة مرات، مما يسرّع التقارب."
+  },
+  {
+   "id": "q7",
+   "concept_id": "s6_super_individual",
+   "bloom_level": "Understand",
+   "question": "What goes wrong in roulette selection when one individual is far fitter than the rest?",
+   "question_ar": "ما الذي يفسد في انتقاء الروليت حين يكون فرد أليق بكثير من البقية؟",
+   "options": [
+    "It fills most of the mating pool, collapsing diversity and causing premature convergence in practice",
+    "It is always rejected because its probability is too high in this case for prediction for the method",
+    "The cumulative probabilities no longer add to one in this setting for the learner in the given model",
+    "The algorithm switches automatically to rank selection for the model output in this learning setting"
+   ],
+   "options_ar": [
+    "يملأ معظم حوض التزاوج فينهار التنوع ويحصل تقارب مبكر للمقارنة",
+    "يُرفض دائماً لأن احتماله مرتفع جداً للتنبؤ عملياً لهذه الحالة",
+    "لم تعد الاحتمالات التراكمية تجمع إلى واحد لهذه الطريقة كقاعدة",
+    "يتحول الخوارزم تلقائياً إلى انتقاء الرتبة لهذه الطريقة كقاعدة"
+   ],
+   "options_en": [
+    "It fills most of the mating pool, collapsing diversity and causing premature convergence in practice",
+    "It is always rejected because its probability is too high in this case for prediction for the method",
+    "The cumulative probabilities no longer add to one in this setting for the learner in the given model",
+    "The algorithm switches automatically to rank selection for the model output in this learning setting"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "A super individual takes most copies, so weak genes vanish and the search settles early on a local optimum.",
+   "explanation_ar": "الفرد المتفوق يأخذ معظم النسخ، فتختفي الجينات الضعيفة ويستقر البحث مبكراً على أمثل محلي."
+  },
+  {
+   "id": "q8",
+   "concept_id": "s6_fitness_too_close",
+   "bloom_level": "Understand",
+   "question": "What problem arises when all fitness values are nearly equal?",
+   "question_ar": "أي مشكلة تنشأ حين تكون قيم اللياقة متقاربة جداً؟",
+   "options": [
+    "Mutation stops working entirely in this learning setting for the prediction task in practice",
+    "The population size automatically doubles in this setting for the learner in the given model",
+    "Selection gives about one copy to everyone and cannot guide the search in the training stage",
+    "The roulette wheel becomes invalid because probabilities exceed one for this particular task"
+   ],
+   "options_ar": [
+    "تتوقف الطفرة عن العمل تماماً للفئة في هذا الإعداد لهذه المهمة",
+    "يتضاعف حجم المجتمع تلقائياً في هذه الحالة لهذه الطريقة كقاعدة",
+    "يعطي الانتقاء نسخة واحدة للجميع فلا يوجه البحث في هذا الإعداد",
+    "تصبح عجلة الروليت باطلة لأن الاحتمالات تتجاوز واحد في النموذج"
+   ],
+   "options_en": [
+    "Mutation stops working entirely in this learning setting for the prediction task in practice",
+    "The population size automatically doubles in this setting for the learner in the given model",
+    "Selection gives about one copy to everyone and cannot guide the search in the training stage",
+    "The roulette wheel becomes invalid because probabilities exceed one for this particular task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "When differences are tiny, selection is effectively random and the search stagnates.",
+   "explanation_ar": "عندما تكون الفروق ضئيلة يصبح الانتقاء عشوائياً في الواقع ويركد البحث."
+  },
+  {
+   "id": "q9",
+   "concept_id": "s6_expected_vs_tally",
+   "bloom_level": "Apply",
+   "question": "In the roulette example, how can an individual have zero selections despite a non-zero expected count?",
+   "question_ar": "في مثال الروليت، كيف يمكن ألا يُختار فرد رغم أن عدّه المتوقع غير صفري؟",
+   "options": [
+    "Expected counts are always integers in practice in this case for prediction for the method",
+    "No random draw lands in its interval on that particular set of spins in the training stage",
+    "Its probability was rounded to zero in the table for the class in this case for prediction",
+    "It was removed from the population before spinning as an answer for the class in this case"
+   ],
+   "options_ar": [
+    "الأعداد المتوقعة دائماً صحيحة عملياً لهذه الحالة",
+    "لم تقع أي سحبة عشوائية في فترته خلال تلك الدورات",
+    "تم تقريب احتماله إلى صفر في الجدول للتنبؤ عملياً",
+    "أُزيل من المجتمع قبل الدوران لهذه الطريقة كقاعدة"
+   ],
+   "options_en": [
+    "Expected counts are always integers in practice in this case for prediction for the method",
+    "No random draw lands in its interval on that particular set of spins in the training stage",
+    "Its probability was rounded to zero in the table for the class in this case for prediction",
+    "It was removed from the population before spinning as an answer for the class in this case"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Expected count is a long-run average; a finite set of spins can miss an interval entirely.",
+   "explanation_ar": "العدد المتوقع متوسط بعيد المدى، ومجموعة محدودة من السحوبات قد تتجاوز فترة ما تماماً."
+  },
+  {
+   "id": "q10",
+   "concept_id": "s6_rank_motivation",
+   "bloom_level": "Understand",
+   "question": "Why does rank-based selection reduce the super-individual problem?",
+   "question_ar": "لماذا يقلل انتقاء الرتبة مشكلة الفرد المتفوق؟",
+   "options": [
+    "It gives every individual an identical probability for the model output",
+    "It removes the best individual from the population for the model output",
+    "It replaces roulette with tournament selection for this particular task",
+    "It uses only the order of fitness, not the size of the gaps in practice"
+   ],
+   "options_ar": [
+    "يعطي كل فرد احتمالاً متطابقاً في هذا الإعداد",
+    "يزيل أفضل فرد من المجتمع لهذه الطريقة كقاعدة",
+    "يستبدل الروليت بانتقاء البطولة للتنبؤ عملياً",
+    "يستخدم ترتيب اللياقة فقط لا حجم الفروق للفئة"
+   ],
+   "options_en": [
+    "It gives every individual an identical probability for the model output",
+    "It removes the best individual from the population for the model output",
+    "It replaces roulette with tournament selection for this particular task",
+    "It uses only the order of fitness, not the size of the gaps in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Ranking compresses a dominant fitness gap into a fixed rank gap, so the best gets fewer copies.",
+   "explanation_ar": "الترتيب يضغط فجوة اللياقة المهيمنة إلى فجوة رتبة ثابتة، فيأخذ الأفضل نسخاً أقل."
+  }
+ ]
+}

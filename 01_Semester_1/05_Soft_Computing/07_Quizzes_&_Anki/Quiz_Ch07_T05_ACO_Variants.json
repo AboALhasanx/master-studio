@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "05_Soft_Computing",
+ "subject_title": "الحوسبة المرنة",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.د. عبد الهادي محمد ادخيل",
+ "instructor": "Prof. Dr. Abdul Hadi Mohammed Adkhil",
+ "subject": "05_Soft_Computing",
+ "quiz_id": "Quiz_Ch07_T05_ACO_Variants",
+ "topic": "Ant colony optimization variants",
+ "topic_ar": "نسخ تحسين مستعمرة النمل",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "s7_ant_system",
+   "bloom_level": "Remember",
+   "question": "In the original Ant System, which ants deposit pheromone?",
+   "question_ar": "في نظام النمل الأصلي، أي نملة تضع فيروموناً؟",
+   "options": [
+    "No ant deposits; only evaporation acts in this case",
+    "Every ant deposits on its tour for the model output",
+    "Only the best ant deposits in practice in the model",
+    "Only the first ant deposits for the prediction task"
+   ],
+   "options_ar": [
+    "لا نملة تضع، ويحدث التبخر فقط",
+    "كل نملة تضع على جولتها كإجابة",
+    "أفضل نملة فقط تضع لهذه الحالة",
+    "أول نملة فقط تضع لهذه الطريقة"
+   ],
+   "options_en": [
+    "No ant deposits; only evaporation acts in this case",
+    "Every ant deposits on its tour for the model output",
+    "Only the best ant deposits in practice in the model",
+    "Only the first ant deposits for the prediction task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Ant System is the original variant in which all ants deposit an amount proportional to the inverse of their tour length.",
+   "explanation_ar": "نظام النمل هو النسخة الأصلية التي تضع فيها كل النمل مقداراً يتناسب عكسياً مع طول جولتها."
+  },
+  {
+   "id": "q2",
+   "concept_id": "s7_elitist_as",
+   "bloom_level": "Understand",
+   "question": "What does Elitist Ant System add to the original Ant System?",
+   "question_ar": "ماذا يضيف نظام النمل النخبوي إلى النظام الأصلي؟",
+   "options": [
+    "Removal of all evaporation in this learning setting for the prediction task",
+    "A limit on the number of ants to one in the model for the task as an answer",
+    "A gradient-based local search on every edge in this setting for the learner",
+    "Extra pheromone for the best-so-far tour in every iteration in this setting"
+   ],
+   "options_ar": [
+    "إزالة كل التبخر في هذه الحالة لهذه الطريقة كقاعدة",
+    "تحديد عدد النمل بواحد لهذه الحالة للمقارنة كإجابة",
+    "بحثاً محلياً قائماً على التدرج على كل حافة كإجابة",
+    "فيروموناً إضافياً لأفضل جولة حتى الآن في كل تكرار"
+   ],
+   "options_en": [
+    "Removal of all evaporation in this learning setting for the prediction task",
+    "A limit on the number of ants to one in the model for the task as an answer",
+    "A gradient-based local search on every edge in this setting for the learner",
+    "Extra pheromone for the best-so-far tour in every iteration in this setting"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Elitist AS strengthens the best-so-far tour beyond what its own deposit would give.",
+   "explanation_ar": "يقوّي نظام النمل النخبوي أفضل جولة حتى الآن بما يتجاوز إيداعها وحدها."
+  },
+  {
+   "id": "q3",
+   "concept_id": "s7_rank_as",
+   "bloom_level": "Understand",
+   "question": "In Rank-based Ant System, how is pheromone deposition decided?",
+   "question_ar": "في نظام النمل المرتب بالرتبة، كيف يُقرر إيداع الفيرومون؟",
+   "options": [
+    "Only the best ants deposit, weighted by their rank for the class",
+    "Every ant deposits the same amount for prediction for the method",
+    "Deposition follows the distance to the nest for the model output",
+    "Ants deposit only on unused edges for the method in this setting"
+   ],
+   "options_ar": [
+    "أفضل النمل فقط يضع مرجَّحاً برتبته في النموذج",
+    "كل نملة تضع المقدار نفسه للفئة في هذا الإعداد",
+    "الإيداع يتبع المسافة إلى العش للمقارنة كإجابة",
+    "النمل يضع فقط على الحواف غير المستخدمة كإجابة"
+   ],
+   "options_en": [
+    "Only the best ants deposit, weighted by their rank for the class",
+    "Every ant deposits the same amount for prediction for the method",
+    "Deposition follows the distance to the nest for the model output",
+    "Ants deposit only on unused edges for the method in this setting"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Rank-based AS replaces equal deposition by rank-weighted deposition from the leading ants only.",
+   "explanation_ar": "يستبدل النظام المرتب الإيداع المتساوي بإيداع مرجّح بالرتبة من النمل المتقدم فقط."
+  },
+  {
+   "id": "q4",
+   "concept_id": "s7_maxmin",
+   "bloom_level": "Understand",
+   "question": "What two ideas define MAX-MIN Ant System?",
+   "question_ar": "ما الفكرتان اللتان تُعرّفان نظام النمل الأقصى الأدنى؟",
+   "options": [
+    "Evaporation is disabled and tours are built greedily in this case for prediction for the method in this setting",
+    "Pheromone is replaced by a distance matrix for this particular task as a plausible answer in the training stage",
+    "Only the best ant deposits, and pheromone is kept between a lower and upper bound for prediction for the method",
+    "Every ant deposits, with no bounds on pheromone for the stated task in this comparison for this particular task"
+   ],
+   "options_ar": [
+    "يُعطّل التبخر وتُبنى الجولات جشعياً في النموذج للتنبؤ",
+    "يُستبدل الفيرومون بمصفوفة مسافات للفئة في هذا الإعداد",
+    "أفضل نملة فقط تضع، والفيرومون محصور بين حد أدنى وأعلى",
+    "كل نملة تضع بلا حدود على الفيرومون عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "Evaporation is disabled and tours are built greedily in this case for prediction for the method in this setting",
+    "Pheromone is replaced by a distance matrix for this particular task as a plausible answer in the training stage",
+    "Only the best ant deposits, and pheromone is kept between a lower and upper bound for prediction for the method",
+    "Every ant deposits, with no bounds on pheromone for the stated task in this comparison for this particular task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Bounding pheromone prevents a single edge from dominating completely, avoiding stagnation.",
+   "explanation_ar": "حصر الفيرومون يمنع حافة واحدة من السيطرة تماماً، فيتجنب الركود."
+  },
+  {
+   "id": "q5",
+   "concept_id": "s7_acs",
+   "bloom_level": "Understand",
+   "question": "Which three features distinguish Ant Colony System?",
+   "question_ar": "أي ثلاث خصائص تميّز نظام مستعمرة النمل؟",
+   "options": [
+    "Tournament selection and binary mutation for the task as an answer for the class in this case for prediction for the method",
+    "Greedy choice with probability zero, a local update while walking, and a global update by the best ant only in this setting",
+    "Random choice only, with no updates at all for prediction for the method in this setting for the learner in the given model",
+    "Elitist deposits from every ant and no evaporation for the class in this case for prediction for the method in this setting"
+   ],
+   "options_ar": [
+    "انتقاء البطولة وطفرة ثنائية لهذه الحالة للمقارنة كإجابة في هذه الحالة لهذه الطريقة",
+    "اختيار جشعي باحتمال معين وتحديث محلي أثناء المشي وتحديث شامل بأفضل نملة فقط كإجابة",
+    "اختيار عشوائي فقط دون أي تحديث في هذا الإعداد لهذه المهمة في النموذج للتنبؤ عملياً",
+    "إيداعات نخبوية من كل النمل بلا تبخر كإجابة في هذه الحالة لهذه الطريقة كقاعدة للفئة"
+   ],
+   "options_en": [
+    "Tournament selection and binary mutation for the task as an answer for the class in this case for prediction for the method",
+    "Greedy choice with probability zero, a local update while walking, and a global update by the best ant only in this setting",
+    "Random choice only, with no updates at all for prediction for the method in this setting for the learner in the given model",
+    "Elitist deposits from every ant and no evaporation for the class in this case for prediction for the method in this setting"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Ant Colony System combines pseudo-random greedy choice, local pheromone updating during construction, and a global update by the best ant.",
+   "explanation_ar": "يجمع نظام مستعمرة النمل بين الاختيار الجشعي شبه العشوائي والتحديث المحلي أثناء البناء والتحديث الشامل بأفضل نملة."
+  },
+  {
+   "id": "q6",
+   "concept_id": "s7_stagnation",
+   "bloom_level": "Understand",
+   "question": "What problem do rank-based and MAX-MIN variants address?",
+   "question_ar": "أي مشكلة تعالجها النسختان المرتبة والأقصى الأدنى؟",
+   "options": [
+    "The need for a fitness function in the model for the task as an answer",
+    "The absence of a distance matrix in practice in the model for the task",
+    "The high cost of computing tour length in this setting for the learner",
+    "Stagnation, where the colony repeatedly builds the same tour too early"
+   ],
+   "options_ar": [
+    "الحاجة إلى دالة لياقة للفئة في هذا الإعداد لهذه المهمة",
+    "غياب مصفوفة المسافة عملياً لهذه الحالة للمقارنة كإجابة",
+    "الكلفة العالية لحساب طول الجولة لهذه المهمة في النموذج",
+    "الركود، حيث تبني المستعمرة الجولة نفسها مبكراً وبتكرار"
+   ],
+   "options_en": [
+    "The need for a fitness function in the model for the task as an answer",
+    "The absence of a distance matrix in practice in the model for the task",
+    "The high cost of computing tour length in this setting for the learner",
+    "Stagnation, where the colony repeatedly builds the same tour too early"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "These variants control how much pheromone good tours can accumulate, keeping alternative edges competitive.",
+   "explanation_ar": "تتحكم هذه النسخ في مقدار ما تجمعه الجولات الجيدة من فيرومون، فتبقى الحواف البديلة قادرة على المنافسة."
+  },
+  {
+   "id": "q7",
+   "concept_id": "s7_beta_typical",
+   "bloom_level": "Remember",
+   "question": "What is a typical value range for the heuristic weight beta in ACO?",
+   "question_ar": "ما المدى النموذجي لوزن المرغوبية الحدسية بيتا في تحسين مستعمرة النمل؟",
+   "options": [
+    "Two to five in the training stage",
+    "Zero point one to zero point five",
+    "Exactly one in the training stage",
+    "Ten to twenty for the stated task"
+   ],
+   "options_ar": [
+    "من اثنين إلى خمسة للفئة",
+    "من 0.1 إلى 0.5 للمقارنة",
+    "واحد بالضبط لهذه الحالة",
+    "من عشرة إلى عشرين للفئة"
+   ],
+   "options_en": [
+    "Two to five in the training stage",
+    "Zero point one to zero point five",
+    "Exactly one in the training stage",
+    "Ten to twenty for the stated task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Typical settings use alpha one, beta two to five, rho zero point one to zero point five, and deposit constant one.",
+   "explanation_ar": "الإعدادات النموذجية تستخدم ألفا واحد وبيتا من اثنين إلى خمسة ورو من 0.1 إلى 0.5 وثابت إيداع واحد."
+  },
+  {
+   "id": "q8",
+   "concept_id": "s7_dorigo",
+   "bloom_level": "Remember",
+   "question": "Who introduced Ant Colony Optimization in 1992?",
+   "question_ar": "من قدّم تحسين مستعمرة النمل سنة 1992؟",
+   "options": [
+    "Dervis Karaboga in practice",
+    "Lotfi Zadeh in this setting",
+    "Marco Dorigo for prediction",
+    "John Holland for prediction"
+   ],
+   "options_ar": [
+    "ديرفيس كارابوغا للفئة",
+    "لطفي زاده لهذه الحالة",
+    "ماركو دوريغو للمقارنة",
+    "جون هولاند في النموذج"
+   ],
+   "options_en": [
+    "Dervis Karaboga in practice",
+    "Lotfi Zadeh in this setting",
+    "Marco Dorigo for prediction",
+    "John Holland for prediction"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Dorigo introduced ACO from real ant foraging; Holland is linked to genetic algorithms and Karaboga to bee colony optimization.",
+   "explanation_ar": "دوريغو قدّم تحسين مستعمرة النمل من بحث النمل، وهولاند مرتبط بالخوارزميات الجينية وكارابوغا بمستعمرة النحل."
+  },
+  {
+   "id": "q9",
+   "concept_id": "s7_aco_feature_selection",
+   "bloom_level": "Understand",
+   "question": "Which data-mining task is listed as an ACO application?",
+   "question_ar": "أي مهمة في تنقيب البيانات تُذكر كتطبيق لتحسين مستعمرة النمل؟",
+   "options": [
+    "Only audio compression in this case",
+    "Feature selection and rule learning",
+    "Only image colouring for prediction",
+    "Only text translation for the class"
+   ],
+   "options_ar": [
+    "ضغط الصوت فقط في هذا الإعداد",
+    "اختيار الخصائص وتعلم القواعد",
+    "تلوين الصور فقط لهذه الطريقة",
+    "ترجمة النصوص فقط لهذه الحالة"
+   ],
+   "options_en": [
+    "Only audio compression in this case",
+    "Feature selection and rule learning",
+    "Only image colouring for prediction",
+    "Only text translation for the class"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "ACO has been applied to feature selection and rule learning as well as routing and scheduling problems.",
+   "explanation_ar": "طُبّق تحسين مستعمرة النمل على اختيار الخصائص وتعلم القواعد إضافة إلى مسائل التوجيه والجدولة."
+  },
+  {
+   "id": "q10",
+   "concept_id": "s7_best_tour_converges",
+   "bloom_level": "Understand",
+   "question": "In the ten-city Ant System run, what happened to the best tour over iterations?",
+   "question_ar": "في تشغيل نظام النمل على عشر مدن، ماذا حدث لأفضل جولة عبر التكرارات؟",
+   "options": [
+    "It got worse on every iteration for the model output in this learning setting",
+    "It stayed equal to the average tour throughout for the method in this setting",
+    "It stopped being recorded after iteration ten in this setting for the learner",
+    "It reached the optimum tour while the average tour kept improving in practice"
+   ],
+   "options_ar": [
+    "تدهورت في كل تكرار في هذا الإعداد لهذه المهمة في النموذج",
+    "بقيت مساوية للمتوسط طوال الوقت للتنبؤ عملياً لهذه الحالة",
+    "توقف تسجيلها بعد التكرار العاشر في النموذج للتنبؤ عملياً",
+    "وصلت إلى الجولة المثلى بينما استمر متوسط الجولات بالتحسن"
+   ],
+   "options_en": [
+    "It got worse on every iteration for the model output in this learning setting",
+    "It stayed equal to the average tour throughout for the method in this setting",
+    "It stopped being recorded after iteration ten in this setting for the learner",
+    "It reached the optimum tour while the average tour kept improving in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The best-so-far tour reached its final value while the mean kept improving as pheromone built up on good edges.",
+   "explanation_ar": "وصلت أفضل جولة حتى الآن إلى قيمتها النهائية بينما استمر المتوسط بالتحسن مع تراكم الفيرومون على الحواف الجيدة."
+  }
+ ]
+}

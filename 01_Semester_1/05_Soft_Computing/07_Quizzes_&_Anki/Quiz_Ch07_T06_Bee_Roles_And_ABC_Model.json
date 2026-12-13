@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "05_Soft_Computing",
+ "subject_title": "الحوسبة المرنة",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.د. عبد الهادي محمد ادخيل",
+ "instructor": "Prof. Dr. Abdul Hadi Mohammed Adkhil",
+ "subject": "05_Soft_Computing",
+ "quiz_id": "Quiz_Ch07_T06_Bee_Roles_And_ABC_Model",
+ "topic": "Bee roles and the artificial bee colony model",
+ "topic_ar": "أدوار النحل ونموذج مستعمرة النحل الاصطناعية",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "s7_employed_bees",
+   "bloom_level": "Understand",
+   "question": "Describe the behaviour of the bees that work a known flower patch and bring nectar home.",
+   "question_ar": "صف سلوك النحل الذي يعمل عند بقعة زهور معروفة ويحضر الرحيق إلى الخلية.",
+   "options": [
+    "Guards the hive entrance against all outsiders in practice in the model",
+    "Works a known food source, brings nectar back, and shares it by dancing",
+    "Waits in the hive and watches the dances only in the model for the task",
+    "Searches the area at random without a known source for the model output"
+   ],
+   "options_ar": [
+    "تحرس مدخل الخلية من كل الغرباء لهذه الحالة للمقارنة كإجابة",
+    "تعمل عند مصدر غذاء معروف وتحضر الرحيق وتشاركه بالرقص للفئة",
+    "تنتظر في الخلية وتشاهد الرقص فقط للتنبؤ عملياً لهذه الحالة",
+    "تبحث في المنطقة عشوائياً دون مصدر معروف عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "Guards the hive entrance against all outsiders in practice in the model",
+    "Works a known food source, brings nectar back, and shares it by dancing",
+    "Waits in the hive and watches the dances only in the model for the task",
+    "Searches the area at random without a known source for the model output"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Employed bees exploit known sources and communicate their quality to the hive.",
+   "explanation_ar": "تستغل النحل العاملة المصادر المعروفة وتواصل جودتها إلى الخلية."
+  },
+  {
+   "id": "q2",
+   "concept_id": "s7_onlooker_bees",
+   "bloom_level": "Understand",
+   "question": "What is the role of the bees that stay in the hive and watch the dances before choosing a source?",
+   "question_ar": "ما دور النحل الذي يبقى في الخلية ويشاهد الرقص قبل اختيار مصدر؟",
+   "options": [
+    "Flies out to an entirely random source every time in this setting for the learner",
+    "Decides which employed bee is dismissed for the class in this case for prediction",
+    "Stores nectar permanently in the hive as a plausible answer in the training stage",
+    "Watches the dances and chooses a source with probability growing with its quality"
+   ],
+   "options_ar": [
+    "تطير إلى مصدر عشوائي تماماً في كل مرة في هذا الإعداد",
+    "تقرر أي نحلة عاملة تُقال لهذه الحالة للمقارنة كإجابة",
+    "تخزّن الرحيق بشكل دائم في الخلية لهذه الطريقة كقاعدة",
+    "تشاهد الرقص وتختار مصدراً يزداد احتماله بجودة المصدر"
+   ],
+   "options_en": [
+    "Flies out to an entirely random source every time in this setting for the learner",
+    "Decides which employed bee is dismissed for the class in this case for prediction",
+    "Stores nectar permanently in the hive as a plausible answer in the training stage",
+    "Watches the dances and chooses a source with probability growing with its quality"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Richer sources attract more onlookers through longer, livelier dances.",
+   "explanation_ar": "المصادر الأغنى تجذب متفرجين أكثر عبر رقص أطول وأنشط."
+  },
+  {
+   "id": "q3",
+   "concept_id": "s7_scout_bees",
+   "bloom_level": "Understand",
+   "question": "When does an employed bee become a scout?",
+   "question_ar": "متى تتحول النحلة العاملة إلى كاشفة؟",
+   "options": [
+    "When its food source is exhausted for the prediction task",
+    "When it wins a tournament against other bees in this case",
+    "At the start of every cycle without exception in practice",
+    "When the hive runs out of onlookers in the training stage"
+   ],
+   "options_ar": [
+    "حين يستنفد مصدر غذائها لهذه الطريقة",
+    "حين تفوز ببطولة ضد نحل آخر للمقارنة",
+    "في بداية كل دورة دون استثناء كإجابة",
+    "حين ينفد المتفرجون من الخلية كإجابة"
+   ],
+   "options_en": [
+    "When its food source is exhausted for the prediction task",
+    "When it wins a tournament against other bees in this case",
+    "At the start of every cycle without exception in practice",
+    "When the hive runs out of onlookers in the training stage"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "An employed bee whose source is exhausted becomes a scout and searches for a new source at random.",
+   "explanation_ar": "النحلة العاملة التي يستنفد مصدرها تصبح كاشفة وتبحث عن مصدر جديد عشوائياً."
+  },
+  {
+   "id": "q4",
+   "concept_id": "s7_food_source_mapping",
+   "bloom_level": "Understand",
+   "question": "In the ABC algorithm, what corresponds to a food source?",
+   "question_ar": "في خوارزمية مستعمرة النحل الاصطناعية، ما يقابل مصدر الغذاء؟",
+   "options": [
+    "The number of onlooker bees in this case for prediction",
+    "The distance between two cities for the prediction task",
+    "A candidate solution, a vector of D numbers in practice",
+    "The evaporation rate for the learner in the given model"
+   ],
+   "options_ar": [
+    "عدد النحل المتفرج في هذه الحالة",
+    "المسافة بين مدينتين لهذه الحالة",
+    "حل مقترح، متجه من D أعداد للفئة",
+    "معدل التبخر لهذه الطريقة كقاعدة"
+   ],
+   "options_en": [
+    "The number of onlooker bees in this case for prediction",
+    "The distance between two cities for the prediction task",
+    "A candidate solution, a vector of D numbers in practice",
+    "The evaporation rate for the learner in the given model"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A food source is a candidate solution vector and its nectar amount is the fitness of that solution.",
+   "explanation_ar": "مصدر الغذاء هو متجه حل مقترح، وكمية رحيقه هي لياقة ذلك الحل."
+  },
+  {
+   "id": "q5",
+   "concept_id": "s7_colony_size",
+   "bloom_level": "Remember",
+   "question": "In ABC, what is the total colony size when there are SN solutions?",
+   "question_ar": "في خوارزمية مستعمرة النحل الاصطناعية، ما حجم المستعمرة الكلي حين يوجد عدد من الحلول يساوي عدة مصادر؟",
+   "options": [
+    "Half the number of solutions in the given model for the stated task in this comparison",
+    "Twice the number of solutions, split equally among employed and onlookers in this case",
+    "A total equal to the number of solutions for the model output in this learning setting",
+    "Three times the number of solutions in this setting for the learner in the given model"
+   ],
+   "options_ar": [
+    "نصف عدد الحلول عملياً لهذه الحالة للمقارنة كإجابة",
+    "ضعف عدد الحلول مقسوماً بالتساوي بين عاملة ومتفرجة",
+    "عدد يساوي عدد الحلول فقط في النموذج للتنبؤ عملياً",
+    "ثلاثة أضعاف عدد الحلول في هذه الحالة لهذه الطريقة"
+   ],
+   "options_en": [
+    "Half the number of solutions in the given model for the stated task in this comparison",
+    "Twice the number of solutions, split equally among employed and onlookers in this case",
+    "A total equal to the number of solutions for the model output in this learning setting",
+    "Three times the number of solutions in this setting for the learner in the given model"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "ABC keeps SN solutions, with one employed bee per solution and SN onlooker bees choosing among them.",
+   "explanation_ar": "تحتفظ الخوارزمية بعدد من الحلول، مع نحلة عاملة لكل حل وعدد مماثل من النحل المتفرج يختار بينها."
+  },
+  {
+   "id": "q6",
+   "concept_id": "s7_abc_parameters",
+   "bloom_level": "Remember",
+   "question": "Which three parameters control the ABC algorithm?",
+   "question_ar": "أي ثلاثة معاملات تتحكم بخوارزمية مستعمرة النحل الاصطناعية؟",
+   "options": [
+    "The pheromone, evaporation, and heuristic weight in this case for prediction",
+    "The population, mutation rate, and crossover rate for the class in this case",
+    "The number of cities, the distance matrix, and the tour length for the class",
+    "The number of solutions, the abandonment limit, and the maximum cycle number"
+   ],
+   "options_ar": [
+    "الفيرومون والتبخر ووزن المرغوبية لهذه الحالة",
+    "المجتمع ومعدل الطفرة ومعدل العبور في النموذج",
+    "عدد المدن ومصفوفة المسافة وطول الجولة كإجابة",
+    "عدد الحلول وحد الإهمال والعدد الأقصى للدورات"
+   ],
+   "options_en": [
+    "The pheromone, evaporation, and heuristic weight in this case for prediction",
+    "The population, mutation rate, and crossover rate for the class in this case",
+    "The number of cities, the distance matrix, and the tour length for the class",
+    "The number of solutions, the abandonment limit, and the maximum cycle number"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The three ABC parameters are SN, limit, and maximum cycle number.",
+   "explanation_ar": "المعاملات الثلاثة هي عدد الحلول وحد الإهمال والعدد الأقصى للدورات."
+  },
+  {
+   "id": "q7",
+   "concept_id": "s7_abc_neighbour_formula",
+   "bloom_level": "Understand",
+   "question": "In the employed-bee phase, which coordinate of the solution changes during neighbour search?",
+   "question_ar": "في مرحلة النحل العامل، أي إحداثي من الحل يتغير أثناء البحث عن جار؟",
+   "options": [
+    "Only one randomly chosen dimension j in this comparison",
+    "Every dimension at once in this setting for the learner",
+    "Only the first coordinate for prediction for the method",
+    "Only the coordinate with the largest value in this case"
+   ],
+   "options_ar": [
+    "بُعد واحد عشوائي يُسمى j فقط لهذه الطريقة",
+    "كل الأبعاد مرة واحدة للفئة في هذا الإعداد",
+    "الإحداثي الأول فقط لهذه المهمة في النموذج",
+    "الإحداثي ذو القيمة الأكبر فقط لهذه الحالة"
+   ],
+   "options_en": [
+    "Only one randomly chosen dimension j in this comparison",
+    "Every dimension at once in this setting for the learner",
+    "Only the first coordinate for prediction for the method",
+    "Only the coordinate with the largest value in this case"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The new position changes coordinate j by a scaled difference to another solution, leaving all other coordinates untouched.",
+   "explanation_ar": "يغيّر الموضع الجديد الإحداثي j بفرق مقياس إلى حل آخر، ويترك باقي الإحداثيات كما هي."
+  },
+  {
+   "id": "q8",
+   "concept_id": "s7_phi_range",
+   "bloom_level": "Understand",
+   "question": "What range does the random factor phi take in the ABC neighbour formula?",
+   "question_ar": "أي مدى يأخذه العامل العشوائي فاي في صيغة جوار مستعمرة النحل؟",
+   "options": [
+    "Between one and two in practice in the model",
+    "Always exactly zero point five for the class",
+    "Between minus one and one in this comparison",
+    "Between zero and one only in this comparison"
+   ],
+   "options_ar": [
+    "بين واحد واثنين في النموذج",
+    "نصف بالضبط دائماً للمقارنة",
+    "بين ناقص واحد وواحد كإجابة",
+    "بين صفر وواحد فقط للمقارنة"
+   ],
+   "options_en": [
+    "Between one and two in practice in the model",
+    "Always exactly zero point five for the class",
+    "Between minus one and one in this comparison",
+    "Between zero and one only in this comparison"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A negative phi moves the solution toward the chosen neighbour and a positive phi moves it away.",
+   "explanation_ar": "فاي السالب يقرّب الحل من الجار المختار وفاي الموجب يُبعده."
+  },
+  {
+   "id": "q9",
+   "concept_id": "s7_greedy_selection",
+   "bloom_level": "Understand",
+   "question": "In ABC, what happens when a new candidate is worse than the current food source?",
+   "question_ar": "في مستعمرة النحل الاصطناعية، ماذا يحدث حين يكون المرشح الجديد أسوأ من مصدر الغذاء الحالي؟",
+   "options": [
+    "The trial counter is reset to zero for the model output in this learning setting",
+    "The current source is kept and its trial counter is increased by one in practice",
+    "The worse candidate is kept anyway for the model output in this learning setting",
+    "Both sources are removed from the population for the prediction task in practice"
+   ],
+   "options_ar": [
+    "يُصفَّر عدّاد المحاولات عملياً لهذه الحالة للمقارنة كإجابة",
+    "يُحتفظ بالمصدر الحالي ويزداد عدّاد محاولاته بواحد للمقارنة",
+    "يُبقى المرشح الأسوأ على أي حال لهذه الحالة للمقارنة كإجابة",
+    "يُزال المصدران من المجتمع للفئة في هذا الإعداد لهذه المهمة"
+   ],
+   "options_en": [
+    "The trial counter is reset to zero for the model output in this learning setting",
+    "The current source is kept and its trial counter is increased by one in practice",
+    "The worse candidate is kept anyway for the model output in this learning setting",
+    "Both sources are removed from the population for the prediction task in practice"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Greedy selection keeps the better of the two and only resets the trial counter when an improvement occurs.",
+   "explanation_ar": "الانتقاء الجشعي يُبقي الأفضل من الاثنين ولا يُصفّر العدّاد إلا عند حصول تحسن."
+  },
+  {
+   "id": "q10",
+   "concept_id": "s7_abc_fitness_min",
+   "bloom_level": "Understand",
+   "question": "For a minimization objective with non-negative value f, how is ABC fitness computed?",
+   "question_ar": "لهدف تصغير بقية غير سالبة f، كيف تُحسب لياقة مستعمرة النحل؟",
+   "options": [
+    "As f itself for the class in this case",
+    "As one minus f for the prediction task",
+    "As the square of f for the stated task",
+    "As one over one plus f in this setting"
+   ],
+   "options_ar": [
+    "كـ f نفسه للتنبؤ عملياً لهذه الحالة",
+    "كواحد ناقص f لهذه المهمة في النموذج",
+    "كمربع f لهذه الحالة للمقارنة كإجابة",
+    "كواحد مقسوماً على واحد زائد f للفئة"
+   ],
+   "options_en": [
+    "As f itself for the class in this case",
+    "As one minus f for the prediction task",
+    "As the square of f for the stated task",
+    "As one over one plus f in this setting"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "A smaller cost gives larger fitness, so the recipe one over one plus f is used.",
+   "explanation_ar": "الكلفة الأصغر تعطي لياقة أكبر، لذلك تُستخدم صيغة واحد مقسوماً على واحد زائد f."
+  }
+ ]
+}

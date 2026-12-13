@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "05_Soft_Computing",
+ "subject_title": "الحوسبة المرنة",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "instructor_ar": "أ.د. عبد الهادي محمد ادخيل",
+ "instructor": "Prof. Dr. Abdul Hadi Mohammed Adkhil",
+ "subject": "05_Soft_Computing",
+ "quiz_id": "Quiz_Ch07_T04_Pheromone_Update_And_Worked_Example",
+ "topic": "Pheromone update and a worked ACO example",
+ "topic_ar": "تحديث الفيرومون ومثال عملي على مستعمرة النمل",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "s7_update_order",
+   "bloom_level": "Understand",
+   "question": "In one ACO iteration, in what order do the main steps occur?",
+   "question_ar": "في تكرار واحد لتحسين مستعمرة النمل، ما ترتيب الخطوات الرئيسية؟",
+   "options": [
+    "Select the best tour before any ant constructs a solution for the class in this case",
+    "Construct solutions, run optional daemon actions, then update pheromones in practice",
+    "Update pheromones, then construct solutions, then stop for prediction for the method",
+    "Evaporate only, with no deposits from ants for the class in this case for prediction"
+   ],
+   "options_ar": [
+    "اختيار أفضل جولة قبل أن يبني أي نمل حلاً في هذه الحالة لهذه الطريقة",
+    "بناء الحلول ثم أفعال المساعد الاختيارية ثم تحديث الفيرومون للمقارنة",
+    "تحديث الفيرومون ثم بناء الحلول ثم التوقف في هذه الحالة لهذه الطريقة",
+    "التبخر فقط دون إيداع من النمل في هذا الإعداد لهذه المهمة في النموذج"
+   ],
+   "options_en": [
+    "Select the best tour before any ant constructs a solution for the class in this case",
+    "Construct solutions, run optional daemon actions, then update pheromones in practice",
+    "Update pheromones, then construct solutions, then stop for prediction for the method",
+    "Evaporate only, with no deposits from ants for the class in this case for prediction"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Every ant first builds a complete solution, then pheromone is updated once from all of them.",
+   "explanation_ar": "تبني كل نملة حلاً كاملاً أولاً، ثم يُحدَّث الفيرومون مرة واحدة من الجميع."
+  },
+  {
+   "id": "q2",
+   "concept_id": "s7_daemon_actions",
+   "bloom_level": "Understand",
+   "question": "What are daemon actions in the ACO metaheuristic?",
+   "question_ar": "ما أفعال المساعد في هيكل تحسين مستعمرة النمل؟",
+   "options": [
+    "The random choice made by each individual ant for this particular task as a plausible answer in the training stage",
+    "The evaporation applied to every edge by every ant for the stated task in this comparison for this particular task",
+    "The initialization of the distance matrix only in the training stage for the model output in this learning setting",
+    "Centralized actions such as local search on the best tours or extra pheromone for the best-so-far tour in practice"
+   ],
+   "options_ar": [
+    "الاختيار العشوائي الذي تقوم به كل نملة لهذه الحالة للمقارنة كإجابة في هذه الحالة",
+    "التبخر المطبق على كل حافة من كل نملة للفئة في هذا الإعداد لهذه المهمة في النموذج",
+    "تهيئة مصفوفة المسافة فقط للتنبؤ عملياً لهذه الحالة للمقارنة كإجابة في هذه الحالة",
+    "أفعال مركزية مثل البحث المحلي على أفضل الجولات أو فيرومون إضافي لأفضل جولة للفئة"
+   ],
+   "options_en": [
+    "The random choice made by each individual ant for this particular task as a plausible answer in the training stage",
+    "The evaporation applied to every edge by every ant for the stated task in this comparison for this particular task",
+    "The initialization of the distance matrix only in the training stage for the model output in this learning setting",
+    "Centralized actions such as local search on the best tours or extra pheromone for the best-so-far tour in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Daemon actions are things a single ant cannot do, such as applying two-opt to the best tours.",
+   "explanation_ar": "أفعال المساعد ما لا تستطيع نملة واحدة فعله، مثل تطبيق تحسين المسار على أفضل الجولات."
+  },
+  {
+   "id": "q3",
+   "concept_id": "s7_deposit_shared_edges",
+   "bloom_level": "Apply",
+   "question": "In the four-city example, edges that appear on both tours receive the largest total deposit. Why?",
+   "question_ar": "في مثال المدن الأربع، تحصل الحواف الظاهرة في الجولتين معاً على أكبر إيداع كلي. لماذا؟",
+   "options": [
+    "Both ants deposit on them, so their contributions add in this case",
+    "They are the shortest edges in the graph by definition in practice",
+    "They are chosen by the daemon regardless of the ants for the class",
+    "Evaporation is applied only to those edges for the prediction task"
+   ],
+   "options_ar": [
+    "لأن النملتين تضعان عليهما فتُجمع مساهماتهما للفئة",
+    "لأنها أقصر حواف الرسم بحكم التعريف في هذا الإعداد",
+    "لأن المساعد يختارها بغض النظر عن النمل في النموذج",
+    "لأن التبخر يُطبق عليها فقط لهذه المهمة في النموذج"
+   ],
+   "options_en": [
+    "Both ants deposit on them, so their contributions add in this case",
+    "They are the shortest edges in the graph by definition in practice",
+    "They are chosen by the daemon regardless of the ants for the class",
+    "Evaporation is applied only to those edges for the prediction task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Each ant deposits on the edges it used, so an edge used by both accumulates two deposits.",
+   "explanation_ar": "كل نملة تضع على الحواف التي استخدمتها، فالحافة المستخدمة من الاثنين تجمع إيداعين."
+  },
+  {
+   "id": "q4",
+   "concept_id": "s7_evaporation_effect_worked",
+   "bloom_level": "Apply",
+   "question": "In the worked example with evaporation rate one half, a shared edge starts at pheromone one and receives deposits from both tours. What is its new value?",
+   "question_ar": "في المثال المعمول بربع التبخر نصف، تبدأ حافة مشتركة بفيرومون واحد وتتلقى إيداع الجولتين. ما قيمتها الجديدة؟",
+   "options": [
+    "Just the sum of the two deposits for the prediction task",
+    "One minus the sum of the two deposits in this comparison",
+    "One half plus the sum of the two deposits for prediction",
+    "One plus the sum of the two deposits for the stated task"
+   ],
+   "options_ar": [
+    "مجموع الإيداعين فقط لهذه الحالة",
+    "واحد ناقص مجموع الإيداعين للفئة",
+    "نصف زائد مجموع الإيداعين كإجابة",
+    "واحد زائد مجموع الإيداعين للفئة"
+   ],
+   "options_en": [
+    "Just the sum of the two deposits for the prediction task",
+    "One minus the sum of the two deposits in this comparison",
+    "One half plus the sum of the two deposits for prediction",
+    "One plus the sum of the two deposits for the stated task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Evaporation first halves the old value, then the new deposits from both ants are added.",
+   "explanation_ar": "يُقسّم التبخر القيمة القديمة إلى نصفها أولاً، ثم تُضاف الإيداعات الجديدة من النملتين."
+  },
+  {
+   "id": "q5",
+   "concept_id": "s7_no_evaporation_range",
+   "bloom_level": "Apply",
+   "question": "In the worked example, why does the no-evaporation case show only a narrow range of pheromone values?",
+   "question_ar": "في المثال المعمول، لماذا يُظهر غياب التبخر مدى ضيقاً من قيم الفيرومون؟",
+   "options": [
+    "Pheromone is normalised to a single value as an answer for the class in this case for prediction",
+    "All edges keep their initial value of one and only small deposits are added for the model output",
+    "Deposits are set to zero when there is no evaporation in the training stage for the model output",
+    "The shortest edge is removed from the graph in the model for the task as an answer for the class"
+   ],
+   "options_ar": [
+    "يُطبَّع الفيرومون إلى قيمة واحدة عملياً لهذه الحالة للمقارنة كإجابة",
+    "كل الحواف تحتفظ بقيمتها الابتدائية واحد ويُضاف إيداع صغير فقط للفئة",
+    "تُصفَّر الإيداعات عند غياب التبخر في هذه الحالة لهذه الطريقة كقاعدة",
+    "تُزال أقصر حافة من الرسم للمقارنة كإجابة في هذه الحالة لهذه الطريقة"
+   ],
+   "options_en": [
+    "Pheromone is normalised to a single value as an answer for the class in this case for prediction",
+    "All edges keep their initial value of one and only small deposits are added for the model output",
+    "Deposits are set to zero when there is no evaporation in the training stage for the model output",
+    "The shortest edge is removed from the graph in the model for the task as an answer for the class"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Without evaporation the initial value one dominates, so the small new deposits barely differentiate the edges.",
+   "explanation_ar": "بدون تبخر تهيمن القيمة الابتدائية واحد، فتكاد الإيداعات الصغيرة لا تُميّز الحواف."
+  },
+  {
+   "id": "q6",
+   "concept_id": "s7_near_city_dominates",
+   "bloom_level": "Understand",
+   "question": "In the four-city example, an ant at city C chooses among D, B, and A. Why does D dominate?",
+   "question_ar": "في مثال المدن الأربع، تختار نملة عند المدينة C بين D و B و A. لماذا تهيمن D؟",
+   "options": [
+    "It has the largest number of ants assigned to it in practice in the model",
+    "It was visited most often by previous ants for the method in this setting",
+    "It has the smallest pheromone value in practice in the model for the task",
+    "It is nearest, so its inverse-distance heuristic is largest for the class"
+   ],
+   "options_ar": [
+    "لأن لها أكبر عدد من النمل المخصص لهذه الطريقة",
+    "لأن زارتها النمل السابقة أكثر للمقارنة كإجابة",
+    "لأن قيمة فيرومونها الأصغر لهذه الطريقة كقاعدة",
+    "لأنها الأقرب فمرغوبيتها بمقلوب المسافة الأكبر"
+   ],
+   "options_en": [
+    "It has the largest number of ants assigned to it in practice in the model",
+    "It was visited most often by previous ants for the method in this setting",
+    "It has the smallest pheromone value in practice in the model for the task",
+    "It is nearest, so its inverse-distance heuristic is largest for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "With equal starting pheromone, the inverse-distance heuristic makes the nearest city most probable.",
+   "explanation_ar": "مع تساوي الفيرومون الابتدائي تجعل مرغوبية مقلوب المسافة المدينة الأقرب الأرجح."
+  },
+  {
+   "id": "q7",
+   "concept_id": "s7_after_update_shift",
+   "bloom_level": "Understand",
+   "question": "After the pheromone update in the four-city example, why does city B gain probability at the expense of D?",
+   "question_ar": "بعد تحديث الفيرومون في مثال المدن الأربع، لماذا تكتسب المدينة B احتمالاً على حساب D؟",
+   "options": [
+    "The edge to B gained more pheromone than the edge to D because it lay on both tours for the model output",
+    "City B became closer to C after the update for prediction for the method in this setting for the learner",
+    "The heuristic distance to D was set to zero in this learning setting for the prediction task in practice",
+    "The ant was forced to choose B by a daemon action as an answer for the class in this case for prediction"
+   ],
+   "options_ar": [
+    "لأن الحافة إلى B اكتسبت فيروموناً أكثر من حافة D لوقوعها في الجولتين للفئة",
+    "أصبحت B أقرب إلى C بعد التحديث للفئة في هذا الإعداد لهذه المهمة في النموذج",
+    "جُعلت المسافة إلى D صفراً عملياً لهذه الحالة للمقارنة كإجابة في هذه الحالة",
+    "أُجبرت النملة على اختيار B بفعل مساعد في النموذج للتنبؤ عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "The edge to B gained more pheromone than the edge to D because it lay on both tours for the model output",
+    "City B became closer to C after the update for prediction for the method in this setting for the learner",
+    "The heuristic distance to D was set to zero in this learning setting for the prediction task in practice",
+    "The ant was forced to choose B by a daemon action as an answer for the class in this case for prediction"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Pheromone on the shared edge rises most, shifting the combined probability toward B even though D is nearer.",
+   "explanation_ar": "يرتفع الفيرومون على الحافة المشتركة أكثر، فينزاح الاحتمال المركب نحو B رغم قرب D."
+  },
+  {
+   "id": "q8",
+   "concept_id": "s7_aco_ants_count",
+   "bloom_level": "Remember",
+   "question": "What is the typical value for the number of ants m relative to the number of cities n?",
+   "question_ar": "ما القيمة النموذجية لعدد النمل m بالنسبة لعدد المدن n؟",
+   "options": [
+    "Two times n squared for the class",
+    "One tenth of n in this comparison",
+    "About n in the model for the task",
+    "Exactly one in the training stage"
+   ],
+   "options_ar": [
+    "اثنان في مربع n للمقارنة",
+    "عُشر n في النموذج للتنبؤ",
+    "نحو n عملياً لهذه الحالة",
+    "واحد بالضبط لهذه الطريقة"
+   ],
+   "options_en": [
+    "Two times n squared for the class",
+    "One tenth of n in this comparison",
+    "About n in the model for the task",
+    "Exactly one in the training stage"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Typical ACO settings put m at about the number of cities, with alpha one, beta two to five, and rho zero point one to zero point five.",
+   "explanation_ar": "الإعدادات النموذجية تجعل m نحو عدد المدن، وألفا واحد وبيتا من اثنين إلى خمسة ورو من 0.1 إلى 0.5."
+  },
+  {
+   "id": "q9",
+   "concept_id": "s7_aco_initial_pheromone",
+   "bloom_level": "Remember",
+   "question": "How is the initial pheromone level usually set in ACO?",
+   "question_ar": "كيف يُضبط مستوى الفيرومون الابتدائي عادةً في تحسين مستعمرة النمل؟",
+   "options": [
+    "Equal to the number of cities squared in the training stage for the model output",
+    "As the number of ants divided by the nearest-neighbour tour length for the class",
+    "Always exactly zero in this learning setting for the prediction task in practice",
+    "Equal to the evaporation rate in this setting for the learner in the given model"
+   ],
+   "options_ar": [
+    "مساوياً لمربع عدد المدن لهذه المهمة في النموذج",
+    "كعدد النمل مقسوماً على طول جولة أقرب جار للفئة",
+    "صفراً بالضبط دائماً في هذه الحالة لهذه الطريقة",
+    "مساوياً لمعدل التبخر للتنبؤ عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "Equal to the number of cities squared in the training stage for the model output",
+    "As the number of ants divided by the nearest-neighbour tour length for the class",
+    "Always exactly zero in this learning setting for the prediction task in practice",
+    "Equal to the evaporation rate in this setting for the learner in the given model"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "A common initialization is m over the nearest-neighbour tour length, giving a scale related to a reasonable tour.",
+   "explanation_ar": "التهيئة الشائعة هي m مقسوماً على طول جولة أقرب جار، فيكون المقياس مرتبطاً بجولة معقولة."
+  },
+  {
+   "id": "q10",
+   "concept_id": "s7_aco_applications",
+   "bloom_level": "Understand",
+   "question": "Which class of problems is ACO naturally suited to?",
+   "question_ar": "أي فئة مسائل يناسبها تحسين مستعمرة النمل بطبيعته؟",
+   "options": [
+    "Problems with a smooth differentiable objective only in the training stage",
+    "Problems that require labelled training data for prediction for the method",
+    "Problems with a single integer variable for the learner in the given model",
+    "Problems that can be written as finding a good path in a graph in practice"
+   ],
+   "options_ar": [
+    "المسائل ذات الهدف الملساء القابلة للاشتقاق فقط في هذه الحالة",
+    "المسائل التي تتطلب بيانات تدريب مُسمّاة للفئة في هذا الإعداد",
+    "المسائل ذات المتغير الصحيح الواحد في هذه الحالة لهذه الطريقة",
+    "المسائل التي يمكن صياغتها كإيجاد مسار جيد في رسم بياني للفئة"
+   ],
+   "options_en": [
+    "Problems with a smooth differentiable objective only in the training stage",
+    "Problems that require labelled training data for prediction for the method",
+    "Problems with a single integer variable for the learner in the given model",
+    "Problems that can be written as finding a good path in a graph in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "ACO fits graph and routing problems such as travelling salesman, vehicle routing, and network routing.",
+   "explanation_ar": "يناسب تحسين مستعمرة النمل مسائل الرسوم والتوجيه مثل بائع متجول وتوجيه المركبات وتوجيه الشبكات."
+  }
+ ]
+}
