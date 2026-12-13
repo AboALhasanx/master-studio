@@ -10,7 +10,7 @@
 > `QUIZ_PUBLISH_RUNBOOK.md` must point here, never copy numbers out of it.
 > A table keyed only by `ChNN` is forbidden — every row carries its subject id.
 
-> Generated at: 2026-12-13T21:28:58+03:00
+> Generated at: 2026-12-13T21:43:29+03:00
 
 ## Current versions
 
@@ -24,14 +24,14 @@
 > `--check` report a false drift. Hashes belong in commit messages and session
 > logs, and must never be cited before they are on `origin/master`.
 
-**Totals:** vault 382 banks / 4086 questions · live 382 banks / 4086 questions · MATCH
+**Totals:** vault 393 banks / 4196 questions · live 382 banks / 4086 questions · **MISMATCH — investigate before publishing**
 
 ## By subject (vault = live)
 
 | Subject | Chapters | Banks | Questions | Live banks | Live questions | Drift |
 |---|---:|---:|---:|---:|---:|---|
 | `01_Cyber_Security` | 10 | 99 | 1139 | 99 | 1139 | — |
-| `02_English_Language` | 3 | 18 | 200 | 18 | 200 | — |
+| `02_English_Language` | 4 | 29 | 310 | 18 | 200 | **DIFF** |
 | `03_Data_Mining` | 10 | 75 | 731 | 75 | 731 | — |
 | `04_Advanced_Software_Eng` | 9 | 93 | 913 | 93 | 913 | — |
 | `05_Soft_Computing` | 7 | 36 | 348 | 36 | 348 | — |
@@ -63,6 +63,7 @@ formula or backslash (must be 0). `spr` = option-length spread violations
 | `02_English_Language` | 01 | 6 | 64 | 0 | 6/0 | 8/0 | 0 | 0 | clean |
 | `02_English_Language` | 02 | 6 | 64 | 0 | 9/0 | 2/0 | 0 | 0 | clean |
 | `02_English_Language` | 03 | 6 | 72 | 0 | 7/0 | 4/0 | 0 | 0 | clean |
+| `02_English_Language` | 04 | 11 | 110 | 0 | 11/0 | 6/0 | 0 | 0 | clean |
 | `03_Data_Mining` | 01 | 5 | 40 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
 | `03_Data_Mining` | 02 | 7 | 70 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
 | `03_Data_Mining` | 03 | 7 | 60 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
