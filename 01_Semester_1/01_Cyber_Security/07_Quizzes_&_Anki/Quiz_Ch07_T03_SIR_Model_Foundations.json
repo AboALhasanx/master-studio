@@ -1,0 +1,334 @@
+{
+ "schema_version": 2,
+ "subject_id": "01_Cyber_Security",
+ "subject_title": "أمن المعلومات",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch07_T03_SIR_Model_Foundations",
+ "topic": "SIR model foundations for malware spread",
+ "topic_ar": "أساسيات نموذج SIR لانتشار البرمجيات الخبيثة",
+ "instructor_ar": "أ.م.د. هدى لفتة مجيد",
+ "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
+ "subject": "01_Cyber_Security",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "sir_origin",
+   "bloom_level": "Remember",
+   "question": "In malware analysis, which field is the SIR model borrowed from?",
+   "question_ar": "في تحليل البرمجيات الخبيثة، من أي مجال أُخذ نموذج SIR؟",
+   "options": [
+    "Cryptography, the study of secret writing in this learning setting",
+    "Epidemiology, the study of infectious disease spread for the class",
+    "Software testing, the study of defect discovery in this comparison",
+    "Compilers, the study of source translation for the prediction task"
+   ],
+   "options_ar": [
+    "علم التشفير، دراسة الكتابة السرية في هذا الإعداد",
+    "علم الأوبئة، دراسة انتشار الأمراض المعدية عملياً",
+    "اختبار البرمجيات، دراسة اكتشاف العيوب في النموذج",
+    "المجمّعات، دراسة ترجمة الشيفرة المصدرية للمقارنة"
+   ],
+   "options_en": [
+    "Cryptography, the study of secret writing in this learning setting",
+    "Epidemiology, the study of infectious disease spread for the class",
+    "Software testing, the study of defect discovery in this comparison",
+    "Compilers, the study of source translation for the prediction task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The SIR model is an epidemiological framework adapted to describe how devices move between infection states in a network.",
+   "explanation_ar": "نموذج SIR إطار وبائي استُكيف لوصف انتقال الأجهزة بين حالات الإصابة في الشبكة."
+  },
+  {
+   "id": "q2",
+   "concept_id": "sir_susceptible",
+   "bloom_level": "Remember",
+   "question": "In an SIR model of malware spread, which devices are counted as susceptible?",
+   "question_ar": "في نموذج SIR للبرمجيات الخبيثة، ماذا تعني حالة القابلية للإصابة؟",
+   "options": [
+    "Devices that have been disinfected and can no longer be infected in this setting",
+    "Devices that are currently spreading malware to others in the model for the task",
+    "Devices that have never been connected to any network as an answer for the class",
+    "Devices that are vulnerable to infection but not yet infected in this comparison"
+   ],
+   "options_ar": [
+    "أجهزة تم تنظيفها ولم تعد قابلة للإصابة في النموذج",
+    "أجهزة تنشر البرنامج الخبيث حالياً إلى غيرها للفئة",
+    "أجهزة لم تُوصل بأي شبكة على الإطلاق للتنبؤ عملياً",
+    "أجهزة معرّضة للإصابة لكنها لم تُصب بعد في النموذج"
+   ],
+   "options_en": [
+    "Devices that have been disinfected and can no longer be infected in this setting",
+    "Devices that are currently spreading malware to others in the model for the task",
+    "Devices that have never been connected to any network as an answer for the class",
+    "Devices that are vulnerable to infection but not yet infected in this comparison"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Susceptible devices are those vulnerable to malware but not yet infected.",
+   "explanation_ar": "الأجهزة القابلة للإصابة هي المعرّضة للبرنامج الخبيث لكنها لم تُصب بعد."
+  },
+  {
+   "id": "q3",
+   "concept_id": "sir_infected",
+   "bloom_level": "Remember",
+   "question": "In an SIR model of malware spread, when is a device classed as infected?",
+   "question_ar": "في نموذج SIR للبرمجيات الخبيثة، ماذا تعني حالة الإصابة؟",
+   "options": [
+    "Devices that carry malware and can spread it to other devices for the class",
+    "Devices that were patched before any exposure occurred for the model output",
+    "Devices that only receive traffic and never send it for the prediction task",
+    "Devices that store files but run no software for the method in this setting"
+   ],
+   "options_ar": [
+    "أجهزة تحمل البرنامج الخبيث ويمكنها نقله إلى أجهزة أخرى للفئة",
+    "أجهزة رُقّعت قبل أي تعرّض عملياً لهذه الحالة للمقارنة كإجابة",
+    "أجهزة تستقبل البيانات ولا تُرسلها أبداً كإجابة في هذه الحالة",
+    "أجهزة تخزّن الملفات ولا تشغّل برمجيات لهذه المهمة في النموذج"
+   ],
+   "options_en": [
+    "Devices that carry malware and can spread it to other devices for the class",
+    "Devices that were patched before any exposure occurred for the model output",
+    "Devices that only receive traffic and never send it for the prediction task",
+    "Devices that store files but run no software for the method in this setting"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Infected devices currently have malware and can spread it to others in the network.",
+   "explanation_ar": "الأجهزة المصابة تحمل البرنامج الخبيث حالياً ويمكنها نشره إلى أجهزة أخرى في الشبكة."
+  },
+  {
+   "id": "q4",
+   "concept_id": "sir_recovered",
+   "bloom_level": "Remember",
+   "question": "In an SIR model of malware spread, which devices have entered the recovered group?",
+   "question_ar": "في نموذج SIR للبرمجيات الخبيثة، ماذا تعني حالة التعافي؟",
+   "options": [
+    "Devices that are infected but have not started spreading yet in this comparison",
+    "Devices that are newly added to the network each hour in the model for the task",
+    "Devices that were disinfected, patched, or are no longer vulnerable in practice",
+    "Devices that deliberately store the malware for study in the model for the task"
+   ],
+   "options_ar": [
+    "أجهزة مصابة لكنها لم تبدأ النشر بعد في هذه الحالة لهذه الطريقة كقاعدة للفئة",
+    "أجهزة تُضاف حديثاً إلى الشبكة كل ساعة في هذا الإعداد لهذه المهمة في النموذج",
+    "أجهزة تم تنظيفها أو ترقيعها أو لم تعد معرّضة للإصابة لهذه المهمة في النموذج",
+    "أجهزة تخزّن البرنامج الخبيث قصداً للدراسة كإجابة في هذه الحالة لهذه الطريقة"
+   ],
+   "options_en": [
+    "Devices that are infected but have not started spreading yet in this comparison",
+    "Devices that are newly added to the network each hour in the model for the task",
+    "Devices that were disinfected, patched, or are no longer vulnerable in practice",
+    "Devices that deliberately store the malware for study in the model for the task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Recovered devices were infected but have been disinfected or patched and are no longer susceptible.",
+   "explanation_ar": "الأجهزة المتعافية كانت مصابة ثم تم تنظيفها أو ترقيعها ولم تعد قابلة للإصابة."
+  },
+  {
+   "id": "q5",
+   "concept_id": "sir_beta",
+   "bloom_level": "Understand",
+   "question": "In the SIR malware model, what does the infection rate beta represent?",
+   "question_ar": "في نموذج SIR للبرمجيات الخبيثة، ماذا يمثّل معدل الإصابة beta؟",
+   "options": [
+    "The speed at which an infected device is physically repaired in this comparison",
+    "The probability a vulnerable device is infected on contact with an infected one",
+    "The number of devices that leave the network entirely in the model for the task",
+    "The fraction of files that are kept in encrypted form in the model for the task"
+   ],
+   "options_ar": [
+    "سرعة إصلاح الجهاز المصاب فيزيائياً لهذه المهمة في النموذج",
+    "احتمال أن تُصاب جهاز معرّض عند التلامس مع جهاز مصاب للفئة",
+    "عدد الأجهزة التي تخرج من الشبكة بالكامل في النموذج للتنبؤ",
+    "نسبة الملفات المخزّنة بشكل مشفّر في النموذج للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "The speed at which an infected device is physically repaired in this comparison",
+    "The probability a vulnerable device is infected on contact with an infected one",
+    "The number of devices that leave the network entirely in the model for the task",
+    "The fraction of files that are kept in encrypted form in the model for the task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Beta is the probability that a susceptible device becomes infected when it interacts with an infected device; higher beta means more contagious malware.",
+   "explanation_ar": "Beta هو احتمال إصابة الجهاز المعرّض عند تفاعله مع جهاز مصاب؛ وارتفاعه يعني برنامجاً أكثر عدوى."
+  },
+  {
+   "id": "q6",
+   "concept_id": "sir_gamma",
+   "bloom_level": "Understand",
+   "question": "In the SIR malware model, what does the recovery rate gamma represent?",
+   "question_ar": "في نموذج SIR للبرمجيات الخبيثة، ماذا يمثّل معدل التعافي gamma؟",
+   "options": [
+    "The rate at which new devices join the network for the method",
+    "The probability that a phishing message is opened in practice",
+    "The cost of buying new antivirus software for the stated task",
+    "The rate at which infected devices are disinfected or patched"
+   ],
+   "options_ar": [
+    "المعدل الذي تنضم به أجهزة جديدة إلى الشبكة عملياً",
+    "احتمال فتح رسالة تصيد عملياً لهذه الحالة للمقارنة",
+    "تكلفة شراء برنامج مضاد فيروسات جديد للتنبؤ عملياً",
+    "المعدل الذي تُطهَّر به الأجهزة المصابة أو تُرقَّع"
+   ],
+   "options_en": [
+    "The rate at which new devices join the network for the method",
+    "The probability that a phishing message is opened in practice",
+    "The cost of buying new antivirus software for the stated task",
+    "The rate at which infected devices are disinfected or patched"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Gamma is the rate at which infected devices are disinfected, patched, or removed from the infected state; higher gamma means faster cleanup.",
+   "explanation_ar": "Gamma هو المعدل الذي تُطهَّر به الأجهزة المصابة أو تُرقَّع أو تُخرج من حالة الإصابة؛ وارتفاعه يعني تنظيفاً أسرع."
+  },
+  {
+   "id": "q7",
+   "concept_id": "sir_parameter_effect",
+   "bloom_level": "Analyze",
+   "question": "In the SIR malware model, what follows from raising the recovery rate while holding the infection rate fixed?",
+   "question_ar": "في نموذج SIR للبرمجيات الخبيثة، ماذا ينتج من رفع معدل التعافي مع ثبات معدل الإصابة؟",
+   "options": [
+    "Infected devices are cleaned up more quickly in this comparison",
+    "The malware becomes more contagious than before in this setting",
+    "Susceptible devices stop being counted in the model in practice",
+    "The network is automatically disconnected in the training stage"
+   ],
+   "options_ar": [
+    "تُنظَّف الأجهزة المصابة بشكل أسرع لهذه المهمة في النموذج",
+    "يصبح البرنامج الخبيث أكثر عدوى من قبل عملياً لهذه الحالة",
+    "تتوقف الأجهزة القابلة للإصابة عن الظهور في النموذج للفئة",
+    "تُفصل الشبكة تلقائياً عملياً لهذه الحالة للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "Infected devices are cleaned up more quickly in this comparison",
+    "The malware becomes more contagious than before in this setting",
+    "Susceptible devices stop being counted in the model in practice",
+    "The network is automatically disconnected in the training stage"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "A higher gamma means malware is cleaned up more quickly, so the infected population declines faster.",
+   "explanation_ar": "ارتفاع gamma يعني تنظيف البرنامج الخبيث أسرع، فيتراجع عدد المصابين بشكل أسرع."
+  },
+  {
+   "id": "q8",
+   "concept_id": "sir_state_count",
+   "bloom_level": "Remember",
+   "question": "How many compartments does the basic SIR model use for malware spread?",
+   "question_ar": "كم حجرة يستخدم نموذج SIR الأساسي لانتشار البرمجيات الخبيثة؟",
+   "options": [
+    "Two: infected and recovered only for the method in this setting",
+    "Four: susceptible, infected, recovered, and exposed in practice",
+    "Three: susceptible, infected, and recovered for the stated task",
+    "Five: including quarantine and vaccination for the model output"
+   ],
+   "options_ar": [
+    "اثنتان: مصاب ومتعافٍ فقط في النموذج للتنبؤ عملياً",
+    "أربع: قابل للإصابة، مصاب، متعافٍ، ومعرّض للمقارنة",
+    "ثلاث: قابل للإصابة، مصاب، ومتعافٍ للمقارنة كإجابة",
+    "خمس: منها الحجر الصحي والتطعيم عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "Two: infected and recovered only for the method in this setting",
+    "Four: susceptible, infected, recovered, and exposed in practice",
+    "Three: susceptible, infected, and recovered for the stated task",
+    "Five: including quarantine and vaccination for the model output"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The basic SIR adaptation uses three states: susceptible, infected, and recovered.",
+   "explanation_ar": "يستخدم التكييف الأساسي لنموذج SIR ثلاث حالات: قابل للإصابة، ومصاب، ومتعافٍ."
+  },
+  {
+   "id": "q9",
+   "concept_id": "sir_initial_conditions",
+   "bloom_level": "Understand",
+   "question": "In a typical SIR simulation of a malware outbreak, what are the starting conditions?",
+   "question_ar": "في محاكاة SIR نموذجية لاندلاع برمجيات خبيثة، ما هي الشروط الابتدائية؟",
+   "options": [
+    "No susceptible devices and many recovered devices in this learning setting",
+    "Many susceptible devices, a few infected devices, and no recovered devices",
+    "Equal numbers in all three states from the start in the model for the task",
+    "All devices infected at the same moment for the learner in the given model"
+   ],
+   "options_ar": [
+    "لا أجهزة قابلة للإصابة وأجهزة متعافية كثيرة عملياً لهذه الحالة",
+    "أجهزة قابلة للإصابة كثيرة، ومصابة قليلة، ومتعافية معدومة للفئة",
+    "أعداد متساوية في الحالات الثلاث منذ البداية عملياً لهذه الحالة",
+    "كل الأجهزة مصابة في اللحظة نفسها للمقارنة كإجابة في هذه الحالة"
+   ],
+   "options_en": [
+    "No susceptible devices and many recovered devices in this learning setting",
+    "Many susceptible devices, a few infected devices, and no recovered devices",
+    "Equal numbers in all three states from the start in the model for the task",
+    "All devices infected at the same moment for the learner in the given model"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The model typically starts with a large susceptible population, a small infected seed, and no recovered devices yet.",
+   "explanation_ar": "يبدأ النموذج عادةً بعدد كبير من الأجهزة القابلة للإصابة وبذرة إصابة صغيرة ولا أجهزة متعافية بعد."
+  },
+  {
+   "id": "q10",
+   "concept_id": "sir_graph",
+   "bloom_level": "Understand",
+   "question": "In the visualisation of the SIR model, what do the axes represent?",
+   "question_ar": "في الرسم البياني لنموذج SIR، ماذا تمثّل المحاور؟",
+   "options": [
+    "Device counts on the horizontal axis and time on the vertical axis in this comparison",
+    "Infection rate on both axes in the given model for the stated task in this comparison",
+    "Ransom payment on the horizontal axis and file count on the vertical axis in practice",
+    "Time on the horizontal axis and device counts on the vertical axis in this comparison"
+   ],
+   "options_ar": [
+    "أعداد الأجهزة على المحور الأفقي والزمن على المحور الرأسي في النموذج",
+    "معدل الإصابة على كلا المحورين في هذا الإعداد لهذه المهمة في النموذج",
+    "مبلغ الفدية على المحور الأفقي وعدد الملفات على المحور الرأسي عملياً",
+    "الزمن على المحور الأفقي وأعداد الأجهزة على المحور الرأسي في النموذج"
+   ],
+   "options_en": [
+    "Device counts on the horizontal axis and time on the vertical axis in this comparison",
+    "Infection rate on both axes in the given model for the stated task in this comparison",
+    "Ransom payment on the horizontal axis and file count on the vertical axis in practice",
+    "Time on the horizontal axis and device counts on the vertical axis in this comparison"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The graph places time on the x-axis and the number of devices in each category on the y-axis.",
+   "explanation_ar": "يضع الرسم البياني الزمن على المحور الأفقي وعدد الأجهزة في كل فئة على المحور الرأسي."
+  },
+  {
+   "id": "q11",
+   "concept_id": "sir_practical_use",
+   "bloom_level": "Understand",
+   "question": "In cybersecurity practice, what is one use of the SIR model for malware?",
+   "question_ar": "في ممارسة الأمن السيبراني، ما استخدام لنموذج SIR للبرمجيات الخبيثة؟",
+   "options": [
+    "Simulating outbreaks under different parameter settings for the method",
+    "Replacing all antivirus tools with a single signature list in practice",
+    "Guaranteeing that a network can never be infected for the model output",
+    "Calculating the exact ransom a victim should pay in the training stage"
+   ],
+   "options_ar": [
+    "محاكاة الاندلاعات بإعدادات مختلفة للمعاملات في النموذج للتنبؤ",
+    "استبدال كل أدوات مضاد الفيروسات بقائمة توقيعات واحدة للمقارنة",
+    "ضمان ألا تُصاب الشبكة أبداً كإجابة في هذه الحالة لهذه الطريقة",
+    "حساب مبلغ الفدية المحدد الذي يجب على الضحية دفعه لهذه الطريقة"
+   ],
+   "options_en": [
+    "Simulating outbreaks under different parameter settings for the method",
+    "Replacing all antivirus tools with a single signature list in practice",
+    "Guaranteeing that a network can never be infected for the model output",
+    "Calculating the exact ransom a victim should pay in the training stage"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Security teams simulate outbreaks by adjusting beta and gamma to test scenarios and assess defense measures.",
+   "explanation_ar": "تُحاكي فرق الأمن الاندلاعات بتعديل beta و gamma لاختبار السيناريوهات وتقييم إجراءات الدفاع."
+  }
+ ]
+}

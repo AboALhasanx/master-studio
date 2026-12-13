@@ -1,0 +1,363 @@
+{
+ "schema_version": 2,
+ "subject_id": "01_Cyber_Security",
+ "subject_title": "أمن المعلومات",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch07_T09_Ransomware_Case_Studies_And_Cost",
+ "topic": "Ransomware case studies, spread model, and cost analysis",
+ "topic_ar": "دراسات حالات الابتزاز ونموذج الانتشار وتحليل التكلفة",
+ "instructor_ar": "أ.م.د. هدى لفتة مجيد",
+ "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
+ "subject": "01_Cyber_Security",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "wannacry_weakness",
+   "bloom_level": "Remember",
+   "question": "In the WannaCry outbreak, which software weakness did the attack exploit?",
+   "question_ar": "في تفشّي هجوم وانّاكراي، أي نقطة ضعف برمجية استغلها الهجوم؟",
+   "options": [
+    "A weak password on a single administrator account for the class",
+    "The EternalBlue flaw in Windows systems for the prediction task",
+    "A missing backup tape in an offsite archive for the stated task",
+    "An expired licence on the antivirus software in this comparison"
+   ],
+   "options_ar": [
+    "كلمة مرور ضعيفة لحساب إداري واحد للتنبؤ عملياً",
+    "ثغرة إيتيرنال بلو في أنظمة ويندوز لهذه الطريقة",
+    "شريط نسخ احتياطي مفقود في أرشيف خارجي للمقارنة",
+    "ترخيص منتهي لبرنامج مضاد الفيروسات لهذه الحالة"
+   ],
+   "options_en": [
+    "A weak password on a single administrator account for the class",
+    "The EternalBlue flaw in Windows systems for the prediction task",
+    "A missing backup tape in an offsite archive for the stated task",
+    "An expired licence on the antivirus software in this comparison"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "WannaCry spread by exploiting the EternalBlue vulnerability in Microsoft Windows systems.",
+   "explanation_ar": "انتشر هجوم وانّاكراي باستغلال ثغرة إيتيرنال بلو في أنظمة مايكروسوفت ويندوز."
+  },
+  {
+   "id": "q2",
+   "concept_id": "wannacry_autonomous_spread",
+   "bloom_level": "Understand",
+   "question": "In the WannaCry outbreak, why did infections multiply across networks so quickly?",
+   "question_ar": "في تفشّي هجوم وانّاكراي، لماذا تضاعفت الإصابات عبر الشبكات بهذه السرعة؟",
+   "options": [
+    "Every victim had to open an infected spreadsheet by hand as an answer for the class",
+    "Users were asked to approve each encryption step themselves for the prediction task",
+    "The attack only spread through physical memory sticks for prediction for the method",
+    "The malware moved between network devices on its own, without any click in practice"
+   ],
+   "options_ar": [
+    "كان على كل ضحية فتح جدول بيانات مصاب يدوياً للتنبؤ عملياً",
+    "كان يُطلب من المستخدمين الموافقة على كل خطوة تشفير عملياً",
+    "انتشر الهجوم عبر وحدات تخزين فعلية فقط عملياً لهذه الحالة",
+    "انتقل البرنامج الخبيث بين أجهزة الشبكة ذاتياً دون أي نقرة"
+   ],
+   "options_en": [
+    "Every victim had to open an infected spreadsheet by hand as an answer for the class",
+    "Users were asked to approve each encryption step themselves for the prediction task",
+    "The attack only spread through physical memory sticks for prediction for the method",
+    "The malware moved between network devices on its own, without any click in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Autonomous propagation through EternalBlue let WannaCry infect large numbers of systems without user interaction.",
+   "explanation_ar": "الانتشار الذاتي عبر إيتيرنال بلو سمح لهجوم وانّاكراي بإصابة أعداد كبيرة من الأنظمة دون تدخل المستخدم."
+  },
+  {
+   "id": "q3",
+   "concept_id": "wannacry_demand",
+   "bloom_level": "Understand",
+   "question": "In the WannaCry outbreak, what were victims asked to pay for?",
+   "question_ar": "في تفشّي هجوم وانّاكراي، ماذا طُلب من الضحايا الدفع مقابله؟",
+   "options": [
+    "A decryption key to recover their encrypted files in practice",
+    "A licence to continue using the operating system for the task",
+    "A fee to reconnect to the local network in the training stage",
+    "A subscription to a threat intelligence service for the class"
+   ],
+   "options_ar": [
+    "مفتاح فك تشفير لاستعادة ملفاتهم المشفّرة للمقارنة",
+    "ترخيصاً لمواصلة استخدام نظام التشغيل لهذه الطريقة",
+    "رسوماً لإعادة الاتصال بالشبكة المحلية لهذه الحالة",
+    "اشتراكاً في خدمة معلومات التهديدات في هذا الإعداد"
+   ],
+   "options_en": [
+    "A decryption key to recover their encrypted files in practice",
+    "A licence to continue using the operating system for the task",
+    "A fee to reconnect to the local network in the training stage",
+    "A subscription to a threat intelligence service for the class"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Files were encrypted and a ransom in cryptocurrency was demanded in exchange for the decryption key.",
+   "explanation_ar": "شُفّرت الملفات وطُلبت فدية بعملة رقمية مقابل مفتاح فك التشفير."
+  },
+  {
+   "id": "q4",
+   "concept_id": "wannacry_affected_sector",
+   "bloom_level": "Remember",
+   "question": "In the WannaCry outbreak, which environments suffered particularly severe disruption?",
+   "question_ar": "في تفشّي هجوم وانّاكراي، أي بيئات عانت اضطراباً شديداً بشكل خاص؟",
+   "options": [
+    "Only personal gaming devices with no internet access for the stated task",
+    "Printing shops that had no network at all for the method in this setting",
+    "Critical services such as hospitals, telecoms, and transport in practice",
+    "Devices that had been permanently switched off in the model for the task"
+   ],
+   "options_ar": [
+    "أجهزة الألعاب الشخصية فقط دون اتصال بالإنترنت للتنبؤ عملياً",
+    "محلات الطباعة التي لم يكن لديها شبكة إطلاقاً في هذا الإعداد",
+    "الخدمات الحيوية مثل المستشفيات والاتصالات والنقل في النموذج",
+    "الأجهزة التي كانت مغلقة بشكل دائم للتنبؤ عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "Only personal gaming devices with no internet access for the stated task",
+    "Printing shops that had no network at all for the method in this setting",
+    "Critical services such as hospitals, telecoms, and transport in practice",
+    "Devices that had been permanently switched off in the model for the task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The attack disrupted healthcare, telecommunications, transport, and businesses, especially where Windows systems were unpatched.",
+   "explanation_ar": "عطّل الهجوم الرعاية الصحية والاتصالات والنقل والشركات، خصوصاً حيث كانت أنظمة ويندوز غير مرقّعة."
+  },
+  {
+   "id": "q5",
+   "concept_id": "petya_target_area",
+   "bloom_level": "Understand",
+   "question": "In the Petya incident, what did the malware encrypt instead of individual files?",
+   "question_ar": "في حادثة بيتيا، ماذا شفّر البرنامج الخبيث بدلاً من الملفات الفردية؟",
+   "options": [
+    "Only the user desktop wallpaper image for the method in this setting",
+    "The master boot record, leaving systems unable to start for the task",
+    "The printer queue on each office floor for prediction for the method",
+    "The browser history of every visitor in this setting for the learner"
+   ],
+   "options_ar": [
+    "صورة خلفية سطح المكتب فقط لهذه الطريقة كقاعدة للفئة في هذا الإعداد",
+    "سجل الإقلاع الرئيسي، فأصبحت الأنظمة غير قادرة على الإقلاع للمقارنة",
+    "قائمة انتظار الطابعة في كل طابق عملياً لهذه الحالة للمقارنة كإجابة",
+    "سجل تصفح كل زائر للمقارنة كإجابة في هذه الحالة لهذه الطريقة كقاعدة"
+   ],
+   "options_en": [
+    "Only the user desktop wallpaper image for the method in this setting",
+    "The master boot record, leaving systems unable to start for the task",
+    "The printer queue on each office floor for prediction for the method",
+    "The browser history of every visitor in this setting for the learner"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Petya encrypted the master boot record, which prevented affected systems from booting until ransom was demanded.",
+   "explanation_ar": "شفّر هجوم بيتيا سجل الإقلاع الرئيسي، فمنع الأنظمة المصابة من الإقلاع قبل طلب الفدية."
+  },
+  {
+   "id": "q6",
+   "concept_id": "notpetya_intent",
+   "bloom_level": "Analyze",
+   "question": "In the NotPetya incident, what was the main intent behind the attack?",
+   "question_ar": "في حادثة نوت بيتيا، ما القصد الرئيسي من وراء الهجوم؟",
+   "options": [
+    "Collecting as many ransom payments as possible for the class",
+    "Mining cryptocurrency quietly in the background for the task",
+    "Testing a new desktop application for stability for the task",
+    "Widespread disruption, behaving like a data-destroying wiper"
+   ],
+   "options_ar": [
+    "تحصيل أكبر عدد ممكن من مدفوعات الفدية لهذه الطريقة",
+    "تعدين العملة الرقمية بهدوء في الخلفية لهذه الطريقة",
+    "اختبار استقرار تطبيق سطح مكتب جديد للمقارنة كإجابة",
+    "إحداث اضطراب واسع، بسلوك يشبه ممحاة البيانات للفئة"
+   ],
+   "options_en": [
+    "Collecting as many ransom payments as possible for the class",
+    "Mining cryptocurrency quietly in the background for the task",
+    "Testing a new desktop application for stability for the task",
+    "Widespread disruption, behaving like a data-destroying wiper"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "NotPetya disguised itself as ransomware but acted like a wiper, aiming to destroy and disrupt rather than earn profit.",
+   "explanation_ar": "تنكّر هجوم نوت بيتيا بثياب الابتزاز لكنه تصرّف كممحاة بيانات، فقد هدف إلى التدمير والتعطيل لا إلى الربح."
+  },
+  {
+   "id": "q7",
+   "concept_id": "notpetya_payment_futility",
+   "bloom_level": "Analyze",
+   "question": "In the NotPetya incident, why could paying the ransom not restore the data?",
+   "question_ar": "في حادثة نوت بيتيا، لماذا لم يكن دفع الفدية كفيلاً باستعادة البيانات؟",
+   "options": [
+    "The way the master boot record was encrypted made recovery impossible",
+    "The payment system was closed for a public holiday in this comparison",
+    "Victims had already restored everything from old backups for the task",
+    "The ransom note contained the decryption key by mistake for the class"
+   ],
+   "options_ar": [
+    "طريقة تشفير سجل الإقلاع الرئيسي جعلت الاستعادة مستحيلة لهذه الحالة",
+    "أُغلق نظام الدفع بسبب عطلة رسمية كإجابة في هذه الحالة لهذه الطريقة",
+    "كان الضحايا قد استعادوا كل شيء من نسخ قديمة لهذه المهمة في النموذج",
+    "احتوت ملاحظة الفدية على مفتاح الفك بالخطأ في النموذج للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "The way the master boot record was encrypted made recovery impossible",
+    "The payment system was closed for a public holiday in this comparison",
+    "Victims had already restored everything from old backups for the task",
+    "The ransom note contained the decryption key by mistake for the class"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The encryption method made data recovery impossible even for victims who paid, showing the destructive intent.",
+   "explanation_ar": "جعلت طريقة التشفير استعادة البيانات مستحيلة حتى للضحايا الذين دفعوا، مما يُظهر القصد التدميري."
+  },
+  {
+   "id": "q8",
+   "concept_id": "wannacry_notpetya_contrast",
+   "bloom_level": "Analyze",
+   "question": "Comparing WannaCry with NotPetya, what is the key difference in purpose?",
+   "question_ar": "عند المقارنة بين وانّاكراي ونوت بيتيا، ما الفرق الجوهري في الغرض؟",
+   "options": [
+    "WannaCry targeted only industrial systems, while NotPetya targeted only homes in this setting",
+    "WannaCry never encrypted files, while NotPetya only encrypted files in the model for the task",
+    "WannaCry sought ransom payments, while NotPetya sought destruction and disruption in practice",
+    "Both attacks had exactly the same goal and method as a plausible answer in the training stage"
+   ],
+   "options_ar": [
+    "استهدف وانّاكراي الأنظمة الصناعية فقط ونوت بيتيا المنازل فقط عملياً لهذه الحالة",
+    "لم يُشفّر وانّاكراي الملفات، بينما شفّر نوت بيتيا الملفات فقط في النموذج للتنبؤ",
+    "سعى وانّاكراي إلى تحصيل الفدية، بينما سعى نوت بيتيا إلى التدمير والتعطيل عملياً",
+    "كان للهجومين الهدف والطريقة نفسهما تماماً في هذا الإعداد لهذه المهمة في النموذج"
+   ],
+   "options_en": [
+    "WannaCry targeted only industrial systems, while NotPetya targeted only homes in this setting",
+    "WannaCry never encrypted files, while NotPetya only encrypted files in the model for the task",
+    "WannaCry sought ransom payments, while NotPetya sought destruction and disruption in practice",
+    "Both attacks had exactly the same goal and method as a plausible answer in the training stage"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "One attack pursued profit from many victims; the other pursued damage and operated like a wiper.",
+   "explanation_ar": "أحد الهجومين سعى للربح من عدد كبير من الضحايا، والآخر سعى للضرر وعمل كممحاة بيانات."
+  },
+  {
+   "id": "q9",
+   "concept_id": "si_no_recovery",
+   "bloom_level": "Analyze",
+   "question": "In the SI model adapted for ransomware, why does the infected population keep rising without a recovery term?",
+   "question_ar": "في نموذج SI المكيّف للابتزاز، لماذا يستمر عدد المصابين بالارتفاع دون حد تعافٍ؟",
+   "options": [
+    "Every infected device is automatically patched at once for prediction for the method",
+    "The model has no mechanism that moves devices out of the infected state for the task",
+    "Susceptible devices are excluded from the calculation entirely in the training stage",
+    "The infection rate is set to zero from the beginning in this setting for the learner"
+   ],
+   "options_ar": [
+    "تُرقَّع كل الأجهزة المصابة تلقائياً في اللحظة نفسها لهذه الحالة",
+    "لا يوجد في النموذج آلية تنقل الأجهزة خارج حالة الإصابة للمقارنة",
+    "تُستبعد الأجهزة القابلة للإصابة من الحساب تماماً في هذا الإعداد",
+    "يُضبط معدل الإصابة على صفر منذ البداية في النموذج للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "Every infected device is automatically patched at once for prediction for the method",
+    "The model has no mechanism that moves devices out of the infected state for the task",
+    "Susceptible devices are excluded from the calculation entirely in the training stage",
+    "The infection rate is set to zero from the beginning in this setting for the learner"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The SI adaptation contains only susceptible and infected devices, so nothing returns devices to a recovered state.",
+   "explanation_ar": "لا يضم تكييف SI إلا الأجهزة القابلة للإصابة والمصابة، لذا لا شيء يعيد الأجهزة إلى حالة التعافي."
+  },
+  {
+   "id": "q10",
+   "concept_id": "si_high_rate",
+   "bloom_level": "Apply",
+   "question": "In the SI ransomware spread model, what does a high infection rate indicate?",
+   "question_ar": "في نموذج انتشار ابتزاز SI، ماذا يدل ارتفاع معدل الإصابة؟",
+   "options": [
+    "Every device will be restored from backup immediately for the prediction task",
+    "The attack cannot reach any other machine on the network for the model output",
+    "The number of susceptible devices rises faster than infections for the method",
+    "Ransomware moves quickly through closely connected devices in this comparison"
+   ],
+   "options_ar": [
+    "ستُستعاد كل الأجهزة من النسخ الاحتياطي فوراً للتنبؤ عملياً",
+    "لا يمكن للهجوم الوصول إلى أي جهاز آخر في الشبكة في النموذج",
+    "يرتفع عدد القابلين للإصابة أسرع من الإصابات في هذا الإعداد",
+    "ينتشر الابتزاز سريعاً بين الأجهزة المتصلة بشكل كثيف عملياً"
+   ],
+   "options_en": [
+    "Every device will be restored from backup immediately for the prediction task",
+    "The attack cannot reach any other machine on the network for the model output",
+    "The number of susceptible devices rises faster than infections for the method",
+    "Ransomware moves quickly through closely connected devices in this comparison"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "A high infection rate means devices catch the ransomware quickly, especially in densely connected networks.",
+   "explanation_ar": "ارتفاع معدل الإصابة يعني أن الأجهزة تُصاب بالابتزاز بسرعة، خصوصاً في الشبكات كثيفة الترابط."
+  },
+  {
+   "id": "q11",
+   "concept_id": "cost_components",
+   "bloom_level": "Remember",
+   "question": "In the ransomware cost model, which components make up the total estimated cost?",
+   "question_ar": "في نموذج تكلفة الابتزاز، أي مكوّنات تُشكّل التكلفة التقديرية الكلية؟",
+   "options": [
+    "Ransom payment, downtime, forensic recovery, and post-attack security measures in practice",
+    "Only the ransom amount requested in the payment note in practice in the model for the task",
+    "Only the price of new computers bought after the attack for the learner in the given model",
+    "The salary of every employee for the whole year in the training stage for the model output"
+   ],
+   "options_ar": [
+    "الفدية والتوقف عن العمل والتحليل الجنائي والتعافي وإجراءات الأمن بعد الهجوم عملياً",
+    "مبلغ الفدية المطلوب في ملاحظة الدفع فقط للمقارنة كإجابة في هذه الحالة لهذه الطريقة",
+    "سعر أجهزة جديدة شُريت بعد الهجوم فقط في النموذج للتنبؤ عملياً لهذه الحالة للمقارنة",
+    "راتب كل موظف عن السنة كاملة لهذه الحالة للمقارنة كإجابة في هذه الحالة لهذه الطريقة"
+   ],
+   "options_en": [
+    "Ransom payment, downtime, forensic recovery, and post-attack security measures in practice",
+    "Only the ransom amount requested in the payment note in practice in the model for the task",
+    "Only the price of new computers bought after the attack for the learner in the given model",
+    "The salary of every employee for the whole year in the training stage for the model output"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Total cost combines the ransom, lost productivity, forensic analysis and recovery, and later security improvements.",
+   "explanation_ar": "تجمع التكلفة الكلية الفدية وفقدان الإنتاجية والتحليل الجنائي والتعافي وتحسينات الأمن اللاحقة."
+  },
+  {
+   "id": "q12",
+   "concept_id": "cost_planning_use",
+   "bloom_level": "Evaluate",
+   "question": "In the ransomware cost model, how does estimating total cost help an organisation?",
+   "question_ar": "في نموذج تكلفة الابتزاز، كيف تساعد تقديرات التكلفة الكلية المؤسسة؟",
+   "options": [
+    "It proves that future attacks cannot occur under any conditions for the task",
+    "It removes the need to measure downtime after an incident in this comparison",
+    "It guides spending on backups, monitoring, and staff training for the method",
+    "It guarantees that attackers will accept a lower payment for the stated task"
+   ],
+   "options_ar": [
+    "تُثبت أن الهجمات المستقبلية مستحيلة تحت أي ظروف لهذه الحالة",
+    "تُلغي الحاجة إلى قياس التوقف عن العمل بعد الحادث في النموذج",
+    "توجّه الإنفاق على النسخ الاحتياطي والمراقبة وتدريب الموظفين",
+    "تضمن أن المهاجمين سيقبلون مبلغاً أقل لهذه المهمة في النموذج"
+   ],
+   "options_en": [
+    "It proves that future attacks cannot occur under any conditions for the task",
+    "It removes the need to measure downtime after an incident in this comparison",
+    "It guides spending on backups, monitoring, and staff training for the method",
+    "It guarantees that attackers will accept a lower payment for the stated task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Breaking down potential losses helps budget for preventive measures and recovery capacity.",
+   "explanation_ar": "تحليل الخسائر المحتملة يساعد في تخصيص الميزانية لإجراءات الوقاية وقدرة التعافي."
+  }
+ ]
+}

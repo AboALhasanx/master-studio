@@ -1,0 +1,334 @@
+{
+ "schema_version": 2,
+ "subject_id": "01_Cyber_Security",
+ "subject_title": "أمن المعلومات",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch07_T08_Layered_Defense_And_Bayesian_Model",
+ "topic": "Layered defence and its probabilistic risk model",
+ "topic_ar": "الدفاع متعدد الطبقات ونموذجه الاحتمالي للمخاطر",
+ "instructor_ar": "أ.م.د. هدى لفتة مجيد",
+ "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
+ "subject": "01_Cyber_Security",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "defense_in_depth",
+   "bloom_level": "Understand",
+   "question": "In layered defence against malware, what happens when one layer is bypassed?",
+   "question_ar": "في الدفاع متعدد الطبقات ضد البرمجيات الخبيثة، ماذا يحدث عند تجاوز إحدى الطبقات؟",
+   "options": [
+    "The organisation has no protection left at all in this case for prediction",
+    "Other layers remain in place to prevent or contain the attack for the task",
+    "All connected devices become trusted automatically for the prediction task",
+    "The malware is removed from every network forever in this learning setting"
+   ],
+   "options_ar": [
+    "لا يبقى لدى المؤسسة أي حماية إطلاقاً للتنبؤ عملياً",
+    "تبقى طبقات أخرى لمنع الهجوم أو احتوائه لهذه الحالة",
+    "تصبح كل الأجهزة المتصلة موثوقة تلقائياً في النموذج",
+    "تُزال البرمجيات الخبيثة من كل الشبكات للأبد عملياً"
+   ],
+   "options_en": [
+    "The organisation has no protection left at all in this case for prediction",
+    "Other layers remain in place to prevent or contain the attack for the task",
+    "All connected devices become trusted automatically for the prediction task",
+    "The malware is removed from every network forever in this learning setting"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Defence in depth uses several measures so that a bypassed control is backed by another control.",
+   "explanation_ar": "الدفاع العميق يستخدم عدة إجراءات بحيث تُدعم أي طبقة تم تجاوزها بطبقة أخرى."
+  },
+  {
+   "id": "q2",
+   "concept_id": "firewall_layer",
+   "bloom_level": "Remember",
+   "question": "In layered defence, what does the firewall layer do?",
+   "question_ar": "في الدفاع متعدد الطبقات، ماذا يفعل مستوى جدار الحماية؟",
+   "options": [
+    "Encrypts all stored documents with a single public key for prediction for the method",
+    "Repairs corrupted files on each endpoint every night in this setting for the learner",
+    "Trains employees to recognise deceptive messages for the prediction task in practice",
+    "Controls inbound and outbound traffic using configured security rules for the method"
+   ],
+   "options_ar": [
+    "يُشفّر كل المستندات المخزنة بمفتاح عام واحد لهذه الطريقة",
+    "يُصلح الملفات التالفة في كل جهاز كل ليلة للمقارنة كإجابة",
+    "يدرّب الموظفين على التعرف على الرسائل الخادعة في النموذج",
+    "يتحكم في الحركة الداخلة والخارجة بقواعد أمن مُعدّة للفئة"
+   ],
+   "options_en": [
+    "Encrypts all stored documents with a single public key for prediction for the method",
+    "Repairs corrupted files on each endpoint every night in this setting for the learner",
+    "Trains employees to recognise deceptive messages for the prediction task in practice",
+    "Controls inbound and outbound traffic using configured security rules for the method"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Firewalls are the first line of defence, filtering traffic using predefined rules.",
+   "explanation_ar": "تُعد الجدران النارية خط الدفاع الأول، فتُصفّي الحركة وفق قواعد محددة سلفاً."
+  },
+  {
+   "id": "q3",
+   "concept_id": "antivirus_layer",
+   "bloom_level": "Remember",
+   "question": "In layered defence, how does antivirus software recognise known malware?",
+   "question_ar": "في الدفاع متعدد الطبقات، كيف يتعرّف مضاد الفيروسات على البرمجيات المعروفة؟",
+   "options": [
+    "By matching file signatures against a database of known threats",
+    "By predicting the price the attacker will demand for the method",
+    "By reading the physical labels on network cables for the method",
+    "By requiring every user to change a password daily for the task"
+   ],
+   "options_ar": [
+    "بمطابقة توقيعات الملفات مع قاعدة تهديدات معروفة للفئة",
+    "بتوقّع السعر الذي سيطلبه المهاجم كإجابة في هذه الحالة",
+    "بقراءة الملصقات المادية على كابلات الشبكة لهذه الحالة",
+    "بإلزام كل مستخدم بتغيير كلمة المرور يومياً في النموذج"
+   ],
+   "options_en": [
+    "By matching file signatures against a database of known threats",
+    "By predicting the price the attacker will demand for the method",
+    "By reading the physical labels on network cables for the method",
+    "By requiring every user to change a password daily for the task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Signature matching detects known threats; it is one layer and is weaker against unfamiliar code.",
+   "explanation_ar": "مطابقة التوقيعات تكشف التهديدات المعروفة، وهي طبقة واحدة أضعف أمام الشيفرة غير المألوفة."
+  },
+  {
+   "id": "q4",
+   "concept_id": "segmentation_layer",
+   "bloom_level": "Understand",
+   "question": "In layered defence, why divide a network into smaller segments?",
+   "question_ar": "في الدفاع متعدد الطبقات، لماذا تُقسَّم الشبكة إلى مقاطع أصغر؟",
+   "options": [
+    "To make every device use the same administrator account in the training stage",
+    "To remove the need for any authentication on the network for the model output",
+    "To limit how far malware can spread after one part is compromised in practice",
+    "To increase the number of files each device can store for the prediction task"
+   ],
+   "options_ar": [
+    "لجعل كل الأجهزة تستخدم الحساب الإداري نفسه لهذه الحالة",
+    "لإلغاء الحاجة إلى أي مصادقة على الشبكة للمقارنة كإجابة",
+    "للحد من مدى انتشار البرنامج الخبيث بعد اختراق جزء منها",
+    "لزيادة عدد الملفات التي يمكن لكل جهاز تخزينها للمقارنة"
+   ],
+   "options_en": [
+    "To make every device use the same administrator account in the training stage",
+    "To remove the need for any authentication on the network for the model output",
+    "To limit how far malware can spread after one part is compromised in practice",
+    "To increase the number of files each device can store for the prediction task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Segmentation confines an infection to one part of the network instead of letting it reach every device.",
+   "explanation_ar": "التجزئة تحصر الإصابة في جزء من الشبكة بدلاً من السماح لها بالوصول إلى كل جهاز."
+  },
+  {
+   "id": "q5",
+   "concept_id": "endpoint_layer",
+   "bloom_level": "Understand",
+   "question": "In layered defence, what does endpoint security contribute?",
+   "question_ar": "في الدفاع متعدد الطبقات، ماذا تضيف حماية نقاط النهاية؟",
+   "options": [
+    "It guarantees that no device will ever need a software update for the task",
+    "It secures individual devices and lowers the chance of network-wide spread",
+    "It removes all firewall rules from the network in this case for prediction",
+    "It stores every backup outside the organisation without limits in practice"
+   ],
+   "options_ar": [
+    "تضمن ألا يحتاج أي جهاز إلى تحديث برمجي في النموذج للتنبؤ عملياً",
+    "تؤمّن الأجهزة الفردية وتقلّل احتمال الانتشار في الشبكة للمقارنة",
+    "تُلغي كل قواعد جدار الحماية من الشبكة للتنبؤ عملياً لهذه الحالة",
+    "تخزّن كل النسخ الاحتياطية خارج المؤسسة بلا حدود للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "It guarantees that no device will ever need a software update for the task",
+    "It secures individual devices and lowers the chance of network-wide spread",
+    "It removes all firewall rules from the network in this case for prediction",
+    "It stores every backup outside the organisation without limits in practice"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Protecting each device reduces the risk that malware moves from one endpoint to the rest of the network.",
+   "explanation_ar": "حماية كل جهاز تقلّل خطر انتقال البرنامج الخبيث من نقطة نهاية إلى بقية الشبكة."
+  },
+  {
+   "id": "q6",
+   "concept_id": "patching_layer",
+   "bloom_level": "Understand",
+   "question": "In layered defence, why are regular software updates important?",
+   "question_ar": "في الدفاع متعدد الطبقات، لماذا تُعد التحديثات البرمجية المنتظمة مهمة؟",
+   "options": [
+    "Updates make every password unnecessary for ever in the model for the task as an answer",
+    "Updates replace network segmentation with a single flat network for the prediction task",
+    "Updates delete all historic security logs automatically in this setting for the learner",
+    "Patching known vulnerabilities stops malware exploiting outdated systems for the method"
+   ],
+   "options_ar": [
+    "التحديثات تجعل كلمات المرور غير ضرورية للأبد لهذه الطريقة",
+    "التحديثات تستبدل تجزئة الشبكة بشبكة مسطّحة واحدة للمقارنة",
+    "التحديثات تحذف كل سجلات الأمن السابقة تلقائياً في النموذج",
+    "ترقيع الثغرات المعروفة يمنع استغلال الأنظمة القديمة للفئة"
+   ],
+   "options_en": [
+    "Updates make every password unnecessary for ever in the model for the task as an answer",
+    "Updates replace network segmentation with a single flat network for the prediction task",
+    "Updates delete all historic security logs automatically in this setting for the learner",
+    "Patching known vulnerabilities stops malware exploiting outdated systems for the method"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Unpatched systems remain open to known exploits, so timely updates close those entry points.",
+   "explanation_ar": "الأنظمة غير المرقّعة تبقى مفتوحة لاستغلالات معروفة، لذا تُغلق التحديثات المنتظمة نقاط الدخول تلك."
+  },
+  {
+   "id": "q7",
+   "concept_id": "bayesian_purpose",
+   "bloom_level": "Understand",
+   "question": "In the probabilistic model of layered defence, what does a Bayesian network estimate?",
+   "question_ar": "في النموذج الاحتمالي للدفاع متعدد الطبقات، ماذا تُقدّر شبكة بايز؟",
+   "options": [
+    "The likelihood of infection given how each defence layer performs",
+    "The exact ransom amount demanded by every attacker for the method",
+    "The physical distance between network devices for the stated task",
+    "The number of employees who need security training for the method"
+   ],
+   "options_ar": [
+    "احتمال الإصابة في ضوء أداء كل طبقة دفاعية للفئة",
+    "مبلغ الفدية المحدد الذي يطلبه كل مهاجم للمقارنة",
+    "المسافة المادية بين أجهزة الشبكة في هذا الإعداد",
+    "عدد الموظفين الذين يحتاجون تدريباً أمنياً للفئة"
+   ],
+   "options_en": [
+    "The likelihood of infection given how each defence layer performs",
+    "The exact ransom amount demanded by every attacker for the method",
+    "The physical distance between network devices for the stated task",
+    "The number of employees who need security training for the method"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "A Bayesian network models the chance of infection from the conditional behaviour of several defensive layers.",
+   "explanation_ar": "تُقدّر شبكة بايز احتمال الإصابة من السلوك الشرطي لعدة طبقات دفاعية."
+  },
+  {
+   "id": "q8",
+   "concept_id": "combined_infection_probability",
+   "bloom_level": "Analyze",
+   "question": "In the Bayesian layered-defence model, how is the overall probability of infection obtained?",
+   "question_ar": "في نموذج الدفاع متعدد الطبقات البايزي، كيف يُحصل على الاحتمال الكلي للإصابة؟",
+   "options": [
+    "By adding the number of devices in each layer together for the stated task",
+    "By taking the highest ransom cost among the layers for the prediction task",
+    "By multiplying the failure probability of each separate layer for the task",
+    "By counting how many layers exist in the organisation for the model output"
+   ],
+   "options_ar": [
+    "بجمع عدد الأجهزة في كل طبقة للمقارنة كإجابة",
+    "بأخذ أعلى تكلفة فدية بين الطبقات في النموذج",
+    "بضرب احتمال فشل كل طبقة على حدة لهذه الحالة",
+    "بعدّ عدد الطبقات الموجودة في المؤسسة عملياً"
+   ],
+   "options_en": [
+    "By adding the number of devices in each layer together for the stated task",
+    "By taking the highest ransom cost among the layers for the prediction task",
+    "By multiplying the failure probability of each separate layer for the task",
+    "By counting how many layers exist in the organisation for the model output"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Each layer contributes a failure chance, and multiplying them gives the chance that all layers are bypassed.",
+   "explanation_ar": "كل طبقة تسهم باحتمال فشل، وضربها يعطي احتمال تجاوز كل الطبقات معاً."
+  },
+  {
+   "id": "q9",
+   "concept_id": "lowering_infection_probability",
+   "bloom_level": "Apply",
+   "question": "In the Bayesian layered-defence model, which change lowers the overall infection probability?",
+   "question_ar": "في نموذج الدفاع متعدد الطبقات البايزي، أي تغيير يخفض الاحتمال الكلي للإصابة؟",
+   "options": [
+    "Removing all antivirus checks from the chain for the method in this setting",
+    "Improving firewall rules so fewer attacks pass the first layer for the task",
+    "Allowing traffic to move freely between every network segment for the class",
+    "Disabling monitoring on the endpoints in practice in the model for the task"
+   ],
+   "options_ar": [
+    "إزالة كل فحوصات مضاد الفيروسات من السلسلة لهذه الطريقة كقاعدة",
+    "تحسين قواعد جدار الحماية حتى تمرّ هجمات أقل عبر الطبقة الأولى",
+    "السماح بحركة حرة بين كل مقاطع الشبكة في النموذج للتنبؤ عملياً",
+    "تعطيل المراقبة على نقاط النهاية للمقارنة كإجابة في هذه الحالة"
+   ],
+   "options_en": [
+    "Removing all antivirus checks from the chain for the method in this setting",
+    "Improving firewall rules so fewer attacks pass the first layer for the task",
+    "Allowing traffic to move freely between every network segment for the class",
+    "Disabling monitoring on the endpoints in practice in the model for the task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Reducing the failure chance at any layer reduces the product and therefore the combined risk.",
+   "explanation_ar": "تقليل احتمال الفشل في أي طبقة يقلّل الناتج وبالتالي الخطر الكلي."
+  },
+  {
+   "id": "q10",
+   "concept_id": "conditional_probability_example",
+   "bloom_level": "Analyze",
+   "question": "In the Bayesian layered-defence model, what does a conditional probability express?",
+   "question_ar": "في نموذج الدفاع متعدد الطبقات البايزي، ماذا يعبّر الاحتمال الشرطي؟",
+   "options": [
+    "The chance that a device is switched on at the start of the day in this case for prediction",
+    "The total cost of buying new security tools each year in practice in the model for the task",
+    "The number of users who receive phishing messages daily for the prediction task in practice",
+    "The chance of evading antivirus given that the firewall was already bypassed for the method"
+   ],
+   "options_ar": [
+    "احتمال أن يكون الجهاز مفعّلاً في بداية اليوم في النموذج",
+    "التكلفة الإجمالية لشراء أدوات أمن جديدة كل سنة للمقارنة",
+    "عدد المستخدمين الذين تصلهم رسائل تصيد يومياً في النموذج",
+    "احتمال التهرب من مضاد الفيروسات بشرط تجاوز جدار الحماية"
+   ],
+   "options_en": [
+    "The chance that a device is switched on at the start of the day in this case for prediction",
+    "The total cost of buying new security tools each year in practice in the model for the task",
+    "The number of users who receive phishing messages daily for the prediction task in practice",
+    "The chance of evading antivirus given that the firewall was already bypassed for the method"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Conditional probability asks how likely a later layer is to fail once an earlier layer has already been passed.",
+   "explanation_ar": "الاحتمال الشرطي يسأل عن احتمال فشل طبقة لاحقة بعد تجاوز طبقة سابقة."
+  },
+  {
+   "id": "q11",
+   "concept_id": "risk_scenario_simulation",
+   "bloom_level": "Evaluate",
+   "question": "In the Bayesian layered-defence model, how does simulating scenarios support risk assessment?",
+   "question_ar": "في نموذج الدفاع متعدد الطبقات البايزي، كيف تدعم محاكاة السيناريوهات تقييم المخاطر؟",
+   "options": [
+    "It reveals which layers need strengthening against the most likely attack paths for the stated task",
+    "It proves that no future infection is mathematically possible in practice in the model for the task",
+    "It removes all need for incident response planning for the prediction task in practice in the model",
+    "It guarantees that every layer fails with equal probability as an answer for the class in this case"
+   ],
+   "options_ar": [
+    "تُظهر أي طبقات تحتاج تقوية مقابل مسارات الهجوم الأكثر احتمالاً للفئة",
+    "تُثبت أن أي إصابة مستحيلة رياضياً عملياً لهذه الحالة للمقارنة كإجابة",
+    "تُلغي كل الحاجة إلى التخطيط للاستجابة للحوادث لهذه المهمة في النموذج",
+    "تضمن أن تفشل كل الطبقات باحتمال متساوٍ للمقارنة كإجابة في هذه الحالة"
+   ],
+   "options_en": [
+    "It reveals which layers need strengthening against the most likely attack paths for the stated task",
+    "It proves that no future infection is mathematically possible in practice in the model for the task",
+    "It removes all need for incident response planning for the prediction task in practice in the model",
+    "It guarantees that every layer fails with equal probability as an answer for the class in this case"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Comparing scenarios shows where weaknesses lie so resources can be directed to the most valuable layer.",
+   "explanation_ar": "مقارنة السيناريوهات تُظهر مواطن الضعف لتوجيه الموارد إلى الطبقة ذات القيمة الأكبر."
+  }
+ ]
+}

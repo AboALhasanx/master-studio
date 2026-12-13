@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "01_Cyber_Security",
+ "subject_title": "أمن المعلومات",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch07_T04_SIR_Equations_And_Dynamics",
+ "topic": "SIR equations and outbreak dynamics",
+ "topic_ar": "معادلات نموذج SIR وديناميكية الاندلاع",
+ "instructor_ar": "أ.م.د. هدى لفتة مجيد",
+ "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
+ "subject": "01_Cyber_Security",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "sir_s_decreases",
+   "bloom_level": "Understand",
+   "question": "In the SIR malware equations, why does the susceptible population decrease over time?",
+   "question_ar": "في معادلات نموذج SIR للبرمجيات الخبيثة، لماذا تتراجع أعداد القابلين للإصابة مع الزمن؟",
+   "options": [
+    "Because recovered devices are converted back into susceptible devices for the stated task",
+    "Because susceptible devices are converted into infected devices in the model for the task",
+    "Because the model ignores all device interactions as an answer for the class in this case",
+    "Because infected devices stop spreading the malware in practice in the model for the task"
+   ],
+   "options_ar": [
+    "لأن الأجهزة المتعافية تعود إلى حالة القابلية للإصابة في النموذج",
+    "لأن الأجهزة القابلة للإصابة تتحول إلى أجهزة مصابة للتنبؤ عملياً",
+    "لأن النموذج يتجاهل كل تفاعلات الأجهزة للتنبؤ عملياً لهذه الحالة",
+    "لأن الأجهزة المصابة تتوقف عن نشر البرنامج الخبيث في هذا الإعداد"
+   ],
+   "options_en": [
+    "Because recovered devices are converted back into susceptible devices for the stated task",
+    "Because susceptible devices are converted into infected devices in the model for the task",
+    "Because the model ignores all device interactions as an answer for the class in this case",
+    "Because infected devices stop spreading the malware in practice in the model for the task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "New infections convert susceptible devices into infected ones, so the susceptible count falls and its rate of change is negative.",
+   "explanation_ar": "الإصابات الجديدة تحوّل الأجهزة القابلة للإصابة إلى مصابة، لذا ينخفض عددها ويكون معدل تغيرها سالباً."
+  },
+  {
+   "id": "q2",
+   "concept_id": "sir_minus_sign",
+   "bloom_level": "Understand",
+   "question": "In the SIR malware model, what does the minus sign in the susceptible equation express?",
+   "question_ar": "في نموذج SIR للبرمجيات الخبيثة، ماذا يعبر عنه إشارة الطرح في معادلة القابلين للإصابة؟",
+   "options": [
+    "That susceptible devices are being created by the patching process in practice",
+    "That the infection rate is constant for every device in the model for the task",
+    "That no device ever leaves the susceptible group for prediction for the method",
+    "That susceptible devices are removed from that group by infection for the task"
+   ],
+   "options_ar": [
+    "أن الأجهزة القابلة للإصابة تُنشأ عبر عملية الترقيع لهذه الطريقة كقاعدة",
+    "أن معدل الإصابة ثابت لكل جهاز لهذه الطريقة كقاعدة للفئة في هذا الإعداد",
+    "أن أي جهاز لا يغادر مجموعة القابلين للإصابة في هذه الحالة لهذه الطريقة",
+    "أن الأجهزة القابلة للإصابة تُخرج من هذه المجموعة بسبب الإصابة للمقارنة"
+   ],
+   "options_en": [
+    "That susceptible devices are being created by the patching process in practice",
+    "That the infection rate is constant for every device in the model for the task",
+    "That no device ever leaves the susceptible group for prediction for the method",
+    "That susceptible devices are removed from that group by infection for the task"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The minus sign shows that susceptible devices leave that compartment as they become infected, so the count decreases.",
+   "explanation_ar": "إشارة الطرح تُظهر أن الأجهزة القابلة للإصابة تخرج من حجرتها عند الإصابة، فينخفض عددها."
+  },
+  {
+   "id": "q3",
+   "concept_id": "sir_infected_terms",
+   "bloom_level": "Analyze",
+   "question": "In the infected equation of the SIR model, which two processes change the infected population?",
+   "question_ar": "في معادلة المصابين من نموذج SIR، أي عمليتين تغيّران عدد المصابين؟",
+   "options": [
+    "New infections add devices while recoveries remove them for the method",
+    "Only new infections change the count, with no removals in this setting",
+    "Only recoveries change the count, with no additions in this comparison",
+    "Firewall rules add devices and antivirus removes hardware for the task"
+   ],
+   "options_ar": [
+    "الإصابات الجديدة تضيف أجهزة والتعافي يُخرجها كإجابة في هذه الحالة",
+    "الإصابات الجديدة وحدها تُغيّر العدد دون إخراج لهذه الطريقة كقاعدة",
+    "التعافي وحده يُغيّر العدد دون إضافة للمقارنة كإجابة في هذه الحالة",
+    "قواعد الجدار الناري تضيف أجهزة ومضاد الفيروسات يُزيل العتاد للفئة"
+   ],
+   "options_en": [
+    "New infections add devices while recoveries remove them for the method",
+    "Only new infections change the count, with no removals in this setting",
+    "Only recoveries change the count, with no additions in this comparison",
+    "Firewall rules add devices and antivirus removes hardware for the task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The infected compartment gains devices from new infections and loses devices as they recover into the recovered state.",
+   "explanation_ar": "حجرة المصابين تكتسب أجهزة من الإصابات الجديدة وتفقد أجهزة عندما تتعافى إلى حالة التعافي."
+  },
+  {
+   "id": "q4",
+   "concept_id": "sir_recovered_growth",
+   "bloom_level": "Understand",
+   "question": "In the SIR malware model, what drives the growth of the recovered population?",
+   "question_ar": "في نموذج SIR للبرمجيات الخبيثة، ما الذي يدفع نمو عدد المتعافين؟",
+   "options": [
+    "The infection rate applied to the number of recovered devices for the task",
+    "The number of devices that phishing messages reach for the prediction task",
+    "The recovery rate applied to the number of infected devices for the method",
+    "The price of ransomware demanded from each victim in this learning setting"
+   ],
+   "options_ar": [
+    "معدل الإصابة مضروباً في عدد الأجهزة المتعافية للمقارنة",
+    "عدد الأجهزة التي تصلها رسائل التصيد عملياً لهذه الحالة",
+    "معدل التعافي مضروباً في عدد الأجهزة المصابة في النموذج",
+    "سعر الابتزاز المطلوب من كل ضحية لهذه المهمة في النموذج"
+   ],
+   "options_en": [
+    "The infection rate applied to the number of recovered devices for the task",
+    "The number of devices that phishing messages reach for the prediction task",
+    "The recovery rate applied to the number of infected devices for the method",
+    "The price of ransomware demanded from each victim in this learning setting"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Recovered devices increase at a rate proportional to the recovery rate multiplied by the infected count.",
+   "explanation_ar": "الأجهزة المتعافية تزيد بمعدل يتناسب مع معدل التعافي مضروباً في عدد المصابين."
+  },
+  {
+   "id": "q5",
+   "concept_id": "sir_peak",
+   "bloom_level": "Analyze",
+   "question": "In the SIR malware model, what marks the peak of the infection curve?",
+   "question_ar": "في نموذج SIR للبرمجيات الخبيثة، ما الذي يمثل ذروة منحنى الإصابة؟",
+   "options": [
+    "The moment the last susceptible device becomes infected for the prediction task",
+    "The moment new infections and recoveries balance before infected count declines",
+    "The moment the model is first started for the class in this case for prediction",
+    "The moment all devices are removed from the network in this case for prediction"
+   ],
+   "options_ar": [
+    "اللحظة التي تُصاب فيها آخر جهاز قابل للإصابة كإجابة في هذه الحالة لهذه الطريقة",
+    "اللحظة التي تتوازن فيها الإصابات الجديدة والتعافي قبل تراجع عدد المصابين للفئة",
+    "اللحظة التي يُبدأ فيها النموذج أولاً لهذه الحالة للمقارنة كإجابة في هذه الحالة",
+    "اللحظة التي تُخرج فيها كل الأجهزة من الشبكة عملياً لهذه الحالة للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "The moment the last susceptible device becomes infected for the prediction task",
+    "The moment new infections and recoveries balance before infected count declines",
+    "The moment the model is first started for the class in this case for prediction",
+    "The moment all devices are removed from the network in this case for prediction"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The infected count peaks when new infections are balanced by recoveries, after which the rate turns negative.",
+   "explanation_ar": "يبلغ عدد المصابين ذروته عندما تتوازن الإصابات الجديدة مع التعافي، وبعدها يصبح المعدل سالباً."
+  },
+  {
+   "id": "q6",
+   "concept_id": "sir_equilibrium",
+   "bloom_level": "Understand",
+   "question": "In the SIR malware model, what does the final equilibrium typically look like?",
+   "question_ar": "في نموذج SIR للبرمجيات الخبيثة، كيف يبدو حالة التوازن النهائية عادةً؟",
+   "options": [
+    "All devices remain infected forever in the training stage for the model output",
+    "All devices return to the susceptible state for the learner in the given model",
+    "Half the devices leave the network permanently in this setting for the learner",
+    "Most devices are recovered, and the infected count approaches zero in practice"
+   ],
+   "options_ar": [
+    "كل الأجهزة تبقى مصابة إلى الأبد للمقارنة كإجابة في هذه الحالة",
+    "كل الأجهزة تعود إلى حالة القابلية للإصابة لهذه الطريقة كقاعدة",
+    "نصف الأجهزة يخرج من الشبكة نهائياً في هذه الحالة لهذه الطريقة",
+    "معظم الأجهزة متعافية ويقترب عدد المصابين من الصفر لهذه الحالة"
+   ],
+   "options_en": [
+    "All devices remain infected forever in the training stage for the model output",
+    "All devices return to the susceptible state for the learner in the given model",
+    "Half the devices leave the network permanently in this setting for the learner",
+    "Most devices are recovered, and the infected count approaches zero in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The outbreak ends with most devices recovered or unexposed, and the infected population approaching zero.",
+   "explanation_ar": "ينتهي الاندلاع بمعظم الأجهزة متعافية أو غير معرّضة، ويقترب عدد المصابين من الصفر."
+  },
+  {
+   "id": "q7",
+   "concept_id": "sir_assess_defense",
+   "bloom_level": "Apply",
+   "question": "How does changing gamma help a security team assess a defence measure in the SIR model?",
+   "question_ar": "كيف يساعد تغيير gamma فريق الأمن في تقييم إجراء دفاعي ضمن نموذج SIR؟",
+   "options": [
+    "A higher gamma represents faster response and patching, which quickens recovery for the method",
+    "A higher gamma represents weaker antivirus, which increases infection in this learning setting",
+    "A lower gamma represents more efficient cleanup of devices for the prediction task in practice",
+    "Changing gamma has no effect on any outcome in the model in practice in the model for the task"
+   ],
+   "options_ar": [
+    "ارتفاع gamma يمثل استجابة وترقيعاً أسرع، فيُسرّع التعافي",
+    "ارتفاع gamma يمثل مضاد فيروسات أضعف، فيزيد الإصابة للفئة",
+    "انخفاض gamma يمثل تنظيفاً أكثر كفاءة للأجهزة لهذه الحالة",
+    "تغيير gamma لا يؤثر في أي نتيجة داخل النموذج لهذه الحالة"
+   ],
+   "options_en": [
+    "A higher gamma represents faster response and patching, which quickens recovery for the method",
+    "A higher gamma represents weaker antivirus, which increases infection in this learning setting",
+    "A lower gamma represents more efficient cleanup of devices for the prediction task in practice",
+    "Changing gamma has no effect on any outcome in the model in practice in the model for the task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "A higher recovery rate models faster response, better patch management, or more efficient antivirus tools.",
+   "explanation_ar": "ارتفاع معدل التعافي يمثل استجابة أسرع أو إدارة ترقيع أفضل أو أدوات مضاد فيروسات أكثر كفاءة."
+  },
+  {
+   "id": "q8",
+   "concept_id": "sir_model_limit",
+   "bloom_level": "Evaluate",
+   "question": "In malware analysis, what is a limitation of reading the SIR curves directly?",
+   "question_ar": "في تحليل البرمجيات الخبيثة، ما حد من قراءة منحنيات SIR مباشرة؟",
+   "options": [
+    "The curves always show exact device counts without any assumption in practice in the model for the task",
+    "The curves cannot be drawn on a graph at all in this case for prediction for the method in this setting",
+    "The curves summarise assumed rates and cannot by themselves prove a real outbreak outcome for the class",
+    "The curves apply only to ransomware and no other malware for this particular task as a plausible answer"
+   ],
+   "options_ar": [
+    "المنحنيات تُظهر أعداداً دقيقة دائماً دون أي افتراض عملياً لهذه الحالة",
+    "لا يمكن رسم المنحنيات على رسم بياني إطلاقاً للتنبؤ عملياً لهذه الحالة",
+    "المنحنيات تلخّص معدلات مفترضة ولا تثبت وحدها نتيجة اندلاع حقيقي للفئة",
+    "المنحنيات تنطبق على الابتزاز فقط دون غيره عملياً لهذه الحالة للمقارنة"
+   ],
+   "options_en": [
+    "The curves always show exact device counts without any assumption in practice in the model for the task",
+    "The curves cannot be drawn on a graph at all in this case for prediction for the method in this setting",
+    "The curves summarise assumed rates and cannot by themselves prove a real outbreak outcome for the class",
+    "The curves apply only to ransomware and no other malware for this particular task as a plausible answer"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The model depends on chosen beta and gamma values, so its curves are scenario estimates rather than direct measurements.",
+   "explanation_ar": "النموذج يعتمد على قيم beta و gamma المختارة، لذا منحنياته تقديرات سيناريو لا قياسات مباشرة."
+  },
+  {
+   "id": "q9",
+   "concept_id": "sir_vs_si",
+   "bloom_level": "Analyze",
+   "question": "In ransomware modelling, how does the SI model differ from the SIR model of general malware spread?",
+   "question_ar": "في نمذجة الابتزاز، كيف يختلف نموذج SI عن نموذج SIR الخاص بانتشار البرمجيات الخبيثة بشكل عام؟",
+   "options": [
+    "The SI model adds a quarantined state that SIR lacks in the model for the task as an answer",
+    "The SI model has only susceptible and infected states, with no recovered state for the task",
+    "The SI model requires a ransom payment parameter in the training stage for the model output",
+    "The two models are identical in every respect for prediction for the method in this setting"
+   ],
+   "options_ar": [
+    "نموذج SI يضيف حالة حجر صحي لا يملكها SIR للمقارنة كإجابة في هذه الحالة",
+    "نموذج SI له حالتا القابلية للإصابة والإصابة فقط، دون حالة تعافٍ عملياً",
+    "نموذج SI يحتاج معلمة دفع فدية لهذه الطريقة كقاعدة للفئة في هذا الإعداد",
+    "النموذجان متطابقان في كل النواحي في هذا الإعداد لهذه المهمة في النموذج"
+   ],
+   "options_en": [
+    "The SI model adds a quarantined state that SIR lacks in the model for the task as an answer",
+    "The SI model has only susceptible and infected states, with no recovered state for the task",
+    "The SI model requires a ransom payment parameter in the training stage for the model output",
+    "The two models are identical in every respect for prediction for the method in this setting"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The SI adaptation for ransomware uses only susceptible and infected devices, omitting the recovered compartment.",
+   "explanation_ar": "تكييف SI للابتزاز يستخدم الأجهزة القابلة للإصابة والمصابة فقط، دون حجرة التعافي."
+  },
+  {
+   "id": "q10",
+   "concept_id": "sir_summary",
+   "bloom_level": "Analyze",
+   "question": "Which statement best summarises what the SIR model contributes to malware analysis?",
+   "question_ar": "أي عبارة تلخّص أفضل ما يضيفه نموذج SIR إلى تحليل البرمجيات الخبيثة؟",
+   "options": [
+    "A guaranteed method for removing all malware from a network for the method in this setting",
+    "A replacement for encryption and access control in the training stage for the model output",
+    "A list of every known malware signature in this setting for the learner in the given model",
+    "A mathematical way to predict spread and judge how countermeasures change it for the class"
+   ],
+   "options_ar": [
+    "طريقة مضمونة لإزالة كل البرمجيات الخبيثة من الشبكة كإجابة في هذه الحالة",
+    "بديلاً عن التشفير والتحكم بالوصول في هذا الإعداد لهذه المهمة في النموذج",
+    "قائمة بكل توقيعات البرمجيات الخبيثة المعروفة في هذه الحالة لهذه الطريقة",
+    "طريقة رياضية للتوقّع بالانتشار والحكم على أثر التدابير المضادة للمقارنة"
+   ],
+   "options_en": [
+    "A guaranteed method for removing all malware from a network for the method in this setting",
+    "A replacement for encryption and access control in the training stage for the model output",
+    "A list of every known malware signature in this setting for the learner in the given model",
+    "A mathematical way to predict spread and judge how countermeasures change it for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The model offers a mathematical foundation for predicting, preventing, and controlling malware outbreaks by examining infection and recovery rates.",
+   "explanation_ar": "يوفّر النموذج أساساً رياضياً للتوقّع والوقاية والسيطرة على اندلاعات البرمجيات الخبيثة عبر دراسة معدلات الإصابة والتعافي."
+  }
+ ]
+}
