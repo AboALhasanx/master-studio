@@ -10,13 +10,13 @@
 > `QUIZ_PUBLISH_RUNBOOK.md` must point here, never copy numbers out of it.
 > A table keyed only by `ChNN` is forbidden — every row carries its subject id.
 
-> Generated at: 2026-12-13T21:06:57+03:00
+> Generated at: 2026-12-13T21:15:15+03:00
 
 ## Current versions
 
 | Thing | Value |
 |---|---|
-| Live content version | **132** |
+| Live content version | **133** |
 | Portal shell `VERSION` | **1.13.4** |
 | Live manifest source | Supabase content_manifest (live) |
 
@@ -24,7 +24,7 @@
 > `--check` report a false drift. Hashes belong in commit messages and session
 > logs, and must never be cited before they are on `origin/master`.
 
-**Totals:** vault 382 banks / 4086 questions · live 363 banks / 3896 questions · **MISMATCH — investigate before publishing**
+**Totals:** vault 382 banks / 4086 questions · live 382 banks / 4086 questions · MATCH
 
 ## By subject (vault = live)
 
@@ -34,7 +34,7 @@
 | `02_English_Language` | 3 | 18 | 200 | 18 | 200 | — |
 | `03_Data_Mining` | 10 | 75 | 731 | 75 | 731 | — |
 | `04_Advanced_Software_Eng` | 9 | 93 | 913 | 93 | 913 | — |
-| `05_Soft_Computing` | 7 | 36 | 348 | 17 | 158 | **DIFF** |
+| `05_Soft_Computing` | 7 | 36 | 348 | 36 | 348 | — |
 | `06_Artificial_Intelligence` | 7 | 61 | 755 | 61 | 755 | — |
 
 ## By subject and chapter — measured quality gates
