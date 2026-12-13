@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "01_Cyber_Security",
+ "subject_title": "أمن المعلومات",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch08_T08_MultiLayered_Detection_Trends",
+ "topic": "Trends toward multi-layered malware detection",
+ "topic_ar": "اتجاهات الكشف متعدد الطبقات للبرمجيات الخبيثة",
+ "instructor_ar": "أ.م.د. هدى لفتة مجيد",
+ "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
+ "subject": "01_Cyber_Security",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "layered_trend",
+   "bloom_level": "Remember",
+   "question": "In current malware detection practice, what is the main trend?",
+   "question_ar": "في ممارسة كشف البرمجيات الخبيثة الحالية، ما الاتجاه الرئيسي؟",
+   "options": [
+    "Returning to a single signature list as the only defence for the class",
+    "Combining several detection techniques into one multi-layered approach",
+    "Removing all automated analysis from security operations for the class",
+    "Using one technique for every kind of threat in the model for the task"
+   ],
+   "options_ar": [
+    "العودة إلى قائمة توقيعات واحدة كدفاع وحيد لهذه المهمة",
+    "دمج عدة تقنيات كشف في نهج واحد متعدد الطبقات للمقارنة",
+    "إزالة كل التحليل الآلي من العمليات الأمنية في النموذج",
+    "استخدام تقنية واحدة لكل أنواع التهديدات للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "Returning to a single signature list as the only defence for the class",
+    "Combining several detection techniques into one multi-layered approach",
+    "Removing all automated analysis from security operations for the class",
+    "Using one technique for every kind of threat in the model for the task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Modern systems integrate signature, behaviour, heuristic, anomaly, and ML methods.",
+   "explanation_ar": "تدمج الأنظمة الحديثة أساليب التوقيع والسلوك والاستدلال والشذوذ وتعلم الآلة."
+  },
+  {
+   "id": "q2",
+   "concept_id": "layered_standard_reason",
+   "bloom_level": "Analyze",
+   "question": "Why has the layered approach become standard in modern cybersecurity?",
+   "question_ar": "لماذا أصبح النهج متعدد الطبقات معياراً في الأمن السيبراني الحديث؟",
+   "options": [
+    "It eliminates the need to define any detection threshold in this learning setting",
+    "It guarantees identical performance in every organisation for the prediction task",
+    "It makes every detection method unnecessary except one as an answer for the class",
+    "It improves coverage and accuracy against known and unknown threats for the class"
+   ],
+   "options_ar": [
+    "يُلغي الحاجة إلى تحديد أي حد للكشف في هذه الحالة لهذه الطريقة كقاعدة",
+    "يضمن أداءً متطابقاً في كل مؤسسة لهذه المهمة في النموذج للتنبؤ عملياً",
+    "يجعل كل طرق الكشف غير ضرورية ما عدا واحدة في هذه الحالة لهذه الطريقة",
+    "يحسّن التغطية والدقة ضد التهديدات المعروفة وغير المعروفة لهذه المهمة"
+   ],
+   "options_en": [
+    "It eliminates the need to define any detection threshold in this learning setting",
+    "It guarantees identical performance in every organisation for the prediction task",
+    "It makes every detection method unnecessary except one as an answer for the class",
+    "It improves coverage and accuracy against known and unknown threats for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Each layer covers the weaknesses of another, producing broader and more reliable detection.",
+   "explanation_ar": "تغطي كل طبقة نقاط ضعف أخرى، فينتج كشف أوسع وأكثر موثوقية."
+  },
+  {
+   "id": "q3",
+   "concept_id": "signature_layer_profile",
+   "bloom_level": "Understand",
+   "question": "In a layered detector, what is the role and limit of the signature layer?",
+   "question_ar": "في نظام كشف متعدد الطبقات، ما دور طبقة التوقيع وحدّها؟",
+   "options": [
+    "Fast identification of known malware, but no coverage for unknown variants in practice",
+    "Detection of every new threat, but no ability to match known ones for the model output",
+    "Observation of behaviour only, with no stored code patterns as an answer for the class",
+    "Prediction of future attacks with no data at all in practice in the model for the task"
+   ],
+   "options_ar": [
+    "تحديد سريع للبرمجيات المعروفة، بلا تغطية للمتغيّرات غير المعروفة للمقارنة",
+    "كشف كل تهديد جديد، بلا قدرة على مطابقة المعروف في هذه الحالة لهذه الطريقة",
+    "مراقبة السلوك فقط دون أنماط شيفرة مخزّنة للفئة في هذا الإعداد لهذه المهمة",
+    "التنبؤ بالهجمات المستقبلية دون أي بيانات للفئة في هذا الإعداد لهذه المهمة"
+   ],
+   "options_en": [
+    "Fast identification of known malware, but no coverage for unknown variants in practice",
+    "Detection of every new threat, but no ability to match known ones for the model output",
+    "Observation of behaviour only, with no stored code patterns as an answer for the class",
+    "Prediction of future attacks with no data at all in practice in the model for the task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Signature matching is a foundational layer that is quick on known samples and weak on unseen ones.",
+   "explanation_ar": "مطابقة التوقيع طبقة أساسية سريعة مع العينات المعروفة وضعيفة أمام غير المرئية."
+  },
+  {
+   "id": "q4",
+   "concept_id": "behavior_layer_profile",
+   "bloom_level": "Understand",
+   "question": "In a layered detector, what does the behaviour layer add and where does it struggle?",
+   "question_ar": "في نظام كشف متعدد الطبقات، ماذا تضيف طبقة السلوك وأين تعجز؟",
+   "options": [
+    "Perfect accuracy for all known signatures, with no false alerts in practice",
+    "The ability to delete every malicious file automatically in the given model",
+    "Adaptability to new malware, with a risk of false positives in this setting",
+    "A complete replacement for network monitoring for prediction for the method"
+   ],
+   "options_ar": [
+    "دقة تامة لكل التوقيعات المعروفة دون إنذارات عملياً",
+    "القدرة على حذف كل ملف ضار تلقائياً للمقارنة كإجابة",
+    "تكيّفاً مع البرمجيات الجديدة، مع خطر إنذارات خاطئة",
+    "بديلاً كاملاً عن مراقبة الشبكة لهذه الطريقة كقاعدة"
+   ],
+   "options_en": [
+    "Perfect accuracy for all known signatures, with no false alerts in practice",
+    "The ability to delete every malicious file automatically in the given model",
+    "Adaptability to new malware, with a risk of false positives in this setting",
+    "A complete replacement for network monitoring for prediction for the method"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Behavioural monitoring adapts to unfamiliar code but may misread unusual benign activity.",
+   "explanation_ar": "مراقبة السلوك تتكيّف مع الشيفرة غير المألوفة لكنها قد تسيء فهم نشاط بريء غير معتاد."
+  },
+  {
+   "id": "q5",
+   "concept_id": "heuristic_layer_profile",
+   "bloom_level": "Understand",
+   "question": "In a layered detector, what is the trade-off of the heuristic layer?",
+   "question_ar": "في نظام كشف متعدد الطبقات، ما المقايضة في الطبقة الاستدلالية؟",
+   "options": [
+    "It only detects files with an exact stored signature in this case for prediction",
+    "It detects unknown or slightly modified malware but may flag legitimate software",
+    "It requires no code inspection at all in the training stage for the model output",
+    "It guarantees that no benign program is ever delayed in this case for prediction"
+   ],
+   "options_ar": [
+    "لا تكشف إلا الملفات ذات التوقيع المخزّن تماماً لهذه الطريقة كقاعدة للفئة",
+    "تكشف برمجيات غير معروفة أو معدّلة قليلاً لكنها قد تُعلّم برنامجاً شرعياً",
+    "لا تتطلب أي فحص للشيفرة إطلاقاً لهذه الطريقة كقاعدة للفئة في هذا الإعداد",
+    "تضمن ألا يتأخر أي برنامج بريء أبداً لهذه المهمة في النموذج للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "It only detects files with an exact stored signature in this case for prediction",
+    "It detects unknown or slightly modified malware but may flag legitimate software",
+    "It requires no code inspection at all in the training stage for the model output",
+    "It guarantees that no benign program is ever delayed in this case for prediction"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Looking for suspicious characteristics widens coverage but can confuse shared harmless features.",
+   "explanation_ar": "البحث عن خصائص مشبوهة يوسّع التغطية لكنه قد يخلط بين الخصائص البريئة المشتركة."
+  },
+  {
+   "id": "q6",
+   "concept_id": "anomaly_layer_profile",
+   "bloom_level": "Understand",
+   "question": "In a layered detector, where is the anomaly layer strongest and weakest?",
+   "question_ar": "في نظام كشف متعدد الطبقات، أين تكون طبقة الشذوذ أقوى وأين أضعف؟",
+   "options": [
+    "Strong on known signatures, but blind to every deviation in the training stage",
+    "Strong only on devices that are powered off for the learner in the given model",
+    "Strong because it never produces a false alert in this setting for the learner",
+    "Strong on zero-day and targeted attacks, but needs tuning as behaviour changes"
+   ],
+   "options_ar": [
+    "قوية مع التوقيعات المعروفة، لكنها عمياء عن كل انحراف للمقارنة كإجابة",
+    "قوية فقط على الأجهزة المطفأة في هذه الحالة لهذه الطريقة كقاعدة للفئة",
+    "قوية لأنها لا تُنتج إنذاراً خاطئاً أبداً لهذه الحالة للمقارنة كإجابة",
+    "قوية ضد هجمات اليوم صفر والموجّهة، لكنها تحتاج ضبطاً مع تغيّر السلوك"
+   ],
+   "options_en": [
+    "Strong on known signatures, but blind to every deviation in the training stage",
+    "Strong only on devices that are powered off for the learner in the given model",
+    "Strong because it never produces a false alert in this setting for the learner",
+    "Strong on zero-day and targeted attacks, but needs tuning as behaviour changes"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Baseline comparison catches novel attacks but requires maintenance when normal patterns shift.",
+   "explanation_ar": "مقارنة خط الأساس تصيد هجمات جديدة لكنها تحتاج صيانة عند تغيّر الأنماط الطبيعية."
+  },
+  {
+   "id": "q7",
+   "concept_id": "ml_layer_profile",
+   "bloom_level": "Analyze",
+   "question": "In a layered detector, what is the limitation of the ML and AI layer?",
+   "question_ar": "في نظام كشف متعدد الطبقات، ما حدّ طبقة تعلم الآلة والذكاء الاصطناعي؟",
+   "options": [
+    "It needs high-quality data and computing resources, and can face adversarial attacks in the model",
+    "It cannot process any data at all without a signature list in the model for the task as an answer",
+    "It works only on printers and local storage devices for prediction for the method in this setting",
+    "It removes all need for human review in every case for the method in this setting for the learner"
+   ],
+   "options_ar": [
+    "تحتاج بيانات عالية الجودة وموارد حوسبة، وقد تواجه هجمات خصومية لهذه المهمة",
+    "لا تستطيع معالجة أي بيانات دون قائمة توقيعات للمقارنة كإجابة في هذه الحالة",
+    "تعمل فقط على الطابعات وأجهزة التخزين المحلية للمقارنة كإجابة في هذه الحالة",
+    "تُلغي الحاجة إلى مراجعة بشرية في كل حالة في هذه الحالة لهذه الطريقة كقاعدة"
+   ],
+   "options_en": [
+    "It needs high-quality data and computing resources, and can face adversarial attacks in the model",
+    "It cannot process any data at all without a signature list in the model for the task as an answer",
+    "It works only on printers and local storage devices for prediction for the method in this setting",
+    "It removes all need for human review in every case for the method in this setting for the learner"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "ML finds subtle patterns but depends on good training data and remains vulnerable if poorly secured.",
+   "explanation_ar": "تجد تقنيات تعلم الآلة أنماطاً دقيقة لكنها تعتمد على تدريب جيد وقد تبقى عرضة إذا لم تُؤمَّن."
+  },
+  {
+   "id": "q8",
+   "concept_id": "compensation_effect",
+   "bloom_level": "Evaluate",
+   "question": "How does layering compensate for the limits of a single detection technique?",
+   "question_ar": "كيف تعوّض الطبقات حدود تقنية كشف واحدة؟",
+   "options": [
+    "Every method is forced to produce the same output in the training stage",
+    "All detection thresholds are removed from the system in the given model",
+    "Strengths of some methods cover the blind spots of others for the class",
+    "The slowest method determines every decision as an answer for the class"
+   ],
+   "options_ar": [
+    "تُجبر كل الأساليب على إنتاج الناتج نفسه في هذا الإعداد",
+    "تُزال كل حدود الكشف من النظام في النموذج للتنبؤ عملياً",
+    "تغطي نقاط قوة بعض الأساليب مواطن العمى في غيرها عملياً",
+    "تحدد أبطأ طريقة كل القرارات في هذه الحالة لهذه الطريقة"
+   ],
+   "options_en": [
+    "Every method is forced to produce the same output in the training stage",
+    "All detection thresholds are removed from the system in the given model",
+    "Strengths of some methods cover the blind spots of others for the class",
+    "The slowest method determines every decision as an answer for the class"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "A layered design uses multiple kinds of evidence so a weakness in one path does not decide the outcome.",
+   "explanation_ar": "يستخدم التصميم متعدد الطبقات أنواعاً متعددة من الأدلة حتى لا يحدد ضعف مسار واحد النتيجة."
+  },
+  {
+   "id": "q9",
+   "concept_id": "ai_predictive_signal",
+   "bloom_level": "Apply",
+   "question": "In a layered strategy, what does an AI model use to warn before an attack fully appears?",
+   "question_ar": "في استراتيجية متعددة الطبقات، ما الذي تستخدمه أداة الذكاء الاصطناعي للتحذير قبل اكتمال الهجوم؟",
+   "options": [
+    "A fixed list of every attacker name for prediction for the method",
+    "Subtle patterns in historical and live traffic data for the class",
+    "The colour of the organisation’s logo in this case for prediction",
+    "The number of days since the last backup in this learning setting"
+   ],
+   "options_ar": [
+    "قائمة ثابتة بأسماء كل المهاجمين في هذه الحالة لهذه الطريقة",
+    "أنماط دقيقة في بيانات الحركة التاريخية واللحظية في النموذج",
+    "لون شعار المؤسسة للتنبؤ عملياً لهذه الحالة للمقارنة كإجابة",
+    "عدد الأيام منذ آخر نسخة احتياطية لهذه الطريقة كقاعدة للفئة"
+   ],
+   "options_en": [
+    "A fixed list of every attacker name for prediction for the method",
+    "Subtle patterns in historical and live traffic data for the class",
+    "The colour of the organisation’s logo in this case for prediction",
+    "The number of days since the last backup in this learning setting"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Early weak signals in traffic can prompt proactive action before real damage occurs.",
+   "explanation_ar": "الإشارات المبكرة الضعيفة في الحركة قد تُحفّز تحركاً استباقياً قبل وقوع ضرر حقيقي."
+  },
+  {
+   "id": "q10",
+   "concept_id": "coverage_summary",
+   "bloom_level": "Analyze",
+   "question": "What does a complete layered detection system cover overall?",
+   "question_ar": "ماذا يغطي نظام كشف متعدد الطبقات كاملاً في النهاية؟",
+   "options": [
+    "Only threats that were seen before in the same organisation for the method",
+    "Only threats that generate no network activity in this case for prediction",
+    "Exactly one category of malware per deployment in this case for prediction",
+    "Both established malware and emerging or sophisticated threats in practice"
+   ],
+   "options_ar": [
+    "التهديدات التي شوهدت سابقاً في المؤسسة نفسها فقط للتنبؤ عملياً",
+    "التهديدات التي تُنتج أي حركة شبكة فقط في النموذج للتنبؤ عملياً",
+    "فئة واحدة من البرمجيات لكل عملية نشر لهذه الطريقة كقاعدة للفئة",
+    "البرمجيات الراسخة والتهديدات الناشئة أو المتطورة معاً للمقارنة"
+   ],
+   "options_en": [
+    "Only threats that were seen before in the same organisation for the method",
+    "Only threats that generate no network activity in this case for prediction",
+    "Exactly one category of malware per deployment in this case for prediction",
+    "Both established malware and emerging or sophisticated threats in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Combining methods broadens coverage from common known samples to advanced evolving attacks.",
+   "explanation_ar": "يوسّع دمج الأساليب التغطية من العينات المعروفة الشائعة إلى الهجمات المتطورة والمتغيرة."
+  }
+ ]
+}

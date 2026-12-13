@@ -1,0 +1,276 @@
+{
+ "schema_version": 2,
+ "subject_id": "01_Cyber_Security",
+ "subject_title": "أمن المعلومات",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch08_T04_Heuristic_Detection",
+ "topic": "Heuristic detection of suspicious code",
+ "topic_ar": "الكشف الاستدلالي للشيفرة المشبوهة",
+ "instructor_ar": "أ.م.د. هدى لفتة مجيد",
+ "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
+ "subject": "01_Cyber_Security",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "heuristic_definition",
+   "bloom_level": "Remember",
+   "question": "In malware detection, what does heuristic detection examine?",
+   "question_ar": "في كشف البرمجيات الخبيثة، ماذا يفحص الأسلوب الاستدلالي؟",
+   "options": [
+    "Only the database of signatures from earlier incidents in the model",
+    "Code structures, functions, and commands for unsafe characteristics",
+    "The user’s saved passwords stored in the browser in the given model",
+    "The colour used for warning messages on screen for the model output"
+   ],
+   "options_ar": [
+    "قاعدة التوقيعات من الحوادث السابقة فقط في هذا الإعداد",
+    "بنى الشيفرة ووظائفها وأوامرها بحثاً عن خصائص غير آمنة",
+    "كلمات المرور المحفوظة للمستخدم في المتصفح لهذه المهمة",
+    "اللون المستخدم لرسائل التحذير على الشاشة لهذه الطريقة"
+   ],
+   "options_en": [
+    "Only the database of signatures from earlier incidents in the model",
+    "Code structures, functions, and commands for unsafe characteristics",
+    "The user’s saved passwords stored in the browser in the given model",
+    "The colour used for warning messages on screen for the model output"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Heuristic methods inspect structure and commands instead of looking for a recorded signature.",
+   "explanation_ar": "تفحص الطرق الاستدلالية البنية والأوامر بدلاً من البحث عن توقيع مسجّل."
+  },
+  {
+   "id": "q2",
+   "concept_id": "heuristic_vs_signature",
+   "bloom_level": "Analyze",
+   "question": "How does heuristic detection differ from signature matching for a new malware strain?",
+   "question_ar": "كيف يختلف الكشف الاستدلالي عن مطابقة التوقيع مع سلالة برمجيات جديدة؟",
+   "options": [
+    "It always requires the sample to be present in a signature database in the given model",
+    "It ignores the code and examines only network speed for the learner in the given model",
+    "It marks every new program as harmless until a user complains in this learning setting",
+    "It can flag suspicious characteristics even when no signature exists yet for the class"
+   ],
+   "options_ar": [
+    "يتطلب دائماً وجود العينة في قاعدة التوقيعات للتنبؤ عملياً",
+    "يتجاهل الشيفرة ويفحص سرعة الشبكة فقط لهذه الحالة للمقارنة",
+    "يُعلّم كل برنامج جديد غير ضار حتى يشتكي المستخدم للمقارنة",
+    "يمكنه تعليم الخصائص المشبوهة حتى دون وجود توقيع بعد للفئة"
+   ],
+   "options_en": [
+    "It always requires the sample to be present in a signature database in the given model",
+    "It ignores the code and examines only network speed for the learner in the given model",
+    "It marks every new program as harmless until a user complains in this learning setting",
+    "It can flag suspicious characteristics even when no signature exists yet for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Because it looks for suspicious traits rather than exact matches, it can detect previously unrecorded strains.",
+   "explanation_ar": "لأنه يبحث عن سمات مشبوهة لا عن تطابق تام، يمكنه كشف سلالات لم تُسجّل من قبل."
+  },
+  {
+   "id": "q3",
+   "concept_id": "heuristic_polymorphic",
+   "bloom_level": "Understand",
+   "question": "Why is heuristic detection useful against polymorphic malware?",
+   "question_ar": "لماذا يفيد الكشف الاستدلالي ضد البرمجيات متعددة الأشكال؟",
+   "options": [
+    "Changing the code does not necessarily remove its suspicious commands",
+    "Polymorphic malware never contains any commands at all for the method",
+    "Signature databases always contain every possible variant in practice",
+    "Polymorphic malware only affects printers and scanners for the method"
+   ],
+   "options_ar": [
+    "تغيير الشيفرة لا يُزيل أوامرها المشبوهة بالضرورة في هذا الإعداد",
+    "لا تحتوي البرمجيات متعددة الأشكال على أي أوامر إطلاقاً للمقارنة",
+    "تحتوي قواعد التوقيعات دائماً على كل متغيّر ممكن للمقارنة كإجابة",
+    "تؤثر البرمجيات متعددة الأشكال على الطابعات والماسحات فقط عملياً"
+   ],
+   "options_en": [
+    "Changing the code does not necessarily remove its suspicious commands",
+    "Polymorphic malware never contains any commands at all for the method",
+    "Signature databases always contain every possible variant in practice",
+    "Polymorphic malware only affects printers and scanners for the method"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Polymorphic code changes to avoid signatures, but its underlying suspicious behaviour can still be recognised.",
+   "explanation_ar": "تتغيّر الشيفرة متعددة الأشكال لتتهرب من التوقيعات، لكن سلوكها المشبوه الأساسي قد يظل قابلاً للتعرّف."
+  },
+  {
+   "id": "q4",
+   "concept_id": "heuristic_example",
+   "bloom_level": "Apply",
+   "question": "Which observation would heuristic detection flag as potentially malicious?",
+   "question_ar": "أي ملاحظة يُعلّمها الكشف الاستدلالي كبرنامج محتمل الضرر؟",
+   "options": [
+    "A program that displays a welcome message on first launch for the learner in the given model",
+    "A document that uses a common font in its text for prediction for the method in this setting",
+    "Commands that disable antivirus tools or reach sensitive data without permission in practice",
+    "A device that reports its battery level each hour in the training stage for the model output"
+   ],
+   "options_ar": [
+    "برنامج يعرض رسالة ترحيب عند تشغيله الأول للفئة في هذا الإعداد لهذه المهمة",
+    "مستند يستخدم خطاً شائعاً في نصه للتنبؤ عملياً لهذه الحالة للمقارنة كإجابة",
+    "أوامر تُعطّل أدوات مضاد الفيروسات أو تصل لبيانات حساسة دون إذن في النموذج",
+    "جهاز يُبلّغ عن مستوى بطاريته كل ساعة لهذه المهمة في النموذج للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "A program that displays a welcome message on first launch for the learner in the given model",
+    "A document that uses a common font in its text for prediction for the method in this setting",
+    "Commands that disable antivirus tools or reach sensitive data without permission in practice",
+    "A device that reports its battery level each hour in the training stage for the model output"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Commands to disable protection or access sensitive data are suspicious even without a known signature.",
+   "explanation_ar": "أوامر تعطيل الحماية أو الوصول إلى بيانات حساسة مشبوهة حتى دون توقيع معروف."
+  },
+  {
+   "id": "q5",
+   "concept_id": "heuristic_false_positive",
+   "bloom_level": "Analyze",
+   "question": "Why can heuristic detection flag legitimate software incorrectly?",
+   "question_ar": "لماذا يمكن للكشف الاستدلالي تعليم برنامج شرعي بشكل خاطئ؟",
+   "options": [
+    "Legitimate software never contains any functions at all in this learning setting",
+    "Benign software may share features commonly seen in malicious code for the class",
+    "Heuristic systems only inspect a file name in practice in the model for the task",
+    "All software is treated as malware by default for the learner in the given model"
+   ],
+   "options_ar": [
+    "لا تحتوي البرمجيات الشرعية على أي وظائف إطلاقاً لهذه المهمة",
+    "قد تشترك البرمجيات البريئة في خصائص شائعة في الشيفرة الضارة",
+    "تفحص الأنظمة الاستدلالية اسم الملف فقط لهذه الحالة للمقارنة",
+    "تُعامل كل البرمجيات كبرمجيات خبيثة افتراضياً في هذا الإعداد"
+   ],
+   "options_en": [
+    "Legitimate software never contains any functions at all in this learning setting",
+    "Benign software may share features commonly seen in malicious code for the class",
+    "Heuristic systems only inspect a file name in practice in the model for the task",
+    "All software is treated as malware by default for the learner in the given model"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Shared harmless features can resemble suspicious patterns, producing false positives that need tuning.",
+   "explanation_ar": "قد تشبه الخصائص البريئة أنماطاً مشبوهة، فتُنتج إنذارات خاطئة تحتاج ضبطاً."
+  },
+  {
+   "id": "q6",
+   "concept_id": "heuristic_feature_set",
+   "bloom_level": "Understand",
+   "question": "In the heuristic risk model, what kinds of features are gathered?",
+   "question_ar": "في نموذج الخطر الاستدلالي، أي أنواع من الخصائص تُجمع؟",
+   "options": [
+    "Only the number of files stored in each folder in this case for prediction for the method in this setting",
+    "The physical colour of the device casing as a plausible answer in the training stage for the model output",
+    "The list of users who have ever logged in for the stated task in this comparison for this particular task",
+    "Features linked to malicious activity, such as sensitive-file access or elevated privileges for the class"
+   ],
+   "options_ar": [
+    "عدد الملفات المخزّنة في كل مجلد فقط عملياً لهذه الحالة للمقارنة كإجابة",
+    "اللون الفعلي لغلاف الجهاز في هذا الإعداد لهذه المهمة في النموذج للتنبؤ",
+    "قائمة المستخدمين الذين سجّلوا الدخول يوماً ما في النموذج للتنبؤ عملياً",
+    "خصائص مرتبطة بنشاط ضار مثل الوصول لملفات حساسة أو صلاحيات مرتفعة للفئة"
+   ],
+   "options_en": [
+    "Only the number of files stored in each folder in this case for prediction for the method in this setting",
+    "The physical colour of the device casing as a plausible answer in the training stage for the model output",
+    "The list of users who have ever logged in for the stated task in this comparison for this particular task",
+    "Features linked to malicious activity, such as sensitive-file access or elevated privileges for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The model collects code or behaviour features commonly associated with malicious activity.",
+   "explanation_ar": "يجمع النموذج خصائص من الشيفرة أو السلوك ترتبط عادةً بنشاط ضار."
+  },
+  {
+   "id": "q7",
+   "concept_id": "heuristic_weighted_risk",
+   "bloom_level": "Analyze",
+   "question": "In the heuristic model, how is the risk score computed from the features?",
+   "question_ar": "في النموذج الاستدلالي، كيف تُحسب درجة الخطر من الخصائص؟",
+   "options": [
+    "As a weighted sum where each present feature contributes based on its weight in the training stage",
+    "As the total number of files scanned during the session in the training stage for the model output",
+    "As a fixed value chosen once for all programs in the model for the task as an answer for the class",
+    "As the time since the last antivirus update as an answer for the class in this case for prediction"
+   ],
+   "options_ar": [
+    "كمجموع مرجّح تسهم فيه كل خاصية موجودة بحسب وزنها للفئة",
+    "كعدد الملفات المفحوصة خلال الجلسة لهذه الحالة للمقارنة",
+    "كقيمة ثابتة تُختار مرة واحدة لكل البرامج للتنبؤ عملياً",
+    "كالمدة منذ آخر تحديث لمضاد الفيروسات في النموذج للتنبؤ"
+   ],
+   "options_en": [
+    "As a weighted sum where each present feature contributes based on its weight in the training stage",
+    "As the total number of files scanned during the session in the training stage for the model output",
+    "As a fixed value chosen once for all programs in the model for the task as an answer for the class",
+    "As the time since the last antivirus update as an answer for the class in this case for prediction"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Each feature contributes a weighted amount when present, and the total forms the risk score.",
+   "explanation_ar": "كل خاصية تسهم بمقدار مرجّح عند وجودها، والمجموع يشكّل درجة الخطر."
+  },
+  {
+   "id": "q8",
+   "concept_id": "heuristic_threshold_tuning",
+   "bloom_level": "Apply",
+   "question": "In the heuristic model, why is the threshold adjustable?",
+   "question_ar": "في النموذج الاستدلالي، لماذا الحد قابل للتعديل؟",
+   "options": [
+    "To make the model ignore all code features entirely for the learner in the given model",
+    "To change the physical location of the scanner as an answer for the class in this case",
+    "To balance detection accuracy against false alarms in a given environment in the model",
+    "To guarantee that no program is ever flagged for the class in this case for prediction"
+   ],
+   "options_ar": [
+    "لجعل النموذج يتجاهل كل خصائص الشيفرة تماماً في هذه الحالة لهذه الطريقة",
+    "لتغيير الموقع الفعلي لأداة الفحص في هذا الإعداد لهذه المهمة في النموذج",
+    "لموازنة دقة الكشف مقابل الإنذارات الخاطئة في بيئة معيّنة للتنبؤ عملياً",
+    "لضمان ألا يُعلَّم أي برنامج أبداً لهذه المهمة في النموذج للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "To make the model ignore all code features entirely for the learner in the given model",
+    "To change the physical location of the scanner as an answer for the class in this case",
+    "To balance detection accuracy against false alarms in a given environment in the model",
+    "To guarantee that no program is ever flagged for the class in this case for prediction"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Raising the threshold reduces alerts but may miss threats; lowering it catches more but may raise false positives.",
+   "explanation_ar": "رفع الحد يقلّل التنبيهات لكنه قد يفوت تهديدات، وخفضه يصيد أكثر لكنه قد يزيد الإنذارات الخاطئة."
+  },
+  {
+   "id": "q9",
+   "concept_id": "heuristic_proactive_value",
+   "bloom_level": "Evaluate",
+   "question": "In malware defence, why is heuristic detection considered proactive?",
+   "question_ar": "في الدفاع ضد البرمجيات الخبيثة، لماذا يُعد الكشف الاستدلالي استباقياً؟",
+   "options": [
+    "It waits until a threat has been catalogued by every vendor for the prediction task in practice",
+    "It can identify suspicious characteristics before a signature has been published for the method",
+    "It only reacts after files have been encrypted for the prediction task in practice in the model",
+    "It replaces all other forms of monitoring automatically as an answer for the class in this case"
+   ],
+   "options_ar": [
+    "ينتظر حتى تُصنَّف التهديدات من قبل كل مورّد لهذه الطريقة",
+    "يمكنه تحديد الخصائص المشبوهة قبل نشر توقيع للتهديد للفئة",
+    "لا يتحرك إلا بعد تشفير الملفات لهذه الطريقة كقاعدة للفئة",
+    "يستبدل كل أشكال المراقبة الأخرى تلقائياً للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "It waits until a threat has been catalogued by every vendor for the prediction task in practice",
+    "It can identify suspicious characteristics before a signature has been published for the method",
+    "It only reacts after files have been encrypted for the prediction task in practice in the model",
+    "It replaces all other forms of monitoring automatically as an answer for the class in this case"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Looking for traits instead of known identities lets defenders act before a new strain is formally recognised.",
+   "explanation_ar": "البحث عن السمات بدلاً من الهويات المعروفة يسمح للمدافعين بالتحرك قبل الاعتراف الرسمي بالسلالة الجديدة."
+  }
+ ]
+}

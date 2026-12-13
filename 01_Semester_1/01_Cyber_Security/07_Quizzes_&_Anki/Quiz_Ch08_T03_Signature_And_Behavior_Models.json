@@ -1,0 +1,305 @@
+{
+ "schema_version": 2,
+ "subject_id": "01_Cyber_Security",
+ "subject_title": "أمن المعلومات",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch08_T03_Signature_And_Behavior_Models",
+ "topic": "Mathematical models for signature and behaviour detection",
+ "topic_ar": "النماذج الرياضية للكشف بالتوقيع وبالسلوك",
+ "instructor_ar": "أ.م.د. هدى لفتة مجيد",
+ "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
+ "subject": "01_Cyber_Security",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "signature_set",
+   "bloom_level": "Understand",
+   "question": "In the signature detection model, what is the set of known signatures used for?",
+   "question_ar": "في نموذج الكشف بالتوقيع، لماذا تُستخدم مجموعة التوقيعات المعروفة؟",
+   "options": [
+    "As a list of approved users allowed to access the system in the given model",
+    "As the reference list that a scanned sample is matched against in the model",
+    "As a schedule for when the antivirus should restart for the prediction task",
+    "As the storage map of every file on the disk for the method in this setting"
+   ],
+   "options_ar": [
+    "كقائمة بالمستخدمين المسموح لهم بالوصول للنظام للفئة",
+    "كقائمة مرجعية تُقارن بها العينة المفحوصة في النموذج",
+    "كجدول لتوقيت إعادة تشغيل مضاد الفيروسات لهذه المهمة",
+    "كخريطة تخزين لكل ملف على القرص لهذه الحالة للمقارنة"
+   ],
+   "options_en": [
+    "As a list of approved users allowed to access the system in the given model",
+    "As the reference list that a scanned sample is matched against in the model",
+    "As a schedule for when the antivirus should restart for the prediction task",
+    "As the storage map of every file on the disk for the method in this setting"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The model begins with a collection of stored signatures representing previously identified malware.",
+   "explanation_ar": "يبدأ النموذج بمجموعة من التوقيعات المخزّنة التي تمثّل برمجيات مُعرّفة سابقاً."
+  },
+  {
+   "id": "q2",
+   "concept_id": "matching_function",
+   "bloom_level": "Understand",
+   "question": "In the signature detection model, what does the matching function report?",
+   "question_ar": "في نموذج الكشف بالتوقيع، ماذا يُبلغ دالة المطابقة؟",
+   "options": [
+    "How much money the malware would demand as ransom for the stated task",
+    "Which operating system the device is currently running for the method",
+    "How many users are logged into the network at once in the given model",
+    "Whether the scanned features match any stored signature for the class"
+   ],
+   "options_ar": [
+    "كم مبلغاً ستطلب البرمجية فدية لهذه المهمة في النموذج",
+    "أي نظام تشغيل يعمل عليه الجهاز حالياً في هذا الإعداد",
+    "كم مستخدم مسجّل دخول للشبكة في اللحظة نفسها للمقارنة",
+    "ما إذا كانت خصائص العينة تطابق أي توقيع مخزّن عملياً"
+   ],
+   "options_en": [
+    "How much money the malware would demand as ransom for the stated task",
+    "Which operating system the device is currently running for the method",
+    "How many users are logged into the network at once in the given model",
+    "Whether the scanned features match any stored signature for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The matching function checks the features of a process or file against the known signature set.",
+   "explanation_ar": "تفحص دالة المطابقة خصائص العملية أو الملف مقابل مجموعة التوقيعات المعروفة."
+  },
+  {
+   "id": "q3",
+   "concept_id": "signature_rule",
+   "bloom_level": "Understand",
+   "question": "In the signature detection model, what is the detection rule?",
+   "question_ar": "في نموذج الكشف بالتوقيع، ما قاعدة الكشف؟",
+   "options": [
+    "Flag the sample as malware when a signature match is found in practice",
+    "Flag the sample only after the user approves it manually for the class",
+    "Flag every sample that has never been seen before for the model output",
+    "Never flag a sample even when a match exists in the model for the task"
+   ],
+   "options_ar": [
+    "تُعلَّم العينة كبرنامج خبيث عند وجود تطابق توقيع لهذه المهمة",
+    "تُعلَّم العينة فقط بعد موافقة المستخدم يدوياً في هذا الإعداد",
+    "تُعلَّم كل عينة لم تُشاهد من قبل لهذه الحالة للمقارنة كإجابة",
+    "لا تُعلَّم العينة حتى مع وجود تطابق في النموذج للتنبؤ عملياً"
+   ],
+   "options_en": [
+    "Flag the sample as malware when a signature match is found in practice",
+    "Flag the sample only after the user approves it manually for the class",
+    "Flag every sample that has never been seen before for the model output",
+    "Never flag a sample even when a match exists in the model for the task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "A match is enough to flag the sample under this simple and computationally efficient rule.",
+   "explanation_ar": "التطابق وحده كافٍ لتعليم العينة بموجب هذه القاعدة البسيطة والفعّالة حسابياً."
+  },
+  {
+   "id": "q4",
+   "concept_id": "signature_rule_limit",
+   "bloom_level": "Analyze",
+   "question": "In the signature detection model, why does the rule depend on database updates?",
+   "question_ar": "في نموذج الكشف بالتوقيع، لماذا تعتمد القاعدة على تحديث قاعدة البيانات؟",
+   "options": [
+    "The matching function stops working after every scan for the stated task",
+    "Older signatures are automatically erased from memory in the given model",
+    "Unseen or altered malware has no stored signature to match for the class",
+    "The rule becomes invalid whenever a device restarts for the model output"
+   ],
+   "options_ar": [
+    "تتوقف دالة المطابقة عن العمل بعد كل فحص لهذه الطريقة كقاعدة",
+    "تُمحى التوقيعات القديمة تلقائياً من الذاكرة للمقارنة كإجابة",
+    "لا يوجد للبرنامج غير المرئي أو المعدّل توقيع مخزّن لمطابقته",
+    "تصبح القاعدة باطلة عند كل إعادة تشغيل للجهاز في هذا الإعداد"
+   ],
+   "options_en": [
+    "The matching function stops working after every scan for the stated task",
+    "Older signatures are automatically erased from memory in the given model",
+    "Unseen or altered malware has no stored signature to match for the class",
+    "The rule becomes invalid whenever a device restarts for the model output"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "The rule is limited to known threats, so new variants require fresh signatures in the database.",
+   "explanation_ar": "القاعدة محدودة بالتهديدات المعروفة، لذا تحتاج المتغيّرات الجديدة توقيعات محدّثة في قاعدة البيانات."
+  },
+  {
+   "id": "q5",
+   "concept_id": "behavior_indicators",
+   "bloom_level": "Understand",
+   "question": "In the behaviour detection model, what does the set of behavioural indicators contain?",
+   "question_ar": "في نموذج الكشف بالسلوك، ماذا تحتوي مجموعة مؤشرات السلوك؟",
+   "options": [
+    "Only the names of files that have been deleted for the prediction task in practice",
+    "Observable actions such as unexpected network activity or unauthorized file access",
+    "The list of all installed device drivers for the class in this case for prediction",
+    "The prices of antivirus licences in the organisation for prediction for the method"
+   ],
+   "options_ar": [
+    "أسماء الملفات المحذوفة فقط في النموذج للتنبؤ عملياً لهذه الحالة للمقارنة كإجابة",
+    "أفعالاً يمكن ملاحظتها مثل حركة الشبكة غير المتوقعة أو الوصول غير المصرح للملفات",
+    "قائمة برامج تشغيل الأجهزة المثبّتة في هذا الإعداد لهذه المهمة في النموذج للتنبؤ",
+    "أسعار تراخيص مضاد الفيروسات في المؤسسة لهذه الطريقة كقاعدة للفئة في هذا الإعداد"
+   ],
+   "options_en": [
+    "Only the names of files that have been deleted for the prediction task in practice",
+    "Observable actions such as unexpected network activity or unauthorized file access",
+    "The list of all installed device drivers for the class in this case for prediction",
+    "The prices of antivirus licences in the organisation for prediction for the method"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Indicators are observed actions that can contribute to a judgement about malicious intent.",
+   "explanation_ar": "المؤشرات أفعال مُلاحظة يمكن أن تسهم في الحكم على نوايا ضارة."
+  },
+  {
+   "id": "q6",
+   "concept_id": "risk_score_behavior",
+   "bloom_level": "Analyze",
+   "question": "In the behaviour detection model, how is the risk score built?",
+   "question_ar": "في نموذج الكشف بالسلوك، كيف يُبنى درجة الخطر؟",
+   "options": [
+    "As a single fixed value assigned to every scanned program for the prediction task",
+    "As the number of signatures stored in the database for the method in this setting",
+    "As the average price of all security licences for the prediction task in practice",
+    "As a weighted sum of the behavioural indicators that were observed for the method"
+   ],
+   "options_ar": [
+    "كقيمة ثابتة واحدة تُسنَد لكل برنامج مفحوص للفئة",
+    "كعدد التوقيعات المخزّنة في قاعدة البيانات للفئة",
+    "كمتوسط أسعار كل تراخيص الأمن عملياً لهذه الحالة",
+    "كمجموع مرجّح لمؤشرات السلوك التي لوحظت للمقارنة"
+   ],
+   "options_en": [
+    "As a single fixed value assigned to every scanned program for the prediction task",
+    "As the number of signatures stored in the database for the method in this setting",
+    "As the average price of all security licences for the prediction task in practice",
+    "As a weighted sum of the behavioural indicators that were observed for the method"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Each observed indicator contributes with a weight reflecting its importance, producing the total risk score.",
+   "explanation_ar": "كل مؤشر مُلاحظ يسهم بوزن يعكس أهميته، فينتج المجموع درجة الخطر الكلية."
+  },
+  {
+   "id": "q7",
+   "concept_id": "behavior_weights",
+   "bloom_level": "Understand",
+   "question": "In the behaviour detection model, why do different indicators carry different weights?",
+   "question_ar": "في نموذج الكشف بالسلوك، لماذا تحمل المؤشرات أوزاناً مختلفة؟",
+   "options": [
+    "Some actions are more strongly associated with malware than others for the method",
+    "All actions must contribute equally to avoid any decision for the prediction task",
+    "Weights are chosen randomly each time the scanner starts in this learning setting",
+    "Weights record the physical size of each file for the prediction task in practice"
+   ],
+   "options_ar": [
+    "بعض الأفعال ترتبط بالبرمجيات الخبيثة بقوة أكبر من غيرها",
+    "يجب أن تسهم كل الأفعال بالتساوي لتفادي أي قرار للمقارنة",
+    "تُختار الأوزان عشوائياً عند كل تشغيل للماسح لهذه المهمة",
+    "تُسجّل الأوزان الحجم الفعلي لكل ملف لهذه الطريقة كقاعدة"
+   ],
+   "options_en": [
+    "Some actions are more strongly associated with malware than others for the method",
+    "All actions must contribute equally to avoid any decision for the prediction task",
+    "Weights are chosen randomly each time the scanner starts in this learning setting",
+    "Weights record the physical size of each file for the prediction task in practice"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Actions such as attempting to alter system files receive higher weights than less suspicious actions.",
+   "explanation_ar": "أفعال مثل محاولة تعديل ملفات النظام تأخذ أوزاناً أعلى من الأفعال الأقل إثارة للشك."
+  },
+  {
+   "id": "q8",
+   "concept_id": "behavior_threshold",
+   "bloom_level": "Analyze",
+   "question": "In the behaviour detection model, what does the risk threshold decide?",
+   "question_ar": "في نموذج الكشف بالسلوك، ماذا يقرر حد الخطر؟",
+   "options": [
+    "How many signatures the database should store in this learning setting",
+    "Which user is allowed to run the scanner for prediction for the method",
+    "Whether the computed score is high enough to flag malware in the model",
+    "The time at which backups are scheduled each day in the training stage"
+   ],
+   "options_ar": [
+    "كم توقيعاً يجب أن تخزّن قاعدة البيانات لهذه الحالة للمقارنة كإجابة",
+    "أي مستخدم مسموح له بتشغيل الماسح في هذه الحالة لهذه الطريقة كقاعدة",
+    "ما إذا كانت الدرجة المحسوبة مرتفعة بما يكفي لتعليم البرنامج خبيثاً",
+    "الوقت الذي تُجدول فيه النسخ الاحتياطية يومياً لهذه الحالة للمقارنة"
+   ],
+   "options_en": [
+    "How many signatures the database should store in this learning setting",
+    "Which user is allowed to run the scanner for prediction for the method",
+    "Whether the computed score is high enough to flag malware in the model",
+    "The time at which backups are scheduled each day in the training stage"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "When the weighted risk score exceeds the threshold, the software is flagged as potentially malicious.",
+   "explanation_ar": "عندما تتجاوز درجة الخطر المرجّحة الحد، يُعلَّم البرنامج كبرنامج محتمل الضرر."
+  },
+  {
+   "id": "q9",
+   "concept_id": "combined_decision_rule",
+   "bloom_level": "Apply",
+   "question": "In the combined signature and behaviour model, when is a sample flagged as malware?",
+   "question_ar": "في النموذج المدمج للتوقيع والسلوك، متى تُعلَّم العينة كبرنامج خبيث؟",
+   "options": [
+    "Only when every behavioural indicator is present at once in this learning setting",
+    "When a signature matches or the behaviour score exceeds the threshold in practice",
+    "Only when the sample has no signature and no observed actions for the stated task",
+    "When the user reports the program as slow as an answer for the class in this case"
+   ],
+   "options_ar": [
+    "فقط عندما تكون كل مؤشرات السلوك حاضرة معاً للفئة",
+    "عند تطابق توقيع أو تجاوز درجة السلوك للحد عملياً",
+    "فقط عندما لا يكون للعينة توقيع ولا أفعال مُلاحظة",
+    "عندما يُبلغ المستخدم أن البرنامج بطيء في النموذج"
+   ],
+   "options_en": [
+    "Only when every behavioural indicator is present at once in this learning setting",
+    "When a signature matches or the behaviour score exceeds the threshold in practice",
+    "Only when the sample has no signature and no observed actions for the stated task",
+    "When the user reports the program as slow as an answer for the class in this case"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "The combined rule accepts either a signature match or a behaviour score above the threshold.",
+   "explanation_ar": "تقبل القاعدة المدمجة إما تطابق توقيع أو درجة سلوك تتجاوز الحد."
+  },
+  {
+   "id": "q10",
+   "concept_id": "combined_rule_value",
+   "bloom_level": "Evaluate",
+   "question": "In malware detection, what does the combined decision rule achieve?",
+   "question_ar": "في كشف البرمجيات الخبيثة، ماذا تحقق القاعدة المدمجة؟",
+   "options": [
+    "It makes the signature database obsolete for every threat as an answer for the class",
+    "It removes all need to define a risk threshold in practice in the model for the task",
+    "It guarantees that no legitimate program is ever delayed in this case for prediction",
+    "It catches known malware through signatures and unfamiliar threats through behaviour"
+   ],
+   "options_ar": [
+    "تُجعل قاعدة التوقيعات عديمة الجدوى لكل تهديد لهذه الحالة للمقارنة كإجابة",
+    "تُلغي الحاجة إلى تحديد حد للخطر لهذه الطريقة كقاعدة للفئة في هذا الإعداد",
+    "تضمن ألا يتأخر أي برنامج شرعي أبداً لهذه المهمة في النموذج للتنبؤ عملياً",
+    "تصيد البرمجيات المعروفة بالتوقيعات والتهديدات غير المألوفة بالسلوك للفئة"
+   ],
+   "options_en": [
+    "It makes the signature database obsolete for every threat as an answer for the class",
+    "It removes all need to define a risk threshold in practice in the model for the task",
+    "It guarantees that no legitimate program is ever delayed in this case for prediction",
+    "It catches known malware through signatures and unfamiliar threats through behaviour"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The two paths together cover both known signatures and behaviour-based evidence of new threats.",
+   "explanation_ar": "تغطي الطريقتان معاً التوقيعات المعروفة وأدلة السلوك على التهديدات الجديدة."
+  }
+ ]
+}
