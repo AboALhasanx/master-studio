@@ -1,0 +1,450 @@
+{
+ "schema_version": 2,
+ "subject_id": "01_Cyber_Security",
+ "subject_title": "أمن المعلومات",
+ "semester": 1,
+ "semester_label": "كورس أول",
+ "quiz_id": "Quiz_Ch09_T09_Trend_Analytics_Models",
+ "topic": "Analytics models for phishing trends and detection",
+ "topic_ar": "نماذج التحليل لاتجاهات التصيد والكشف",
+ "instructor_ar": "أ.م.د. هدى لفتة مجيد",
+ "instructor": "Asst. Prof. Dr. Huda Lafta Majeed",
+ "subject": "01_Cyber_Security",
+ "questions": [
+  {
+   "id": "q1",
+   "concept_id": "svm_classification",
+   "bloom_level": "Understand",
+   "question": "In phishing detection, what does a support vector machine do?",
+   "question_ar": "في كشف التصيد، ماذا يفعل مصنّف متجهات الدعم؟",
+   "options": [
+    "Stores every message permanently without making a decision for the prediction task in practice",
+    "Classifies messages as phishing or legitimate using their features in this case for prediction",
+    "Encrypts all attachments before the user opens them in this case for prediction for the method",
+    "Replaces the mail server with a local printer in this learning setting for the prediction task"
+   ],
+   "options_ar": [
+    "يخزّن كل الرسالة بشكل دائم دون اتخاذ قرار للمقارنة",
+    "يُصنّف الرسائل كتصيد أو شرعية استناداً إلى خصائصها",
+    "يُشفّر كل المرفقات قبل أن يفتحها المستخدم للمقارنة",
+    "يستبدل خادم البريد بطابعة محلية عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "Stores every message permanently without making a decision for the prediction task in practice",
+    "Classifies messages as phishing or legitimate using their features in this case for prediction",
+    "Encrypts all attachments before the user opens them in this case for prediction for the method",
+    "Replaces the mail server with a local printer in this learning setting for the prediction task"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "SVMs handle high-dimensional text data and are effective for classification tasks.",
+   "explanation_ar": "تتعامل متجهات الدعم مع بيانات نصية عالية الأبعاد وهي فعّالة في مهام التصنيف."
+  },
+  {
+   "id": "q2",
+   "concept_id": "svm_margin",
+   "bloom_level": "Understand",
+   "question": "In the SVM model, what do the weight vector and bias define?",
+   "question_ar": "في نموذج متجهات الدعم، ماذا يُعرّف متجه الأوزان والانحياز؟",
+   "options": [
+    "The exact number of words in every message for this particular task",
+    "The physical location of the recipient’s office for the stated task",
+    "The colour assigned to each class in the report for the stated task",
+    "The separating boundary between the two message classes in practice"
+   ],
+   "options_ar": [
+    "العدد المحدد للكلمات في كل رسالة كقاعدة للفئة",
+    "الموقع الفعلي لمكتب المستلم في النموذج للتنبؤ",
+    "اللون المُسنَد لكل فئة في التقرير لهذه المهمة",
+    "الحد الفاصل بين فئتَي الرسائل للمقارنة كإجابة"
+   ],
+   "options_en": [
+    "The exact number of words in every message for this particular task",
+    "The physical location of the recipient’s office for the stated task",
+    "The colour assigned to each class in the report for the stated task",
+    "The separating boundary between the two message classes in practice"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The model seeks a boundary that separates legitimate and phishing examples using weights and bias.",
+   "explanation_ar": "يسعى النموذج إلى حد يفصل بين أمثلة الرسائل الشرعية والتصيد باستخدام الأوزان والانحياز."
+  },
+  {
+   "id": "q3",
+   "concept_id": "rnn_sequences",
+   "bloom_level": "Understand",
+   "question": "In phishing text detection, what do recurrent neural networks capture?",
+   "question_ar": "في كشف نصوص التصيد، ما الذي تلتقطه الشبكات العصبية المتكررة؟",
+   "options": [
+    "Sequential patterns in the wording of a message in the given model",
+    "Only the physical size of the inbox for the method in this setting",
+    "The exact price of the organisation’s security licence in practice",
+    "The number of printers connected to the network in the given model"
+   ],
+   "options_ar": [
+    "أنماطاً متسلسلة في صياغة الرسالة في النموذج",
+    "الحجم الفعلي لصندوق الوارد فقط كقاعدة للفئة",
+    "السعر المحدد لترخيص أمن المؤسسة لهذه المهمة",
+    "عدد الطابعات المتصلة بالشبكة في هذا الإعداد"
+   ],
+   "options_en": [
+    "Sequential patterns in the wording of a message in the given model",
+    "Only the physical size of the inbox for the method in this setting",
+    "The exact price of the organisation’s security licence in practice",
+    "The number of printers connected to the network in the given model"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Recurrent models are useful when the order of words carries information.",
+   "explanation_ar": "تفيد النماذج المتكررة عندما يحمل ترتيب الكلمات معلومة مهمة."
+  },
+  {
+   "id": "q4",
+   "concept_id": "transformer_attention",
+   "bloom_level": "Understand",
+   "question": "In modern phishing text models, what do transformers use?",
+   "question_ar": "في نماذج نصوص التصيد الحديثة، ما الذي تستخدمه محوّلات الانتباه؟",
+   "options": [
+    "A printed dictionary of forbidden words for the learner in the given model",
+    "The recipient’s full contact list without analysis for the prediction task",
+    "Attention mechanisms that capture context in message wording for the class",
+    "Only the time the message was delivered for the learner in the given model"
+   ],
+   "options_ar": [
+    "قاموس ورقي للكلمات الممنوعة كقاعدة للفئة",
+    "قائمة جهات اتصال المستلم كاملة دون تحليل",
+    "آليات انتباه تلتقط السياق في النص عملياً",
+    "وقت تسليم الرسالة فقط عملياً لهذه الحالة"
+   ],
+   "options_en": [
+    "A printed dictionary of forbidden words for the learner in the given model",
+    "The recipient’s full contact list without analysis for the prediction task",
+    "Attention mechanisms that capture context in message wording for the class",
+    "Only the time the message was delivered for the learner in the given model"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Attention helps the model understand context rather than relying on isolated words.",
+   "explanation_ar": "يساعد الانتباه النموذج على فهم السياق بدل الاعتماد على كلمات معزولة."
+  },
+  {
+   "id": "q5",
+   "concept_id": "activation_and_loss",
+   "bloom_level": "Understand",
+   "question": "In neural phishing classifiers, which functions are used during modelling?",
+   "question_ar": "في المصنّفات العصبية للتصيد، أي دوال تُستخدم أثناء النمذجة؟",
+   "options": [
+    "Only file compression and disk formatting functions for prediction",
+    "Non-linear activation functions and cross-entropy loss in practice",
+    "The printer driver and the backup schedule for the prediction task",
+    "The colour palette and the font family in this case for prediction"
+   ],
+   "options_ar": [
+    "دوال ضغط الملفات وتهيئة الأقراص فقط عملياً",
+    "دوال تنشيط غير خطية وفقدان إنتروبيا متقاطع",
+    "برنامج تشغيل الطابعة وجدول النسخ الاحتياطي",
+    "لوحة الألوان وعائلة الخط في النموذج للتنبؤ"
+   ],
+   "options_en": [
+    "Only file compression and disk formatting functions for prediction",
+    "Non-linear activation functions and cross-entropy loss in practice",
+    "The printer driver and the backup schedule for the prediction task",
+    "The colour palette and the font family in this case for prediction"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Activation adds non-linearity and cross-entropy measures classification error.",
+   "explanation_ar": "تُضيف دوال التنشيط اللاخطية ويقيس فقدان الإنتروبيا خطأ التصنيف."
+  },
+  {
+   "id": "q6",
+   "concept_id": "bow_and_tfidf",
+   "bloom_level": "Understand",
+   "question": "In NLP feature extraction, how do bag-of-words and term frequency methods differ?",
+   "question_ar": "في استخراج خصائص اللغات، كيف تختلف حقيبة الكلمات عن أساليب تكرار المصطلحات؟",
+   "options": [
+    "Both methods replace text with a single random number as an answer for the class in this case",
+    "Bag-of-words reads only the subject line and the other reads nothing for this particular task",
+    "Both methods require a physical copy of the message for the class in this case for prediction",
+    "Bag-of-words counts frequencies, while weighting downweights very common terms for prediction"
+   ],
+   "options_ar": [
+    "تُبدل الطريقتان النص برقم عشوائي واحد عملياً لهذه الحالة للمقارنة كإجابة",
+    "تقرأ حقيبة الكلمات سطر الموضوع فقط والأخرى لا تقرأ شيئاً للمقارنة كإجابة",
+    "تتطلب الطريقتان نسخة مادية من الرسالة عملياً لهذه الحالة للمقارنة كإجابة",
+    "حقيبة الكلمات تحسب التكرار، والترجيح يُقلّل أهمية المصطلحات الشائعة جداً"
+   ],
+   "options_en": [
+    "Both methods replace text with a single random number as an answer for the class in this case",
+    "Bag-of-words reads only the subject line and the other reads nothing for this particular task",
+    "Both methods require a physical copy of the message for the class in this case for prediction",
+    "Bag-of-words counts frequencies, while weighting downweights very common terms for prediction"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Term weighting reduces the influence of words that appear everywhere and carry little signal.",
+   "explanation_ar": "ترجيح المصطلحات يُقلّل أثر الكلمات التي تظهر في كل مكان وتحمل إشارة ضعيفة."
+  },
+  {
+   "id": "q7",
+   "concept_id": "word_embeddings",
+   "bloom_level": "Understand",
+   "question": "In NLP phishing detection, what are word embeddings?",
+   "question_ar": "في كشف التصيد بمعالجة اللغات، ما تضمينات الكلمات؟",
+   "options": [
+    "Vector representations that capture semantic meaning in practice",
+    "Printed copies of every message in the inbox for the stated task",
+    "A list of all banned sender names only in the model for the task",
+    "The storage address of the mail server in the model for the task"
+   ],
+   "options_ar": [
+    "تمثيلات متجهية تجسّد المعنى الدلالي للمقارنة",
+    "نسخ مطبوعة من كل رسالة في صندوق الوارد للفئة",
+    "قائمة بأسماء المرسلين الممنوعين فقط للمقارنة",
+    "عنوان تخزين خادم البريد للفئة في هذا الإعداد"
+   ],
+   "options_en": [
+    "Vector representations that capture semantic meaning in practice",
+    "Printed copies of every message in the inbox for the stated task",
+    "A list of all banned sender names only in the model for the task",
+    "The storage address of the mail server in the model for the task"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Embeddings place similar meanings near each other so models can use semantic relationships.",
+   "explanation_ar": "تضع التضمينات المعاني المتشابهة قريبة من بعضها ليستخدم النموذج العلاقات الدلالية."
+  },
+  {
+   "id": "q8",
+   "concept_id": "precision_metric",
+   "bloom_level": "Understand",
+   "question": "In evaluating a phishing classifier, which quantity does precision report?",
+   "question_ar": "في تقييم نموذج التصيد، ماذا تقيس الدقة؟",
+   "options": [
+    "How many of all phishing messages the model found for the learner",
+    "The average length of the messages in the test set for prediction",
+    "How many of the messages flagged as phishing really were phishing",
+    "The total storage used by the model files for the prediction task"
+   ],
+   "options_ar": [
+    "كم عدد رسائل التصيد الكلية التي وجدها النموذج للمقارنة",
+    "متوسط طول الرسائل في مجموعة الاختبار في النموذج للتنبؤ",
+    "كم عدد الرسائل المُعلَّمة كتصيد التي كانت تصيداً فعلاً",
+    "إجمالي المساحة التي تستخدمها ملفات النموذج لهذه المهمة"
+   ],
+   "options_en": [
+    "How many of all phishing messages the model found for the learner",
+    "The average length of the messages in the test set for prediction",
+    "How many of the messages flagged as phishing really were phishing",
+    "The total storage used by the model files for the prediction task"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "Precision focuses on the correctness of positive flags.",
+   "explanation_ar": "تركّز الدقة على صحة علامات التصيد الإيجابية."
+  },
+  {
+   "id": "q9",
+   "concept_id": "recall_metric",
+   "bloom_level": "Understand",
+   "question": "When a phishing detector is tested, which quantity does recall report?",
+   "question_ar": "في تقييم نموذج التصيد، ماذا تقيس الاستعادة؟",
+   "options": [
+    "How many of the flagged messages were truly phishing for the stated task",
+    "How many of the actual phishing messages the model detected in the model",
+    "The number of words in every flagged message in this case for prediction",
+    "The cost of the hardware running the model for prediction for the method"
+   ],
+   "options_ar": [
+    "كم عدد الرسائل المُعلَّمة التي كانت تصيداً فعلاً في النموذج",
+    "كم عدد رسائل التصيد الحقيقية التي كشفها النموذج لهذه المهمة",
+    "عدد الكلمات في كل رسالة مُعلَّمة في هذا الإعداد لهذه المهمة",
+    "تكلفة العتاد الذي يشغّل النموذج عملياً لهذه الحالة للمقارنة"
+   ],
+   "options_en": [
+    "How many of the flagged messages were truly phishing for the stated task",
+    "How many of the actual phishing messages the model detected in the model",
+    "The number of words in every flagged message in this case for prediction",
+    "The cost of the hardware running the model for prediction for the method"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "Recall focuses on missing fewer real phishing messages.",
+   "explanation_ar": "تركّز الاستعادة على تفويت عدد أقل من رسائل التصيد الحقيقية."
+  },
+  {
+   "id": "q10",
+   "concept_id": "f_measure_roc",
+   "bloom_level": "Understand",
+   "question": "In phishing model evaluation, what do the harmonic measure and the curve show?",
+   "question_ar": "في تقييم نموذج التصيد، ماذا يُظهر المقياس التوافقي والمنحنى؟",
+   "options": [
+    "The price of the model and the number of analysts needed for the learner in the given model for the stated task",
+    "The colour of the dashboard and the font of the report for the class in this case for prediction for the method",
+    "The number of servers and the size of their disks for prediction for the method in this setting for the learner",
+    "A single balance of precision and recall, and the trade-off between true and false positive rates for the class"
+   ],
+   "options_ar": [
+    "سعر النموذج وعدد المحللين المطلوبين للتنبؤ عملياً لهذه الحالة للمقارنة كإجابة في هذه الحالة",
+    "لون لوحة العرض وخط التقرير لهذه المهمة في النموذج للتنبؤ عملياً لهذه الحالة للمقارنة كإجابة",
+    "عدد الخوادم وحجم أقراصها في النموذج للتنبؤ عملياً لهذه الحالة للمقارنة كإجابة في هذه الحالة",
+    "توازناً واحداً بين الدقة والاستعادة، والمفاضلة بين معدلي الإيجاب الحقيقي والخاطئ في النموذج"
+   ],
+   "options_en": [
+    "The price of the model and the number of analysts needed for the learner in the given model for the stated task",
+    "The colour of the dashboard and the font of the report for the class in this case for prediction for the method",
+    "The number of servers and the size of their disks for prediction for the method in this setting for the learner",
+    "A single balance of precision and recall, and the trade-off between true and false positive rates for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "The harmonic score balances the two rates, while the curve shows performance across thresholds.",
+   "explanation_ar": "يُوازن المقياس التوافقي بين المعدلين، ويُظهر المنحنى الأداء عبر الحدود المختلفة."
+  },
+  {
+   "id": "q11",
+   "concept_id": "arima_parts",
+   "bloom_level": "Understand",
+   "question": "In time-series forecasting of phishing attacks, what are the parts of the model?",
+   "question_ar": "في التنبؤ الزمني بهجمات التصيد، ما أجزاء النموذج؟",
+   "options": [
+    "Autoregression, differencing for stationarity, and moving-average errors in the model",
+    "Signature storage, firewall rules, and backup rotation for the method in this setting",
+    "Email headers, attachments, and recipient names in practice in the model for the task",
+    "Printer queues, scan jobs, and paper trays in this case for prediction for the method"
+   ],
+   "options_ar": [
+    "انحدار ذاتي وتفريق لتحقيق الاستقرار ومتوسط متحرك للأخطاء في النموذج",
+    "تخزين التوقيعات وقواعد الجدار الناري وتدوير النسخ الاحتياطية عملياً",
+    "ترويسات البريد والمرفقات وأسماء المستلمين لهذه الطريقة كقاعدة للفئة",
+    "قوائم الطابعات ومهام المسح وأدراج الورق عملياً لهذه الحالة للمقارنة"
+   ],
+   "options_en": [
+    "Autoregression, differencing for stationarity, and moving-average errors in the model",
+    "Signature storage, firewall rules, and backup rotation for the method in this setting",
+    "Email headers, attachments, and recipient names in practice in the model for the task",
+    "Printer queues, scan jobs, and paper trays in this case for prediction for the method"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "The model relates current values to past values, uses differencing, and incorporates past forecast errors.",
+   "explanation_ar": "يربط النموذج القيم الحالية بالسابقة ويستخدم التفريق ويُدخل أخطاء التنبؤ السابقة."
+  },
+  {
+   "id": "q12",
+   "concept_id": "attack_surface_model",
+   "bloom_level": "Analyze",
+   "question": "In remote-work risk analysis, what does an attack surface calculation combine?",
+   "question_ar": "في تحليل خطر العمل عن بُعد، ماذا يجمع حساب سطح الهجوم؟",
+   "options": [
+    "The salary of employees and the price of their devices for the class in this case for prediction",
+    "Only the number of printers in the office for the learner in the given model for the stated task",
+    "Vulnerabilities, exposure levels, and the chance each weakness is exploited for the model output",
+    "The colour used for warning banners in the system for the method in this setting for the learner"
+   ],
+   "options_ar": [
+    "رواتب الموظفين وأسعار أجهزتهم في النموذج للتنبؤ",
+    "عدد الطابعات في المكتب فقط للفئة في هذا الإعداد",
+    "الثغرات ومستويات التعرّض واحتمال استغلال كل ضعف",
+    "اللون المستخدم لشعارات التحذير في النظام عملياً"
+   ],
+   "options_en": [
+    "The salary of employees and the price of their devices for the class in this case for prediction",
+    "Only the number of printers in the office for the learner in the given model for the stated task",
+    "Vulnerabilities, exposure levels, and the chance each weakness is exploited for the model output",
+    "The colour used for warning banners in the system for the method in this setting for the learner"
+   ],
+   "answer": "C",
+   "correct": 2,
+   "explanation": "More devices and higher exposure enlarge the sum of exploitable weaknesses.",
+   "explanation_ar": "كثرة الأجهزة وارتفاع التعرّض يُكبران مجموع نقاط الضعف القابلة للاستغلال."
+  },
+  {
+   "id": "q13",
+   "concept_id": "basic_reproduction_number",
+   "bloom_level": "Analyze",
+   "question": "In phishing spread analysis, what does the basic reproduction number measure?",
+   "question_ar": "في تحليل انتشار التصيد، ماذا يقيس الرقم الأساسي للتكاثر؟",
+   "options": [
+    "The total cost of all phishing incidents in a year in this case for prediction for the method",
+    "Secondary victims caused by one compromised account in a susceptible population for the class",
+    "The number of emails stored in every inbox in this setting for the learner in the given model",
+    "The speed of the organisation’s internet connection for the class in this case for prediction"
+   ],
+   "options_ar": [
+    "التكلفة الإجمالية لحوادث التصيد خلال سنة لهذه المهمة في النموذج للتنبؤ",
+    "الضحايا الثانويون الناتجون عن حساب مخترق واحد وسط أشخاص قابلين للإصابة",
+    "عدد الرسائل المخزّنة في كل صندوق وارد للفئة في هذا الإعداد لهذه المهمة",
+    "سرعة اتصال المؤسسة بالإنترنت لهذه الحالة للمقارنة كإجابة في هذه الحالة"
+   ],
+   "options_en": [
+    "The total cost of all phishing incidents in a year in this case for prediction for the method",
+    "Secondary victims caused by one compromised account in a susceptible population for the class",
+    "The number of emails stored in every inbox in this setting for the learner in the given model",
+    "The speed of the organisation’s internet connection for the class in this case for prediction"
+   ],
+   "answer": "B",
+   "correct": 1,
+   "explanation": "It depends on transmission rate and how long a compromised account stays active.",
+   "explanation_ar": "يعتمد على معدل الانتقال ومدة بقاء الحساب المخترق نشطاً."
+  },
+  {
+   "id": "q14",
+   "concept_id": "r_zero_interventions",
+   "bloom_level": "Apply",
+   "question": "In the phishing reproduction model, which interventions reduce spread?",
+   "question_ar": "في نموذج تكاثر التصيد، أي تدخلات تُقلّل الانتشار؟",
+   "options": [
+    "Increasing the number of vulnerable accounts and delaying detection in this case for prediction for the method",
+    "Removing all reporting channels from the organisation for the class in this case for prediction for the method",
+    "Sending more phishing messages to test every employee daily in this setting for the learner in the given model",
+    "Lowering transmission with filters and training, and shortening active time by quick remediation for the class"
+   ],
+   "options_ar": [
+    "زيادة عدد الحسابات المعرّضة وتأخير الكشف في هذا الإعداد لهذه المهمة",
+    "إزالة كل قنوات الإبلاغ من المؤسسة كإجابة في هذه الحالة لهذه الطريقة",
+    "إرسال المزيد من رسائل التصيد لاختبار كل موظف يومياً للمقارنة كإجابة",
+    "خفض الانتقال بالمرشحات والتدريب وتقصير مدة النشاط بالمعالجة السريعة"
+   ],
+   "options_en": [
+    "Increasing the number of vulnerable accounts and delaying detection in this case for prediction for the method",
+    "Removing all reporting channels from the organisation for the class in this case for prediction for the method",
+    "Sending more phishing messages to test every employee daily in this setting for the learner in the given model",
+    "Lowering transmission with filters and training, and shortening active time by quick remediation for the class"
+   ],
+   "answer": "D",
+   "correct": 3,
+   "explanation": "Reducing either the transmission rate or the infectious duration pushes the spread down.",
+   "explanation_ar": "تقليل معدل الانتقال أو مدة العدوى يُخفض الانتشار."
+  },
+  {
+   "id": "q15",
+   "concept_id": "strategic_expected_values",
+   "bloom_level": "Analyze",
+   "question": "In the game-theoretic phishing model, what do expected loss and expected gain include?",
+   "question_ar": "في نموذج التصيد بنظرية الألعاب، ماذا يشمل الخسارة المتوقعة والمكسب المتوقع؟",
+   "options": [
+    "Defence cost plus attack probability and damage, versus attack gain minus attack cost",
+    "Only the salary of the security team and nothing else in this setting for the learner",
+    "The colour of the report and the length of the message for the method in this setting",
+    "The number of printers and the size of the office for the prediction task in practice"
+   ],
+   "options_ar": [
+    "تكلفة الدفاع زائد احتمال الهجوم وضرره، مقابل مكسب الهجوم مطروحاً منه تكلفته",
+    "راتب فريق الأمن فقط ولا شيء آخر للفئة في هذا الإعداد لهذه المهمة في النموذج",
+    "لون التقرير وطول الرسالة للفئة في هذا الإعداد لهذه المهمة في النموذج للتنبؤ",
+    "عدد الطابعات وحجم المكتب للفئة في هذا الإعداد لهذه المهمة في النموذج للتنبؤ"
+   ],
+   "options_en": [
+    "Defence cost plus attack probability and damage, versus attack gain minus attack cost",
+    "Only the salary of the security team and nothing else in this setting for the learner",
+    "The colour of the report and the length of the message for the method in this setting",
+    "The number of printers and the size of the office for the prediction task in practice"
+   ],
+   "answer": "A",
+   "correct": 0,
+   "explanation": "Both sides weigh benefits against costs when choosing a strategy.",
+   "explanation_ar": "يُوازن الطرفان بين المكاسب والتكاليف عند اختيار الاستراتيجية."
+  }
+ ]
+}
