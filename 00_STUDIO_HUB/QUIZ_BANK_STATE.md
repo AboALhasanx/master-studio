@@ -10,13 +10,13 @@
 > `QUIZ_PUBLISH_RUNBOOK.md` must point here, never copy numbers out of it.
 > A table keyed only by `ChNN` is forbidden — every row carries its subject id.
 
-> Generated at: 2026-12-13T21:15:15+03:00
+> Generated at: 2026-12-13T21:28:58+03:00
 
 ## Current versions
 
 | Thing | Value |
 |---|---|
-| Live content version | **133** |
+| Live content version | **134** |
 | Portal shell `VERSION` | **1.13.4** |
 | Live manifest source | Supabase content_manifest (live) |
 
@@ -63,12 +63,12 @@ formula or backslash (must be 0). `spr` = option-length spread violations
 | `02_English_Language` | 01 | 6 | 64 | 0 | 6/0 | 8/0 | 0 | 0 | clean |
 | `02_English_Language` | 02 | 6 | 64 | 0 | 9/0 | 2/0 | 0 | 0 | clean |
 | `02_English_Language` | 03 | 6 | 72 | 0 | 7/0 | 4/0 | 0 | 0 | clean |
-| `03_Data_Mining` | 01 | 5 | 40 | 1 | 5/4 | 4/2 | 0 | 0 | needs work |
-| `03_Data_Mining` | 02 | 7 | 70 | 1 | 10/14 | 9/7 | 0 | 0 | needs work |
-| `03_Data_Mining` | 03 | 7 | 60 | 5 | 9/11 | 6/5 | 0 | 0 | needs work |
-| `03_Data_Mining` | 04 | 4 | 43 | 1 | 6/2 | 5/6 | 0 | 0 | needs work |
-| `03_Data_Mining` | 05 | 10 | 82 | 4 | 10/4 | 7/5 | 0 | 0 | needs work |
-| `03_Data_Mining` | 06 | 7 | 86 | 1 | 9/6 | 8/10 | 0 | 0 | needs work |
+| `03_Data_Mining` | 01 | 5 | 40 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
+| `03_Data_Mining` | 02 | 7 | 70 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
+| `03_Data_Mining` | 03 | 7 | 60 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
+| `03_Data_Mining` | 04 | 4 | 43 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
+| `03_Data_Mining` | 05 | 10 | 82 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
+| `03_Data_Mining` | 06 | 7 | 86 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
 | `03_Data_Mining` | 07 | 7 | 86 | 0 | 11/9 | 11/6 | 0 | 0 | clean |
 | `03_Data_Mining` | 08 | 8 | 64 | 0 | 7/6 | 4/3 | 0 | 0 | clean |
 | `03_Data_Mining` | 09 | 10 | 100 | 0 | 0/0 | 0/0 | 0 | 0 | clean |
@@ -116,12 +116,6 @@ Local/live differences can be approved content awaiting publication; they are no
 
 ## What remains
 
-- `03_Data_Mining` Ch01 — 1 handout refs
-- `03_Data_Mining` Ch02 — 1 handout refs
-- `03_Data_Mining` Ch03 — 5 handout refs
-- `03_Data_Mining` Ch04 — 1 handout refs
-- `03_Data_Mining` Ch05 — 4 handout refs
-- `03_Data_Mining` Ch06 — 1 handout refs
 - `04_Advanced_Software_Eng` Ch03 — 1 handout refs
 - `04_Advanced_Software_Eng` Ch05 — 3 handout refs
 - `05_Soft_Computing` Ch01 — 1 handout refs
